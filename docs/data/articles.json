@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-11-30T22:24:42.029523+00:00",
-    "total_scanned": 147,
+    "updated_at": "2026-11-30T22:25:15.188116+00:00",
+    "total_scanned": 152,
     "by_source": {
       "ScienceDirect": 12,
       "Europe PMC": 46,
-      "PubMed": 89
+      "PubMed": 94
     }
   },
   "articles": [
@@ -3782,6 +3782,40 @@
       "updated_at": "2026-11-30T22:23:18.288893+00:00"
     },
     {
+      "id": "doi:10.1016/j.ijtb.2026.09.006",
+      "source": "PubMed",
+      "title": "Guidelines for management of tuberculosis in geriatric population in India: An initiative by Tuberculosis Association of India",
+      "abstract": "India is experiencing rapid population ageing while continuing to carry a substantial tuberculosis (TB) burden. Geriatric population is therefore not a marginal subgroup but an increasingly important population for TB prevention and control. For this guideline, \"Geriatric population\" primarily means a person aged 60 years or older, consistent with commonly used Indian policy and programme definitions. The threshold of 65 years is retained when interpreting international studies that use that age cut-off. Age alone should not determine treatment intensity or access to care; frailty, multimorbidity, functional dependence, cognition, nutrition, and organ reserve are more clinically informative than chronological age in many decisions. TB in geriatric patients is shaped by immunosenescence, inflammaging, reactivation of remote infection, diabetes, chronic lung disease, malnutrition, renal or hepatic impairment, malignancy, HIV infection, immunosuppressive treatment, and social vulnerability. Clinical manifestations may be subtle. Fever and productive cough can be absent, while anorexia, weight loss, fatigue, falls, delirium, functional decline, or unexplained respiratory deterioration may be the presenting features. These nonspecific manifestations can delay diagnosis and may lead to attribution of symptoms to ageing or comorbidity. The central clinical principle is early suspicion followed by rapid microbiological evaluation. A normal or atypical chest radiograph does not exclude TB in geriatric population. Where TB is suspected, WHO-recommended rapid molecular diagnostics should be used as the initial diagnostic test whenever feasible, with testing for rifampicin resistance and additional resistance testing according to the result, disease severity, prior treatment history, and programme pathways. Sputum should be actively sought, but inability to expectorate should not terminate the diagnostic process. Induced sputum, alternative respiratory specimens, bronchoscopy, and tissue or fluid sampling for extrapulmonary disease may be required. The standard principles of TB treatment remain applicable to geriatric patients. Older age alone is not an indication to reduce doses or to withhold effective therapy. However, treatment must be accompanied by medication reconciliation, baseline assessment of renal and hepatic function, visual and neurological status where relevant, nutritional and functional assessment, and a proactive plan for adverse-event monitoring. Rifampicin-related interactions, isoniazid-associated neuropathy, pyrazinamide-associated hepatotoxicity and hyperuricemia, ethambutol-associated optic toxicity, and toxicity from drug-resistant TB regimens require particular attention. TB preventive treatment (TPT) should be considered for geriatric patients who meet national and WHO eligibility criteria after active TB has been excluded. In geriatric patients the benefit-risk assessment requires special attention to hepatotoxicity, drug interactions, previous TB treatment, liver disease, alcohol use, frailty, adherence capacity, and competing causes of death. TPT decisions should not be based on a positive infection test alone when the risk of drug toxicity is high; they require shared decision-making and clinical monitoring. NTEP's 2024 programme architecture and the 2025 National Guidance on Differentiated TB Care provide important opportunities to operationalize geriatric-sensitive services. Differentiated care can link community and family-level support with Ayushman Arogya Mandirs, primary-care facilities, TB Diagnostic Centres, district hospitals, referral facilities, medical colleges, geriatric clinics, and private providers. Geriatric patients should be integrated into existing TB services rather than segregated into parallel systems. Practical adaptations include risk-based screening, home-based specimen collection for people with mobility limitations, assistance with transport and digital reporting, caregiver-supported adherence, polypharmacy review, nutritional support, and structured referral for severe disease or treatment-limiting toxicity.",
+      "journal": "The Indian journal of tuberculosis",
+      "published_date": "2026-09-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085872/",
+      "doi": "10.1016/j.ijtb.2026.09.006",
+      "pmid": "43085872",
+      "authors": [
+        "Arora VK",
+        "Khanna A",
+        "Rajpal S",
+        "Chopra KK",
+        "Anand A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet",
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 7.1,
+      "title_tr": "Hindistan'da Geriatrik Popülasyonda Tüberküloz Yönetimi Kılavuzu: Hindistan Tüberküloz Derneği Girişimi",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Klinik Kılavuz",
+      "key_finding": "Hindistan'da hızla yaşlanan nüfusta tüberküloz yönetimi için hazırlanan bu kılavuz, 60 yaş ve üzeri bireyleri hedef almaktadır. Tedavi kararlarında kronolojik yaştan ziyade frajilite, çoklu komorbidite, fonksiyonel bağımlılık, bilişsel durum, beslenme ve organ rezervi ön planda tutulmaktadır.",
+      "clinical_takeaway": "Yaşlı tüberküloz hastalarında tedavi yoğunluğu belirlenirken tek başına yaş kriter alınmamalı; hastanın beslenme durumu ve genel fizyolojik rezervleri kapsamlı şekilde değerlendirilmelidir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.ajcnut.2026.101539",
       "source": "PubMed",
       "title": "Dietary interventions for menopausal symptoms: a systematic review",
@@ -4380,6 +4414,74 @@
       "updated_at": "2026-11-30T22:23:42.445732+00:00"
     },
     {
+      "id": "doi:10.1186/s12872-026-06587-x",
+      "source": "PubMed",
+      "title": "Geospatial distribution, clinical profile, and reported associations of Endomyocardial fibrosis in Mozambique: a systematic review and meta-analysis",
+      "abstract": "BACKGROUND: Endomyocardial fibrosis (EMF) is a neglected restrictive cardiomyopathy reported predominantly in tropical regions. In Mozambique, the published evidence is fragmented, geographically concentrated, and based on heterogeneous study designs. This systematic review summarizes the available evidence on the geographic distribution, clinical and echocardiographic profile, complications, and factors reported in association with EMF in Mozambique. METHODS: This systematic review followed PRISMA 2020 and was prospectively registered in PROSPERO (CRD420251108231). PubMed, Embase, Scopus, ScienceDirect, the Virtual Health Library, USC Library, and Google Scholar were searched through June 2025. Eligible records included observational studies, case series, and case reports involving Mozambican populations with EMF. Case reports and case series were retained primarily for descriptive clinical information and were not treated as population-level prevalence evidence. Two reviewers independently screened records and extracted data, with cross-checking by a third reviewer. Risk of bias was assessed according to study design. Because the included studies differed substantially in population, diagnostic approach, sampling strategy, and denominator, quantitative pooling was considered exploratory and was not interpreted as a national summary prevalence. RESULTS: Of 552 records identified, 33 underwent full-text assessment and nine studies published between 1979 and 2016 met the inclusion criteria. The evidence was concentrated in southern Mozambique, particularly Inhambane, Maputo, and Gaza. Reported prevalence estimates varied from 0.23% in an autopsy series to 19.8% in a community echocardiographic survey in Inharrime, Inhambane. A later cross-sectional survey in the same district reported 8.5% among children. Tricuspid regurgitation and right atrial enlargement were among the most frequently reported cardiovascular/echocardiographic findings. Atrial thrombosis was frequently reported among documented complications. Parasitic infections, hypereosinophilia, malnutrition, poverty, and limited healthcare access were reported in some studies, but the available evidence does not establish causal relationships. CONCLUSIONS: Published evidence suggests that EMF has been documented particularly in southern Mozambique, with substantial variation in reported burden according to study setting and diagnostic method. The absence of published epidemiological data from central and northern Mozambique prevents reliable inference about the national geographic distribution or national prevalence of EMF. Larger, geographically representative studies using standardized diagnostic criteria are needed.",
+      "journal": "BMC cardiovascular disorders",
+      "published_date": "2026-09-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099379/",
+      "doi": "10.1186/s12872-026-06587-x",
+      "pmid": "43099379",
+      "authors": [
+        "Aizeque A",
+        "Ladhani D",
+        "Talpur BZ",
+        "Panhwar K",
+        "Archita A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Mozambik'te Endomiyokardiyal Fibrozisin Coğrafi Dağılımı, Klinik Profili ve Bildirilen İlişkileri: Sistematik Derleme ve Meta-Analiz",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Tropikal bölgelerde görülen ve ihmal edilmiş bir kısıtlayıcı kardiyomiyopati olan endomiyokardiyal fibrozisin Mozambik'teki coğrafi dağılımı, klinik ve ekokardiyografik profili ile komplikasyonları derlenmiştir. Mevcut kanıtların coğrafi olarak yoğunlaşmış ve heterojen çalışmalara dayandığı gösterilmiştir.",
+      "clinical_takeaway": "Nadir görülen bu kardiyomiyopati vakalarında bölgesel verilerin heterojenliği göz önünde bulundurularak klinik takip yapılmalıdır.",
+      "importance_score": 6,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12902-026-02448-y",
+      "source": "PubMed",
+      "title": "Vitamin D supplementation reduces insulin requirements in children and adolescents with type 1 diabetes: a systematic review and meta-analysis of randomized trials",
+      "abstract": "BACKGROUND: Vitamin D has been proposed to support immune regulation and improve insulin sensitivity in type 1 diabetes (T1D), but the extent of its added clinical benefit remains unclear. This review summarizes randomized evidence regarding its influence on insulin use, metabolic outcomes, and β-cell function. METHODS: Searches across five major databases through October 14, 2025, identified randomized controlled trials evaluating vitamin D supplementation in T1D. Total daily insulin dose (TDD) served as the primary endpoint, while glycated hemoglobin (HbA1c) and C-peptide measurements were assessed as secondary outcomes. Pooled mean differences (MD) with 95% confidence intervals were generated using Review Manager (RevMan) version 5.3 and STATA MP version 17.0, with risk of bias and certainty assessed through established tools including GRADE. RESULTS: Nine trials encompassing 370 children and adolescents qualified for analysis. Vitamin D supplementation produced a statistically significant reduction in total daily insulin dose (MD = - 0.13 U/kg/day; 95% CI - 0.22 to - 0.04). No meaningful differences were observed in HbA1c, stimulated C-peptide (SCP) levels measured after standardized stimulation tests, or fasting C-peptide (FCP) levels. Supplementary analyses of inflammatory and immunologic indicators likewise showed no significant differences between the vitamin D and control groups. CONCLUSION: Vitamin D supplementation may reduce daily insulin requirements in young individuals with T1D; however, its overall effect on glycemic control and preservation of β-cell function remains uncertain. Future well-designed randomized controlled trials, particularly in newly diagnosed patients with preserved residual β-cell function, are warranted to determine whether earlier intervention provides greater clinical benefits. CLINICAL TRIAL REGISTRATION: Not applicable.",
+      "journal": "BMC endocrine disorders",
+      "published_date": "2026-09-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104423/",
+      "doi": "10.1186/s12902-026-02448-y",
+      "pmid": "43104423",
+      "authors": [
+        "Zhang C",
+        "Zheng B",
+        "Murphy T",
+        "Zheng S",
+        "Ren X"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "D Vitamini Takviyesi Tip 1 Diyabetli Çocuk ve Ergenlerde İnsülin İhtiyacını Azaltır: Randomize Çalışmaların Sistematik Derlemesi ve Meta-Analizi",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "Tip 1 diyabetli çocuk ve ergenlerde D vitamini takviyesinin bağışıklık düzenlemesini desteklediği ve insülin duyarlılığını artırdığı incelenmiştir. Birincil sonlanım noktası olan toplam günlük insülin dozunda anlamlı düzeyde azalma sağlanmıştır.",
+      "clinical_takeaway": "Tip 1 diyabet yönetiminde D vitamini takviyesi, günlük insülin gereksinimini azaltmada destekleyici bir klinik yaklaşım olarak değerlendirilebilir.",
+      "importance_score": 9,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/14767058.2026.2722830",
       "source": "PubMed",
       "title": "Maternal anemia and the risk of preterm birth: a meta-analysis",
@@ -4415,6 +4517,40 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:23:23.054682+00:00"
+    },
+    {
+      "id": "doi:10.1186/s13643-026-03310-x",
+      "source": "PubMed",
+      "title": "Prevalence of anemia by causes, and severity in different age groups in India: a systematic review and meta-analysis",
+      "abstract": "BACKGROUND: Anemia continues to be a significant public health concern in India, affecting various age groups and carrying substantial economic and health burdens. In India, nutritional anemia, predominantly from iron deficiency, is a significant challenge to public health. OBJECTIVE: To assess the prevalence of anemia by causes and severity in different age groups among Indians. METHODS: We searched different bibliographic databases (such as MEDLINE via PubMed, IMSEAR (WHO Regional Office Library for South-East Asia Region)) and the WHO Micronutrients database. Additionally, we searched the reference lists of the included studies, vital statistics data, government surveillance data and reports, and population censuses and survey data. The search strategy was restricted to studies conducted in India to ensure relevance to the Indian healthcare context, where disease epidemiology, healthcare infrastructure, and treatment protocols differ significantly from global settings. We performed the last search on June 2025. After removing duplicates, we screened all the studies based on titles and abstracts, followed by full-text screening. We extracted the data and analysed it using StataCorp. We used random-effects meta-analysis with 95% confidence intervals. RESULTS: We identified 1648 studies and included 68 studies with 36,18,928 participants. Most studies were conducted on females of reproductive age groups, including pregnant, lactating, adolescents, and adults. The highest prevalence for any type of anemia was reported in children aged 4 to 6 years 93% (95% CI 90 to 95), followed by post-menopausal women 85% (95% CI 80 to 89), adolescents 62% (95% CI 49 to 73), children under-five years 60% (95% CI 45 to 73), and women of reproductive age (WRA) 54% (95% CI 41 to 76). In contrast, infants under-six months had the lowest prevalence 8% (95% CI 5 to 13). Among females, post-menopausal women had the highest prevalence 85% (95% CI 80 to 89), and adolescents had the highest prevalence 39% (95% CI 16 to 68) among males. CONCLUSION: The highest prevalence of anemia was observed in children between 4 to 6 years of age. Nutritional anemia is the commonest cause of anemia. There is lack of evidence on the prevalence of megaloblastic anemia, hemolytic anemia, anemia due to chronic inflammatory conditions, anemia due to chronic infections, and genetic disorders, necessitating further quality studies. SYSTEMATIC REVIEW REGISTRATION: PROPSERO ( CRD42023459381 ).",
+      "journal": "Systematic reviews",
+      "published_date": "2026-09-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43086974/",
+      "doi": "10.1186/s13643-026-03310-x",
+      "pmid": "43086974",
+      "authors": [
+        "Khatib MN",
+        "Gaidhane S",
+        "Upadhyay S",
+        "Waghmare N",
+        "Umate L"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Hindistan'da Farklı Yaş Gruplarında Nedenlerine ve Şiddetine Göre Anemi Prevalansı: Sistematik Derleme ve Meta-Analiz",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Hindistan'da halk sağlığı için önemli bir sorun olmaya devam eden aneminin farklı yaş gruplarındaki prevalansı nedenleri ve şiddetine göre incelenmiştir. Başta demir eksikliği olmak üzere beslenme kaynaklı anemilerin büyük bir halk sağlığı yükü oluşturduğu vurgulanmıştır.",
+      "clinical_takeaway": "Beslenme kaynaklı anemi yönetiminde, demir eksikliği başta olmak üzere risk altındaki yaş gruplarına yönelik tarama ve müdahale stratejileri hayati önem taşımaktadır.",
+      "importance_score": 8,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1016/j.appet.2026.108774",
@@ -5468,6 +5604,39 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:24:06.913203+00:00"
+    },
+    {
+      "id": "doi:10.5114/fn.2026.165797",
+      "source": "PubMed",
+      "title": "Docosahexaenoic acid and Alzheimer's disease: a systematic review",
+      "abstract": "Docosahexaenoic acid (DHA), an omega-3 fatty acid found in marine sources, has gained attention for its potential therapeutic role in Alzheimer's disease (AD). This review systematically examines evidence from clinical studies and preclinical models regarding the potential of DHA to enhance cognitive function and protect against neurodegeneration linked to AD. DHA modulates inflammatory pathways, potentially reducing neuroinflammation associated with AD, and its antioxidant properties may help mitigate oxidative stress, a critical factor in neuronal degeneration. DHA has been reported to reduce neuroinflammatory mediators, enhance antioxidant enzyme activity, and stabilize neuronal membrane fluidity. It promotes synaptic plasticity through the upregulation of NMDA receptor subunits (NR2A/NR2B), tropomyosin receptor kinase B (TrkB), brain-derived neurotrophic factor (BDNF), synaptophysin, and postsynaptic density protein-95 (PSD-95), and enhances neurogenesis in the dentate gyrus. DHA has been associated with improvements in learning, memory performance, and various markers of neuronal function. However, variability across studies - including differences in DHA source, dosage, duration, and study design - affects the consistency of observed outcomes. DHA may exert multiple neuroprotective actions relevant to AD, including anti-inflammatory, antioxidant, membrane-modulating, and synaptic-supportive effects. These mechanisms may contribute to improvements in cognitive and neuronal outcomes. Combining DHA with other therapeutic agents - antioxidants and anti-inflammatory drugs - represents a potential approach to AD treatment.",
+      "journal": "Folia neuropathologica",
+      "published_date": "2026-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43100090/",
+      "doi": "10.5114/fn.2026.165797",
+      "pmid": "43100090",
+      "authors": [
+        "Rahmat SA",
+        "Mehmood A",
+        "Almakayeel N",
+        "Elhessewi G",
+        "Shutaywi M"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 5.8,
+      "title_tr": "Dokosaheksaenoik Asit ve Alzheimer Hastalığı: Sistematik Bir Derleme",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Deniz ürünlerinde bulunan bir omega-3 yağ asidi olan dokosaheksaenoik asidin (DHA) Alzheimer hastalığındaki potansiyel terapötik rolü incelenmiştir. DHA'nın inflamatuar yolları modüle ettiği, oksidatif stresi azalttığı, antioksidan enzim aktivitesini artırdığı ve nöronal membran akışkanlığını stabilize ettiği bildirilmiştir.",
+      "clinical_takeaway": "Nörodejeneratif süreçlerin ve nöroinflamasyonun azaltılmasında DHA takviyesi bilişsel fonksiyonları destekleyici bir beslenme stratejisi olarak göz önünde bulundurulmalıdır.",
+      "importance_score": 8,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1080/15502783.2025.2605338",
