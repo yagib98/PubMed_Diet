@@ -215,15 +215,18 @@ def create_app(store: ArticleStore | None = None) -> FastAPI:
             and settings.gemini_api_key != "your_gemini_api_key_here"
         )
         if req.run_ai and gemini_ready and human_only:
-            curated = curate_and_summarize(human_only, settings)
-            ai_summarized = db.save_curated_summaries(curated, mark_ai=True)
-            # Kalan yüksek kanıtlı makaleleri de Türkçe özete çevir
+            # Idempotency & maliyet koruması: daha önce özetlenmiş DOI/PMID için asla ikinci kez Gemini çağırma
+            already_summarized = db.get_summarized_lookup_keys()
+            unsummarized_new = deduplicate_articles(human_only, seen_ids=already_summarized)
+            if unsummarized_new:
+                curated = curate_and_summarize(unsummarized_new, settings)
+                ai_summarized = db.save_curated_summaries(curated, mark_ai=True)
             remaining = [
                 _dict_to_article(r)
                 for r in db.list_untranslated(limit=max(0, req.max_ai_articles - ai_summarized))
             ]
             if remaining:
-                extra = batch_translate_and_summarize(remaining, settings, batch_size=10)
+                extra = batch_translate_and_summarize(remaining, settings, batch_size=6)
                 ai_summarized += db.save_curated_summaries(extra, mark_ai=True)
 
         db.log_scan(

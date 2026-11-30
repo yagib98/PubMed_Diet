@@ -1,15 +1,24 @@
-"""Kanıt düzeyi puanlama ve Google Gemini API ile klinik kürasyon + Türkçe özetleme."""
+"""Kanıt düzeyi uygunluk filtresi, puanlama ve Google Gemini API ile klinik kürasyon + Türkçe özetleme."""
 
 from __future__ import annotations
 
 import json
 import logging
 import re
+import time
 
-from src.config import HIGH_IMPACT_JOURNALS, HUMAN_ONLY_EXCLUSION_KEYWORDS, Settings
+from src.config import (
+    EXCLUDED_PUBLICATION_TYPES,
+    EXCLUDED_TITLE_KEYWORDS,
+    HIGH_IMPACT_JOURNALS,
+    HUMAN_ONLY_EXCLUSION_KEYWORDS,
+    Settings,
+)
 from src.models import Article, CuratedArticle
 
 logger = logging.getLogger(__name__)
+
+MIN_ABSTRACT_CHARS = 80
 
 CANONICAL_CATEGORIES: tuple[str, ...] = (
     "Klinik Beslenme",
@@ -19,13 +28,20 @@ CANONICAL_CATEGORIES: tuple[str, ...] = (
     "Sporcu Beslenmesi & Takviye",
 )
 
+# Birincil model yoğunluk (503) veya 404 verirse sırayla denenecek aktif Gemini modelleri
+GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+)
+
 
 def normalize_category(raw: str) -> str:
     """Yapay zeka çıktısını her zaman 5 standart uzmanlık kategorisinden birine eşler."""
     text = (raw or "").strip()
     if text in CANONICAL_CATEGORIES:
         return text
-    # Birden fazla kategori '|' veya '/' ile birleşmişse daha spesifik olanı seç
     lower = text.lower()
     if any(k in lower for k in ("kadın", "hormon", "pcos", "pkos", "gebe", "menopoz")):
         return "Kadın Sağlığı & Hormon"
@@ -56,57 +72,62 @@ def normalize_evidence_level(raw: str) -> str:
         return "Randomize Kontrollü Çalışma"
     return "Hakemli Klinik Çalışma"
 
-# Birincil model yoğunluk (503) veya 404 verirse sırayla denenecek aktif Gemini modelleri
-GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
-    "gemini-3.5-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-3.8-flash",
-    "gemini-3.7-flash",
-)
+
+def has_sufficient_abstract(article: Article, min_chars: int = MIN_ABSTRACT_CHARS) -> bool:
+    """Yapay zekanın başlıktan uydurma yapmaması için yeterli özet metni kontrolü."""
+    return len((article.abstract or "").strip()) >= min_chars
 
 
-def _generate_json_with_fallback(api_key: str, primary_model: str, prompt: str) -> str:
-    """Birincil Gemini modeli 404/503/429 verirse yedek aktif modellere otomatik geçer."""
-    from google import genai
-    from google.genai import types
+def evaluate_clinical_eligibility(
+    article: Article,
+    require_abstract: bool = True,
+) -> tuple[bool, str]:
+    """Makalenin klinik beslenme kanıt kriterlerine uygunluğunu sıkı biçimde doğrular.
 
-    client = genai.Client(
-        api_key=api_key,
-        http_options=types.HttpOptions(
-            timeout=40_000,
-            retry_options=types.HttpRetryOptions(attempts=2),
-        ),
-    )
-    models_to_try: list[str] = []
-    for m in (primary_model, *GEMINI_FALLBACK_MODELS):
-        if m and m not in models_to_try:
-            models_to_try.append(m)
+    Reddedilen tuzak kayıtlar:
+    - Geri çekilmiş (Retracted) / Erratum / Corrigendum
+    - Sonucu olmayan çalışma protokolleri (Study Protocol / Trial Protocol)
+    - Kongre özeti, editöre mektup, yorum, ön baskı (Preprint)
+    - Hayvan deneyi (mice/rat/murine/rodent) veya in-vitro / preklinik çalışmalar
+    - Özet metni eksik/boş kayıtlar (require_abstract=True ise)
+    """
+    title_lower = (article.title or "").lower()
+    abstract_lower = (article.abstract or "").lower()
+    combined = f"{title_lower} {abstract_lower}"
+    pub_types_lower = [pt.lower().strip() for pt in (article.publication_types or [])]
+    journal_lower = (article.journal or "").lower()
+    url_lower = (article.url or "").lower()
 
-    last_exc: Exception | None = None
-    for model_name in models_to_try:
-        try:
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    temperature=0.2,
-                    response_mime_type="application/json",
-                ),
-            )
-            if response.text and response.text.strip():
-                if model_name != primary_model:
-                    logger.info("Gemini yedek modeli ile başarıyla yanıt alındı: %s", model_name)
-                return response.text
-        except Exception as exc:
-            last_exc = exc
-            logger.warning("Gemini model '%s' başarısız (%s), sonraki model deneniyor...", model_name, exc)
-    raise RuntimeError(f"Hiçbir Gemini modeli yanıt veremedi: {last_exc}")
+    # 1. Geri çekilmiş, düzeltme, mektup, protokol veya ön baskı yayın türleri
+    for pt in pub_types_lower:
+        if any(excl in pt for excl in EXCLUDED_PUBLICATION_TYPES):
+            return False, f"dislanan_yayin_turu:{pt}"
+
+    # 2. Başlıkta protokol, geri çekme, editöre mektup, kongre özeti veya ön baskı sinyali
+    for kw in EXCLUDED_TITLE_KEYWORDS:
+        if kw in title_lower:
+            return False, f"dislanan_baslik:{kw}"
+
+    # 3. Preprint sunucu kontrolü (medRxiv / bioRxiv / Research Square)
+    if any(p in journal_lower or p in url_lower for p in ("medrxiv", "biorxiv", "research square", "ssrn")):
+        return False, "preprint"
+
+    # 4. Hayvan / in-vitro / preklinik çalışma kontrolü
+    for kw in HUMAN_ONLY_EXCLUSION_KEYWORDS:
+        if kw in combined:
+            return False, f"insan_disi_calisma:{kw}"
+
+    # 5. Özet metni yeterlilik kontrolü (Gemini'ye boş/eksik abstract gitmesini önler)
+    if require_abstract and not has_sufficient_abstract(article):
+        return False, "eksik_ozet"
+
+    return True, "uygun"
 
 
-def is_human_clinical_study(article: Article) -> bool:
-    """Hayvan / in-vitro odaklı makaleleri eler."""
-    text = f"{article.title} {article.abstract}".lower()
-    return not any(kw in text for kw in HUMAN_ONLY_EXCLUSION_KEYWORDS)
+def is_human_clinical_study(article: Article, require_abstract: bool = True) -> bool:
+    """Klinik uygunluk filtresinin boolean kısayolu."""
+    ok, _ = evaluate_clinical_eligibility(article, require_abstract=require_abstract)
+    return ok
 
 
 def compute_evidence_score(article: Article) -> float:
@@ -116,39 +137,36 @@ def compute_evidence_score(article: Article) -> float:
     title_lower = article.title.lower()
     journal_lower = article.journal.lower().strip()
 
-    # 1. Kanıt Piramidi Puanı
     if "practice guideline" in pub_types_lower or "guideline" in pub_types_lower or "guideline" in title_lower:
         score += 5.0
     if "cochrane" in journal_lower:
         score += 5.0
-    if "meta-analysis" in pub_types_lower or "meta-analysis" in title_lower:
+    if "umbrella review" in title_lower:
+        score += 4.8
+    elif "meta-analysis" in pub_types_lower or "meta-analysis" in title_lower:
         score += 4.5
     elif "systematic review" in pub_types_lower or "systematic review" in title_lower:
         score += 4.0
     elif "randomized controlled trial" in pub_types_lower or "randomized" in title_lower or "randomised" in title_lower:
         score += 3.5
 
-    # 2. Yüksek Etki Faktörlü / Q1 Dergi Puanı
     if journal_lower in HIGH_IMPACT_JOURNALS:
         score += 3.0
 
-    # 3. Özet (Abstract) mevcutsa LLM daha kaliteli klinik analiz yapabilir
     if len(article.abstract) >= 300:
         score += 1.5
-    elif len(article.abstract) >= 100:
+    elif len(article.abstract) >= MIN_ABSTRACT_CHARS:
         score += 0.5
 
-    # 4. Birden fazla uzmanlık alanı etiketi (geniş klinik etki)
     score += min(len(article.topic_tags) * 0.3, 1.0)
-
     return round(score, 2)
 
 
-def prefilter_and_rank(articles: list[Article], top_k: int = 35) -> list[Article]:
-    """İnsan çalışmalarını filtreler, kanıt puanı hesaplar ve en güçlü adayları seçer."""
+def prefilter_and_rank(articles: list[Article], top_k: int = 20) -> list[Article]:
+    """Klinik uygunluk filtresinden geçirir, kanıt puanı hesaplar ve en güçlü adayları seçer."""
     filtered: list[Article] = []
     for art in articles:
-        if not is_human_clinical_study(art):
+        if not is_human_clinical_study(art, require_abstract=True):
             continue
         art.evidence_score = compute_evidence_score(art)
         filtered.append(art)
@@ -157,20 +175,136 @@ def prefilter_and_rank(articles: list[Article], top_k: int = 35) -> list[Article
     return filtered[:top_k]
 
 
+def _build_clinical_safety_settings():
+    """Beslenme/tıp terminolojisinin (anoreksiya, obezite, kanser, mortalite) yanlışlıkla engellenmesini önler."""
+    from google.genai import types
+
+    return [
+        types.SafetySetting(
+            category=types.HarmCategory.HARM_CATEGORY_DANGEROUS_CONTENT,
+            threshold=types.HarmBlockThreshold.BLOCK_ONLY_HIGH,
+        ),
+        types.SafetySetting(
+            category=types.HarmCategory.HARM_CATEGORY_HARASSMENT,
+            threshold=types.HarmBlockThreshold.BLOCK_ONLY_HIGH,
+        ),
+        types.SafetySetting(
+            category=types.HarmCategory.HARM_CATEGORY_HATE_SPEECH,
+            threshold=types.HarmBlockThreshold.BLOCK_ONLY_HIGH,
+        ),
+        types.SafetySetting(
+            category=types.HarmCategory.HARM_CATEGORY_SEXUALLY_EXPLICIT,
+            threshold=types.HarmBlockThreshold.BLOCK_ONLY_HIGH,
+        ),
+    ]
+
+
+def _generate_json_with_fallback(
+    api_key: str,
+    primary_model: str,
+    prompt: str,
+    max_retries_per_model: int = 3,
+    base_backoff_seconds: float = 1.5,
+) -> str:
+    """Gemini çağrısı: 429/503/504 için exponential backoff + yedek model + güvenlik filtresi koruması."""
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(
+            timeout=45_000,
+            retry_options=types.HttpRetryOptions(attempts=1),
+        ),
+    )
+    safety_settings = _build_clinical_safety_settings()
+    models_to_try: list[str] = []
+    for m in (primary_model, *GEMINI_FALLBACK_MODELS):
+        if m and m not in models_to_try:
+            models_to_try.append(m)
+
+    last_exc: Exception | None = None
+    for model_name in models_to_try:
+        for attempt in range(max_retries_per_model):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        temperature=0.15,
+                        response_mime_type="application/json",
+                        safety_settings=safety_settings,
+                    ),
+                )
+                candidates = getattr(response, "candidates", None) or []
+                if candidates:
+                    finish_reason = str(getattr(candidates[0], "finish_reason", "")).upper()
+                    if "SAFETY" in finish_reason and not (response.text or "").strip():
+                        raise RuntimeError(f"Gemini güvenlik filtresi tetiklendi ({finish_reason})")
+                if response.text and response.text.strip():
+                    if model_name != primary_model:
+                        logger.info("Gemini yedek modeli ile yanıt alındı: %s", model_name)
+                    return response.text
+                raise RuntimeError("Gemini boş yanıt döndürdü.")
+            except Exception as exc:
+                last_exc = exc
+                err_str = str(exc)
+                # 404 (model kullanımdan kalkmış): beklemeden sonraki modele geç
+                if "404" in err_str or "NOT_FOUND" in err_str:
+                    logger.warning("Gemini model '%s' bulunamadı (404), sonraki modele geçiliyor.", model_name)
+                    break
+                # 429 / 503 / 504: exponential backoff ile tekrar dene
+                is_transient = any(code in err_str for code in ("429", "RESOURCE_EXHAUSTED", "503", "504", "DEADLINE_EXCEEDED"))
+                if is_transient and attempt < max_retries_per_model - 1:
+                    delay = base_backoff_seconds * (2**attempt)
+                    logger.warning(
+                        "Gemini '%s' geçici hata (%s); %.1f sn sonra tekrar deneniyor (%d/%d)...",
+                        model_name,
+                        err_str[:90],
+                        delay,
+                        attempt + 1,
+                        max_retries_per_model,
+                    )
+                    time.sleep(delay)
+                    continue
+                logger.warning("Gemini model '%s' başarısız (%s), sonraki model deneniyor...", model_name, err_str[:120])
+                break
+    raise RuntimeError(f"Hiçbir Gemini modeli yanıt veremedi: {last_exc}")
+
+
 def _extract_json_array(raw_text: str) -> list[dict]:
-    """Gemini çıktısından JSON dizisini güvenli şekilde ayıklar."""
-    text = raw_text.strip()
-    # Markdown code fence temizliği
+    """Gemini çıktısından JSON dizisini beklenmedik karakterlere dayanıklı biçimde ayıklar."""
+    text = (raw_text or "").strip()
     fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", text)
     if fence_match:
         text = fence_match.group(1).strip()
 
-    data = json.loads(text)
-    if isinstance(data, dict) and "selected_articles" in data:
-        return data["selected_articles"]
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        # Metin etrafında fazladan açıklama varsa ilk '[' ile son ']' arasını kurtar
+        start = text.find("[")
+        end = text.rfind("]")
+        if start != -1 and end > start:
+            data = json.loads(text[start : end + 1])
+        else:
+            raise
+
+    if isinstance(data, dict):
+        if "selected_articles" in data and isinstance(data["selected_articles"], list):
+            return data["selected_articles"]
+        return [data]
     if isinstance(data, list):
-        return data
+        return [x for x in data if isinstance(x, dict)]
     raise ValueError("Beklenen JSON listesi bulunamadı.")
+
+
+def _safe_int_score(raw_val: object, default: int = 7) -> int:
+    try:
+        val = int(round(float(str(raw_val))))
+        return min(10, max(1, val))
+    except Exception:
+        return default
 
 
 def _fallback_curate(candidates: list[Article], max_articles: int) -> list[CuratedArticle]:
@@ -178,15 +312,13 @@ def _fallback_curate(candidates: list[Article], max_articles: int) -> list[Curat
     curated: list[CuratedArticle] = []
     for art in candidates[:max_articles]:
         pub_types = ", ".join(art.publication_types) if art.publication_types else "Hakemli Klinik Çalışma"
-        snippet = (art.abstract[:260] + "...") if len(art.abstract) > 260 else (
-            art.abstract or "Özet bilgisi kaynak bağlantısında yer almaktadır."
-        )
+        snippet = (art.abstract[:260] + "...") if len(art.abstract) > 260 else art.abstract
         curated.append(
             CuratedArticle(
                 article=art,
                 title_tr=art.title,
-                category=art.topic_tags[0] if art.topic_tags else "Klinik Beslenme",
-                evidence_level=pub_types,
+                category=normalize_category(art.topic_tags[0] if art.topic_tags else ""),
+                evidence_level=normalize_evidence_level(pub_types),
                 key_finding=snippet,
                 clinical_takeaway="Detaylı metodoloji ve klinik uygulama için orijinal makaleyi inceleyiniz.",
                 importance_score=min(10, max(6, int(round(art.evidence_score)))),
@@ -194,6 +326,14 @@ def _fallback_curate(candidates: list[Article], max_articles: int) -> list[Curat
             )
         )
     return curated
+
+
+CLINICAL_ACCURACY_RULES = """Klinik Doğruluk ve Kanıta Dayalı Özetleme Kuralları (KESİN UYULACAK):
+1. Örneklem sayısı (n=...), çalışma süresi, dozaj ve p-değeri / %95 güven aralığı (GA) özette geçiyorsa AYNEN ve DOĞRU aktar.
+2. Hedef popülasyonu ASLA aşırı genelleme (ör. "Tip 2 diyabetli postmenopozal kadınlar" üzerinde yapılan çalışmayı "tüm yetişkinler" diye yazma; tam grubu belirt).
+3. İstatistiksel olarak anlamlı OLMAYAN sonuçları (p > 0.05 veya "no significant difference") ASLA olumlu etki varmış gibi abartma; etkisiz/anlamsız olduğunu açıkça yaz.
+4. Yalnızca verilen başlık ve özetteki gerçek bulguları kullan; veride olmayan sayısal bilgi UYDURMA.
+5. Tüm alanlar %100 akıcı ve profesyonel Türkçe olsun."""
 
 
 def curate_and_summarize(
@@ -212,42 +352,39 @@ def curate_and_summarize(
         logger.warning("GEMINI_API_KEY tanımlı değil; yedek (AI'sız) özetleme kullanılıyor.")
         return _fallback_curate(ranked, settings.max_articles)
 
-    # Aday listesini kompakt şekilde Gemini'ye hazırla
-    payload_items = []
-    for idx, art in enumerate(ranked):
-        payload_items.append(
-            {
-                "id": idx,
-                "source": art.source,
-                "journal": art.journal,
-                "published_date": art.published_date,
-                "publication_types": art.publication_types,
-                "topic_tags": art.topic_tags,
-                "evidence_score": art.evidence_score,
-                "title": art.title,
-                "abstract": art.abstract[:950],
-            }
-        )
+    payload_items = [
+        {
+            "id": idx,
+            "source": art.source,
+            "journal": art.journal,
+            "published_date": art.published_date,
+            "publication_types": art.publication_types,
+            "topic_tags": art.topic_tags,
+            "evidence_score": art.evidence_score,
+            "title": art.title,
+            "abstract": art.abstract[:950],
+        }
+        for idx, art in enumerate(ranked)
+    ]
 
-    prompt = f"""Sen, klinik beslenme ve diyetetik alanında uzman, kanıta dayalı tıp (Evidence-Based Medicine) standartlarına sıkı sıkıya bağlı bir kıdemli tıbbi editörsün.
-Görevin: {settings.recipient_name} için aşağıda PubMed, ScienceDirect ve Europe PMC'den çekilmiş güncel hakemli aday makaleler arasından EN ÖNEMLİ ve KLİNİK PRATİĞE EN UYGUN en fazla {settings.max_articles} çalışmayı seçmek ve bunları Türkçe olarak özetlemek.
+    prompt = f"""Sen, klinik beslenme ve diyetetik alanında uzman, kanıta dayalı tıp standartlarına sıkı sıkıya bağlı bir kıdemli tıbbi editörsün.
+Görevin: {settings.recipient_name} için aşağıdaki hakemli aday makaleler arasından EN ÖNEMLİ ve KLİNİK PRATİĞE EN UYGUN en fazla {settings.max_articles} insan çalışmasını seçmek ve Türkçe özetlemek.
 
-Seçim Kriterlerin:
-1. Yalnızca kanıt düzeyi yüksek (Meta-analiz, Sistematik Derleme, Cochrane, Klinik Kılavuz, büyük/kaliteli Randomize Kontrollü Çalışma) insan çalışmalarını seç.
-2. Mümkün olduğunca farklı uzmanlık alanlarından (Klinik Beslenme, Kilo/Metabolik Sağlık, Bağırsak/Mikrobiyota, Kadın Sağlığı/Hormonal, Sporcu Beslenmesi/Takviyeler) dengeli seçki oluştur.
-3. Hayvan çalışması, çok küçük/zayıf pilot çalışma veya klinik diyetisyen pratiğiyle ilgisiz temel bilim çalışmalarını ELE.
-4. Her özet net, abartısız, bilimsel terminolojiye sadık ve danışan pratiğine yönelik olsun. Sayısal/istatistiksel sonuçlar (ör. % düşüş, p değeri, katılımcı sayısı n=...) özet metninde varsa mutlaka belirt.
-5. Uydurma bilgi EKLEME; yalnızca verilen başlık ve özetteki gerçek bulguları kullan.
+{CLINICAL_ACCURACY_RULES}
 
-Yalnızca aşağıdaki şemaya uyan geçerli bir JSON dizisi döndür (başka hiçbir açıklama yazma):
+Ek Seçim Kriterleri:
+- Farklı uzmanlık alanlarından (Klinik Beslenme, Metabolik Sağlık & Obezite, Bağırsak & Mikrobiyota, Kadın Sağlığı & Hormon, Sporcu Beslenmesi & Takviye) dengeli seçki oluştur.
+- Hayvan çalışması, protokol veya zayıf ön çalışma görürsen ELE.
+
+Yalnızca aşağıdaki şemaya uyan geçerli bir JSON dizisi döndür:
 [
   {{
     "id": 0,
-    "title_tr": "Çalışmanın anlaşılır, profesyonel Türkçe başlığı",
+    "title_tr": "Profesyonel Türkçe başlık",
     "category": "Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye",
-    "evidence_level": "Meta-Analiz / Sistematik Derleme / RCT / Klinik Kılavuz vb.",
-    "key_finding": "2-3 cümlelik net, kanıta dayalı ana bulgu özeti (varsa n sayısı ve önemli oranlarla).",
-    "clinical_takeaway": "1-2 cümlelik 'Klinik Pratik Notu': Diyetisyen bu bulguyu danışan görüşmelerinde nasıl değerlendirebilir?",
+    "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Şemsiye Derleme | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma",
+    "key_finding": "Popülasyonu, müdahaleyi/dozajı, n sayısını ve istatistiksel sonuçları doğru aktaran 2-3 cümlelik Türkçe özet.",
+    "clinical_takeaway": "1-2 cümlelik 'Klinik Pratik Notu': Diyetisyen bu bulguyu danışan görüşmelerinde nasıl (ve hangi grupta) değerlendirebilir?",
     "importance_score": 9
   }}
 ]
@@ -267,8 +404,15 @@ Aday Makaleler:
         curated: list[CuratedArticle] = []
         used_ids: set[int] = set()
         for item in selected_items:
-            idx = int(item["id"])
+            try:
+                idx = int(item.get("id", -1))
+            except (TypeError, ValueError):
+                continue
             if idx < 0 or idx >= len(ranked) or idx in used_ids:
+                continue
+            key_finding = str(item.get("key_finding") or "").strip()
+            clinical_takeaway = str(item.get("clinical_takeaway") or "").strip()
+            if not key_finding:
                 continue
             used_ids.add(idx)
             curated.append(
@@ -276,12 +420,12 @@ Aday Makaleler:
                     article=ranked[idx],
                     title_tr=str(item.get("title_tr") or ranked[idx].title).strip(),
                     category=normalize_category(str(item.get("category") or "")),
-                    evidence_level=normalize_evidence_level(
-                        str(item.get("evidence_level") or "")
-                    ),
-                    key_finding=str(item.get("key_finding") or "").strip(),
-                    clinical_takeaway=str(item.get("clinical_takeaway") or "").strip(),
-                    importance_score=int(item.get("importance_score") or 8),
+                    evidence_level=normalize_evidence_level(str(item.get("evidence_level") or "")),
+                    key_finding=key_finding,
+                    clinical_takeaway=clinical_takeaway
+                    or "Detaylı metodoloji ve klinik uygulama için orijinal makaleyi inceleyiniz.",
+                    importance_score=_safe_int_score(item.get("importance_score"), 8),
+                    is_ai=True,
                 )
             )
             if len(curated) >= settings.max_articles:
@@ -306,18 +450,23 @@ def summarize_single_article(article: Article, settings: Settings) -> CuratedArt
             "GEMINI_API_KEY tanımlı değil. Lütfen Ayarlar panelinden veya .env dosyasından "
             "Google Gemini API anahtarınızı girin."
         )
+    if not has_sufficient_abstract(article):
+        raise ValueError(
+            "Bu makalenin özet (abstract) metni kaynakta henüz eksik olduğu için güvenli klinik özet üretilemiyor."
+        )
 
     prompt = f"""Sen klinik beslenme ve diyetetik alanında uzman, kanıta dayalı tıp standartlarına bağlı bir tıbbi editörsün.
-{settings.recipient_name} için aşağıdaki hakemli makaleyi Türkçe olarak klinik pratiğe uygun biçimde özetle.
-Yalnızca verilen başlık ve özetteki gerçek bulguları kullan; uydurma veri ekleme. Sayısal/istatistiksel sonuçlar (n, %, p değeri vb.) varsa mutlaka dahil et.
+{settings.recipient_name} için aşağıdaki hakemli makaleyi Türkçe olarak özetle.
+
+{CLINICAL_ACCURACY_RULES}
 
 Yalnızca aşağıdaki JSON nesnesini döndür:
 {{
-  "title_tr": "Profesyonel ve anlaşılır Türkçe başlık",
+  "title_tr": "Profesyonel Türkçe başlık",
   "category": "Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye",
-  "evidence_level": "Meta-Analiz / Sistematik Derleme / RCT / Klinik Kılavuz / Cochrane Derlemesi",
-  "key_finding": "3-4 cümlelik net, kanıta dayalı ana bulgu özeti.",
-  "clinical_takeaway": "2 cümlelik 'Klinik Pratik Notu': Diyetisyen danışan görüşmelerinde nasıl uygulayabilir?",
+  "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Şemsiye Derleme | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma",
+  "key_finding": "Popülasyonu, müdahale/dozajı, örneklem sayısını ve istatistiksel sonuçları eksiksiz aktaran 3-4 cümlelik Türkçe özet.",
+  "clinical_takeaway": "2 cümlelik 'Klinik Pratik Notu': Diyetisyen danışan görüşmelerinde nasıl değerlendirebilir?",
   "importance_score": 9
 }}
 
@@ -333,13 +482,11 @@ Makale Bilgisi:
         api_key=settings.gemini_api_key,
         primary_model=settings.gemini_model,
         prompt=prompt,
-    ).strip()
-    fence_match = re.search(r"```(?:json)?\s*([\s\S]*?)```", raw)
-    if fence_match:
-        raw = fence_match.group(1).strip()
-    data = json.loads(raw)
-    if isinstance(data, list) and data:
-        data = data[0]
+    )
+    items = _extract_json_array(raw)
+    if not items:
+        raise ValueError("Gemini geçerli özet JSON çıktısı üretemedi.")
+    data = items[0]
 
     return CuratedArticle(
         article=article,
@@ -348,7 +495,7 @@ Makale Bilgisi:
         evidence_level=normalize_evidence_level(str(data.get("evidence_level") or "")),
         key_finding=str(data.get("key_finding") or "").strip(),
         clinical_takeaway=str(data.get("clinical_takeaway") or "").strip(),
-        importance_score=int(data.get("importance_score") or 8),
+        importance_score=_safe_int_score(data.get("importance_score"), 8),
         is_ai=True,
     )
 
@@ -356,10 +503,11 @@ Makale Bilgisi:
 def batch_translate_and_summarize(
     articles: list[Article],
     settings: Settings,
-    batch_size: int = 10,
+    batch_size: int = 6,
 ) -> list[CuratedArticle]:
-    """Birden fazla makaleyi paketler halinde hızlıca Türkçe klinik özete çevirir."""
-    if not articles:
+    """Özet metni yeterli olan makaleleri paketler halinde hızlıca Türkçe klinik özete çevirir."""
+    eligible = [art for art in articles if is_human_clinical_study(art, require_abstract=True)]
+    if not eligible:
         return []
     if not settings.gemini_api_key or settings.gemini_api_key == "your_gemini_api_key_here":
         raise ValueError(
@@ -367,25 +515,24 @@ def batch_translate_and_summarize(
         )
 
     results: list[CuratedArticle] = []
-    for start in range(0, len(articles), batch_size):
-        chunk = articles[start : start + batch_size]
+    for start in range(0, len(eligible), batch_size):
+        chunk = eligible[start : start + batch_size]
         payload_items = [
             {
                 "id": idx,
                 "journal": art.journal,
                 "publication_types": art.publication_types,
                 "title": art.title,
-                "abstract": art.abstract[:750],
+                "abstract": art.abstract[:850],
             }
             for idx, art in enumerate(chunk)
         ]
 
         prompt = f"""Sen klinik beslenme ve diyetetik alanında uzman, kanıta dayalı tıp standartlarına bağlı bir Türkçe tıbbi editörsün.
 Aşağıdaki {len(chunk)} adet İngilizce hakemli makalenin TAMAMINI Türkçe olarak {settings.recipient_name} için özetle.
-Kurallar:
+
+{CLINICAL_ACCURACY_RULES}
 - Her bir id (0..{len(chunk) - 1}) için mutlaka çıktı üret, hiçbirini atlama.
-- Tüm alanlar %100 akıcı ve profesyonel Türkçe olsun (İngilizce cümle veya terim kalıntısı bırakma).
-- Uydurma bilgi ekleme; yalnızca verilen başlık ve özetteki gerçek bulguları kullan. Özet metni kısaysa veya yoksa başlıktan elde edilen kapsamı dürüstçe belirt.
 
 Yalnızca şu JSON dizisini döndür:
 [
@@ -393,8 +540,8 @@ Yalnızca şu JSON dizisini döndür:
     "id": 0,
     "title_tr": "Profesyonel Türkçe başlık",
     "category": "Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye",
-    "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma | Hakemli Klinik Çalışma",
-    "key_finding": "2 cümlelik net, kanıta dayalı Türkçe ana bulgu özeti.",
+    "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Şemsiye Derleme | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma | Hakemli Klinik Çalışma",
+    "key_finding": "Popülasyonu, örneklem/dozajı ve anlamlı/anlamsız sonuçları doğru aktaran 2-3 cümlelik Türkçe özet.",
     "clinical_takeaway": "1-2 cümlelik Türkçe klinik pratik notu.",
     "importance_score": 8
   }}
@@ -411,8 +558,14 @@ Makaleler:
             )
             items = _extract_json_array(raw_text)
             for item in items:
-                idx = int(item["id"])
+                try:
+                    idx = int(item.get("id", -1))
+                except (TypeError, ValueError):
+                    continue
                 if 0 <= idx < len(chunk):
+                    key_finding = str(item.get("key_finding") or "").strip()
+                    if not key_finding:
+                        continue
                     results.append(
                         CuratedArticle(
                             article=chunk[idx],
@@ -421,9 +574,10 @@ Makaleler:
                             evidence_level=normalize_evidence_level(
                                 str(item.get("evidence_level") or "")
                             ),
-                            key_finding=str(item.get("key_finding") or "").strip(),
-                            clinical_takeaway=str(item.get("clinical_takeaway") or "").strip(),
-                            importance_score=int(item.get("importance_score") or 7),
+                            key_finding=key_finding,
+                            clinical_takeaway=str(item.get("clinical_takeaway") or "").strip()
+                            or "Klinik değerlendirme için orijinal yayını inceleyiniz.",
+                            importance_score=_safe_int_score(item.get("importance_score"), 7),
                             is_ai=True,
                         )
                     )

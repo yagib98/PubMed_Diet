@@ -9,7 +9,12 @@ from datetime import datetime, timezone
 
 import requests
 
-from src.config import PUBMED_EVIDENCE_FILTER, PUBMED_TOPIC_QUERIES, Settings
+from src.config import (
+    PUBMED_EVIDENCE_FILTER,
+    PUBMED_EXCLUSION_FILTER,
+    PUBMED_TOPIC_QUERIES,
+    Settings,
+)
 from src.models import Article
 
 logger = logging.getLogger(__name__)
@@ -92,10 +97,13 @@ def parse_pubmed_xml(xml_text: str, topic_by_pmid: dict[str, list[str]]) -> list
         ).strip()
 
         doi = ""
+        pmcid = ""
         for aid in pubmed_article.findall(".//PubmedData/ArticleIdList/ArticleId"):
-            if aid.attrib.get("IdType") == "doi" and aid.text:
+            id_type = aid.attrib.get("IdType")
+            if id_type == "doi" and aid.text and not doi:
                 doi = aid.text.strip()
-                break
+            elif id_type == "pmc" and aid.text and not pmcid:
+                pmcid = aid.text.strip()
 
         pub_types = [
             pt.text.strip()
@@ -125,6 +133,7 @@ def parse_pubmed_xml(xml_text: str, topic_by_pmid: dict[str, list[str]]) -> list
                 url=url,
                 doi=doi,
                 pmid=pmid,
+                pmcid=pmcid,
                 authors=authors,
                 publication_types=pub_types,
                 topic_tags=topic_by_pmid.get(pmid, []),
@@ -144,7 +153,7 @@ def fetch_pubmed_articles(settings: Settings, max_per_topic: int = 15) -> list[A
     for topic_name, topic_query in PUBMED_TOPIC_QUERIES.items():
         full_query = (
             f"({topic_query}) AND {PUBMED_EVIDENCE_FILTER} "
-            'AND ("english"[la]) NOT ("animals"[mh] NOT "humans"[mh])'
+            f'AND ("english"[la]) {PUBMED_EXCLUSION_FILTER}'
         )
         params = {
             "db": "pubmed",

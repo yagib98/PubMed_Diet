@@ -76,8 +76,8 @@ def format_whatsapp_messages(
 
     footer = (
         f"\n{'─' * 24}\n"
-        "_Tüm çalışmalar hakemli yüksek kanıt düzeyli (Meta-Analiz, Sistematik Derleme, "
-        "RCT veya Klinik Kılavuz) insan araştırmalarından derlenmiştir._"
+        "_Tüm çalışmalar hakemli yüksek kanıt düzeyli insan araştırmalarından derlenmiştir. "
+        "Bilgilendirme amaçlıdır; bireysel tıbbi tanı veya tedavi yerine geçmez._"
     )
 
     blocks = [_format_article_block(i, item) for i, item in enumerate(curated_articles, start=1)]

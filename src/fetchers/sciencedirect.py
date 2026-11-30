@@ -22,6 +22,7 @@ logger = logging.getLogger(__name__)
 
 ELSEVIER_SEARCH_URL = "https://api.elsevier.com/content/search/sciencedirect"
 CROSSREF_WORKS_URL = "https://api.crossref.org/works"
+EUROPE_PMC_URL = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 
 EVIDENCE_KEYWORDS = (
     "randomized",
@@ -205,10 +206,54 @@ def _fetch_via_crossref_sciencedirect_journals(settings: Settings) -> list[Artic
     return articles
 
 
+def _enrich_missing_abstracts_from_epmc(articles: list[Article]) -> None:
+    """Crossref'ten özet metni boş dönen ScienceDirect/Elsevier makalelerinin gerçek özetini Europe PMC'den DOI ile tamamlar."""
+    missing = [a for a in articles if a.doi and len((a.abstract or "").strip()) < 80]
+    if not missing:
+        return
+    # 15'lik gruplar halinde tek sorguda DOI eşleştir
+    for i in range(0, len(missing), 15):
+        batch = missing[i : i + 15]
+        doi_query = " OR ".join(f'DOI:"{a.doi}"' for a in batch)
+        try:
+            resp = requests.get(
+                EUROPE_PMC_URL,
+                params={"query": doi_query, "format": "json", "resultType": "core", "pageSize": "25"},
+                timeout=20,
+            )
+            if not resp.ok:
+                continue
+            by_doi: dict[str, dict] = {}
+            for item in resp.json().get("resultList", {}).get("result", []):
+                d = (item.get("doi") or "").strip().lower()
+                if d:
+                    by_doi[d] = item
+            for art in batch:
+                match = by_doi.get(art.doi.lower())
+                if not match:
+                    continue
+                ab = _strip_tags(match.get("abstractText") or "")
+                if len(ab) > len(art.abstract):
+                    art.abstract = ab
+                if not art.pmid and match.get("pmid"):
+                    art.pmid = str(match["pmid"]).strip()
+                if not art.pmcid and match.get("pmcid"):
+                    art.pmcid = str(match["pmcid"]).strip().upper()
+                pts = [pt.strip() for pt in (match.get("pubTypeList", {}).get("pubType") or []) if pt]
+                for pt in pts:
+                    if pt not in art.publication_types:
+                        art.publication_types.append(pt)
+        except Exception as exc:
+            logger.warning("ScienceDirect özet zenginleştirme hatası: %s", exc)
+
+
 def fetch_sciencedirect_articles(settings: Settings) -> list[Article]:
-    """ScienceDirect / Elsevier beslenme makalelerini çeker."""
+    """ScienceDirect / Elsevier beslenme makalelerini çeker ve eksik özetleri DOI ile zenginleştirir."""
     if settings.elsevier_api_key:
         direct = _fetch_via_elsevier_api(settings)
         if direct:
+            _enrich_missing_abstracts_from_epmc(direct)
             return direct
-    return _fetch_via_crossref_sciencedirect_journals(settings)
+    articles = _fetch_via_crossref_sciencedirect_journals(settings)
+    _enrich_missing_abstracts_from_epmc(articles)
+    return articles

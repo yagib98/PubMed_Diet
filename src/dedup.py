@@ -1,4 +1,4 @@
-"""Makale tekilleştirme ve daha önce gönderilmiş makalelerin takibi."""
+"""Makale tekilleştirme (DOI / PMID / PMCID / başlık) ve gönderim geçmişi takibi."""
 
 from __future__ import annotations
 
@@ -8,9 +8,47 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from src.config import SEEN_ARTICLES_PATH
-from src.models import Article
+from src.models import Article, normalize_doi, normalize_pmcid
 
 logger = logging.getLogger(__name__)
+
+
+def _article_lookup_keys(art: Article) -> list[str]:
+    """Bir makale için normalize edilmiş tüm çapraz kaynak eşleştirme anahtarlarını üretir."""
+    keys: list[str] = []
+    doi = normalize_doi(art.doi)
+    pmid = (art.pmid or "").strip()
+    pmcid = normalize_pmcid(art.pmcid)
+    norm_title = "".join(ch for ch in (art.title or "").lower() if ch.isalnum())[:120]
+
+    if doi:
+        keys.append(f"doi:{doi}")
+    if pmid:
+        keys.append(f"pmid:{pmid}")
+    if pmcid:
+        keys.append(f"pmcid:{pmcid}")
+    if norm_title:
+        keys.append(f"title:{norm_title}")
+    return keys
+
+
+def _normalize_seen_map(raw_seen: dict[str, str]) -> set[str]:
+    """seen_ids sözlüğündeki anahtarları DOI/PMCID önek ve büyük/küçük harf farklarından arındırır."""
+    normalized: set[str] = set()
+    for key in raw_seen:
+        k = str(key).strip()
+        lower = k.lower()
+        if lower.startswith("doi:"):
+            normalized.add(f"doi:{normalize_doi(k[4:])}")
+        elif lower.startswith("http://") or lower.startswith("https://"):
+            normalized.add(f"doi:{normalize_doi(k)}")
+        elif lower.startswith("pmcid:"):
+            normalized.add(f"pmcid:{normalize_pmcid(k[6:])}")
+        elif lower.startswith("pmid:"):
+            normalized.add(f"pmid:{k[5:].strip()}")
+        else:
+            normalized.add(lower)
+    return normalized
 
 
 def load_seen_ids(path: Path = SEEN_ARTICLES_PATH) -> dict[str, str]:
@@ -32,17 +70,16 @@ def save_seen_ids(
     path: Path = SEEN_ARTICLES_PATH,
     retention_days: int = 90,
 ) -> None:
-    """Yeni gönderilen makaleleri ekler ve 90 günden eski kayıtları temizler."""
+    """Yeni gönderilen makaleleri DOI/PMID/PMCID bazlı ekler ve eski kayıtları temizler."""
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     cutoff = (datetime.now(timezone.utc) - timedelta(days=retention_days)).strftime("%Y-%m-%d")
 
     updated = {k: v for k, v in seen.items() if v >= cutoff}
     for article in new_articles:
+        for key in _article_lookup_keys(article):
+            if not key.startswith("title:"):
+                updated[key] = today
         updated[article.canonical_id] = today
-        if article.doi:
-            updated[f"doi:{article.doi.lower().strip()}"] = today
-        if article.pmid:
-            updated[f"pmid:{article.pmid.strip()}"] = today
 
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(
@@ -55,23 +92,17 @@ def deduplicate_articles(
     articles: list[Article],
     seen_ids: dict[str, str],
 ) -> list[Article]:
-    """Kaynaklar arası tekrarları ve daha önce gönderilen makaleleri eler."""
+    """PubMed, ScienceDirect ve Europe PMC arası DOI/PMID/PMCID/başlık tekrarlarını tekilleştirir."""
+    normalized_seen = _normalize_seen_map(seen_ids)
     by_key: dict[str, Article] = {}
-    seen_titles: set[str] = set()
 
     for art in articles:
-        keys = [art.canonical_id]
-        if art.doi:
-            keys.append(f"doi:{art.doi.lower().strip()}")
-        if art.pmid:
-            keys.append(f"pmid:{art.pmid.strip()}")
-
-        # Daha önce gönderildiyse atla
-        if any(k in seen_ids for k in keys):
+        keys = _article_lookup_keys(art)
+        if not keys:
             continue
 
-        norm_title = "".join(ch for ch in art.title.lower() if ch.isalnum())[:120]
-        if not norm_title:
+        # Daha önce işlendiyse atla
+        if any(k in normalized_seen for k in keys):
             continue
 
         existing = None
@@ -81,29 +112,31 @@ def deduplicate_articles(
                 break
 
         if existing is not None:
-            # Daha uzun özet veya eksik metadata varsa zenginleştir
+            # Daha uzun özet veya eksik metadata varsa mevcut kaydı zenginleştir
             if len(art.abstract) > len(existing.abstract):
                 existing.abstract = art.abstract
             if not existing.doi and art.doi:
                 existing.doi = art.doi
             if not existing.pmid and art.pmid:
                 existing.pmid = art.pmid
+            if not existing.pmcid and art.pmcid:
+                existing.pmcid = art.pmcid
+            if not existing.url and art.url:
+                existing.url = art.url
             for pt in art.publication_types:
                 if pt not in existing.publication_types:
                     existing.publication_types.append(pt)
             for tag in art.topic_tags:
                 if tag not in existing.topic_tags:
                     existing.topic_tags.append(tag)
+            # Yeni kimlik anahtarlarını da aynı nesneye bağla
+            for k in _article_lookup_keys(existing):
+                by_key[k] = existing
             continue
 
-        if norm_title in seen_titles:
-            continue
-
-        seen_titles.add(norm_title)
         for k in keys:
             by_key[k] = art
 
-    # Benzersiz nesneleri sırayı koruyarak döndür
     unique: list[Article] = []
     visited: set[int] = set()
     for art in by_key.values():

@@ -128,29 +128,98 @@ PUBMED_TOPIC_QUERIES: dict[str, str] = {
     ),
 }
 
-# Yalnızca yüksek kanıt düzeyindeki yayın türleri (PubMed filtresi)
+# Yalnızca yüksek kanıt düzeyindeki yayın türleri (MeSH gecikmesine karşı başlık/özet yedeği dahil)
 PUBMED_EVIDENCE_FILTER = (
     '("Meta-Analysis"[pt] OR "Systematic Review"[pt] '
     'OR "Randomized Controlled Trial"[pt] OR "Practice Guideline"[pt] '
-    'OR "Guideline"[pt] OR "Cochrane Database Syst Rev"[ta])'
+    'OR "Guideline"[pt] OR "Cochrane Database Syst Rev"[ta] '
+    'OR "meta-analysis"[ti] OR "systematic review"[ti] '
+    'OR "randomized controlled trial"[tiab] OR "randomised controlled trial"[tiab] '
+    'OR "clinical practice guideline"[ti])'
 )
 
-# Hayvan / in-vitro çalışmalarını hariç tutan insan odaklı filtre
+# PubMed sorgusunda doğrudan dışlanacak düşük kanıt / geri çekilmiş / protokol türleri
+PUBMED_EXCLUSION_FILTER = (
+    'NOT ("animals"[mh] NOT "humans"[mh]) '
+    'NOT ("Retracted Publication"[pt] OR "Retraction of Publication"[pt] '
+    'OR "Published Erratum"[pt] OR "Letter"[pt] OR "Editorial"[pt] '
+    'OR "Comment"[pt] OR "Clinical Trial Protocol"[pt] OR "Preprint"[pt])'
+)
+
+# Hayvan / in-vitro / preklinik çalışmalarını hariç tutan insan odaklı filtre
 HUMAN_ONLY_EXCLUSION_KEYWORDS: tuple[str, ...] = (
     "in mice",
     "in rats",
-    "murine model",
+    "murine",
     "rat model",
     "mouse model",
+    "rodent",
+    "sprague-dawley",
+    "wistar rat",
+    "c57bl",
+    "balb/c",
+    "animal model",
+    "animal study",
+    "preclinical model",
     "zebrafish",
     "in vitro",
+    "ex vivo",
     "cell line",
+    "cell culture",
     "broiler chickens",
     "piglets",
+    "porcine model",
     "dairy cows",
     "cattle",
     "livestock",
     "aquaculture",
+    "drosophila",
+    "caenorhabditis",
+)
+
+# Sonuçsuz protokol, geri çekilmiş yayın, editöre mektup, kongre özeti ve ön baskı dışlamaları
+EXCLUDED_PUBLICATION_TYPES: tuple[str, ...] = (
+    "retracted publication",
+    "retraction of publication",
+    "published erratum",
+    "erratum",
+    "corrigendum",
+    "expression of concern",
+    "clinical trial protocol",
+    "letter",
+    "editorial",
+    "comment",
+    "commentary",
+    "news",
+    "preprint",
+    "meeting abstract",
+    "conference abstract",
+    "congress",
+)
+
+EXCLUDED_TITLE_KEYWORDS: tuple[str, ...] = (
+    "study protocol",
+    "trial protocol",
+    "protocol for a",
+    "protocol of a",
+    "protocol for systematic review",
+    "rationale and design",
+    "retracted:",
+    "retraction:",
+    "retraction notice",
+    "erratum",
+    "corrigendum",
+    "expression of concern",
+    "withdrawn",
+    "letter to the editor",
+    "reply to",
+    "author reply",
+    "comment on:",
+    "commentary on",
+    "conference abstract",
+    "meeting abstract",
+    "medrxiv",
+    "biorxiv",
 )
 
 

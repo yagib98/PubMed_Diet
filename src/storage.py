@@ -323,13 +323,29 @@ class ArticleStore:
             rows = conn.execute(
                 """
                 SELECT * FROM articles
-                WHERE is_ai_summarized = 0
+                WHERE is_ai_summarized = 0 AND length(trim(abstract)) >= 80
                 ORDER BY evidence_score DESC, published_date DESC
                 LIMIT ?
                 """,
                 (limit,),
             ).fetchall()
         return [self._row_to_dict(r) for r in rows]
+
+    def get_summarized_lookup_keys(self) -> dict[str, str]:
+        """Halihazırda AI özeti üretilmiş tüm makalelerin DOI/PMID/ID anahtarlarını döndürür (çift API çağrısı engeli)."""
+        keys: dict[str, str] = {}
+        with self._connect() as conn:
+            rows = conn.execute(
+                "SELECT id, doi, pmid FROM articles WHERE is_ai_summarized = 1"
+            ).fetchall()
+        for r in rows:
+            if r["id"]:
+                keys[r["id"]] = "ai"
+            if r["doi"]:
+                keys[f"doi:{r['doi'].lower().strip()}"] = "ai"
+            if r["pmid"]:
+                keys[f"pmid:{r['pmid'].strip()}"] = "ai"
+        return keys
 
     def set_bookmark(self, article_id: str, bookmarked: bool) -> dict[str, Any] | None:
         now = datetime.now(timezone.utc).isoformat()

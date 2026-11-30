@@ -39,8 +39,11 @@ def fetch_europe_pmc_articles(settings: Settings, page_size: int = 30) -> list[A
         'OR TITLE_ABS:"weight loss" OR TITLE_ABS:"insulin resistance" '
         'OR TITLE_ABS:"sports nutrition") '
         'AND (PUB_TYPE:"Systematic Review" OR PUB_TYPE:"Meta-Analysis" '
-        'OR PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Practice Guideline") '
-        f"AND (SRC:MED) AND (FIRST_PDATE:[{since_date} TO 2099-12-31])"
+        'OR PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Practice Guideline" '
+        'OR TITLE:"meta-analysis" OR TITLE:"systematic review" OR TITLE:"randomized controlled trial") '
+        'AND (SRC:MED) AND NOT (PUB_TYPE:"Retracted Publication" OR PUB_TYPE:"Published Erratum" '
+        'OR PUB_TYPE:"Letter" OR PUB_TYPE:"Editorial" OR PUB_TYPE:"Comment" OR SRC:PPR) '
+        f"AND (FIRST_PDATE:[{since_date} TO 2099-12-31])"
     )
 
     params = {
@@ -62,6 +65,7 @@ def fetch_europe_pmc_articles(settings: Settings, page_size: int = 30) -> list[A
                 continue
             abstract = _clean_html(item.get("abstractText") or "")
             pmid = str(item.get("pmid") or "").strip()
+            pmcid = str(item.get("pmcid") or "").strip()
             doi = str(item.get("doi") or "").strip()
             journal = (
                 item.get("journalInfo", {}).get("journal", {}).get("title")
@@ -103,6 +107,7 @@ def fetch_europe_pmc_articles(settings: Settings, page_size: int = 30) -> list[A
                     url=url,
                     doi=doi,
                     pmid=pmid,
+                    pmcid=pmcid,
                     authors=authors,
                     publication_types=pub_types,
                     topic_tags=["Europe PMC Klinik Beslenme"],

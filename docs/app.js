@@ -49,6 +49,7 @@ const els = {
   statBookmarked: document.getElementById("statBookmarked"),
   statLastScan: document.getElementById("statLastScan"),
   statAutoMeta: document.getElementById("statAutoMeta"),
+  offlineBanner: document.getElementById("offlineBanner"),
   geminiBanner: document.getElementById("geminiBanner"),
   articlesContainer: document.getElementById("articlesContainer"),
   resultsCount: document.getElementById("resultsCount"),
@@ -409,8 +410,46 @@ async function fetchArticles(resetPage = true) {
   renderArticles();
 }
 
+// Çevrimdışı (Offline) Durum Göstergesi
+function updateOnlineStatus() {
+  els.offlineBanner?.classList.toggle("hidden", navigator.onLine !== false);
+}
+window.addEventListener("online", () => {
+  updateOnlineStatus();
+  showToast("İnternet bağlantısı geri geldi.");
+});
+window.addEventListener("offline", () => {
+  updateOnlineStatus();
+  showToast("Çevrimdışı mod: önbellekteki çalışmalar gösteriliyor.");
+});
+updateOnlineStatus();
+
+// Deep Link (#calisma=<id>) Desteği
+function focusDeepLinkedArticle() {
+  const hash = window.location.hash || "";
+  if (!hash.startsWith("#calisma=")) return;
+  const targetId = decodeURIComponent(hash.slice("#calisma=".length));
+  if (!targetId) return;
+  const idx = state.articles.findIndex((a) => a.id === targetId);
+  if (idx === -1) return;
+  if (idx >= state.visibleCount) {
+    state.visibleCount = idx + 5;
+    renderArticles();
+  }
+  const cardEl = Array.from(els.articlesContainer.querySelectorAll(".article-card")).find(
+    (el) => el.dataset.id === targetId
+  );
+  if (cardEl) {
+    cardEl.classList.add("is-highlighted");
+    cardEl.scrollIntoView({ behavior: "smooth", block: "center" });
+    setTimeout(() => cardEl.classList.remove("is-highlighted"), 4500);
+  }
+}
+window.addEventListener("hashchange", focusDeepLinkedArticle);
+
 function buildSingleShareText(art) {
   const title = art.title_tr || art.title;
+  const deepLink = `${window.location.origin}${window.location.pathname}#calisma=${encodeURIComponent(art.id)}`;
   const lines = [
     `🩺 *${title}*`,
     `🏷️ _${art.category}_ | 🧬 _${art.evidence_level}_`,
@@ -419,7 +458,8 @@ function buildSingleShareText(art) {
   if (art.key_finding) lines.push(`📌 *Özet:* ${art.key_finding}`);
   if (art.clinical_takeaway) lines.push(`🩺 *Klinik Not:* ${art.clinical_takeaway}`);
   if (art.user_note) lines.push(`📝 *Not:* ${art.user_note}`);
-  if (art.url) lines.push(`🔗 ${art.url}`);
+  if (art.url) lines.push(`🔗 Yayın: ${art.url}`);
+  lines.push(`📱 Uygulamada Aç: ${deepLink}`);
   return lines.join("\n");
 }
 
@@ -1035,6 +1075,7 @@ els.settingsForm.addEventListener("submit", async (e) => {
     state.staticMode = false;
     updateStatsUI(statsData, null);
     await fetchArticles();
+    focusDeepLinkedArticle();
   } catch {
     state.staticMode = true;
     try {
@@ -1045,6 +1086,7 @@ els.settingsForm.addEventListener("submit", async (e) => {
       applyStaticLocalState();
       await fetchStats();
       await fetchArticles();
+      focusDeepLinkedArticle();
     } catch {
       showToast("Makale verisi yüklenemedi. Lütfen internet bağlantınızı kontrol edin.", true);
     }

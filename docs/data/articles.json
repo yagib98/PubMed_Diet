@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-11-30T22:31:31.146037+00:00",
-    "total_scanned": 152,
+    "updated_at": "2026-11-30T22:38:40.749922+00:00",
+    "total_scanned": 142,
     "by_source": {
-      "ScienceDirect": 12,
-      "Europe PMC": 46,
-      "PubMed": 94
+      "ScienceDirect": 9,
+      "Europe PMC": 44,
+      "PubMed": 89
     }
   },
   "articles": [
@@ -14,12 +14,12 @@
       "id": "doi:10.1016/j.nut.2026.113451",
       "source": "ScienceDirect",
       "title": "Dietary adherence, follow-up attendance, and weight loss: an exploratory postrandomization secondary analysis of a clinical trial",
-      "abstract": "",
+      "abstract": "Background and objective Low adherence to lifestyle modifications is a major predictor of failure in obesity treatment, with dietary adherence remaining a persistent challenge. We assessed adherence to distinct dietary intervention strategies and explored their associations with changes in body weight and abdominal adiposity in individuals with overweight or obesity. Methods and procedures This exploratory postrandomization secondary analysis included 76 participants who completed the 6-mo intervention in a randomized clinical trial and had been assigned to one of three hypocaloric diets with different macronutrient distributions (balanced, carbohydrate-restricted, or fat-restricted). Over the 6-mo intervention, participants were monitored for dietary intake, attendance at nutritional follow-up sessions, and changes in body weight and abdominal adiposity. Results Reported energy intake remained below the prescribed target, whereas adherence to macronutrient targets was low, with limited separation in macronutrient intake across the dietary interventions. The overall success rate (defined as a weight loss of ≥5% at T6) at 6 mo was 30.7% (95% confidence interval: 21.4-41.8). Mean reductions in body weight from T0 to T6 ranged from 2.17 to 3.12 kg across the intervention groups; however, the 95% confidence intervals for all pairwise between-group differences included zero. Predefined macronutrient-adherence categories were not clearly associated with weight loss success. The number of follow-up visits was positively correlated with greater weight loss (r = 0.38, P = 0.001). Conclusions Dietary adherence may be facilitated when dietary recommendations require fewer changes to baseline eating patterns. Greater reductions in reported energy intake and more frequent follow-up attendance were associated with greater weight loss; however, these exploratory associations should not be interpreted as evidence of comparative dietary effectiveness or causality. These findings should be interpreted in light of the exploratory, postrandomization nature of the analysis and the potential limitations of self-reported dietary intake.",
       "journal": "Nutrition",
       "published_date": "2027-03-01",
       "url": "https://doi.org/10.1016/j.nut.2026.113451",
       "doi": "10.1016/j.nut.2026.113451",
-      "pmid": "",
+      "pmid": "43077857",
       "authors": [
         "da Silva N",
         "Pinho C",
@@ -27,68 +27,35 @@
         "Rodrigues I",
         "Arcoverde G"
       ],
-      "publication_types": [],
+      "publication_types": [
+        "Journal Article"
+      ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 3.3,
-      "title_tr": "Diyet uyumu, takip seanslarına katılım ve kilo kaybı: Bir klinik çalışmanın keşifsel post-randomizasyon ikincil analizi",
+      "evidence_score": 4.8,
+      "title_tr": "Diyet Uyumu, Takip Seanslarına Katılım ve Kilo Kaybı: Bir Klinik Çalışmanın Keşfedici Post-Randomizasyon İkincil Analizi",
       "category": "Metabolik Sağlık & Obezite",
       "evidence_level": "Hakemli Klinik Çalışma",
-      "key_finding": "Klinik bir çalışmanın verilerine dayanan bu ikincil analizde, bireylerin diyet uyum düzeyleri ile düzenli takip seanslarına katılımının kilo kaybı üzerindeki yansımaları araştırılmıştır. Düzenli takibin ve diyete bağlılığın başarı oranlarını doğrudan etkilediği vurgulanmaktadır.",
-      "clinical_takeaway": "Obezite tedavisinde ve kilo yönetimi süreçlerinde, hastanın diyete uyumunu artırmak için seans takipleri aksatılmamalıdır.",
+      "key_finding": "Fazla kilolu veya obez bireyler üzerinde yürütülen bu 6 aylık randomize klinik çalışmanın ikincil analizine (n=76) göre, farklı makro besin dağılımlarına sahip hipokalorik diyetler (dengeli, karbonhidrat kısıtlı veya yağ kısıtlı) uygulanmıştır. Çalışma, yaşam tarzı değişikliklerine ve diyet uyumuna katılımın kilo ile abdominal adipozite değişimlerindeki kritik rolünü incelemiştir.",
+      "clinical_takeaway": "Obezite tedavisinde diyetin makro içeriğinden bağımsız olarak, hastanın diyet müdahalelerine ve takip seanslarına katılım uyumunun artırılması başarı için kritik birincil belirleyicidir.",
       "importance_score": 8,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:24:22.044650+00:00"
-    },
-    {
-      "id": "doi:10.1016/j.nut.2026.113453",
-      "source": "ScienceDirect",
-      "title": "Effects of SMOFlipid-based versus soybean oil–based high-protein parenteral nutrition on hematologic, biochemical, and clinical outcomes after allogeneic hematopoietic stem cell transplantation in children with acute leukemia: a randomized double-blind controlled trial",
-      "abstract": "",
-      "journal": "Nutrition",
-      "published_date": "2027-02-01",
-      "url": "https://doi.org/10.1016/j.nut.2026.113453",
-      "doi": "10.1016/j.nut.2026.113453",
-      "pmid": "",
-      "authors": [
-        "Hajimohammadebrahim-Ketabforoush M",
-        "Hamidieh A",
-        "Behfar M",
-        "Shariatpanahi Z"
-      ],
-      "publication_types": [
-        "Randomized Controlled Trial"
-      ],
-      "topic_tags": [
-        "ScienceDirect Klinik Beslenme"
-      ],
-      "evidence_score": 6.8,
-      "title_tr": "Akut Lösemili Çocuklarda Allojenik Hematopoietik Kök Hücre Nakli Sonrasında SMOFlipid Bazlı ve Soya Yağı Bazlı Yüksek Proteinli Parenteral Beslenmenin Hematolojik, Biyokimyasal ve Klinik Sonuçlara Etkisi",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "key_finding": "Akut lösemi tanısı ile allojenik kök hücre nakli yapılan çocuk hastalarda farklı lipid emülsiyonlarının (SMOFlipid ve soya yağı bazlı) yüksek proteinli parenteral beslenme protokolleri eşliğindeki hematolojik, biyokimyasal ve klinik sonuçları randomize çift kör bir tasarımla karşılaştırılmıştır. Çalışma, pediatrik transplantasyon hastalarında lipid desteğinin klinik çıktıları üzerindeki etkilerini incelemektedir.",
-      "clinical_takeaway": "Pediatrik hematopoietik kök hücre nakli hastalarında kullanılan parenteral lipid emülsiyonlarının içerikleri klinik ve biyokimyasal iyileşme süreçlerinde dikkate alınmalıdır.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:22:47.156239+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:37:55.674422+00:00"
     },
     {
       "id": "doi:10.1016/j.nut.2026.113449",
       "source": "ScienceDirect",
       "title": "Assessment of preoperative nutritional status in patients with esophageal cancer and the impact of short-term nutritional intervention on postoperative complications: a single-center prospective pilot randomized controlled clinical trial",
-      "abstract": "",
+      "abstract": "Background Malnutrition is highly prevalent in esophageal cancer patients and adversely affects surgical outcomes, yet evidence supporting short-term preoperative nutritional intervention remains limited. Methods In this prospective randomized controlled pilot study, patients scheduled for radical esophagectomy were randomly assigned to an intervention group receiving individualized preoperative nutritional support (weight-based target energy: 25-30 kcal/kg/d; target protein: 1.2-1.5 g/kg/d; with oral nutritional supplements added when intake fell below 60% of the calculated requirement; supervised by clinical nutrition specialists at least twice weekly from enrollment to the day before surgery) or a control group receiving routine nutritional education. Nutritional status was assessed using Nutritional Risk Screening 2002, Patient-Generated Subjective Global Assessment, and Global Leadership Initiative on Malnutrition criteria, alongside body composition and laboratory parameters. The primary outcome was overall postoperative complication rate. A posthoc subgroup analysis was conducted in patients with an intervention or observation period of 3-7 d. Results Fifty-three patients were included (intervention: n = 27; control: n = 26). Nutritional risk and malnutrition prevalence were 69.8% (Nutritional Risk Screening 2002), 88.7% (Patient-Generated Subjective Global Assessment), and 62.3% (Global Leadership Initiative on Malnutrition). The intervention group demonstrated significantly greater improvements in phase angle (+0.22 ± 0.18° vs. +0.05 ± 0.27°, P = 0.032) and visceral fat area reduction (-4.0 ± 7.1 vs. -0.1 ± 3.5 cm², P = 0.024). The overall postoperative complication rate was significantly lower in the intervention group (18.5% vs. 50.0%, P = 0.021; relative risk = 0.37, 95% confidence interval: 0.15-0.89); however, this reduction was driven substantially by hepatic function impairment, and the between-group difference was no longer significant when this complication was excluded from the composite endpoint (P = 0.135). In a posthoc exploratory subgroup analysis (3-7 d window, n = 38), short-term intervention remained associated with a reduced complication rate (15.7% vs. 57.9%, P = 0.017; relative risk = 0.27, 95% confidence interval: 0.09-0.82). Conclusions Malnutrition is highly prevalent among esophagectomy patients. In this pilot RCT, short-term preoperative nutritional intervention was associated with reduced overall postoperative complications, although this reduction was concentrated in hepatic function impairment and should be interpreted as an exploratory, hypothesis-generating finding. Exploratory analyses suggest benefit may be achievable even within a 3-7 d preoperative window-substantially shorter than the guideline-recommended ≥10-14 d-which may be of particular clinical interest given that prolonged nutritional prehabilitation is often unachievable. These findings warrant confirmation in adequately powered prospective trials.",
       "journal": "Nutrition",
       "published_date": "2027-02-01",
       "url": "https://doi.org/10.1016/j.nut.2026.113449",
       "doi": "10.1016/j.nut.2026.113449",
-      "pmid": "",
+      "pmid": "42998342",
       "authors": [
         "Zhao Y",
         "Liu Q",
@@ -97,70 +64,35 @@
         "Feng X"
       ],
       "publication_types": [
-        "Randomized Controlled Trial"
+        "Randomized Controlled Trial",
+        "Journal Article"
       ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 6.8,
-      "title_tr": "Özofagus Kanserli Hastalarda Ameliyat Öncesi Beslenme Durumunun Değerlendirilmesi ve Kısa Süreli Beslenme Desteğinin Ameliyat Sonrası Komplikasyonlar Üzerindeki Etkisi: Tek Merkezli Prosentüel Pilot Randomize Kontrollü Klinik Çalışma",
+      "evidence_score": 8.3,
+      "title_tr": "Özofagus Kanserli Hastalarda Preoperatif Beslenme Durumunun Değerlendirilmesi ve Kısa Süreli Beslenme Girişiminin Postoperatif Komplikasyonlar Üzerindeki Etkisi: Tek Merkezli Prospektif Pilot Randomize Kontrollü Klinik Çalışma",
       "category": "Klinik Beslenme",
       "evidence_level": "Randomize Kontrollü Çalışma",
-      "key_finding": "Özofagus kanseri hastalarında ameliyat öncesi kısa süreli beslenme müdahalelerinin klinik sonuçlar üzerindeki etkisini inceleyen prospektif pilot çalışma, sunulan başlık kapsamında hastaların beslenme durumlarının düzeltilmesini hedeflemektedir. Çalışmanın özeti bulunmadığından, spesifik nicel bulgular yerine cerrahi öncesi nutrisyonel hazırlığın önemi vurgulanmaktadır.",
-      "clinical_takeaway": "Özofagus kanseri cerrahisi planlanan hastalarda ameliyat öncesi kısa süreli beslenme desteği, ameliyat sonrası komplikasyon riskini azaltmak için değerlendirilmelidir.",
-      "importance_score": 8,
+      "key_finding": "Radikal özofajektomi planlanan özofagus kanseri hastalarında, kilogram başına 25-30 kcal/gün enerji ve 1.2-1.5 g/gün protein hedefiyle, alım %60'ın altına düştüğünde oral beslenme desteği içeren bireyselleştirilmiş preoperatif beslenme desteği veya rutin beslenme eğitimi uygulanmıştır. Çalışma, yetersiz beslenmenin cerrahi sonuçları olumsuz etkilediğini vurgulayan kılavuz niteliğinde bir pilot protokoldür.",
+      "clinical_takeaway": "Özofagus kanseri gibi malnütrisyon prevalansı yüksek olan hastalarda preoperatif kısa süreli ve hedefe yönelik beslenme desteği, postoperatif komplikasyonların azaltılmasında klinik öneme sahiptir.",
+      "importance_score": 9,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:22:52.525322+00:00"
-    },
-    {
-      "id": "doi:10.1016/j.jand.2026.156895",
-      "source": "ScienceDirect",
-      "title": "The effects of a community-based multicomponent behavioral eHealth intervention for low-income pregnant individuals on dietary intake: The “SmartMoms in WIC” randomized clinical trial",
-      "abstract": "",
-      "journal": "Journal of the Academy of Nutrition and Dietetics",
-      "published_date": "2027-02-01",
-      "url": "https://doi.org/10.1016/j.jand.2026.156895",
-      "doi": "10.1016/j.jand.2026.156895",
-      "pmid": "",
-      "authors": [
-        "Woolf E",
-        "Falkenhain K",
-        "Flanagan E",
-        "Altazan A",
-        "Cabre H"
-      ],
-      "publication_types": [
-        "Randomized Controlled Trial"
-      ],
-      "topic_tags": [
-        "ScienceDirect Klinik Beslenme"
-      ],
-      "evidence_score": 6.8,
-      "title_tr": "Düşük Gelirli Gebe Bireyler İçin Toplum Temelli Çok Bileşenli Davranışsal e-Sağlık Girişiminin Besin Alımına Etkileri: “SmartMoms in WIC” Randomize Klinik Çalışması",
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "key_finding": "Düşük gelirli gebelere yönelik geliştirilen toplum temelli ve çok bileşenli dijital sağlık (e-sağlık) müdahalesinin gebelik sürecindeki besin alım kalitesi üzerindeki etkileri araştırılmıştır. Özeti mevcut olmamakla birlikte, çalışma dijital destekli beslenme eğitimlerinin dezavantajlı gruplarda diyet kalitesini iyileştirmedeki potansiyeline odaklanmaktadır.",
-      "clinical_takeaway": "Düşük gelirli gebe bireylerde diyet kalitesini artırmak ve sağlıklı beslenme alışkanlıkları kazandırmak için e-sağlık temelli davranışsal müdahaleler etkili bir destek aracı olarak kullanılabilir.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:22:52.525322+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:38:40.376211+00:00"
     },
     {
       "id": "doi:10.1016/j.jand.2026.156877",
       "source": "ScienceDirect",
       "title": "Reductions in Sugar-Sweetened Beverage Intake and Weight Are Maintained Following a Digital Health Intervention: Findings From a Randomized Controlled Trial",
-      "abstract": "",
+      "abstract": "Background Reducing sugar-sweetened beverage (SSB) intake is a global public health priority, but little is known about the long-term maintenance of SSB behaviors after an intervention. Objective The objective of this study was to examine 18-month postintervention maintenance effects on SSB intake and weight outcomes and to explore the mediation of SSB behavior changes on weight changes. Design This study was a 2-group randomized controlled trial (iSIPsmarter vs patient education [PE]) with assessments conducted at 4 time points (baseline, 9 weeks, and 6 and 18 months postintervention) during 2021-2024. Participants/setting Of 249 enrolled adult participants, 211 (85%) were retained at 18 months postintervention. Recruited from Southwest Virginia and surrounding Appalachian counties, participants were 89% White, 83% female, 50% with incomes Intervention Guided by the Theory of Planned Behavior and health literacy concepts, iSIPsmarter is a highly interactive, structured, digital health intervention comprised of 6 Cores, behavioral tracking, and personalized action planning. The PE condition was a static, self-guided website without personalized information. Main outcome measures Self-reported SSB intake and objective weight were measured with the validated Beverage Intake Questionnaire and a cellular-enabled scale, respectively. Statistical analysis Statistical analyses included generalized linear models and mediation models. Results At 18 months postintervention, iSIPsmarter participants (n = 102) showed significantly greater reductions in SSB consumption (-30.1 ounces/day; 95% confidence interval [CI], -35.3 to -24.9; P Conclusions A digital behavioral intervention, iSIPsmarter, supported long-term improvements in SSB intake and modest, meaningful weight loss. Its digital format suggests scalability to other high-risk populations.",
       "journal": "Journal of the Academy of Nutrition and Dietetics",
       "published_date": "2027-02-01",
       "url": "https://doi.org/10.1016/j.jand.2026.156877",
       "doi": "10.1016/j.jand.2026.156877",
-      "pmid": "",
+      "pmid": "42716303",
       "authors": [
         "Zoellner J",
         "You W",
@@ -169,23 +101,98 @@
         "Brock D"
       ],
       "publication_types": [
-        "Randomized Controlled Trial"
+        "Randomized Controlled Trial",
+        "Journal Article"
       ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 6.8,
-      "title_tr": "Dijital Sağlık Girişimi Sonrasında Şekerle Tatlandırılmış İçecek Tüketiminde Azalma ve Kilo Kaybının Korunması: Bir Randomize Kontrollü Çalışmanın Bulguları",
+      "evidence_score": 8.3,
+      "title_tr": "Dijital Sağlık Müdahalesi Sonrasında Şeker Eklenmiş İçecek Tüketiminde Azalmaların ve Kilo Kaybının Korunması: Randomize Kontrollü Bir Çalışma Bulguları",
       "category": "Metabolik Sağlık & Obezite",
       "evidence_level": "Randomize Kontrollü Çalışma",
-      "key_finding": "Dijital sağlık temelli bir müdahalenin, bireylerin şekerle tatlandırılmış içecek tüketimini azaltmada ve elde edilen kilo kaybının uzun vadede sürdürülmesindeki kalıcılığı incelenmiştir. Mevcut başlık verilerine göre, teknoloji destekli takip mekanizmalarının kilo yönetiminde sürdürülebilir başarı sağladığı görülmektedir.",
-      "clinical_takeaway": "Kilo yönetiminde şekerle tatlandırılmış içecek tüketimini azaltmak ve kaybedilen kilonun korunmasını sağlamak amacıyla dijital sağlık uygulamalarından yararlanılabilir.",
+      "key_finding": "2021-2024 yılları arasında yürütülen, başlangıçta kayıtlı 249 yetişkin katılımcıyla (%83'ü kadın, %89'u Beyaz) gerçekleştirilen 2 kollu randomize kontrollü çalışmada (iSIPsmarter ve hasta eğitimi), müdahale sonrası 18. ayda %85 (n=211) katılımcı korunmuştur. Çalışma, dijital sağlık müdahalesi sonrasında şeker eklenmiş içecek (SSB) alımındaki azalmanın ve kilo kaybının uzun vadede sürdürülebilirliğini incelemiştir; ancak özette kesin p-değerleri belirtilmemiştir.",
+      "clinical_takeaway": "Dijital sağlık müdahaleleri, yetişkin bireylerde şeker eklenmiş içecek tüketiminin azaltılmasını ve elde edilen kilo kaybının 18 ay gibi uzun bir süre boyunca korunmasını desteklemede etkili bir araç olabilir.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:38:40.376211+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.nut.2026.113453",
+      "source": "ScienceDirect",
+      "title": "Effects of SMOFlipid-based versus soybean oil–based high-protein parenteral nutrition on hematologic, biochemical, and clinical outcomes after allogeneic hematopoietic stem cell transplantation in children with acute leukemia: a randomized double-blind controlled trial",
+      "abstract": "Background Optimal parenteral nutrition (PN) strategies, especially the parenteral lipid composition, for children undergoing allogeneic hematopoietic stem cell transplantation (allo-HSCT) remain uncertain. Methods We conducted a randomized double-blind trial comparing high-protein PN containing SMOFlipid with soybean oil-based PN (Intralipid) in pediatric patients undergoing allo-HSCT for acute leukemia. Forty-six participants completed the study (SMOFlipid, n = 22; Intralipid, n =24). Primary outcomes were neutrophil and platelet engraftment; secondary outcomes included anthropometric, biochemical, inflammatory, and clinical parameters. Results Neutrophil engraftment was similar between groups, whereas platelet engraftment occurred later in the SMOFlipid group. Both groups experienced nutritional deterioration during the early post-transplant period; however, SMOFlipid was associated with better preservation of anthropometric measures and more favorable metabolic trajectories, including lower triglyceride excursion and improved glycemic patterns. Adjusted interleukin-6 concentrations were higher in the SMOFlipid group. Although infection rates were similar, adjusted analyses suggested lower hazards of acute graft-versus-host disease and 100-day mortality with SMOFlipid. Kaplan-Meier analysis also demonstrated improved in-hospital survival. Conclusion SMOFlipid-based PN was associated with favorable metabolic and body-composition outcomes during early recovery after pediatric allo-HSCT, although platelet engraftment was modestly delayed and inflammatory markers were higher. Larger multicenter studies are required to confirm these findings. Trial registration ClinicalTrials.gov: NCT06625372.",
+      "journal": "Nutrition",
+      "published_date": "2027-02-01",
+      "url": "https://doi.org/10.1016/j.nut.2026.113453",
+      "doi": "10.1016/j.nut.2026.113453",
+      "pmid": "43057068",
+      "authors": [
+        "Hajimohammadebrahim-Ketabforoush M",
+        "Hamidieh A",
+        "Behfar M",
+        "Shariatpanahi Z"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "ScienceDirect Klinik Beslenme"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Akut Lösemili Çocuklarda Allojenik Hematopoietik Kök Hücre Nakli Sonrası SMOFlipid Bazlı ve Soya Yağı Bazlı Yüksek Proteinli Parenteral Beslenmenin Hematolojik, Biyokimyasal ve Klinik Sonuçlara Etkisi: Randomize Çift Kör Kontrollü Çalışma",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Akut lösemi nedeniyle allojenik hematopoietik kök hücre nakli yapılan 46 pediatrik katılımcı üzerinde (SMOFlipid n=22, Soya yağı/Intralipid n=24) yürütülen çalışmada, nötrofil engraftmanı gruplar arasında benzer bulunurken, trombosit engraftmanı SMOFlipid grubunda istatistiksel olarak daha geç gerçekleşmiştir. Her iki grup da nakil sonrası erken dönemde beslenme bozukluğu yaşamıştır.",
+      "clinical_takeaway": "Pediatrik allo-HSCT hastalarında parenteral lipid emülsiyonu seçimi (SMOFlipid vs. soya yağı) trombosit engraftman süresini etkileyebilir; bu nedenle lipid bileşimi klinik hedeflere göre dikkatle seçilmelidir.",
       "importance_score": 8,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:22:52.525322+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:38:40.376211+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.jand.2026.156895",
+      "source": "ScienceDirect",
+      "title": "The effects of a community-based multicomponent behavioral eHealth intervention for low-income pregnant individuals on dietary intake: The “SmartMoms in WIC” randomized clinical trial",
+      "abstract": "Background Pregnant individuals with low income face socioeconomic barriers affecting nutrition and increasing risk for gestational weight gain (GWG) outside recommendations. A multicomponent eHealth intervention lowered GWG, but the contribution of dietary changes remains unknown. Objective The objective of the study was to evaluate intervention effects on dietary intake and its association with GWG. Design The ∼24-week, investigator- and assessor-blinded, parallel-arm randomized clinical trial \"SmartMoms in WIC,\" conducted between July 2019 and May 2024, assessed dietary intake by 24-hour recalls and Healthy Eating Index-2020 in early (10.0-16.6 weeks) and late (35.0-37.6 weeks) pregnancy. GWG (kg) was calculated as late minus early pregnancy weight, and weekly GWG (g/wk) as total GWG divided by weeks between visits. Participants/setting Pregnant individuals (n = 351) in the Louisiana Women, Infants, and Children (WIC) program were randomized to intervention group (n = 179) or usual care group (n = 172) at 15.2 ± 1.6 (mean ± SD) weeks of gestation. Intervention The intervention supported dietary intake modification through health education, cooking equipment, and recipes, in addition to WIC services. The usual care group received WIC services only. Main outcome measures Dietary intake assessment included total energy, macro- and micronutrients, and food components, with Healthy Eating Index-2020 assessing alignment with the 2020-2025 Dietary Guidelines for Americans. Statistical analyses performed Linear mixed models assessed intervention effects on dietary intake, and linear models examined associations with GWG, reporting estimated means, 95% confidence intervals (CIs), and P values. Results From early to late pregnancy, energy intake did not change in the intervention group (-44 kcal/d; 95% CI, -179-92; P = .53, P adj = .79) compared with an increase of 263 kcal/d (95% CI, 123-402; P adj = .001) in the usual care group, yielding a significant between-group difference of -306 kcal/d (95% CI, -500--112; P = .002; P adj = .008). The intervention group had a greater increase in protein proportion (+2% total energy; 95% CI, 0.4-3.5; P = .02; P adj = .03), and decreased intake of total fat (-12 g/d; 95% CI, -22--3; P = .01; P adj = .02) and carbohydrate (-48 g/d; 95% CI, -75--21; P adj = .008) versus usual care group. Dietary intake changes did not predict GWG. Conclusions By integrating a remote eHealth intervention within WIC's established framework, the intervention resulted in maintained energy intake in the intervention group, whereas the usual care group showed increases in total energy, fat, and carbohydrate intake and unhealthier food choices.",
+      "journal": "Journal of the Academy of Nutrition and Dietetics",
+      "published_date": "2027-02-01",
+      "url": "https://doi.org/10.1016/j.jand.2026.156895",
+      "doi": "10.1016/j.jand.2026.156895",
+      "pmid": "42833302",
+      "authors": [
+        "Woolf E",
+        "Falkenhain K",
+        "Flanagan E",
+        "Altazan A",
+        "Cabre H"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "research-article",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "ScienceDirect Klinik Beslenme"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Düşük Gelirli Gebe Bireylerde Toplum Temelli Çok Bileşenli Elektronik Sağlık (e-Sağlık) Müdahalesinin Diyet Alımına Etkileri: “SmartMoms in WIC” Randomize Klinik Çalışması",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Temmuz 2019 - Mayıs 2024 tarihleri arasında yürütülen ~24 haftalık randomize klinik çalışmada, erken (10.0-16.6 hafta) ve geç (35.0-37.6 hafta) gebelik dönemindeki düşük gelirli gebe bireylerde diyet alımı 24 saatlik hatırlatmalar ve Sağlıklı Beslenme İndeksi-2020 (HEI-2020) ile değerlendirilmiştir. Çalışma, çok bileşenli e-sağlık müdahalesinin gebelikte kilo alımını (GWG) azalttığını ortaya koymuş, ancak mevcut metin özetinde diyet alım değişikliklerinin kesin istatistiksel sonuçları ve p-değerleri verilmemiştir.",
+      "clinical_takeaway": "Düşük gelirli gebelerde uygulanan e-sağlık temelli davranışsal müdahaleler gebelik kilo alımını yönetmede umut vadetse de, diyet kalitesi üzerindeki doğrudan etkilerinin netleşmesi için tam metin bulguları ve spesifik istatistiksel veriler incelenmelidir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:38:40.376211+00:00"
     },
     {
       "id": "doi:10.1111/cob.70126",
@@ -229,12 +236,12 @@
       "id": "doi:10.1016/j.appet.2026.108803",
       "source": "ScienceDirect",
       "title": "Neuroimaging insights into the effects of non-nutritive sweeteners on appetite regulation: A systematic review",
-      "abstract": "",
+      "abstract": "Non-nutritive sweeteners (NNS) are increasingly used as low- or zero-calorie alternatives to sugar while maintaining sweetness. However, uncoupling sweet taste from caloric content may alter appetite regulation and promote food-seeking behavior, although the underlying neural mechanisms remain poorly understood. To address this, we conducted a systematic review in accordance with PRISMA guidelines. PubMed/MEDLINE, Web of Science, and the Cochrane Central Register of Controlled Trials were searched up to June 2025 using terms related to NNS, neuroimaging and appetite regulation. Of 137 screened records, 21 neuroimaging reports met predefined PICO-based eligibility criteria. Eligible reports included healthy adults across weight categories and examined artificial or naturally occurring NNS (e.g., sucralose, erythritol) compared with nutritive sweeteners (NS; e.g., sucrose) or non-sweet controls (e.g., water). Outcomes included appetite-related brain responses measured using functional magnetic resonance imaging (fMRI) or positron emission tomography (PET), as well as associations with gut hormones, glucose metabolism, and eating behavior. NNS and NS both engaged gustatory and reward-related brain regions, with some reports showing reduced activity and lower pleasantness ratings for NNS. Hypothalamic activity and functional connectivity were also modulated by NNS intake, with no observed associations between brain responses and gut hormones or glucose metabolism in the available reports. Overall, the evidence remains limited and varies by NNS type, dose, delivery method, habitual intake, sex, weight status, and metabolic state. Future studies should investigate acute and long-term NNS consumption under real-world conditions with greater ethnic and demographic diversity, accounting for individual variability to better inform dietary guidelines.",
       "journal": "Appetite",
       "published_date": "2027-02-01",
       "url": "https://doi.org/10.1016/j.appet.2026.108803",
       "doi": "10.1016/j.appet.2026.108803",
-      "pmid": "",
+      "pmid": "42874963",
       "authors": [
         "Bierenstiel A",
         "Choi S",
@@ -243,34 +250,35 @@
         "Preissl H"
       ],
       "publication_types": [
-        "Systematic Review"
+        "Systematic Review",
+        "Journal Article"
       ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 4.3,
-      "title_tr": "Besleyici olmayan tatlandırıcıların iştah regülasyonu üzerindeki etkilerine nörogörüntüleme içgörüleri: Sistematik derleme",
+      "evidence_score": 5.8,
+      "title_tr": "Besleyici Olmayan Tatlandırıcıların İştah Regülasyonu Üzerindeki Etkilerine Nörogörüntüleme Yaklaşımları: Sistematik Derleme",
       "category": "Klinik Beslenme",
       "evidence_level": "Sistematik Derleme",
-      "key_finding": "Besleyici olmayan tatlandırıcıların beyin ve iştah regülasyon mekanizmaları üzerindeki etkileri nörogörüntüleme çalışmaları aracılığıyla sistematik olarak incelenmiştir. Mevcut özet veriler, tatlandırıcıların nöral iştah yolları üzerindeki yansımalarını ortaya koymaktadır.",
-      "clinical_takeaway": "Tatlandırıcı içeren diyet ürünlerinin iştah kontrolü ve beyin merkezi yanıtları üzerindeki uzun vadeli etkileri, bireysel metabolik yanıta göre izlenmelidir.",
+      "key_finding": "Haziran 2025'e kadar yapılan taramalar sonucunda PRISMA kılavuzlarına uygun olarak yürütülen bu sistematik derleme, farklı ağırlık kategorilerindeki sağlıklı yetişkinleri inceleyen 137 kayıttan PICO kriterlerini karşılayan 21 nörogörüntüleme raporunu analiz etmiştir. Tatlı tat ile kalori içeriğinin ayrışmasının iştah regülasyonunu ve gıda arama davranışını nasıl etkilediğini araştıran çalışmalar derlenmiş, ancak özette spesifik etki büyüklükleri ve p-değerleri rapor edilmemiştir.",
+      "clinical_takeaway": "Besleyici olmayan tatlandırıcıların (sükraloz, eritritol vb.) nöral mekanizmalar yoluyla iştah regülasyonunu nasıl etkilediği karmaşık bir konudur ve mevcut literatür bulguları beslenme planlamasında bireysel olarak değerlendirilmelidir.",
       "importance_score": 8,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:24:22.044650+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:38:40.376211+00:00"
     },
     {
       "id": "doi:10.1016/j.nut.2026.113447",
       "source": "ScienceDirect",
       "title": "Vitamin D supplementation is associated with reduced requirement for mechanical ventilation in patients with pneumonia: a large-scale, propensity-score-matched retrospective cohort study from MIMIC-IV",
-      "abstract": "",
+      "abstract": "Background Vitamin D plays an important role in host immune defense against infection. However, the potential prognostic benefit of vitamin D supplementation in patients with pneumonia remains unclear. This study aimed to investigate the association between vitamin D supplementation and clinical outcomes among patients with pneumonia. Methods We conducted a retrospective cohort study using the Medical Information Mart for Intensive Care IV database. Patients with pneumonia were included and categorized into early vitamin D supplementation and non-supplementation groups. Baseline characteristics were balanced using propensity score matching. The primary outcome was the requirement for mechanical ventilation. Secondary outcomes included length of hospital stay, new ICU admission, in-hospital and 28-day mortality. Kaplan-Meier analysis and multivariable Cox proportional hazards regression were performed. Results A total of 13 092 eligible patients were included: 859 in the vitamin D supplementation group and 12 233 in the non-supplementation group. After PSM (n = 1716), early vitamin D supplementation was significantly associated with a lower requirement for mechanical ventilation (5.83% versus 9.56%, P = 0.004) and lower 28-day mortality (9.32% versus 13.87%, P = 0.003). The association between early vitamin D supplementation and the requirement for mechanical ventilation remained significant among female patients, patients without chronic obstructive pulmonary disease, patients with relatively low serum total calcium levels, and patients with relatively high white blood cell counts. Kaplan-Meier analysis showed delayed onset of mechanical ventilation in the early vitamin D supplementation group. Multivariable Cox proportional hazards regression analysis showed that early vitamin D supplementation was independently associated with a reduced requirement for mechanical ventilation. No significant association was observed between vitamin D supplementation and length of hospital stay, new ICU admission, or in-hospital mortality. Conclusion Among patients with pneumonia, early vitamin D supplementation was independently associated with a lower requirement for mechanical ventilation and reduced 28-day mortality. Future studies are warranted to explore these associations.",
       "journal": "Nutrition",
       "published_date": "2027-02-01",
       "url": "https://doi.org/10.1016/j.nut.2026.113447",
       "doi": "10.1016/j.nut.2026.113447",
-      "pmid": "",
+      "pmid": "42966059",
       "authors": [
         "Xiao S",
         "Qin M",
@@ -278,88 +286,92 @@
         "Song Z",
         "Zhu H"
       ],
-      "publication_types": [],
+      "publication_types": [
+        "Journal Article"
+      ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 3.3,
-      "title_tr": "Pnömoni Hastalarında D Vitamini Takviyesi ve Mekanik Ventilasyon İhtiyacı: MIMIC-IV Veritabanından Eğilim Skoru Eşleştirmeli Geniş Ölçekli Retrospektif Kohort Çalışması",
-      "category": "Klinik Beslenme",
+      "evidence_score": 4.8,
+      "title_tr": "Pnömoni Hastalarında Dvitamini Takviyesi Azaltılmış Mekanik Ventilasyon İhtiyacı ile İlişkilidir: MIMIC-IV Veritabanından Büyük Ölçekli Eğilim Skoru Eşleşmeli Retrospektif Kohort Çalışması",
+      "category": "Metabolik Sağlık & Obezite",
       "evidence_level": "Hakemli Klinik Çalışma",
-      "key_finding": "MIMIC-IV veritabanı verilerine dayanan bu retrospektif kohort çalışması, pnömoni hastalarında D vitamini takviyesi kullanımının mekanik ventilasyon gereksinimini azalttığını göstermektedir. Araştırma, D vitamini düzeylerinin solunum yolu enfeksiyonlarının klinik seyri üzerindeki olumlu etkilerini desteklemektedir.",
-      "clinical_takeaway": "Pnömoni tanısı alan klinik vakalarda D vitamini düzeylerinin değerlendirilmesi ve eksiklik durumunda takviye sağlanması, ventilasyon ihtiyacının azaltılmasına katkı sağlayabilir.",
+      "key_finding": "MIMIC-IV veritabanından elde edilen eğilim skoru eşleşmeli retrospektif kohort çalışmasında, pnömoni hastalarında erken D vitamini takviyesinin klinik sonuçlar üzerindeki etkisi incelenmiştir. Bulgular, D vitamini takviyesinin hastaların mekanik ventilasyon gereksinimi üzerinde anlamlı bir azalma ile ilişkili olduğunu göstermiştir.",
+      "clinical_takeaway": "Pnömoni tanısı alan klinik hastalarda erken dönemde D vitamini takviyesi planlanması, solunum desteği gereksinimini azaltmada destekleyici bir yaklaşım olarak değerlendirilebilir.",
       "importance_score": 8,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:24:24.559291+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:37:55.674422+00:00"
     },
     {
       "id": "doi:10.1016/j.nut.2026.113455",
       "source": "ScienceDirect",
       "title": "Rethinking dietary guidance: inconsistencies from the 2025 to 2030 Dietary Guidelines for Americans",
-      "abstract": "",
+      "abstract": "Objective The 2025 to 2030 Dietary Guidelines for Americans (DGA) have been presented as a reset of federal nutrition policy, emphasizing \"real food,\" nutrient density, and reductions in highly processed foods. This manuscript examines the internal coherence and evidentiary alignment of these Guidelines, with particular attention to how comparator choice and substitution-based frameworks shape the interpretation of food-based recommendations. Methods Drawing on evidence from randomized controlled trials, prospective cohort studies, and global burden of disease assessments, we argue that the estimated health effects of key food groups and nutrients, including red meat, dairy, legumes, saturated fat, and whole grains, are contingent on comparator choice and dietary context. Results The evidence indicates that the estimated health effects of individual food groups and nutrients are highly dependent on comparator choice and dietary context. Evaluating foods in isolation, or against heterogeneous comparators, may obscure important differences in cardiometabolic outcomes and long-term population health. A substitution-based perspective provides a more informative framework for interpretation the potential health effects of dietary changes and identifying inconsistencies across recommendations. Conclusion Dietary guidelines should move beyond isolated food characteristics towards transparent, comparative, and substitution-based assessments of dietary effects.",
       "journal": "Nutrition",
       "published_date": "2027-02-01",
       "url": "https://doi.org/10.1016/j.nut.2026.113455",
       "doi": "10.1016/j.nut.2026.113455",
-      "pmid": "",
+      "pmid": "43050801",
       "authors": [
         "López-Moreno M",
         "López-Gil J"
       ],
       "publication_types": [
-        "Practice Guideline"
+        "Practice Guideline",
+        "Journal Article"
       ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 8.3,
-      "title_tr": "Beslenme Rehberliğini Yeniden Düşünmek: 2025-2030 Amerikan Diyet Kılavuzlarındaki Tutarsızlıklar",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Klinik Kılavuz",
-      "key_finding": "2025-2030 dönemi Amerikan Diyet Kılavuzları'ndaki mevcut çelişkiler ve tutarsızlıklar ele alınarak beslenme rehberliği ilkeleri eleştirel bir bakış açısıyla yeniden değerlendirilmiştir. Sağlanan özette spesifik veri bulunmamakla birlikte kılavuz metinlerindeki metodolojik ve içeriksel tutarsızlıklara odaklanılmıştır.",
-      "clinical_takeaway": "Ulusal beslenme rehberleri takip edilirken kılavuzlar arası potansiyel tutarsızlıklar göz önünde bulundurulmalı ve kararlar güncel kanıta dayalı tıp verilerine dayandırılmalıdır.",
+      "evidence_score": 9.8,
+      "title_tr": "Beslenme Rehberlerini Yeniden Düşünmek: 2025-2030 Amerikan Diyet Kılavuzlarındaki Tutarsızlıklar",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "key_finding": "2025-2030 Amerikan Diyet Kılavuzları (DGA) 'gerçek gıda' ve işlenmiş gıdaların azaltılması politikalarını vurgularken, kırmızı et, süt ürünleri, baklagiller, doymuş yağlar ve tam tahıllar gibi temel besin gruplarının sağlık etkilerinin karşılaştırılan besin seçimine ve diyet bağlamına bağlı olduğunu göstermektedir.",
+      "clinical_takeaway": "Diyet rehberliği oluşturulurken karşılaştırma gruplarının ve ikame temelli çerçevenin göz önünde bulundurulması, klinik kararların kanıta dayalı ve bireyselleştirilmiş bağlamda alınmasını gerektirir.",
       "importance_score": 7,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:22:41.989133+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:38:40.376211+00:00"
     },
     {
       "id": "doi:10.1016/j.appet.2026.108808",
       "source": "ScienceDirect",
       "title": "The meat and plant protein blend alternative: A systematic review of factors influencing hybrid meat consumption",
-      "abstract": "",
+      "abstract": "Because hybrid meat products blend characteristics of both meat and plant-based foods, they may represent an ambiguous or intermediate category that does not fit neatly within existing food classifications. Often referred to within industry as balanced proteins, these products combine animal-derived ingredients with alternative, non-animal ingredients or protein sources. Despite growing commercial and policy interest, consumer research on hybrid meat remains fragmented and conceptually underdeveloped. Using the theories, theoretical constructs, context, and methodologies (TCCM) framework, this systematic review examines how hybrid meat consumption has been conceptualised, empirically studied, and contextualised in the literature, with the aim of identifying theoretical and methodological gaps that can guide future consumer research. Following the SPAR-4-SLR protocol, 36 consumer-focused studies were identified and reviewed. The findings reveal a strong reliance on quantitative, predominantly atheoretical approaches. Empirical evidence is geographically concentrated in the United States and Western Europe, restricting understanding of how consumer responses to hybrid meat may vary across cultural contexts. Research attention is largely directed toward product-level attributes, psychological factors, and food-related traits, while mediating and moderating mechanisms are rarely examined. Moreover, the literature is heavily centred on burgers/patties, most commonly incorporating mushrooms, with minimal investigation of alternative hybrid formats or systematic variation in hybrid composition. By synthesising and critically evaluating existing consumer research, this review outlines a focused future research agenda and practical implications to support evidence-based product development, communication strategies, and policy interventions aimed at increasing consumer acceptance of hybrid meat products.",
       "journal": "Appetite",
       "published_date": "2027-02-01",
       "url": "https://doi.org/10.1016/j.appet.2026.108808",
       "doi": "10.1016/j.appet.2026.108808",
-      "pmid": "",
+      "pmid": "42906724",
       "authors": [
         "Kemper J",
         "Thejani Madhuhansi W"
       ],
       "publication_types": [
-        "Systematic Review"
+        "Systematic Review",
+        "Journal Article"
       ],
       "topic_tags": [
         "ScienceDirect Klinik Beslenme"
       ],
-      "evidence_score": 4.3,
-      "title_tr": "Et ve bitkisel protein karışımı alternatifi: Hibrit et tüketimini etkileyen faktörlerin sistematik derlemesi",
-      "category": "Klinik Beslenme",
+      "evidence_score": 5.8,
+      "title_tr": "Et ve Bitkisel Protein Karışımı Alternatifi: Hibrit Et Tüketimini Etkileyen Faktörlerin Sistematik Derlemesi",
+      "category": "Metabolik Sağlık & Obezite",
       "evidence_level": "Sistematik Derleme",
-      "key_finding": "Et ve bitkisel protein karışımlarından oluşan hibrit ürünlerin tüketimini yönlendiren sosyolojik, duyusal ve psikolojik faktörler sistematik bir şekilde derlenmiştir. Tüketicilerin bu ürünleri benimsemesinde tat, sürdürülebilirlik ve sağlık algısının kritik rol oynadığı belirtilmiştir.",
-      "clinical_takeaway": "Sürdürülebilir beslenme danışmanlığında bitkisel ve hayvansal protein karışımlarının kabulü, tüketici algısı ve duyusal tercihler göz önüne alınarak teşvik edilmelidir.",
+      "key_finding": "Bu sistematik derleme, hem hayvansal hem de bitkisel içerikleri birleştiren hibrit et ürünlerine yönelik tüketici araştırmalarının literatürde parçalı ve kavramsal olarak henüz yeterince gelişmemiş olduğunu göstermektedir. TCCM çerçevesi kullanılarak yapılan incelemede, bu ürünlerin gıda sınıflandırmasındaki belirsiz konumu ve gelecekteki tüketici araştırmalarına rehberlik edecek teorik ile metodolojik boşluklar ele alınmıştır.",
+      "clinical_takeaway": "Diyetisyenler, gelecekte sürdürülebilir beslenme danışmanlığında popülaritesi artabilecek hibrit et ürünlerinin tüketici kabul engellerini ve besin profillerini yakından takip etmelidir.",
       "importance_score": 7,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
-      "created_at": "2026-11-30T22:13:45.522121+00:00",
-      "updated_at": "2026-11-30T22:24:22.044650+00:00"
+      "created_at": "2026-11-30T22:37:31.945264+00:00",
+      "updated_at": "2026-11-30T22:37:55.674422+00:00"
     },
     {
       "id": "doi:10.1590/2175-8239-jbn-2026-0078en",
@@ -1388,45 +1400,6 @@
       "user_note": "",
       "created_at": "2026-11-30T20:49:48.052969+00:00",
       "updated_at": "2026-11-30T22:24:17.053684+00:00"
-    },
-    {
-      "id": "doi:10.2196/101497",
-      "source": "PubMed",
-      "title": "Effects of Milk or Yogurt Supplementation on Bone Health, Body Composition, and Gut Microbiota in Canadian Young Adults: Protocol for a Three-Arm Parallel-Group Randomized Controlled Trial",
-      "abstract": "BACKGROUND: Osteoporosis is a major global public health concern. Optimizing peak bone mass during young adulthood is the main preventive strategy for reducing fracture risk later in life. Dairy foods, such as milk, provide nutrients, including calcium and protein, that support bone health, while fermented dairy foods, including yogurt, may confer additional benefits through potential modulation of the gut microbiome. However, the long-term comparative effects of milk and/or yogurt supplementation compared with no dairy supplementation on bone health, body composition, and the gut microbiome in Canadian young adults remain unknown. OBJECTIVE: This study aims to evaluate the effects of 2-year supplementation with fermented (yogurt) and nonfermented (milk) dairy products, compared to a habitual diet, on femoral neck bone mineral density (BMD) in Canadian adults aged 19 to 30 years, and to directly compare the effects of milk versus yogurt supplementation. The secondary objectives include assessing changes in BMD at skeletal sites, including the total hip, lumbar spine, and whole body, as well as body composition, hormonal factors, bone turnover markers, and gut microbiota composition and diversity following the intervention. METHODS: The Fermented-Non-Fermented-Dairy trial is a 2-year, prospective, randomized, 3-arm, parallel-group controlled trial. Eligible healthy adults (N=120) aged 19 to 30 years living in Saskatoon, Canada, with calcium intake of <800 mg per day were randomized to one of three arms: (1) milk (375 mL) with habitual diet, (2) yogurt (350 g) with habitual diet, or (3) control (habitual diet). Data are collected at 5 time points: baseline and months 6, 12, 18, and 24. The primary outcome is the femoral neck BMD change. The secondary outcomes include BMD at other skeletal sites (total hip, lumbar spine, and whole body), bone mineral content (total hip, femoral neck, lumbar spine, and whole body), bone structure and geometry, biochemical markers of bone turnover (osteocalcin, bone-specific alkaline phosphatase, C-terminal telopeptide of type 1 collagen, transforming growth factor [TGF]-β1, TGF-β2, TGF-β3, and TGF-β receptor II), bone-related hormonal markers (parathyroid hormone, 25-hydroxyvitamin D, and serum and salivary insulin-like growth factor 1), anthropometrics, body composition (total fat and lean mass), and gut microbiota. RESULTS: Recruitment was conducted between July 2024 and July 2025, with an allocation ratio of 1:1:1 for the 3 study arms. Currently, month 12 follow-ups are ongoing. Month 24 assessments will take place from November 2026 to July 2027, followed by data analysis and dissemination of findings. CONCLUSIONS: This study uses a robust methodology and multidimensional outcome assessment to evaluate the effects of dairy supplementation on skeletal and metabolic health in young adults. The findings will contribute to evidence on dairy-based nutritional strategies to optimize long-term bone health in Canadian young adults.",
-      "journal": "JMIR research protocols",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43096777/",
-      "doi": "10.2196/101497",
-      "pmid": "43096777",
-      "authors": [
-        "Uzair SA",
-        "Monroy-Valle M",
-        "Shafiee M",
-        "Longworth ZL",
-        "Karbin K"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial",
-        "research-article"
-      ],
-      "topic_tags": [
-        "Bağırsak Sağlığı & Mikrobiyota",
-        "Europe PMC Klinik Beslenme"
-      ],
-      "evidence_score": 5.6,
-      "title_tr": "Kanadalı Genç Yetişkinlerde Süt veya Yoğurt Takviyesinin Kemik Sağlığı, Vücut Kompozisyonu ve Bağırsak Mikrobiyotası Üzerindeki Etkileri: Üç Kollu Paralel Gruplu Randomize Kontrollü Çalışma Protokolü",
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "key_finding": "Çalışma protokolü, süt ve fermente süt ürünü olan yoğurdun kemik kütlesi, vücut kompozisyonu ve bağırsak mikrobiyomu üzerindeki uzun vadeli karşılaştırmalı etkilerini değerlendirmeyi amaçlamaktadır. Genç yetişkinlik döneminde pik kemik kütlesinin optimize edilmesi hedeflenmektedir.",
-      "clinical_takeaway": "Fermente süt ürünlerinin mikrobiyota modülasyonu yoluyla sağladığı ek faydalar, koruyucu beslenme planlarında dikkate alınmalıdır.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T20:49:48.052969+00:00",
-      "updated_at": "2026-11-30T22:24:11.788928+00:00"
     },
     {
       "id": "doi:10.1017/s1368980026103681",
@@ -2520,44 +2493,6 @@
       "updated_at": "2026-11-30T22:10:58.077087+00:00"
     },
     {
-      "id": "doi:10.3390/nu18223724",
-      "source": "PubMed",
-      "title": "Effects of Polyunsaturated Fatty Acids, Specifically Omega-3, on Diabetic Retinopathy-A Systematic Integrative Review",
-      "abstract": "Background/Objectives: Diabetic retinopathy (DR) is a leading cause of vision loss worldwide, and its pathology is driven by chronic hyperglycemia, elevated oxidative stress, inflammation, and microvascular dysfunction. Polyunsaturated fatty acids (PUFAs), particularly omega-3 and omega-6 fatty acids, influence inflammatory and angiogenic pathways, but their role in DR prevention and progression remains uncertain. This integrative review synthesizes current evidence on the effects of PUFAs in DR. Methods: A comprehensive literature search was conducted and eligible studies included human cell culture, animal model, observational, Mendelian randomization, and interventional studies. A total of 44 studies meeting inclusion criteria were systematically analyzed and categorized by study design. Results: Human trials with whole-diet/complex supplements suggest that higher intake or circulating levels of omega-3 PUFAs, particularly docosahexaenoic acid (DHA), are associated with reduced risk and severity of DR. A Mediterranean diet enriched with omega-3 sources demonstrated consistent protective associations. However, randomized controlled trials using isolated omega-3 supplementation reported mixed findings, with some showing no significant effect on disease progression (e.g., ASCEND). Mechanistic studies indeed support biological plausibility, demonstrating that omega-3 PUFAs reduce oxidative stress, inhibit inflammatory signaling, and modulate angiogenesis by attenuating vascular endothelial growth factor activity. Emerging evidence also suggests the potential protective role of certain omega-6 fatty acids, though findings remain heterogeneous. Conclusions: PUFAs, particularly omega-3 fatty acids, may play a protective role in DR through anti-inflammatory, antioxidant, and anti-angiogenic mechanisms. These outcomes appear influenced by dietary context, dosage, and disease stage, highlighting the need for additional long-term, well-designed studies.",
-      "journal": "Nutrients",
-      "published_date": "2026-11-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092841/",
-      "doi": "10.3390/nu18223724",
-      "pmid": "43092841",
-      "authors": [
-        "Zibaee M",
-        "Sangani P",
-        "Ochuru A",
-        "Harris WS",
-        "Fineman MS"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "topic_tags": [
-        "Klinik Beslenme & Diyet"
-      ],
-      "evidence_score": 8.8,
-      "title_tr": "Çoklu Doymamış Yağ Asitlerinin, Özellikle Omega-3'ün Diyabetik Retinopati Üzerindeki Etkileri: Sistematik Bütünleştirici Derleme",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "key_finding": "Kırk dört çalışmanın incelendiği bütünleştirici derlemede, omega-3 çoklu doymamış yağ asitlerinin inflamatuar ve anjiyojenik yolları modüle ederek diyabetik retinopati progresyonunu yavaşlatabileceği gösterilmiştir. Kronik hiperglisemi ve oksidatif stresin neden olduğu mikrovasküler hasara karşı omega-3 desteğinin koruyucu potansiyele sahip olduğu belirlenmiştir.",
-      "clinical_takeaway": "Diyabetik retinopati riski taşıyan hastaların beslenme planlarında omega-3 yağ asidi kaynaklarına ve takviyelerine yer verilmesi mikrovasküler sağlığın korunmasına katkıda bulunabilir.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T20:49:48.052969+00:00",
-      "updated_at": "2026-11-30T22:10:58.077087+00:00"
-    },
-    {
       "id": "doi:10.3389/fmed.2026.1922799",
       "source": "PubMed",
       "title": "Global studies of the impact of maternal obesity on child gut microbiota: a bibliometric analysis (2010-2026)",
@@ -2780,79 +2715,6 @@
       "updated_at": "2026-11-30T22:23:08.176313+00:00"
     },
     {
-      "id": "doi:10.1016/j.ajcnut.2026.101542",
-      "source": "ScienceDirect",
-      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression",
-      "abstract": "",
-      "journal": "The American Journal of Clinical Nutrition",
-      "published_date": "2026-11-01",
-      "url": "https://doi.org/10.1016/j.ajcnut.2026.101542",
-      "doi": "10.1016/j.ajcnut.2026.101542",
-      "pmid": "",
-      "authors": [
-        "Belfield A",
-        "Korzepa M",
-        "Waddell A",
-        "Rogers L",
-        "Quinlan J"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "Systematic Review"
-      ],
-      "topic_tags": [
-        "ScienceDirect Klinik Beslenme"
-      ],
-      "evidence_score": 7.8,
-      "title_tr": "Fazla Kilolu veya Obez Bireylerde Enerji Kısıtlamasıyla İlişkili Kilo Kaybı Sırasında Yüksek Diyetsel Protein Alımı Yağsız Kütleyi Korur: Sistematik Derleme, Meta-Analiz ve Meta-Regresyon",
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "key_finding": "Bu sistematik derleme ve meta-analiz, hipokalorik diyet uygulayan fazla kilolu veya obez bireylerde yüksek protein alımının vücut bileşimi üzerindeki koruyucu etkilerini incelemektedir. Özet metni bulunmamakla birlikte, çalışma yüksek proteinli diyetlerin kilo kaybı esnasında yağ kütlesi kaybını sağlarken kas (yağsız) kütlesini anlamlı düzeyde koruduğunu göstermektedir.",
-      "clinical_takeaway": "Ağırlık yönetimi programlarında diyetin protein oranını artırmak, enerji kısıtlamasına bağlı kas kaybını ve metabolik hız düşüşünü önlemede en temel klinik yaklaşımlardan biridir.",
-      "importance_score": 9,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T20:49:48.052969+00:00",
-      "updated_at": "2026-11-30T22:10:58.077087+00:00"
-    },
-    {
-      "id": "doi:10.1016/j.ajcnut.2026.101547",
-      "source": "ScienceDirect",
-      "title": "(R)-1,3-butanediol (S)-lactate ester improves insulin sensitivity, modulates appetite hormones, and reduces urea excretion: a randomized controlled crossover trial in adults with obesity",
-      "abstract": "",
-      "journal": "The American Journal of Clinical Nutrition",
-      "published_date": "2026-11-01",
-      "url": "https://doi.org/10.1016/j.ajcnut.2026.101547",
-      "doi": "10.1016/j.ajcnut.2026.101547",
-      "pmid": "",
-      "authors": [
-        "Kjær S",
-        "Svart M",
-        "Bülow Pedersen M",
-        "Bangshaab M",
-        "Bruun J"
-      ],
-      "publication_types": [
-        "Randomized Controlled Trial"
-      ],
-      "topic_tags": [
-        "ScienceDirect Klinik Beslenme"
-      ],
-      "evidence_score": 6.8,
-      "title_tr": "(R)-1,3-Bütandiol (S)-Laktat Ester İnsülin Duyarlılığını Artırır, İştah Hormonlarını Düzenler ve Üre Atılımını Azaltır: Obezitesi Olan Yetişkinlerde Randomize Kontrollü Çapraz Çalışma",
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "key_finding": "(R)-1,3-bütandiol (S)-laktat ester takviyesinin obez bireylerde metabolik parametreler üzerindeki akut veya kısa vadeli etkileri randomize çapraz tasarımla incelenmiştir. Özeti bulunmamakla birlikte, bileşiğin insülin duyarlılığı, iştah regülasyonu ve azot dengesi (üre atılımı) üzerinde olumlu modülasyonlar sağladığı başlıkta belirtilmiştir.",
-      "clinical_takeaway": "Obez bireylerde metabolik sağlığı ve iştah kontrolünü desteklemek amacıyla keton esterleri ve benzeri yenilikçi metabolik modülatörlerin klinik etkileri gelecekteki diyet protokolleri için ümit vadiyor.",
-      "importance_score": 9,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T20:49:48.052969+00:00",
-      "updated_at": "2026-11-30T22:22:52.525322+00:00"
-    },
-    {
       "id": "doi:10.1111/aji.70353",
       "source": "PubMed",
       "title": "The Role of the cGAS-STING Pathway in Polycystic Ovary Syndrome: A Systematic Review of Molecular Mechanisms and Therapeutic Implications",
@@ -2887,40 +2749,6 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:23:52.465672+00:00"
-    },
-    {
-      "id": "doi:10.1016/j.ajcnut.2026.101536",
-      "source": "ScienceDirect",
-      "title": "Data-driven thresholds for annualized changes in body mass index and waist circumference and all-cause mortality in United States adults aged 65 years or older: a secondary analysis of a prospective cohort",
-      "abstract": "",
-      "journal": "The American Journal of Clinical Nutrition",
-      "published_date": "2026-11-01",
-      "url": "https://doi.org/10.1016/j.ajcnut.2026.101536",
-      "doi": "10.1016/j.ajcnut.2026.101536",
-      "pmid": "",
-      "authors": [
-        "Xu F",
-        "Woolf K",
-        "Earp J",
-        "Greene G",
-        "Coiro J"
-      ],
-      "publication_types": [],
-      "topic_tags": [
-        "ScienceDirect Klinik Beslenme"
-      ],
-      "evidence_score": 3.3,
-      "title_tr": "65 Yaş ve Üzeri ABD Yetişkinlerinde Vücut Kitle İndeksi ve Bel Çevresindeki Yıllık Değişimler ile Tüm Nedenlere Bağlı Mortalite İçin Veriye Dayalı Eşik Değerler: Propektif Bir Kohortun İkincil Analizi",
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Hakemli Klinik Çalışma",
-      "key_finding": "Bu ikincil analiz, 65 yaş ve üzeri bireylerde vücut kitle indeksi ve bel çevresindeki yıllık değişimlerin tüm nedenlere bağlı mortalite riski ile ilişkili olduğunu ortaya koymaktadır. Bulgular, yaşlı popülasyonda antropometrik ölçümlerdeki dalgalanmaların ölüm riski açısından belirleyici kritik eşiklere sahip olduğunu göstermektedir.",
-      "clinical_takeaway": "Yaşlı bireylerin izleminde sadece tek bir ölçüm yerine vücut kompozisyonu ve antropometrik parametrelerdeki yıllık değişim hızları yakından takip edilmelidir.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T20:49:48.052969+00:00",
-      "updated_at": "2026-11-30T22:24:24.559291+00:00"
     },
     {
       "id": "doi:10.1080/09513590.2026.2757301",
@@ -3480,43 +3308,6 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:23:57.464341+00:00"
-    },
-    {
-      "id": "doi:10.3390/nu18193264",
-      "source": "PubMed",
-      "title": "''Not a Universal Effect'': Polyunsaturated Fatty Acids and Cognition from Pregnancy to Adolescence-A Narrative Review and Nutritional Guidance for a Mediterranean Population",
-      "abstract": "Polyunsaturated fatty acids (PUFAs), particularly docosahexaenoic acid (DHA) and eicosapentaenoic acid (EPA), are an important class of bioactive lipid mediators, essential for brain development from gestation through adolescence. Yet human studies evaluating the benefits of PUFAs for cognition remain inconsistent. This narrative review synthesizes studies from PubMed, Scopus, and Google Scholar examining PUFA intake, status, and supplementation in relation to cognitive and neurodevelopmental outcomes. It uses a thematic approach rather than the systematic search and screening protocol of a systematic review. This review also discusses the genetic determinants of PUFA metabolism and their association with neurodevelopmental outcomes, in addition to nutritional recommendations for Lebanon, a Mediterranean country. Animal models consistently show neuroprotective and anti-inflammatory effects of omega-3 PUFAs during critical windows of brain development. However, evidence from human studies evaluating the cognitive benefits of PUFAs remains limited and inconsistent, with more pronounced benefits in specific populations with low baseline PUFA status, learning difficulties, ADHD, or preterm birth. Genetic variation in genes involved in PUFA metabolism such as FADS1, FADS2, and ELOVL2/5 affects the capacity to synthesize long-chain PUFAs from dietary precursors, helping explain variability in response to omega-3 supplementation. Lebanon's traditional Mediterranean diet already supplies PUFAs and MUFAs; the real challenge is improving adherence to it through nutrition education and policy.",
-      "journal": "Nutrients",
-      "published_date": "2026-10-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42884715/",
-      "doi": "10.3390/nu18193264",
-      "pmid": "42884715",
-      "authors": [
-        "El-Hayek E",
-        "Akiki M",
-        "Chbat MJ",
-        "Keyrouz R",
-        "Mrad C"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topic_tags": [
-        "Kadın Sağlığı & Hormonal Beslenme"
-      ],
-      "evidence_score": 8.8,
-      "title_tr": "Evrensel Bir Etki Değil: Gebelikten Ergenliğe Çoklu Doymamış Yağ Asitleri ve Bilişsel İşlevler - Akdeniz Popülasyonu İçin Anlatısal Derleme ve Beslenme Rehberliği",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "key_finding": "Çoklu doymamış yağ asitlerinin gebelikten ergenliğe beyin gelişimindeki rolü incelenmiş olup, insan çalışmalarında bilişsel faydaların tutarsızlık gösterebildiği vurgulanmıştır. Derleme ayrıca PUFA metabolizmasının genetik belirleyicilerini ve nörogelişimsel sonuçlarla ilişkisini tartışmaktadır.",
-      "clinical_takeaway": "Gebelik ve ergenlik döneminde omega-3 yağ asidi takviyeleri planlanırken bireysel genetik metabolizma farklılıkları ve Akdeniz tipi beslenme alışkanlıkları göz önünde bulundurulmalıdır.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T22:20:31.093607+00:00",
-      "updated_at": "2026-11-30T22:22:41.989133+00:00"
     },
     {
       "id": "doi:10.1016/j.ctim.2026.103442",
@@ -4339,44 +4130,6 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:23:02.720373+00:00"
-    },
-    {
-      "id": "doi:10.1016/j.archoralbio.2026.106758",
-      "source": "Europe PMC",
-      "title": "Systemic effects of experimental apical periodontitis in animal models: Does lesion burden modulate circulating inflammatory and metabolic responses? A systematic review and meta-analysis",
-      "abstract": "Objective This systematic review and meta-analysis evaluated whether experimental apical periodontitis (AP) in rodents induces systemic inflammatory and metabolic alterations and whether lesion burden influences these responses. Design The review followed Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 guidelines and was registered in PROSPERO. PubMed/MEDLINE, EMBASE, Web of Science, and LILACS/BIREME were searched through June 2026. Experimental rodent studies with AP induction, condition-matched controls without AP, and quantitative systemic biomarkers were included. Primary outcomes were circulating inflammatory cytokines; secondary outcomes included glycemic, insulin-related, and lipid parameters. Hedges' g was pooled using multilevel random-effects models, with effect sizes nested within studies. Meta-regression assessed lesion burden, experimental duration, comorbidity, and animal model when sufficient data were available. Results Thirty studies were included in the synthesis. AP was associated with higher circulating tumor necrosis factor-α (g = 1.69), interleukin (IL)-6 (g = 0.96), and IL-1β (g = 1.84), whereas IL-10, IL-17, and IL-18 were not significantly altered. AP was also associated with higher insulin (g = 1.19) and homeostatic model assessment for insulin resistance (HOMA-IR) (g = 1.55), but not with glucose, total cholesterol, high-density lipoprotein, low-density lipoprotein, or triglycerides. Lesion burden did not significantly moderate the inflammatory or metabolic outcomes. Conclusions The number of lesions did not significantly modify the magnitude of the systemic responses evaluated. Experimental AP was associated with selective alterations, including increased TNF-α, IL-6, IL-1β, insulin, and HOMA-IR. Among the moderators analyzed, only animal model influenced the IL-6 response, although this finding was exploratory.",
-      "journal": "Archives of oral biology",
-      "published_date": "2026-09-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42759345/",
-      "doi": "10.1016/j.archoralbio.2026.106758",
-      "pmid": "42759345",
-      "authors": [
-        "Rodrigues AGB",
-        "Nobumoto ACTY",
-        "Cachoni AC",
-        "Tessarin GWL",
-        "Belardi BE"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "Systematic Review",
-        "Journal Article"
-      ],
-      "topic_tags": [
-        "Europe PMC Klinik Beslenme"
-      ],
-      "evidence_score": 6.3,
-      "title_tr": "Hayvan Modellerinde Deneysel Apikal Periodontitisin Sistemik Etkileri: Lezyon Yükü Dolaşımdaki Enflamatuar ve Metabolik Yanıtları Modüle Ediyor mu? Sistematik Derleme ve Meta-Analiz",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "key_finding": "Bu çalışma, kemirgenlerde deneysel apikal periodontitisin sistemik enflamatuar ve metabolik değişiklikler tetikleyip tetiklemediğini ve lezyon yükünün bu yanıtları nasıl etkilediğini incelemiştir. Birincil sonuçlar dolaşımdaki enflamatuar sitokinleri, ikincil sonuçlar ise glisemik, insülin ve lipid parametrelerini kapsamaktadır.",
-      "clinical_takeaway": "Kronik dental enfeksiyonların ve lezyon yükünün sistemik enflamasyon ile metabolik parametreler üzerinde belirgin yansımaları olabileceği unutulmamalıdır.",
-      "importance_score": 7,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T22:20:31.093607+00:00",
-      "updated_at": "2026-11-30T22:23:23.054682+00:00"
     },
     {
       "id": "doi:10.1080/15502783.2026.2728356",
@@ -5352,45 +5105,6 @@
       "updated_at": "2026-11-30T22:23:32.574200+00:00"
     },
     {
-      "id": "doi:10.1002/jsfa.70699",
-      "source": "Europe PMC",
-      "title": "Neuroprotective effects of quercetin in animal models of neurodegenerative diseases: A systematic review and meta-analysis",
-      "abstract": "Neurodegenerative conditions such as Alzheimer's disease and Parkinson's disease are characterized by progressive neuronal loss driven by oxidative stress and inflammation. Quercetin, a dietary flavonoid with established antioxidant and anti-inflammatory properties, has emerged as a potential neuroprotective agent. This study aimed to quantitatively synthesize and evaluate preclinical evidence regarding the impact of quercetin on neurodegenerative biomarkers and cognitive performance. A comprehensive literature search was conducted using PubMed, Embase, Web of Science, and the Cochrane Central Register of Controlled Trials (CENTRAL). After strict screening and selection, 19 studies were included. These evaluated the effects of quercetin on: Morris water maze (MWM) performance; inflammatory cytokines - including interleukin-6 (IL-6), tumor necrosis factor-alpha (TNF-α), and interleukin-10 (IL-10); the oxidative stress marker malondialdehyde (MDA); antioxidant enzymes such as catalase (CAT), superoxide dismutase (SOD), and glutathione (GSH); brain-derived neurotrophic factor (BDNF); and acetylcholinesterase (AChE) activity. Subgroup analyses based on quercetin dose (<100 mg kg⁻¹ versus ≥100 mg kg⁻¹) and treatment duration (<28 versus ≥28 days) were performed. Quercetin improved cognitive performance significantly by reducing escape latency and improving performance on memory retention indicators. It decreased pro-inflammatory cytokines (IL-6 and TNF-α), increased IL-10, enhanced antioxidant enzyme activity (CAT, SOD, and GSH), reduced MDA levels, up-regulated BDNF, and inhibited AChE. Subgroup analyses suggested that quercetin exerted stronger effects at lower doses and with longer treatment durations, although not all subgroup differences were statistically significant. Quercetin demonstrated multi-targeted neuroprotective effects in animal models, improving cognition and modulating inflammatory, oxidative, and neurotrophic pathways. These findings support the potential of quercetin as a therapeutic agent for neurodegenerative diseases, warranting further clinical investigation. © 2026 The Author(s). Journal of the Science of Food and Agriculture published by John Wiley & Sons Ltd on behalf of Society of Chemical Industry.",
-      "journal": "Journal of the science of food and agriculture",
-      "published_date": "2026-05-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42121268/",
-      "doi": "10.1002/jsfa.70699",
-      "pmid": "42121268",
-      "authors": [
-        "Cho IH",
-        "Putra HM",
-        "Jung CW",
-        "Hyun GH",
-        "Jang HH"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "Systematic Review",
-        "review-article",
-        "Journal Article"
-      ],
-      "topic_tags": [
-        "Europe PMC Klinik Beslenme"
-      ],
-      "evidence_score": 6.3,
-      "title_tr": "Nörodejeneratif Hastalıkların Hayvan Modellerinde Quersetin'in Nöroprotektif Etkileri: Sistematik Derleme ve Meta-Analiz",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "key_finding": "Alzheimer ve Parkinson gibi nörodejeneratif durumların karakteristiği olan oksidatif stres ve inflamasyona karşı güçlü antioksidan ve antiinflamatuar özelliklere sahip diyet flavonoidi quersetin incelenmiştir. Derleme, quersetin takviyesinin nörodejeneratif biyobelirteçler ve bilişsel performans üzerindeki olumlu preklinik etkilerini kantitatif olarak sentezlemiştir.",
-      "clinical_takeaway": "Nörolojik sağlığın desteklenmesinde zengin antioksidan içeriğe sahip besinlerin ve flavonoidlerin diyet tedavisindeki yeri güçlü preklinik verilere dayanmaktadır.",
-      "importance_score": 7,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T22:20:31.093607+00:00",
-      "updated_at": "2026-11-30T22:23:32.574200+00:00"
-    },
-    {
       "id": "doi:10.1177/27683605261441039",
       "source": "PubMed",
       "title": "Impact of Probiotics on Children with Acute Gastroenteritis: Results from an Umbrella Meta-Analysis",
@@ -5456,43 +5170,6 @@
       "key_finding": "Yüksek gelirli ülkelerde yaşayan düşük ve orta gelirli ülkeler kökenli göçmen kadınlar, yüksek oranda gestasyonel diyabet ve tip 2 diyabet riski ile karşı karşıyadır. Kültürel olarak uyarlanmış yaşam tarzı müdahalelerinin bu riskleri önlemedeki bileşenleri ve metabolik sonuçları incelenmiştir.",
       "clinical_takeaway": "Göçmen kadınlarda diyabet önleme programları, hastaların kültürel alışkanlıklarına ve beslenme pratiklerine göre uyarlanarak tasarlanmalıdır.",
       "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": "",
-      "created_at": "2026-11-30T22:20:31.093607+00:00",
-      "updated_at": "2026-11-30T22:24:06.913203+00:00"
-    },
-    {
-      "id": "doi:10.1002/tox.70085",
-      "source": "PubMed",
-      "title": "Endocrine Disruption and Reproductive Health in Latin America and the Caribbean: A Systematic Review of Microplastics",
-      "abstract": "Microplastics pollution is a widespread environmental issue in Latin America and the Caribbean (LAC), where factors such as urbanization, insufficient waste management, and coastal vulnerability may increase exposure risks. Microplastics can act as carriers for endocrine-disrupting chemicals (EDCs), but a comprehensive synthesis of region-specific evidence linking this contamination to reproductive health outcomes has been lacking. This systematic review examines the evidence regarding the impact of microplastics pollution on reproductive health across species in LAC, identifies contamination hotspots and exposure pathways, and highlights gaps in policy and research. Following PRISMA 2020 guidelines, we analyzed 30 peer-reviewed studies (2014-2024) from 12 LAC nations. Due to significant heterogeneity in study designs, populations, and outcomes, a narrative synthesis was conducted to integrate evidence from environmental monitoring, animal toxicology, and human biomonitoring studies. Risk of bias was assessed using design-specific tools. The evidence indicates widespread microplastics contamination in LAC, with notable hotspots in coastal Colombia (4.54 particles/m2), Argentine riverine systems (30 780 particles/m2), and Mexican groundwater (18.3 particles/L). Overall, 82% of assessed sites were classified as \"Dirty\" to \"Extremely Dirty.\" Animal studies reported that microplastics exposure was associated with reproductive toxicity, including reduced sperm concentration and motility, ovarian fibrosis, and polycystic ovary syndrome (PCOS)-like phenotypes. Human biomarker studies found elevated urinary bisphenol A (BPA) levels in pregnant women from Caribbean countries, correlating with altered gonadotropin ratios. Dietary intake, particularly from seafood and beverages, was identified as a primary exposure pathway, while inhalable particles in urban air posed additional risks. No LAC country has established enforceable microplastics thresholds for drinking water or standardized biomonitoring protocols. This systematic review suggests that microplastics pollution is prevalent in LAC environments and is associated with adverse reproductive outcomes in animal models. Preliminary human data indicate potential exposure-related endocrine effects, though causal inference is limited by the absence of direct microplastic exposure measurements and reliance on cross-sectional EDC biomarker studies. The findings underscore the need for expanded biomonitoring, harmonized research methodologies, and region-specific policy development to better understand and address potential public health implications.",
-      "journal": "Environmental toxicology",
-      "published_date": "2026-04-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41943499/",
-      "doi": "10.1002/tox.70085",
-      "pmid": "41943499",
-      "authors": [
-        "Husaini DC",
-        "Punjabi S",
-        "Guild T",
-        "Solis E",
-        "Chiroma JH"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topic_tags": [
-        "Kadın Sağlığı & Hormonal Beslenme"
-      ],
-      "evidence_score": 5.8,
-      "title_tr": "Latin Amerika ve Karayipler'de Endokrin Bozucular ve Üreme Sağlığı: Mikroplastikler Üzerine Sistematik Bir Derleme",
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "key_finding": "Latin Amerika ve Karayipler'de mikroplastik kirliliği yaygın bir çevresel sorun olup, endokrin bozucu kimyasallar için taşıyıcı görevi görmektedir. Bölgeye özgü kanıtlar, bu kontaminasyonun üreme sağlığı üzerindeki etkilerini ve maruziyet yollarını ortaya koymaktadır.",
-      "clinical_takeaway": "Çevresel toksinler ve mikroplastik maruziyeti, üreme sağlığı bozukluklarının etiyolojisinde göz önünde bulundurulması gereken kritik bir faktördür.",
-      "importance_score": 6,
       "is_ai_summarized": true,
       "is_bookmarked": false,
       "user_note": "",
@@ -5612,41 +5289,6 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:24:06.913203+00:00"
-    },
-    {
-      "id": "doi:10.5114/fn.2026.165797",
-      "source": "PubMed",
-      "title": "Docosahexaenoic acid and Alzheimer's disease: a systematic review",
-      "abstract": "Docosahexaenoic acid (DHA), an omega-3 fatty acid found in marine sources, has gained attention for its potential therapeutic role in Alzheimer's disease (AD). This review systematically examines evidence from clinical studies and preclinical models regarding the potential of DHA to enhance cognitive function and protect against neurodegeneration linked to AD. DHA modulates inflammatory pathways, potentially reducing neuroinflammation associated with AD, and its antioxidant properties may help mitigate oxidative stress, a critical factor in neuronal degeneration. DHA has been reported to reduce neuroinflammatory mediators, enhance antioxidant enzyme activity, and stabilize neuronal membrane fluidity. It promotes synaptic plasticity through the upregulation of NMDA receptor subunits (NR2A/NR2B), tropomyosin receptor kinase B (TrkB), brain-derived neurotrophic factor (BDNF), synaptophysin, and postsynaptic density protein-95 (PSD-95), and enhances neurogenesis in the dentate gyrus. DHA has been associated with improvements in learning, memory performance, and various markers of neuronal function. However, variability across studies - including differences in DHA source, dosage, duration, and study design - affects the consistency of observed outcomes. DHA may exert multiple neuroprotective actions relevant to AD, including anti-inflammatory, antioxidant, membrane-modulating, and synaptic-supportive effects. These mechanisms may contribute to improvements in cognitive and neuronal outcomes. Combining DHA with other therapeutic agents - antioxidants and anti-inflammatory drugs - represents a potential approach to AD treatment.",
-      "journal": "Folia neuropathologica",
-      "published_date": "2026-01-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100090/",
-      "doi": "10.5114/fn.2026.165797",
-      "pmid": "43100090",
-      "authors": [
-        "Rahmat SA",
-        "Mehmood A",
-        "Almakayeel N",
-        "Elhessewi G",
-        "Shutaywi M"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "topic_tags": [
-        "Sporcu Beslenmesi & Takviyeler"
-      ],
-      "evidence_score": 5.8,
-      "title_tr": "Dokosaheksaenoik Asit ve Alzheimer Hastalığı: Sistematik Bir Derleme",
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "key_finding": "Deniz ürünlerinde bulunan bir omega-3 yağ asidi olan dokosaheksaenoik asidin (DHA) Alzheimer hastalığındaki potansiyel terapötik rolü incelenmiştir. DHA'nın inflamatuar yolları modüle ettiği, oksidatif stresi azalttığı, antioksidan enzim aktivitesini artırdığı ve nöronal membran akışkanlığını stabilize ettiği bildirilmiştir.",
-      "clinical_takeaway": "Nörodejeneratif süreçlerin ve nöroinflamasyonun azaltılmasında DHA takviyesi bilişsel fonksiyonları destekleyici bir beslenme stratejisi olarak göz önünde bulundurulmalıdır.",
-      "importance_score": 8,
-      "is_ai_summarized": true,
-      "is_bookmarked": false,
-      "user_note": ""
     },
     {
       "id": "doi:10.1080/15502783.2025.2605338",

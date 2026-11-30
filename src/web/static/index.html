@@ -84,6 +84,11 @@
   </header>
 
   <main class="container main-content">
+    <!-- Çevrimdışı Durum Şeridi -->
+    <section id="offlineBanner" class="offline-banner hidden" role="status">
+      📡 <strong>Çevrimdışı mod:</strong> İnternet bağlantınız yok; son indirilen güncel çalışmalar önbellekten gösteriliyor.
+    </section>
+
     <!-- Durum & Özet Kartları -->
     <section class="kpi-grid" aria-label="Özet istatistikler">
       <div class="kpi-card">
@@ -190,6 +195,11 @@
     <div id="loadMoreWrap" class="load-more-wrap hidden">
       <button id="loadMoreBtn" class="btn btn-secondary load-more-btn">Daha Fazla Çalışma Göster</button>
     </div>
+
+    <!-- Tıbbi Sorumluluk Reddi (Disclaimer) -->
+    <footer class="medical-disclaimer" role="contentinfo">
+      <strong>⚖️ Tıbbi Sorumluluk Reddi:</strong> Bu uygulama, yalnızca beslenme ve diyetetik profesyonellerinin PubMed, ScienceDirect ve Europe PMC üzerindeki güncel hakemli literatürü takip etmesi amacıyla bilgi destek aracı olarak hazırlanmıştır. Yer alan Türkçe özetler bireysel tıbbi tanı, reçete veya tedavi tavsiyesi yerine geçmez; klinik kararlarda orijinal hakemli yayın ve güncel kılavuzlar esas alınmalıdır.
+    </footer>
   </main>
 
   <!-- Yukarı Çık Butonu -->

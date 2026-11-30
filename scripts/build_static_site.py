@@ -119,16 +119,47 @@ def _copy_pwa_assets() -> None:
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
 
+def _is_eligible_dict(art: dict[str, Any]) -> bool:
+    obj = Article(
+        source=art.get("source") or "",
+        title=art.get("title") or "",
+        abstract=art.get("abstract") or "",
+        journal=art.get("journal") or "",
+        published_date=art.get("published_date") or "",
+        url=art.get("url") or "",
+        doi=art.get("doi") or "",
+        pmid=art.get("pmid") or "",
+        pmcid=art.get("pmcid") or "",
+        publication_types=art.get("publication_types") or [],
+    )
+    return is_human_clinical_study(obj, require_abstract=True)
+
+
+def _build_seen_lookup(articles_map: dict[str, dict[str, Any]]) -> dict[str, str]:
+    seen: dict[str, str] = {}
+    for aid, art in articles_map.items():
+        seen[aid] = "seen"
+        if art.get("doi"):
+            seen[f"doi:{art['doi']}"] = "seen"
+        if art.get("pmid"):
+            seen[f"pmid:{art['pmid']}"] = "seen"
+        if art.get("pmcid"):
+            seen[f"pmcid:{art['pmcid']}"] = "seen"
+    return seen
+
+
 def build_from_local_db(settings: Settings) -> list[dict[str, Any]]:
     db = ArticleStore()
     rows = db.list_articles(ai_only=True, sort_by="newest", limit=300)
-    # Mevcut bulut arşivindeki (GitHub Actions tarafından eklenen) yeni makaleleri de koru
     merged: dict[str, dict[str, Any]] = {}
     for aid, art in _load_existing_docs_articles().items():
-        merged[aid] = _sanitize_public_article(art)
+        sanitized = _sanitize_public_article(art)
+        if _is_eligible_dict(sanitized):
+            merged[sanitized["id"]] = sanitized
     for r in rows:
         sanitized = _sanitize_public_article(r)
-        merged[sanitized["id"]] = sanitized
+        if _is_eligible_dict(sanitized):
+            merged[sanitized["id"]] = sanitized
     articles = list(merged.values())
     articles.sort(
         key=lambda a: (
@@ -145,12 +176,12 @@ def build_live(settings: Settings, days_back: int, max_new_translate: int) -> li
     existing_map = _load_existing_docs_articles()
     cutoff = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%d")
 
-    # 1 yıldan eski yayınları arşivden temizle ve alanları standartlaştır
-    kept: dict[str, dict[str, Any]] = {
-        aid: _sanitize_public_article(art)
-        for aid, art in existing_map.items()
-        if (art.get("published_date") or "") >= cutoff
-    }
+    # 1 yıldan eski veya uygunluk filtresine takılan kayıtları arşivden temizle
+    kept: dict[str, dict[str, Any]] = {}
+    for aid, art in existing_map.items():
+        sanitized = _sanitize_public_article(art)
+        if (sanitized.get("published_date") or "") >= cutoff and _is_eligible_dict(sanitized):
+            kept[sanitized["id"]] = sanitized
 
     run_settings = Settings(**{**settings.__dict__, "days_back": days_back})
     raw: list[Article] = []
@@ -158,11 +189,11 @@ def build_live(settings: Settings, days_back: int, max_new_translate: int) -> li
     raw.extend(fetch_sciencedirect_articles(run_settings))
     raw.extend(fetch_europe_pmc_articles(run_settings))
 
-    seen_ids = {aid: "seen" for aid in kept}
+    seen_ids = _build_seen_lookup(kept)
     unique = deduplicate_articles(raw, seen_ids=seen_ids)
     fresh_human: list[Article] = []
     for art in unique:
-        if not is_human_clinical_study(art):
+        if not is_human_clinical_study(art, require_abstract=True):
             continue
         if art.published_date < cutoff:
             continue
