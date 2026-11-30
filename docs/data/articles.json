@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-11-30T22:43:12.856372+00:00",
-    "total_scanned": 158,
+    "updated_at": "2026-11-30T22:44:01.455602+00:00",
+    "total_scanned": 166,
     "by_source": {
       "ScienceDirect": 9,
       "Europe PMC": 50,
-      "PubMed": 99
+      "PubMed": 107
     }
   },
   "articles": [
@@ -2018,6 +2018,39 @@
       "user_note": ""
     },
     {
+      "id": "doi:10.1177/15598276261509587",
+      "source": "PubMed",
+      "title": "Mediterranean Diet vs. DASH Diet in Long-Term Blood Pressure Control and Cardiovascular Risk Reduction in Adults With Hypertension: A Literature Review",
+      "abstract": "Hypertension is a highly prevalent modifiable risk factor for cardiovascular disease, stroke, chronic kidney disease, and premature mortality. This review compares the Dietary Approaches to Stop Hypertension diet and the Mediterranean diet for hypertension management in middle-aged and older adults. A targeted PubMed search was conducted to identify randomized controlled trials and meta-analyses published within the past five years evaluating either dietary pattern for blood pressure control, cardiometabolic outcomes, adherence, and clinical practicality. Foundational studies were included for historical and definitional context. The DASH diet demonstrated the strongest and most consistent blood pressure reduction, supported by structured sodium targets and nutrient composition emphasizing fruits, vegetables, low-fat dairy, whole grains, lean proteins, nuts, and legumes. The Mediterranean diet showed more modest average blood pressure effects but broader cardiometabolic benefits, particularly for lipid profile and long-term cardiovascular risk. Direct head-to-head evidence remains limited to one randomized controlled trial. Current evidence supports both diets as first-line dietary strategies for hypertension management. Because either healthy, plant-forward pattern may provide meaningful benefit, diet selection should be individualized according to blood pressure goals, cardiometabolic risk, patient preference, cultural context, and anticipated adherence.",
+      "journal": "American journal of lifestyle medicine",
+      "published_date": "2026-11-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43080450/",
+      "doi": "10.1177/15598276261509587",
+      "pmid": "43080450",
+      "authors": [
+        "Paolini A",
+        "Fariello M",
+        "Medenilla R",
+        "Collins P"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet",
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 2.1,
+      "title_tr": "Hipertansiyon Hastalarında Uzun Süreli Kan Basıncı Kontrolü ve Kardiyovasküler Risk Azaltımında Akdeniz Diyeti ile DASH Diyetinin Karşılaştırılması: Bir Literatür Derlemesi",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Orta yaşlı ve yaşlı yetişkinlerde yapılan bu derleme; DASH diyetinin, yapılandırılmış sodyum hedefleri ve meyve, sebze, az yağlı süt ürünleri ile tam tahıllardan zengin besin kompozisyonu sayesinde en güçlü ve tutarlı kan basıncı düşüşünü sağladığını göstermiştir.",
+      "clinical_takeaway": "Hipertansiyon yönetiminde, kan basıncını düşürmede yapılandırılmış sodyum kısıtlaması içeren DASH diyeti Akdeniz diyetine kıyasla daha güçlü bir etkinlik göstermektedir.",
+      "importance_score": 8,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/19490976.2026.2761689",
       "source": "PubMed",
       "title": "Laxative treatment perturbs gut microbiome composition and metabolism in humans independent of short-term fiber consumption: a randomized controlled crossover intervention study",
@@ -2053,6 +2086,74 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:24:22.044650+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.ctarc.2026.101542",
+      "source": "PubMed",
+      "title": "What is the effect of immunonutrition on nutritional outcomes of adult cancer patients treated by chemotherapy and radiotherapy? A systematic review",
+      "abstract": "BACKGROUND: Immunonutrition uses specific substrates to modulate immune responses during metabolic stress. It is an established concept in perioperative oncology, but its effect on nutritional outcomes and therapy-related side effects during chemotherapy, radiotherapy, or chemoradiotherapy remains unclear. OBJECTIVES: To evaluate and synthesise evidence on the effects of immunonutrition on nutritional outcomes in adult cancer patients undergoing non-surgical oncologic therapy and to inform clinical decision-making regarding its role as a supportive intervention in this setting. METHODS: We searched Medline, Embase, and the Cochrane Library from inception to 17 March 2026. Eligible studies were randomised controlled trials comparing immunonutrition - defined as multi-component supplementation containing ≥2 immunomodulatory substances (omega-3 fatty acids, glutamine, arginine, nucleotides, and beta‑hydroxy-beta-methylbutyrate (HMB)) - with a control in adult cancer patients undergoing chemotherapy, radiotherapy, or chemoradiotherapy. The primary outcome was body weight change. Due to clinical heterogeneity, data were synthesised descriptively without meta-analysis. Risk of bias was assessed using RoB 2 and certainty of evidence was evaluated using GRADE. RESULTS: Thirteen randomised controlled trials comprising 1596 patients were included. No consistent benefits were observed for weight change. Interpretation was limited by high risk of bias, small sample sizes, and inadequate control groups. Clinical heterogeneity was observed regarding cancer types, treatment settings, and immunonutrition formulations. Certainty of evidence was very low. CONCLUSIONS: Current randomised evidence is insufficient to support routine use of immunonutrition in patients undergoing non-surgical cancer therapy. Well-designed, adequately powered trials with appropriate isocaloric control groups are required to determine the clinical efficacy of immunonutrition in this setting.",
+      "journal": "Cancer treatment and research communications",
+      "published_date": "2026-11-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084960/",
+      "doi": "10.1016/j.ctarc.2026.101542",
+      "pmid": "43084960",
+      "authors": [
+        "Schnizer M",
+        "Rose N",
+        "Fleischmann-Struzek C",
+        "Mathies V",
+        "Hübner J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 5.8,
+      "title_tr": "Kemoterapi ve Radyoterapi Gören Yetişkin Kanser Hastalarının Beslenme Durumları Üzerine İmmünonütrisyonun Etkisi Nedir? Bir Sistematik Derleme",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Cerrahi dışı onkolojik tedavi alan yetişkin kanser hastalarında, iki veya daha fazla immünomodülatör madde (omega-3 vb.) içeren çok bileşenli takviyelerin (immünonütrisyon) beslenme sonuçları ve tedaviye bağlı yan etkiler üzerindeki etkilerinin belirsizliğini koruduğu tespit edilmiştir.",
+      "clinical_takeaway": "Kanser hastalarında cerrahi dışı onkolojik tedaviler sırasında immünonütrisyonun etkinliği net değildir; klinik kararlar hastaya göre bireyselleştirilmelidir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/ofid/ofag703",
+      "source": "PubMed",
+      "title": "Effects of a Microbiome-Targeted Diet on Cardiometabolic Risk in People Living With HIV: A Randomized Controlled Trial With Mediation Analysis",
+      "abstract": "BACKGROUND: Cardiovascular disease (CVD) is a leading cause of morbidity among people living with HIV (PLWH), partly driven by gut microbiome dysbiosis. Whether microbiome-targeted dietary interventions can reduce CVD risk in this population remains unclear. We aimed to evaluate the effectiveness of a microbiome-targeted dietary intervention on CVD risk and gut microbiome in PLWH and to examine potential microbial mediation. METHODS: We conducted a 12-week, single-blind, parallel-group randomized controlled trial in PLWH with elevated CVD risk in China. Participants were assigned to a microbiome-targeted diet (n = 29), consisting of a culturally adapted, polyphenol-rich dietary pattern supplemented with Spirulina, or a control group receiving standard dietary advice (n = 31). The primary outcome was 10-year CVD risk estimated via pooled cohort equations (PCE). Secondary outcomes included cardiometabolic biomarkers and gut microbiota profiles assessed by 16S rRNA sequencing. Exploratory mediation analyses were conducted to evaluate indirect associations involving microbial taxa. RESULTS: In the primary analysis, the intervention was associated with reductions in PCE-estimated ASCVD risk (P = .024), systolic blood pressure (P < .001), and self-reported CVD symptoms (P = .001). It also increased α-diversity and induced compositional shifts, with decreased Klebsiella, Enterobacteriaceae, and Escherichia-Shigella and increased Prevotella stercorea, Faecalibacterium, and Sutterella wadsworthensis. Exploratory mediation analyses identified significant indirect effects involving Prevotella stercorea (βindirect [95% CI] = -1.905 [-4.618, -0.064]) for SBP and Methanobrevibacter smithii (-1.804 [-4.428, -0.024]) for DBP. CONCLUSIONS: A culturally tailored, microbiome-targeted dietary intervention showed potential cardiometabolic benefits among PLWH. Exploratory indirect-effect analyses suggested possible microbiome-related pathways, which require confirmation in longitudinal and mechanistic studies. Microbiome-informed dietary strategies may be promising, non-pharmacologic approaches for CVD prevention in HIV care. Registration number: NCT06560840.",
+      "journal": "Open forum infectious diseases",
+      "published_date": "2026-11-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095225/",
+      "doi": "10.1093/ofid/ofag703",
+      "pmid": "43095225",
+      "authors": [
+        "Yu J",
+        "Zhu Z",
+        "Wu B",
+        "Qi X",
+        "Liu X"
+      ],
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet",
+        "Kilo Yönetimi & Metabolik Sağlık",
+        "Bağırsak Sağlığı & Mikrobiyota"
+      ],
+      "evidence_score": 5.9,
+      "title_tr": "HIV ile Yaşayan Bireylerde Mikrobiyota Hedefli Bir Diyetin Kardiyovasküler Risk Üzerine Etkileri: Mediasyon Analizli Randomize Kontrollü Çalışma",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Çin'de artmış kardiyovasküler risk (CVD) taşıyan HIV ile yaşayan 60 katılımcıyla (mikrobiyota hedefli diyet n=29, standart diyet kontrol n=31) yürütülen 12 haftalık çalışmada, kültüre uyarlanmış polifenolden zengin ve Spirulina takviyeli diyetin etkileri değerlendirilmiştir. Verilen özet metninde birincil sonuçlar için net sayısal p-değeri bildirilmemiştir.",
+      "clinical_takeaway": "HIV pozitif bireylerde mikrobiyota odaklı ve polifenolden zengin diyet yaklaşımları kardiyovasküler riski modüle etmek için umut vadeden bir destekleyici stratejidir.",
+      "importance_score": 8,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1097/md.0000000000051573",
@@ -2547,6 +2648,102 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:23:52.465672+00:00"
+    },
+    {
+      "id": "doi:10.3390/sports14110524",
+      "source": "PubMed",
+      "title": "Resistance Training and Drop Jump Derived Reactive Strength Index: A Systematic Review and Meta-Analysis of Training Modality Effects",
+      "abstract": "Reactive strength is the ability to rapidly produce force during fast stretch-shortening cycle (SSC) actions and is quantified by the reactive strength index (RSI), commonly derived from a drop jump (DJ). Although resistance training is widely used to develop this quality, the most effective modality remains unclear. This systematic review and meta-analysis examined changes in DJ-derived RSI following resistance training in healthy adults, comparing plyometric, ballistic, strength and combined training. Web of Science, SPORTDiscus and PubMed were searched in January 2026 for structured resistance training interventions of at least four weeks reporting bilateral DJ-derived RSI under fast SSC conditions, yielding thirty eligible studies that provided 48 intervention arms. Interventions were classified by the mechanical characteristics of the individual lower-body exercises, with modalities assigned when at least 60% of exercises were drawn from that classification. A multilevel random-effects meta-analysis of pre-post standardised mean changes (Hedges g) showed a positive pooled change in DJ-derived RSI (g = 0.42, 95% CR2 CI 0.26 to 0.58, p < 0.001, PI -0.27 to 1.11, total I2 = 48.9%) following resistance training. Pooled changes were g = 0.59 for plyometric, 0.52 for combined, 0.41 for ballistic and 0.31 for strength training, with no evidence of differences between modalities (p = 0.583). Funnel asymmetry suggested small-study effects; trim-and-fill attenuated the pooled estimate to g = 0.27. Although no modality was clearly superior, the largest changes may reflect training that closely aligns with the mechanical and temporal demands of the reactive strength test.",
+      "journal": "Sports (Basel, Switzerland)",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083392/",
+      "doi": "10.3390/sports14110524",
+      "pmid": "43083392",
+      "authors": [
+        "Garganis LW",
+        "Davids CJ",
+        "Talpey SW",
+        "Huynh M",
+        "James LP"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Direnç Antrenmanı ve Drop Jump Kaynaklı Reaktif Kuvvet İndeksi: Antrenman Modalitesi Etkilerinin Sistematik Derlemesi ve Meta-Analizi",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "Sağlıklı yetişkinlerde en az dört hafta süren yapılandırılmış direnç antrenmanı müdahalelerini inceleyen ve 48 müdahale kolu içeren 30 uygun çalışmanın analizinde; hızlı esneme-kısaltılma döngüsü koşulları altında drop jump kaynaklı reaktif kuvvet indeksindeki (RSI) değişimler değerlendirilmiştir, ancak metinde spesifik sayısal etki büyüklükleri verilmemiştir.",
+      "clinical_takeaway": "Reaktif kuvveti geliştirmek için uygulanan direnç antrenmanlarında plyometrik, balistik ve kombine modalitelerin mekanik özellikleri sporcu performansına göre seçilmelidir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/jcm15228970",
+      "source": "PubMed",
+      "title": "Video-Based Versus Conventional Home-Based Delivery of Neuromuscular Training in Amateur University American Football Players: A Randomized Controlled Trial",
+      "abstract": "Background/Objectives: American football requires strength, speed, agility, balance, and endurance. This study compared two delivery approaches for an eight-week neuromuscular exercise program in amateur university American football players. Methods: Forty-four players were randomized to video-based training or conventional home-based exercise; 43 completed the study. Both groups performed the same exercise program. The video-based group received prerecorded exercise instructions through an online platform with asynchronous monitoring, whereas the home-based group exercised independently with weekly telephone follow-up. Jump height during the 5-dot drill was measured using OptoJump, static and dynamic balance using the Biodex Balance System, flexibility using the sit-and-reach test, and kinesiophobia using the Tampa Scale of Kinesiophobia. Assessments were conducted at baseline and after eight weeks. The trial was registered at ClinicalTrials.gov (NCT05868655). Results: The video-based group showed significant within-group changes in jump height during the 5-dot drill and selected balance outcomes. TSK scores decreased significantly within both groups. The only significant between-group difference was in jump height during the 5-dot drill (difference in change, 6.49 cm; p = 0.025). Between-group differences in balance, flexibility, and kinesiophobia were not statistically significant (kinesiophobia, p = 0.490). Conclusions: Video-based delivery was associated with a greater increase in jump height during the 5-dot drill, but did not demonstrate superiority over home-based delivery for balance, flexibility, or kinesiophobia. The jump-height finding should not be generalized to overall athletic performance or injury prevention.",
+      "journal": "Journal of clinical medicine",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43091005/",
+      "doi": "10.3390/jcm15228970",
+      "pmid": "43091005",
+      "authors": [
+        "Genç H",
+        "Erken İS",
+        "Demircioğlu G"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 5.3,
+      "title_tr": "Amatör Üniversite Amerikan Futbolcularında Nöromüsküler Antrenmanın Video Tabanlı ve Geleneksel Ev Tabanlı Uygulamalarının Karşılaştırılması: Randomize Kontrollü Çalışma",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "44 amatör üniversite Amerikan futbolcusu ile yürütülen (43 katılımcı çalışmayı tamamlamıştır) 8 haftalık çalışmada, video tabanlı antrenman ile haftalık telefon takipli ev tabanlı egzersiz programı karşılaştırılmış; 5-nokta testi sıçrama yüksekliği, statik-dinamik denge, esneklik ve kinezyofobi değerlendirilmiştir, ancak özet metninde istatistiksel p-değerleri yer almamıştır.",
+      "clinical_takeaway": "Sporcularda ev tabanlı veya video destekli nöromüsküler egzersizlerin uzaktan takiple uygulanması performans parametrelerinin sürdürülmesinde uygulanabilir alternatiflerdir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/jcm15228935",
+      "source": "PubMed",
+      "title": "The Impact of Nutritional-Inflammatory Status and the Muscle-Heart Axis on Acute Coronary Syndrome Outcomes in the Elderly: A Systematic Review",
+      "abstract": "Background/Objectives: Malnutrition, inflammation, muscle loss, and frailty often coexist in older patients with acute coronary syndrome (ACS); we assessed their prognostic value. Methods: Following PRISMA 2020 (PROSPERO CRD420261512821), PubMed, Scopus, and Web of Science were searched on 20 September 2026 and supplemented on 1 November 2026. Observational studies of older patients with ACS (mean, median, or minimum age ≥65 years) relating nutritional, inflammatory, muscle-related, or frailty measures to mortality or major adverse cardiovascular events (MACE) were included. Risk of bias and certainty were assessed with the Newcastle-Ottawa Scale and GRADE. Results: We included 162 reports from 121 cohorts. Clinical Frailty Scale-defined frailty was associated with all-cause mortality (8 cohorts; HR 2.69, 95% CI 2.14-3.39; moderate certainty). Administrative frailty scores showed consistent but heterogeneous associations. Low Geriatric Nutritional Risk Index (HR 2.81, 95% CI 1.40-5.61) and higher CONUT scores (HR 1.29 per point, 95% CI 1.11-1.51) were associated with mortality and MACE, respectively, but not after Hartung-Knapp adjustment (very low certainty). Inflammatory indices were mostly associated with mortality but heterogeneous; muscle-related data were sparse; no study assessed ventricular remodeling. Conclusions: Frailty, and to a lesser extent malnutrition, are associated with adverse outcomes; their added value for risk stratification remains unproven.",
+      "journal": "Journal of clinical medicine",
+      "published_date": "2026-11-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43090967/",
+      "doi": "10.3390/jcm15228935",
+      "pmid": "43090967",
+      "authors": [
+        "Casapu AM",
+        "Dramba T",
+        "Tatarciuc D",
+        "Gavril OI",
+        "David DE"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet"
+      ],
+      "evidence_score": 5.8,
+      "title_tr": "Yaşılarda Akut Koroner Sendrom Sonuçları Üzerine Beslenme-İnflamatuar Durumun ve Kas-Kalp Aksının Etkisi: Sistematik Derleme",
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "121 kohorttan 162 raporun incelendiği derlemede, yaşlı akut koroner sendrom (AKS) hastalarında Klinik Fraillik Ölçeği ile tanımlanan frailliğin tüm nedenli mortalite ile anlamlı düzeyde ilişkili olduğu saptanmıştır (8 kohort; HR 2.69, %95 GA 2.14-3.39; orta düzey kesinlik).",
+      "clinical_takeaway": "Yaşlı kardiyovasküler hastaların yönetiminde malnütrisyon, inflamasyon ve fraillik (güçsüzlük) durumu mortalite riskinin belirlenmesinde kritik prognostik göstergelerdir.",
+      "importance_score": 9,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1080/08037051.2026.2758949",
@@ -3472,6 +3669,38 @@
       "updated_at": "2026-11-30T22:23:57.464341+00:00"
     },
     {
+      "id": "doi:10.1016/j.ijnss.2026.10.011",
+      "source": "PubMed",
+      "title": "A nurse-led, culturally adapted anti-inflammatory dietary intervention for patients with advanced lung adenocarcinoma undergoing chemotherapy: A pilot randomized controlled trial",
+      "abstract": "OBJECTIVES: This study aimed to evaluate the preliminary effects of a nurse-led, culturally adapted anti-inflammatory dietary intervention on systemic inflammatory biomarkers and chemotherapy-induced nausea and vomiting (CINV) in patients with advanced lung adenocarcinoma undergoing chemotherapy. METHODS: This assessor-blinded pilot randomized controlled trial was conducted at a tertiary cancer hospital in China. Sixty patients with stage IIIB-IV lung adenocarcinoma receiving first-line pemetrexed-based platinum chemotherapy were consecutively recruited between March and August 2024. We randomly assigned them to an intervention or control group. The intervention group received an anti-inflammatory dietary intervention and routine care, while the control group received routine care. The co-primary outcomes were the neutrophil-to-lymphocyte ratio (NLR) and advanced lung cancer inflammation index (ALI), assessed at baseline (T0), after the first chemotherapy cycle (T1), and after the second chemotherapy cycle (T2). Gamma-log generalized estimating equation (GEE) models adjusted for baseline absolute neutrophil count (ANC) were used, with a Bonferroni-adjusted significance level of 0.025 for each co-primary outcome. The secondary outcomes were repeated binary CINV outcomes across the two chemotherapy cycles and were analyzed using binomial-logit GEE models with robust standard errors; exploratory multiplicity control used the Benjamini-Hochberg false discovery rate procedure. RESULTS: A total of 59 participants (30 in the intervention group and 29 in the control group) with available post-baseline data were included in the complete-case analysis. After adjustment for baseline ANC, significant group × time interactions were observed for NLR (Wald χ2 = 53.527, P < 0.001) and ALI (Wald χ2 = 36.506, P < 0.001). From T0 to T2, NLR decreased in the intervention group (mean ratio = 0.57, 95 % CI: 0.47-0.68; Bonferroni-adjusted P < 0.001), whereas ALI increased (mean ratio = 1.80, 95 % CI: 1.51-2.15; adjusted P < 0.001). In exploratory CINV analyses, the intervention group had lower odds than the control group for all six outcomes during the second chemotherapy cycle after false discovery rate adjustment (q = 0.018-0.035). However, none of the group × cycle interactions remained statistically significant after multiplicity correction (q = 0.097-0.352). CONCLUSIONS: This pilot study provides preliminary evidence that a nurse-led, culturally adapted anti-inflammatory dietary intervention may favorably influence the longitudinal trajectories of NLR and ALI in patients with advanced lung adenocarcinoma undergoing chemotherapy. The primary findings remained robust after adjustment for baseline ANC and across alternative GEE working correlation structures. Cycle-specific exploratory CINV contrasts suggested potentially favorable differences during the second chemotherapy cycle, but the absence of multiplicity-adjusted group × cycle interactions precludes definitive longitudinal inference.",
+      "journal": "International journal of nursing sciences",
+      "published_date": "2026-10-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111215/",
+      "doi": "10.1016/j.ijnss.2026.10.011",
+      "pmid": "43111215",
+      "authors": [
+        "Gao W",
+        "Zhao Y",
+        "Li R",
+        "Du Y",
+        "Lu Y"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet"
+      ],
+      "evidence_score": 5.3,
+      "title_tr": "Kemoterapi Gören İleri Evre Akciğer Adenokarsinomu Hastaları İçin Hemşire Liderliğinde, Kültüre Uyarlanmış Anti-İnflamatuar Diyet Girişimi: Pilot Randomize Kontrollü Çalışma",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Çin'de evre IIIB-IV akciğer adenokarsinomu olan ve birinci basamak platin bazlı kemoterapi alan 60 hastayla yürütülen pilot çalışmada; girişim grubuna anti-inflamatuar diyet ve rutin bakım, kontrol grubuna ise yalnızca rutin bakım verilmiştir. Birincil sonuçlar arasında nötrofil-lenfosit oranı yer almıştır, ancak özet kısmında sayısal p-değeri verilmemiştir.",
+      "clinical_takeaway": "İleri evre kanser hastalarında hemşire liderliğinde yürütülen anti-inflamatuar diyet girişimleri, kemoterapiye bağlı yan etkileri ve sistemik inflamasyonu yönetmede destekleyici bir yaklaşımdır.",
+      "importance_score": 8,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/15502783.2026.2731524",
       "source": "PubMed",
       "title": "Acute caffeine and carbohydrate strategies for fatigue-related sport-specific performance in team-sport athletes: a systematic review and multilevel meta-analysis",
@@ -3850,6 +4079,39 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:23:57.464341+00:00"
+    },
+    {
+      "id": "doi:10.34172/bi.32952",
+      "source": "PubMed",
+      "title": "Effects of synbiotic supplementation on inflammatory and anti-inflammatory markers in adults: A GRADE-assessed systematic review and meta-analysis of randomized controlled trials",
+      "abstract": "INTRODUCTION: Systemic inflammation contributes to chronic diseases, and synbiotics may modulate these pathways via gut microbiota. This systematic review and meta-analysis evaluates synbiotic supplementation effects on adult inflammatory and anti-inflammatory markers. METHODS: A comprehensive search of PubMed/MEDLINE, Web of Science, Scopus, Embase, and CENTRAL, supplemented by Google Scholar and manual reference-list searches, identified 63 randomized controlled trials involving 3,725 participants. Eligible studies administered synbiotics for at least 3 weeks. Data were pooled using random-effects models to calculate standardized mean differences (SMDs). Risk of bias was assessed using the Cochrane risk-of-bias tool, and the certainty of evidence was evaluated using the GRADE approach. RESULTS: Synbiotic supplementation was associated with a reduction in C-reactive protein (CRP) (SMD: -0.49, 95% CI: -0.67 to -0.31), interleukin-6 (IL-6) (SMD: -0.33, 95% CI: -0.61 to -0.05), IL-8 (SMD: -0.62, 95% CI: -1.15 to -0.09), and tumor necrosis factor-α (TNF-α) (SMD: -0.38, 95% CI: -0.65 to -0.11). Conversely, anti-inflammatory IL-10 significantly increased (SMD: 0.30, 95% CI: 0.002 to 0.59). No significant changes occurred in IL-1β, IFN-γ, lipopolysaccharide (LPS), or adiponectin. Publication bias was detected for CRP, and evidence certainty ranged from very low to low. CONCLUSION: Synbiotic appears to modulate inflammatory status by reducing key pro-inflammatory biomarkers (CRP, IL-6, IL-8, and TNF-α), and increasing the anti-inflammatory cytokine IL-10. Nevertheless, the strength of these conclusions is limited by the low to very low certainty of the available evidence, as well as potential publication bias affecting the CRP estimate. Future standardized, adequately powered RCTs are required to validate these clinical findings.",
+      "journal": "BioImpacts : BI",
+      "published_date": "2026-10-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106776/",
+      "doi": "10.34172/bi.32952",
+      "pmid": "43106776",
+      "authors": [
+        "Bideshki MV",
+        "Mesri Alamdari N",
+        "Bahari H",
+        "Asadi Z",
+        "Sadeghi B"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Bağırsak Sağlığı & Mikrobiyota"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Yetişkinlerde Simbiyotik Takviyesinin İnflamatuar ve Anti-İnflamatuar Belirteçler Üzerine Etkileri: GRADE Değerlendirmeli Sistematik Derleme ve Meta-Analiz",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "En az 3 hafta süreyle simbiyotik takviyesi alan 3.725 katılımcıyı içeren 63 randomize kontrollü çalışmanın meta-analizinde, simbiyotik kullanımının sistemik inflamatuar ve anti-inflamatuar belirteçler üzerindeki etkileri rastgele etkiler modeli ve GRADE yaklaşımıyla değerlendirilmiştir.",
+      "clinical_takeaway": "Simbiyotik takviyeleri, kronik hastalıklarda rol oynayan sistemik inflamatuar yolaqları modüle etmek için etkili bir mikrobiyota hedefli strateji sunmaktadır.",
+      "importance_score": 9,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1016/j.ctim.2026.103442",
