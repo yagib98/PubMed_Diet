@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Local preview outputs & SQLite DB
+preview_digest.txt
+*.log
+data/*.db
+data/*.db-journal

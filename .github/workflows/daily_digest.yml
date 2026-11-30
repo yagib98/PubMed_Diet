@@ -1,0 +1,80 @@
+name: Günlük Kanıta Dayalı Beslenme Bülteni
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 08:30 (UTC 05:30)
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test modu (WhatsApp göndermez, loglarda önizleme gösterir)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      days_back:
+        description: "Geriye dönük taranacak gün sayısı"
+        required: false
+        default: "3"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  daily-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+
+      - name: Literatür tarama ve WhatsApp gönderimini çalıştır
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
+          WHATSAPP_PROVIDER: ${{ secrets.WHATSAPP_PROVIDER }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          WHATSAPP_META_TOKEN: ${{ secrets.WHATSAPP_META_TOKEN }}
+          WHATSAPP_META_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_META_PHONE_NUMBER_ID }}
+          WHATSAPP_META_TEMPLATE_NAME: ${{ secrets.WHATSAPP_META_TEMPLATE_NAME }}
+          WHATSAPP_META_TEMPLATE_LANG: ${{ vars.WHATSAPP_META_TEMPLATE_LANG || 'tr' }}
+          TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
+          TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
+          TWILIO_WHATSAPP_FROM: ${{ secrets.TWILIO_WHATSAPP_FROM }}
+          EVOLUTION_API_URL: ${{ secrets.EVOLUTION_API_URL }}
+          EVOLUTION_API_KEY: ${{ secrets.EVOLUTION_API_KEY }}
+          EVOLUTION_INSTANCE: ${{ secrets.EVOLUTION_INSTANCE }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
+          RECIPIENT_NAME: ${{ vars.RECIPIENT_NAME || 'Dyt. Aydan Bilgin' }}
+          DAYS_BACK: ${{ github.event.inputs.days_back || vars.DAYS_BACK || '3' }}
+          MAX_ARTICLES: ${{ vars.MAX_ARTICLES || '5' }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python -m src.main --dry-run
+          else
+            python -m src.main
+          fi
+
+      - name: Gönderilen makale geçmişini güncelle (tekrar önleme)
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/seen_articles.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: güncel gönderilen makaleler kaydedildi [skip ci]"
+            git push
+          fi

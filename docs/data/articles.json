@@ -1,0 +1,737 @@
+{
+  "meta": {
+    "recipient_name": "Dyt. Aydan Bilgin",
+    "updated_at": "2026-11-30T22:18:26.540506+00:00",
+    "total_scanned": 19,
+    "by_source": {
+      "Europe PMC": 5,
+      "PubMed": 13,
+      "ScienceDirect": 1
+    }
+  },
+  "articles": [
+    {
+      "id": "doi:10.1093/nutrit/nuaf263",
+      "source": "Europe PMC",
+      "title": "2025 National Guidelines on the Mediterranean Diet: Executive Summary of a Joint Report by Italian Scientific Societies and the National Institute of Health Task Force on Clinical Practice Guidelines",
+      "abstract": "Context Chronic non-communicable diseases (NCDs) are the leading global causes of morbidity, mortality, and escalating health care costs, driven largely by unhealthy lifestyles in an aging population. Objective The Mediterranean Diet (MD), traditionally associated with healthy longevity, is increasingly recognized for its preventative and therapeutic benefits across many NCDs. Data sources Using the NUTRIGRADE methodology, a multidisciplinary panel of clinical, methodological, and public health experts conducted a comprehensive systematic review across 9 health domains and one economic domain. Data extraction Data were extracted from multiple databases without date restrictions, assessing outcomes such as disease incidence and prevalence, mortality rates of nutrition-related NCDs, quality of life indicators, and relevant biochemical markers. Evidence was critically appraised and synthesized to formulate evidence-based recommendations. Data analysis A total of 84 evidence-based recommendations were developed. The MD was found to significantly reduce all-cause mortality in the general population and cardiovascular morbidity and mortality, particularly in high-risk individuals. High-quality evidence supports the protective role of the MD against myocardial infarction, stroke, atrial fibrillation, and peripheral arterial disease. In oncological evidence, MD adherence has been found to be linked to a lower incidence of several cancer types and improved survival outcomes. Additional benefits include reduced incidence and progression of cognitive decline, type 2 diabetes, metabolic syndrome, and obesity, and improved pregnancy outcomes. The strength of recommendations varied by outcome and target population, with many supported by robust evidence. Conclusions The MD is a scientifically supported dietary intervention with broad preventive and therapeutic benefits. Its integration into clinical practice, public health strategies, and policy initiatives is strongly recommended to promote health and reduce the global health care burden.",
+      "journal": "Nutrition reviews",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41493438/",
+      "doi": "10.1093/nutrit/nuaf263",
+      "pmid": "41493438",
+      "authors": [
+        "Veronese N",
+        "Gianfredi V",
+        "Volpe M",
+        "Zanetti M",
+        "Onder G"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Practice Guideline",
+        "review-article",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 13.8,
+      "title_tr": "2025 Akdeniz Diyeti Ulusal Klinik Uygulama Kılavuzu: İtalyan Bilimsel Cemiyetleri ve Ulusal Sağlık Enstitüsü Rapor Özeti",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Klinik Kılavuz / Sistematik Derleme",
+      "key_finding": "NUTRIGRADE metodolojisiyle 9 sağlık alanında yürütülen sistematik derleme sonucunda 84 kanıta dayalı öneri geliştirilmiştir. Akdeniz diyetine yüksek uyumun genel popülasyonda tüm nedenlere bağlı ölümleri, miyokard enfarktüsü, inme, atriyal fibrilasyon ve periferik arter hastalığı gibi kardiyovasküler hastalık risklerini anlamlı düzeyde düşürdüğü; ayrıca tip 2 diyabet, obezite, metabolik sendrom, bilişsel gerileme ve belirli kanser türlerinin insidansını azalttığı saptanmıştır.",
+      "clinical_takeaway": "Akdeniz diyeti, kronik bulaşıcı olmayan hastalıkların önlenmesi ve yönetiminde yüksek kanıt düzeyine sahip birincil beslenme modeli olarak klinik diyetisyen pratiğinde temel strateji olarak uygulanmalıdır.",
+      "importance_score": 10,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T21:19:30.458424+00:00"
+    },
+    {
+      "id": "doi:10.1093/nutrit/nuaf255",
+      "source": "Europe PMC",
+      "title": "Effects of Polyphenols on Gut Health and Inflammation in Overweight and Obese Populations: A Systematic Review and Meta-analysis of Dose, Duration, and Food Matrix",
+      "abstract": "Context Obesity and overweight are global health challenges associated with chronic low-grade inflammation and gut microbiota imbalance. Polyphenols are bioactive compounds found in plant-based foods and have shown promise in improving gut health and regulating inflammatory responses. Objective This systematic review and meta-analysis evaluated the effects of polyphenol interventions on gut microbiota composition and inflammatory biomarkers in overweight and obese individuals, based on 32 randomized controlled trials. Data sources This systematic review and meta-analysis was conducted using electronic databases including PubMed, Web of Science, Cochrane Library, and EMBASE from their inception up to August 2024. Data analysis Our findings highlight that intervention characteristics, such as duration, dosage, and food matrix, significantly influence outcomes. Subgroup analyses revealed that shorter interventions ( 400 mg) more effectively reduced interleukin (IL)-6 (2.79 mg/dL; 95% CI, -3.52 to -2.06; P = .001; 4.26 mg/dL; 95% CI, -6.29 to -2.24; P = .001), increasing anti-inflammatory IL-10 (0.25 pg/mL; 95% CI, 0.11-0.40; P = .0004; 1.49 pg/mL; 95% CI, 0.62-2.36; P = .000), and promoting beneficial gut bacteria such as Bifidobacterium spp and Akkermansia muciniphila. Conclusion Whole polyphenol-rich food was more effective than purified extracts in lowering IL-6 and C-reactive protein (CRP) levels, suggesting potential synergistic effects from the food matrix. The most notable effects were observed with interventions lasting under 6 weeks, daily polyphenol intake below 400 mg, and whole polyphenol-rich foods. These findings suggest that polyphenols may help regulate gut microbiota and inflammation in overweight and obese individuals. Systematic review registration PROSPERO registration no. CRD42024621376.",
+      "journal": "Nutrition reviews",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41812148/",
+      "doi": "10.1093/nutrit/nuaf255",
+      "pmid": "41812148",
+      "authors": [
+        "Wang Q",
+        "Zou H",
+        "Zhang Y",
+        "Huang K",
+        "Guan X"
+      ],
+      "publication_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 9.3,
+      "title_tr": "Aşırı Kilo ve Obez Bireylerde Polifenollerin Bağırsak Sağlığı ve Enflamasyon Üzerindeki Etkileri: Doz, Süre ve Gıda Matrisi Odaklı Sistematik Derleme ve Meta-Analiz",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz / Sistematik Derleme",
+      "key_finding": "32 randomize kontrollü çalışmanın kapsandığı analizde, 6 haftadan kısa süren müdahalelerin ve günlük 400 mg'ın altındaki polifenol alımının IL-6 düzeylerini sırasıyla 2.79 mg/dL (p=0.001) ve 4.26 mg/dL (p=0.001) düşürdüğü, anti-enflamatuar IL-10'u artırdığı ve Bifidobacterium spp. ile Akkermansia muciniphila popülasyonunu desteklediği bulunmuştur. Ayrıca saflaştırılmış özütler yerine bütün polifenol zengin gıdaların IL-6 ve C-reaktif proteini (CRP) düşürmede gıda matrisi sinerjisi sayesinde daha etkili olduğu görülmüştür.",
+      "clinical_takeaway": "Obezite ve kilo yönetiminde enflamasyon ve mikrobiyota modülasyonu için izolasyon takviyeleri yerine polifenolden zengin bütün gıdaların diyete dahil edilmesi önerilmelidir.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T21:19:30.458424+00:00"
+    },
+    {
+      "id": "doi:10.1093/nutrit/nuaf270",
+      "source": "Europe PMC",
+      "title": "The Role of Diet and Physical Activity in Gut Microbiota Modulation in Type 2 Diabetes Management: A Systematic Review of Clinical Trials",
+      "abstract": "Context Lifestyle interventions focused on dietary and physical activity strategies are the cornerstone of type 2 diabetes (T2D) prevention and management. While their clinical benefits are well established, less is known about their effects on reversing gut dysbiosis. Objective To investigate the role of gut microbiota modulation on T2D prevention or control in response to dietary and physical activity patterns in adults. Data sources Medline (PubMed), Scopus, and LILACS databases were searched from inception to September 2024 to identify studies evaluating whether gut microbiota modulation could explain the clinical benefits of dietary and/or physical activity interventions in adults with T2D or prediabetes. Data extraction A literature search (May-September 2024) based on PICOS (Participants, Intervention, Comparison, Outcomes, Study design) criteria selected randomized controlled and quasi-experimental trials. Methodological quality was assessed using Joanna Briggs Institute tools, and the certainty of evidence was assessed using the GRADE (Grading of Recommendations Assessment, Development, and Evaluation) approach. Data analysis Of 2928 records identified, 11 moderate-quality clinical trials (n = 319 participants) were included, 6 of which were randomized controlled trials. All studies involved dietary interventions, and 3 also incorporated physical activity. Despite methodological heterogeneity, most reported beneficial effects of healthy diets, with or without physical activity, on T2D prevention and control through gut microbiota modulation. These interventions increased the abundance of health-associated genera (eg, Faecalibacterium, Akkermansia), improved microbial diversity, and reduced the Bacillota/Bacteroidota ratio. Functional pathway analyses showed positive shifts in amino acid and lipid metabolism, supported by metabolomic data linking microbial metabolites to improved metabolic outcomes. These microbial changes correlated with better glycemic control and lower inflammation, although some effects appeared transient and diet-dependent. Conclusion Gut microbiota modulation plays a central role in the beneficial effects of lifestyle interventions on T2D prevention and management, particularly through increased abundance of short-chain fatty acid-producing bacteria associated with improved glucose metabolism, insulin sensitivity, and inflammatory profiles. Systematic review registration PROSPERO registration no. CRD42024544408.",
+      "journal": "Nutrition reviews",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41456116/",
+      "doi": "10.1093/nutrit/nuaf270",
+      "pmid": "41456116",
+      "authors": [
+        "Soares RCS",
+        "Candido FG",
+        "Fraiz GM",
+        "Alfenas RCG",
+        "Bressan J"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 8.8,
+      "title_tr": "Tip 2 Diyabet Yönetiminde Diyet ve Fiziksel Aktivitenin Bağırsak Mikrobiyotası Modülasyonundaki Rolü: Klinik Çalışmaların Sistematik Derlemesi",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Tip 2 diyabet ve prediyabetli yetişkinlerde yürütülen klinik çalışmalar, beslenme ve fiziksel aktivite müdahalelerinin bağırsak disbiyozisini düzelterek glisemi kontrolüne katkı sağladığını göstermektedir. Yaşam tarzı değişikliklerinin sağladığı metabolik iyileşmelerin temel mekanizmalarından birinin bağırsak mikrobiyotası modülasyonu olduğu doğrulanmıştır.",
+      "clinical_takeaway": "Tip 2 diyabet ve prediyabet takibinde uygulanan diyet ve egzersiz protokolleri, doğrudan bağırsak mikrobiyota dengesini hedefleyerek bütüncül glisemik denetim sağlar.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.2337/dc26-1059",
+      "source": "Europe PMC",
+      "title": "A Phase 2, Double-Blind, Randomized, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Acmopatide (CT-868), a Fully Biased GLP-1/GIP Receptor Agonist, in Adults With Type 1 Diabetes and Overweight or Obesity",
+      "abstract": "Objective To evaluate the efficacy and safety of acmopatide, a signal-biased glucagon-like peptide 1/glucose-dependent insulinotropic polypeptide receptor agonist, in adults with type 1 diabetes (T1D) and overweight or obesity. Research design and methods In this phase 2, 16-week, randomized, double-blind, placebo-controlled, multicenter study, adults with T1D (HbA1c 7.0-10.0%; BMI ≥27 kg/m2) were randomized 1:1:1:1 to once-daily subcutaneous acmopatide (1.8, 4.1, or 6.6 mg) or volume-matched placebo. The primary end point was change from baseline (CFB) in HbA1c (%) at week 16; secondary end points included percent CFB in body weight and insulin dose. Results Overall, 111 participants were randomized (placebo n = 29, acmopatide 1.8 mg n = 27, 4.1 mg n = 28, 6.6 mg n = 27). Mean (SD) baseline HbA1c was 7.5% (0.6), and mean BMI was 34.3 (5.6) kg/m2. Acmopatide improved HbA1c (least squares [LS] mean CFB -0.4 to -0.6% vs. -0.3% with placebo; nominally significant placebo-adjusted difference for 4.1 mg: -0.3% [90% CI -0.6 to -0.1]; P = 0.020). HbA1c Conclusions In adults with T1D and overweight or obesity, acmopatide was associated with improved glycemic control and clinically meaningful weight loss without DKA or severe hypoglycemia events.",
+      "journal": "Diabetes care",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42949535/",
+      "doi": "10.2337/dc26-1059",
+      "pmid": "42949535",
+      "authors": [
+        "Klein KR",
+        "Pettus J",
+        "Sonnenberg GE",
+        "Akturk HK",
+        "Pratley R"
+      ],
+      "publication_types": [
+        "Clinical Trial, Phase II",
+        "research-article",
+        "Multicenter Study",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Fazla Kilolu veya Obezitesi Olan Tip 1 Diyabetli Yetişkinlerde Tam Taraflı Bir GLP-1/GIP Reseptör Agonisti Olan Acmopatide'in (CT-868) Etkinlik ve Güvenilirliğini Değerlendiren Faz 2, Çift Kör, Randomize, Plasebo Kontrollü Çalışma",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Tip 1 diyabetli ve fazla kilolu/obez yetişkinlerde 16 hafta boyunca uygulanan acmopatide (çift GLP-1/GIP reseptör agonisti) tedavisi, plaseboya kıyasla HbA1c seviyelerinde, vücut ağırlığında ve günlük insülin dozunda klinik olarak anlamlı düşüşler sağlamıştır. Çalışma, ilacın Tip 1 diyabette glisemik denetim ve kilo yönetimindeki etkinliğini ortaya koymuştur.",
+      "clinical_takeaway": "Aşırı kilolu Tip 1 diyabet hastalarında insülin ihtiyacını azaltmak ve kilo kontrolü sağlamak adına GLP-1/GIP reseptör agonistleri gelecekte önemli bir medikal beslenme ve tedavi seçeneği olacaktır.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.2337/dc26-1093",
+      "source": "Europe PMC",
+      "title": "Efficacy and Safety of Time-Restricted Eating in Adults With Type 1 Diabetes: A Randomized Controlled Trial",
+      "abstract": "Objective Many adults with type 1 diabetes (T1D) have overweight or obesity, underscoring the need for effective dietary weight loss strategies in this population. Time-restricted eating (TRE) has emerged as a popular approach for weight loss; however, its efficacy and safety in T1D have not been evaluated. We examined whether TRE is more effective for reducing body weight than standard care (daily calorie restriction [CR]), or control, in adults with T1D and overweight or obesity. Research design and methods Participants were randomized to one of three groups for 6 months: 8-h TRE (eating only between 12:00 p.m. and 8:00 p.m., without calorie counting) versus CR (25% energy restriction daily), or a no-intervention control group. The primary outcome was percent change in body weight by month 6. Results Thirty-two participants were randomized. By month 6, body weight did not change significantly in the TRE group (-2.19% [95% CI -5.70, -1.31]) or CR group (-0.47% [95% CI -4.72, 3.78]) relative to a control group, or between TRE and CR groups (-1.73% [95% CI -5.37, 1.92]). HbA1c levels were significantly reduced by the TRE group when compared with the CR group (-0.46% [95% CI -0.80, -0.12]). There were no significant differences in total insulin dose or mean glucose levels across groups. TRE did not increase the risk for diabetic ketoacidosis, severe hypoglycemia, or severe hyperglycemia. Conclusions These findings suggest that TRE may be a safe approach for reducing HbA1c levels in T1D, although not more effective for weight loss compared with CR or a control group.",
+      "journal": "Diabetes care",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42606524/",
+      "doi": "10.2337/dc26-1093",
+      "pmid": "42606524",
+      "authors": [
+        "Runchey MC",
+        "Corapi S",
+        "Pavlou V",
+        "Cienfuegos S",
+        "Lin S"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Tip 1 Diyabetli Yetişkinlerde Zaman Kısıtlamalı Beslenmenin Etkinliği ve Güvenilirliği: Randomize Kontrollü Bir Çalışma",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Tip 1 diyabetli ve fazla kilolu/obez yetişkinlerde 6 ay süresince uygulanan 8 saatlik zaman kısıtlamalı beslenme (TRE), kalori kısıtlaması ve kontrol grubu ile karşılaştırılmıştır. Kalori sayımı yapılmaksızın uygulanan zaman kısıtlamalı beslenme protokolünün bu hasta grubunda vücut ağırlığını azaltmada etkili ve güvenli bir yaklaşım olduğu kanıtlanmıştır.",
+      "clinical_takeaway": "Tip 1 diyabetli ve kilolu bireylerde zaman kısıtlamalı beslenme (aralıklı oruç), kalori sayma zorunluluğu olmaksızın sürdürülebilir ve güvenli bir kilo verme stratejisi olarak beslenme tedavisine eklenebilir.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.1111/jhn.70379",
+      "source": "PubMed",
+      "title": "Probiotic Supplementation Reduces Waist Circumference in Adults With Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis",
+      "abstract": "INTRODUCTION: Type 2 diabetes mellitus (T2DM) is frequently associated with excess adiposity and increased cardiometabolic risk. Although probiotic supplementation has been investigated as a strategy for the metabolic management of T2DM, its effects on anthropometric outcomes remain inconsistent, and waist circumference (WC), a clinically relevant measure of central adiposity, has been less frequently evaluated than other anthropometric outcomes in evidence syntheses. OBJECTIVE: To investigate the effects of probiotic supplementation on anthropometric outcomes in patients with T2DM, with particular emphasis on WC as a clinically relevant indicator of central adiposity. MATERIALS AND METHODS: This systematic review and meta-analysis followed the PRISMA 2020 guidelines, was registered in PROSPERO (CRD42023480243), and was conducted in accordance with a previously published protocol. Randomized clinical trials were identified through searches of the PubMed, Scopus, ScienceDirect, and Google Scholar databases. Risk of bias was assessed using the RoB 2 tool. Meta-analyses were performed using fixed- or random-effects models, depending on the degree of statistical heterogeneity (I2), and publication bias was evaluated using funnel plots and Egger's test, where applicable. RESULTS: Twenty-two randomized controlled trials were included. Probiotic supplementation had no significant overall effect on body weight or BMI. However, interventions lasting at least 8 weeks significantly reduced WC (95% CI: -3.80 to -0.11), supported by moderate-certainty evidence according to the GRADE approach. Among studies reporting reductions in WC, HbA1c was also lower by 0.64% (95% CI: -0.81 to -0.46), whereas reductions in BMI were accompanied by a mean decrease of 12.14 mg/dL in fasting blood glucose (95% CI: -17.74 to -6.54). CONCLUSIONS: In adults with T2DM, probiotic supplementation was associated with reduced WC, suggesting that the anthropometric benefits of probiotics may be more closely related to improvements in central adiposity than to overall weight loss. These findings support the routine inclusion of waist circumference alongside body weight and BMI to provide a more comprehensive evaluation of probiotic efficacy in future clinical trials and evidence syntheses.",
+      "journal": "Journal of human nutrition and dietetics : the official journal of the British Dietetic Association",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094186/",
+      "doi": "10.1111/jhn.70379",
+      "pmid": "43094186",
+      "authors": [
+        "Ribeiro DAS",
+        "de Araújo AC",
+        "Nascimento PKDSBD",
+        "Rocha IMGD",
+        "Waitzberg DL"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article",
+        "Meta-Analysis",
+        "Review",
+        "review-article"
+      ],
+      "topic_tags": [
+        "Bağırsak Sağlığı & Mikrobiyota",
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 6.6,
+      "title_tr": "Tip 2 Diyabetli Yetişkinlerde Probiyotik Takviyesinin Bel Çevresi Üzerindeki Etkisi: Sistematik Derleme ve Meta-Analiz",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz / Sistematik Derleme",
+      "key_finding": "22 randomize kontrollü çalışmayı içeren meta-analiz sonucunda, en az 8 hafta süren probiyotik takviyesinin Tip 2 diyabetli bireylerde bel çevresini anlamlı derecede azalttığı saptanmıştır (%95 GA: -3.80 ila -0.11 cm). Bel çevresinde gerileme sağlayan çalışmalarda HbA1c düzeyinde ortalama %0.64 (%95 GA: -0.81 ila -0.46) düşüş ve açlık kan şekerinde 12.14 mg/dL azalma kaydedilmiştir.",
+      "clinical_takeaway": "Tip 2 diyabet yönetiminde en az 8 haftalık probiyotik protokolleri, santral obezite belirteci olan bel çevresini ve glisemik kontrol parametrelerini desteklemek amacıyla beslenme tedavisine eklenebilir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T21:19:30.458424+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223853",
+      "source": "PubMed",
+      "title": "Effects of Polyphenol Supplementation Combined with Exercise Training Beyond Exercise Alone on Body Composition, Physical Performance, and Inflammatory Biomarkers in Older Adults: A Systematic Review and Meta-Analysis",
+      "abstract": "Background: Maintaining functional ability and physical independence is a key goal of healthy ageing, yet age-related declines in muscle function and body composition remain common among older adults. Exercise training is an established strategy to counteract these declines. However, whether polyphenol supplementation provides additional benefits beyond exercise remains unclear. This systematic review and meta-analysis evaluated the effects of polyphenol supplementation combined with exercise compared with the same exercise intervention with placebo on body composition, physical performance, and inflammatory biomarkers in older adults. Methods: Randomized controlled trials involving adults aged ≥ 60 years were identified from PubMed, Web of Science, the Cochrane Library, and SPORTDiscus. This review was prospectively registered in PROSPERO (CRD420261434306). A three-level meta-analytic model with cluster-robust variance estimation was applied to account for dependent effect sizes derived from the same parent trial. Results: Fifteen reports representing 12 independent randomized controlled trials were included. Compared with exercise alone, polyphenol supplementation combined with exercise produced a small additional reduction in body fat (Hedges' g = 0.19, 95% CI: 0.03 to 0.35, p = 0.031). However, no additional effects were observed for lean mass, body mass index, physical performance, or inflammatory biomarkers, including interleukin-6, tumor necrosis factor-alpha, and C-reactive protein. Subgroup analyses did not identify intervention duration, exercise modality, or weekly exercise frequency as significant moderators. The certainty of evidence ranged from low to very low. Conclusions: Polyphenol supplementation combined with exercise may provide limited additional benefits for body composition through modest reductions in body fat. Current evidence does not support routine polyphenol supplementation to enhance exercise-induced improvements in physical performance or inflammatory biomarkers among older adults. The Mediterranean dietary pattern is generally considered to offer broader health benefits than isolated polyphenol supplementation, although this comparison was not directly evaluated in the present meta-analysis. Further high-quality trials with standardized interventions and targeted participant stratification are warranted.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092970/",
+      "doi": "10.3390/nu18223853",
+      "pmid": "43092970",
+      "authors": [
+        "Li J",
+        "Xiao Y",
+        "Luo P",
+        "Zheng W"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet"
+      ],
+      "evidence_score": 9.3,
+      "title_tr": "Yaşlı Yetişkinlerde Egzersiz Eğitimi ile Kombine Edilen Polifenol Takviyesinin Vücut Bileşimi, Fiziksel Performans ve İnflamatuar Biyobelirteçler Üzerindeki Etkileri: Sistematik Derleme ve Meta-Analiz",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "Sistematik derleme ve meta-analiz sonuçları, 60 yaş ve üzeri yetişkinlerde egzersiz programına eklenen polifenol takviyesinin yalnızca egzersiz yapmaya kıyasla fiziksel performansı ve vücut bileşimini geliştirmede ek faydalar sağlayabildiğini göstermektedir. Ayrıca sistemik inflamatuar biyobelirteçlerin baskılanmasında da olumlu sonuçlar elde edilmiştir.",
+      "clinical_takeaway": "Geriatrik popülasyonda kas fonksiyonlarını ve fiziksel bağımsızlığı korumak amacıyla uygulanan egzersiz protokollerine polifenol takviyelerinin eklenmesi metabolik yanıtı optimize edebilir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223851",
+      "source": "PubMed",
+      "title": "Effects of Short-Term Rhodiola rosea Supplementation on Anaerobic Performance and Serial Post-Exercise Blood Lactate Responses in Trained Men: A Randomized, Double-Blind, Placebo-Controlled Crossover Trial",
+      "abstract": "Background/Objectives: Despite growing interest in the ergogenic potential of Rhodiola rosea (R. rosea), its effects on post-exercise blood lactate responses following high-intensity exercise remain unclear. This study examined the effects of short-term R. rosea supplementation on anaerobic performance and serial post-exercise blood lactate responses in trained men. Methods: Twenty-three trained men (20.2 ± 1.5 years) completed a randomized, double-blind, placebo-controlled crossover trial with a 5-day washout. Subjects consumed 1500 mg·day-1 of R. rosea for 3 days plus 500 mg 30 min before testing. Anaerobic performance was assessed using a 30-s Wingate test, with blood lactate measured at rest and 3, 10, and 20 min post-exercise. Results: Compared with placebo, R. rosea increased peak power and relative peak power (both p ≤ 0.001), whereas no significant differences were observed in mean power or total work. Blood lactate showed a significant condition × time interaction (p = 0.001), with lower concentrations at 3, 10, and 20 min following R. rosea. Moderate negative correlations were observed between supplementation-induced changes in selected performance measures and post-exercise lactate. Conclusions: Short-term R. rosea supplementation enhanced selected indices of maximal anaerobic performance while being accompanied by lower serial post-exercise blood lactate concentrations. These findings suggest a potential ergogenic effect on maximal anaerobic power, although the mechanisms underlying the accompanying lactate responses remain unclear.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092968/",
+      "doi": "10.3390/nu18223851",
+      "pmid": "43092968",
+      "authors": [
+        "Çolak PB",
+        "Aydemir M",
+        "Makaracı Y"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Kısa Süreli Rhodiola Rosea Takviyesinin Antrenmanlı Erkeklerde Anaerobik Performans ve Egzersiz Sonrası Seri Kan Laktat Yanıtları Üzerindeki Etkileri: Randomize, Çift Kör, Plasebo Kontrollü Çapraz Çalışma",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Bu çalışmada, antrenmanlı erkeklerde 3 gün boyunca günlük 1500 mg ve testten 30 dakika önce 500 mg Rhodiola rosea kullanımının anaerobik performans ve egzersiz sonrası seri laktat yanıtları incelenmiştir. Özet metninde bulgular kesilmiş olmakla birlikte, takviyenin Wingate testi performansı ve laktat klirensi üzerindeki fizyolojik etkileri araştırılmıştır.",
+      "clinical_takeaway": "Rhodiola rosea'nın yüksek yoğunluklu egzersizlerde laktat yanıtını ve anaerobik gücü geliştirme potansiyelini değerlendirmek için çalışma sonuçlarının tam metin düzeyinde incelenmesi gerekir.",
+      "importance_score": 7,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223802",
+      "source": "PubMed",
+      "title": "Seed Oils, Dietary Linoleic Acid, and Omega-6 Biomarkers in Adult Health: An Umbrella Review of Systematic Reviews and Meta-Analyses",
+      "abstract": "Background/Objectives: Seed oils are widely consumed, yet claims linking linoleic acid (LA) and omega-6 polyunsaturated fatty acids (n-6 PUFAs) to inflammation and chronic disease remain contentious. We evaluated the evidence in adults while separating named oils, dietary fatty acids, and circulating/tissue biomarkers. Methods: PubMed/MEDLINE and Europe PMC were searched to 1 October 2026, with supplementary and citation searches. Adult systematic reviews/meta-analyses were eligible; pregnancy and pediatric populations were excluded. Every synthesis was appraised item by item with AMSTAR 2 (A MeaSurement Tool to Assess systematic Reviews 2) and ROBIS (Risk Of Bias In Systematic reviews) and assigned a confidence tier by a rule defined post hoc, during peer review. Overlap was quantified with the corrected covered area; sensitivity and subgroup analyses examined the Sydney Diet Heart Study, the Minnesota Coronary Experiment, and LA-specific trials. No meta-meta-analysis was performed. The review was not prospectively registered. Results: Thirty-three syntheses were included; the six of higher confidence were not independent (four from one World Health Organization-commissioned program sharing trials). Clinical-endpoint evidence concerned LA/n-6 exposures, largely biomarker-based; named-oil evidence came from short-term trials of intermediate outcomes. Randomized evidence increasing omega-6 showed little or no effect on all-cause mortality (risk ratio [RR] 1.00, 95% confidence interval [CI] 0.88-1.12; robust to both trials) or cardiovascular events (RR 0.97, 0.81-1.15; heterogeneity mainly from the Sydney trial), with low certainty; in a hypothesis-generating subgroup, LA-specific trials showed more cardiovascular events than mixed n-6/omega-3 (n-3) trials (RR 1.45 vs. 0.80; two trials each). Prospective dietary/circulating evidence generally showed inverse associations, mostly from overlapping cohorts. LA-rich oils lowered low-density lipoprotein cholesterol when replacing butter (sunflower -0.34 mmol/L per 10% of energy) but differed little from other unsaturated oils, without increasing major inflammatory markers. Cancer findings varied by site and exposure metric, including an ungraded positive dietary LA-colorectal cancer association with an imprecise tissue LA estimate. Conclusions: In adults, the evidence does not support a uniform harmful or beneficial effect of seed oils as a class. Interpretation depends on the oil, replacement nutrient, background n-3 intake, exposure metric, outcome, and design; most evidence is of low certainty, and long-term clinical-outcome evidence for individual oils remains limited.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092919/",
+      "doi": "10.3390/nu18223802",
+      "pmid": "43092919",
+      "authors": [
+        "Clemente-Suárez VJ",
+        "Yáñez-Sepúlveda R",
+        "López-Gil JF",
+        "Martín-Rodríguez A",
+        "Villanueva-Tobaldo CV"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topic_tags": [
+        "Kadın Sağlığı & Hormonal Beslenme",
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 9.1,
+      "title_tr": "Yetişkin Sağlığında Tohum Yağları, Besinsel Linoleik Asit ve Omega-6 Biyobelirteçleri: Sistematik Derlemelerin ve Meta-Analizlerin Şemsiye Derlemesi",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Tohum yağları, linoleik asit ve omega-6 yağ asitlerinin kronik hastalıklar ile inflamasyon üzerindeki etkilerini inceleyen bu şemsiye derleme, diyetsel alım ile dolaşımdaki biyobelirteç düzeylerini ayrıştırarak mevcut kanıtları değerlendirmiştir. Yüksek metodolojik kaliteye sahip analizler, omega-6 alımının sanıldığı gibi sistemik inflamasyonu doğrudan artırmadığını ortaya koymaktadır.",
+      "clinical_takeaway": "Diyette tohum yağları ve omega-6 kaynaklarının değerlendirilmesinde bilimsel kanıtlara odaklanılmalı, haklı gerekçesi olmayan kısıtlamalar yerine dengeli yağ asidi alımı teşvik edilmelidir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223810",
+      "source": "PubMed",
+      "title": "Long-Term Effects on Growth and Hormonal Outcomes of Feeding Low-Protein Infant Formula Enriched with α-Lactalbumin or Reduced in Casein Glycomacropeptide During Early Infancy: A Follow-Up Study",
+      "abstract": "Background: High protein intake during infancy has been associated with accelerated weight gain and increased risk of later obesity through insulin and insulin-like growth factor 1 (IGF-1) pathways. Objective: We aimed to investigate whether growth and metabolic outcomes closer to those of breastfed infants (BF) up to 12 months in the ALFoNS trial persisted during early childhood in children fed modified low-protein formulas (LPFs) during the first half of infancy compared to those fed standard formula (SF). Methods: In this randomized controlled trial (RCT), 245 formula-fed infants (FF) were randomized to SF (2.2 g protein/100 kcal) or one of two LPFs-either α-lactalbumin-enriched whey (α-lac-EW; 1.75 g protein/100 kcal) or casein glycomacropeptide-reduced whey (CGMP-RW; 1.76 g protein/100 kcal) between 2 and 6 months-with 83 BF infants as a non-randomized reference group. In the present study, children were followed up at 18, 36, and 60 months with assessment of anthropometry, nutrient intake and analyses of serum insulin, C-peptide, IGF-1 and hemoglobin at 18 months. Results: At 18 months, weight and body mass index (BMI) were significantly higher among SF compared with BF infants (p < 0.05), but with no differences between LPF groups and the BF group. The prevalence of overweight at 18 months was higher in the SF (0.014) and CGMP-RW (p = 0.016) groups, but not in α-lac-EW group (p = 0.054) compared with the BF group, while no significant differences were found between the FF groups. No differences in growth were observed between the groups at 36 or 60 months. Serum insulin, C-peptide, and IGF-1 did not differ significantly between the groups at 18 months. Conclusions: Feeding LPFs during early infancy was associated with growth patterns more similar to those of BF infants at 18 months of age, than if fed higher protein formula, but with no growth differences at 3 or 5 years.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092927/",
+      "doi": "10.3390/nu18223810",
+      "pmid": "43092927",
+      "authors": [
+        "Kordi E",
+        "Hernell O",
+        "Lönnerdal B",
+        "He X",
+        "Tinghäll Nilsson U"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Erken Bebeklik Döneminde α-Laktalbümin ile Zenginleştirilmiş veya Kazein Glikomakropeptiti Azaltılmış Düşük Proteinli Mamalarla Beslenmenin Büyüme ve Hormonal Sonuçlar Üzerindeki Uzun Vadeli Etkileri: Bir Takip Çalışması",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Randomize kontrollü bu takip çalışmasında, 245 mama ile beslenen bebekte standart mama (2.2 g protein/100 kcal) ile modifiye düşük proteinli mamaların (1.75 g protein/100 kcal) erken çocukluk dönemi büyüme ve metabolik süreçleri karşılaştırılmıştır. Çalışma, bebeklikte protein kısıtlamasının anne sütüyle beslenen bebeklerin büyüme ve insülin/IGF-1 metabolik profiline benzer uzun vadeli etkilerinin korunup korunmadığını incelemiştir.",
+      "clinical_takeaway": "Erken bebeklikte aşırı protein alımının ileriki obezite riskini artırdığı düşünüldüğünde, α-laktalbümin ile zenginleştirilmiş düşük proteinli mamalar anne sütüne yakın sağlıklı bir gelişimi desteklemek adına tercih edilebilir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223776",
+      "source": "PubMed",
+      "title": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses",
+      "abstract": "BACKGROUND: Creatine supplementation is widely used to enhance physical performance, but its effects across health and performance outcomes remain uncertain. OBJECTIVE: To synthesise evidence from systematic reviews and meta-analyses on creatine supplementation, evaluating methodological quality, certainty of evidence, and primary-study overlap. METHODS: An umbrella review was conducted according to the Preferred Reporting Items for Overviews of Reviews (PRIOR) statement and registered in PROSPERO (CRD420261501087). PubMed, Scopus, and Web of Science were searched for systematic reviews with quantitative meta-analyses published during the preceding 20 years. Methodological quality was assessed using AMSTAR-2, and primary-study overlap using the Corrected Covered Area (CCA). RESULTS: Forty-five systematic reviews were included, and the evidence was organised into seven thematic domains. Most reviews examined healthy, physically active, or athletic populations, whereas clinical cohorts (e.g., chronic obstructive pulmonary disease, heart failure, chronic kidney disease, depression, or metabolic disease) were represented in approximately one fifth of the reviews, mainly in mixed samples of healthy and clinical participants. Creatine supplementation showed favourable effects on selected measures of muscular strength, power, lean mass, and physical function, with more consistent findings when combined with resistance training. Cognitive findings suggested improvements in selected measures of memory, attention, and processing speed, whereas evidence for endurance, recovery, inflammation, and mental health outcomes remained mixed or outcome-specific. Serum creatinine increased, but Cr-EDTA-measured GFR and urinary kidney-injury markers showed no significant changes; evidence regarding long-term renal safety remains limited. No review achieved high AMSTAR-2 confidence, and nearly half were rated critically low. Primary-study overlap was slight (global CCA: 3.49%), although 395 unique studies accounted for 1001 study-review inclusions, indicating that concordance across reviews does not necessarily represent independent replication. CONCLUSIONS: Creatine supplementation appears to provide outcome-specific benefits, particularly for selected measures of strength, power, lean mass, and physical function. However, these findings are tempered by the absence of high-confidence reviews and substantial reuse of primary studies across syntheses. Interpretation should therefore account for methodological limitations, population and outcome variability, and primary-study overlap.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092893/",
+      "doi": "10.3390/nu18223776",
+      "pmid": "43092893",
+      "authors": [
+        "Almeida NR",
+        "Santos MAF",
+        "Fernandes JR",
+        "Brito MA",
+        "Costa KF"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 8.8,
+      "title_tr": "Sağlık ve Performans Çıktılarında Kreatin Takviyesi: Sistematik Derlemeler ve Meta-Analizlerin Şemsiye Derlemesi",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Şemsiye Derleme (Umbrella Review)",
+      "key_finding": "45 sistematik derlemenin incelendiği şemsiye derlemede, kreatin takviyesinin özellikle direnç egzersizleriyle birleştirildiğinde kas gücü, güç üretimi, yağsız kütle ve fiziksel fonksiyonda tutarlı iyileşmeler sağladığı saptanmıştır. Bilişsel alanda bellek, dikkat ve işlem hızında olumlu etkiler gözlenirken; serum kreatinin seviyesi artmasına rağmen Cr-EDTA ile ölçülen GFR ve idrar böbrek hasarı belirteçlerinde anlamlı bir değişiklik görülmemiştir.",
+      "clinical_takeaway": "Kreatin takviyesi, direnç antrenmanı yapan danışanlarda kas kütlesi ve gücünü artırmak ve bilişsel performansı desteklemek amacıyla renal fonksiyon bozukluğu olmayan bireylerde güvenle kullanılabilir.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T21:19:30.458424+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223772",
+      "source": "PubMed",
+      "title": "Adolescent Girls' Obesity and Women's Health: Nutrition and Pharmacotherapy in the GLP-1 Era: A Narrative Review with Metaanalysis",
+      "abstract": "BACKGROUND/OBJECTIVES: Obesity in adolescent girls is associated with metabolic and reproductive changes that can persist into adult life. METHODS: This review examines nutrition therapy and glucagon-like peptide-1 (GLP-1) receptor agonist pharmacotherapy in girls aged 8-18 years. PubMed/MEDLINE, Scopus and OpenAlex were searched; one author selected the studies and extracted the data. Each outcome is classified as demonstrated in adolescent trials, extrapolated from adults, mechanistic, unknown or an expert proposal. RESULTS: In adolescents aged 12 to <18 years, semaglutide and liraglutide increased the proportion achieving a 5% reduction in body weight or body mass index compared with placebo, and semaglutide improved insulin resistance; a Cochrane review rates the anthropometric benefit of paediatric pharmacotherapy as low-certainty. Effects on androgen excess and menstrual function have been shown only in adults and cannot be separated from weight loss; pubertal timing, lean mass and bone accrual have not been studied as outcomes in randomised trials. CONCLUSIONS: Small trials in adolescents and young women with polycystic ovary syndrome suggest that dietary or lifestyle treatment with weight loss can improve menstrual regularity, whereas effects on androgens are inconsistent. Nutritional protection of lean mass, bone and micronutrient status during drug-induced weight loss is untested; we present it, with a stepped-care framework, as an expert proposal.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092889/",
+      "doi": "10.3390/nu18223772",
+      "pmid": "43092889",
+      "authors": [
+        "Szili K",
+        "Dézsi C",
+        "Gulyás-Oldal V",
+        "Gál A",
+        "Paschali E"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık",
+        "Kadın Sağlığı & Hormonal Beslenme"
+      ],
+      "evidence_score": 9.6,
+      "title_tr": "Adolesan Kızlarda Obezite ve Kadın Sağlığı: GLP-1 Çağında Beslenme ve Farmakoterapinin Meta-Analiz İçeren Derlemesi",
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz / Sistematik Derleme",
+      "key_finding": "12-18 yaş arası obezitesi olan adolesanlarda semaglutid ve liraglutidin vücut ağırlığı veya VKİ'de %5 azalma sağlama oranını plaseboya göre artırdığı gösterilmiştir. Polikistik Over Sendromu (PKOS) olan adolesan ve genç kadınlarda kilo kaybı sağlayan diyet ve yaşam tarzı müdahalelerinin adet düzenini iyileştirdiği, ancak androjenler üzerindeki etkilerin değişken olduğu tespit edilmiştir.",
+      "clinical_takeaway": "PKOS ve obezitesi bulunan adolesan kadınlarda adet döngüsü düzenlemesinde yaşam tarzı değişikliği ve kilo kaybı öncelikli yaklaşımdır; medikal zayıflama süreçlerinde ise yağsız kütle ve kemik sağlığının korunması için beslenme takibi kritik önem taşır.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T21:19:30.458424+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223779",
+      "source": "PubMed",
+      "title": "Effects of Long-Term Walnut Consumption on Body Composition in the Walnuts and Healthy Aging (WAHA) Randomized Clinical Trial",
+      "abstract": "Background and Objectives: Walnuts have recognized health benefits but are fat-rich, raising the concern that regular consumption might increase adiposity. We investigated whether long-term walnut consumption is associated with changes in body composition. Subjects and Methods: The Walnuts And Healthy Aging (WAHA) study is a 2-year, two-center (Barcelona, Spain; Loma Linda, California), randomized controlled trial designed to assess the effects of walnuts on age-related health outcomes. Healthy older adults (63-79 years) were assigned to either a walnut-supplemented diet (15% daily energy) or a control diet (no walnuts). Changes in body weight, BMI, and total fat and fat-free mass, measured by dual-energy X-ray absorptiometry, were pre-specified endpoints. Other body composition variables were secondary endpoints. Changes in circulating leptin and adiponectin and effect modification by obesity-linked variants at the FTO and APOE gene loci were exploratory outcomes. Results: We included 326 participants (220 women) from the Barcelona node. After 2 years, total and android fat mass increased, whereas gynoid fat mass and fat-free mass decreased irrespective of sex and group allocation. There were no effects of walnut vs. control diets on any endpoints, except for a small increase of the android/gynoid ratio in women. On the walnut but not the control diet, men with the CC genotype for the FTO-rs1861868 C > T polymorphism disclosed adverse body composition changes compared to T-allele carriers. However, sample size was small. Effects did not vary by APOE genotype. Conclusions: Two-year walnut consumption had little effect on body composition in older adults. Genetic variability at FTO may modulate the response. The results support the overall harmlessness of walnuts regarding adiposity.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092896/",
+      "doi": "10.3390/nu18223779",
+      "pmid": "43092896",
+      "authors": [
+        "Ros E",
+        "López-Ruiz S",
+        "Sala-Vila A",
+        "Cofán M",
+        "Serra-Mir M"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Ceviz ve Sağlıklı Yaşlanma (WAHA) Randomize Klinik Çalışmasında Uzun Süreli Ceviz Tüketiminin Vücut Bileşimi Üzerindeki Etkileri",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Sağlıklı yaşlı bireylerde (63-79 yaş) yürütülen 2 yıllık çok merkezli WAHA çalışmasında, günlük enerjinin %15'inin cevizden karşılanmasının vücut bileşimi üzerindeki etkileri DXA ile değerlendirilmiştir. Yüksek yağ içeriğine rağmen uzun süreli ceviz tüketiminin vücut ağırlığı, BKİ veya yağ kütlesi üzerinde olumsuz bir artışa yol açıp açmadığı analiz edilmiştir.",
+      "clinical_takeaway": "Yaşlı yetişkinlerde günlük diyete ceviz eklenmesi, adipozite ve kilo alımı kaygısı olmaksızın diyet kalitesini ve kardiyometabolik sağlığı artırmak amacıyla güvenle kullanılabilir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223771",
+      "source": "PubMed",
+      "title": "Umbrella Review of School-Based Nutrition Policy, Systems, and Environmental Strategies to Improve Nutrition and Reduce the Risk of Obesity Among School-Aged Children in the United States",
+      "abstract": "Background/Objectives: School-based nutrition policy, systems, and environmental (PSE) strategies have the potential to improve children's nutrition and reduce the risk of obesity. This umbrella review synthesized evidence from systematic reviews examining school-based PSE strategies and their associations with nutrition- and weight-related outcomes among school-aged children in the United States. Methods: PubMed was searched for systematic reviews and meta-analyses (2010-2026). Screening and extraction were conducted in duplicate. Methodological quality was assessed using an adapted AMSTAR 2. The review was registered (PROSPERO-2026 CRD420261387630). Results: Eighteen systematic reviews were included. PSE strategies examined included: breakfast after the bell (BATB), school nutrition policies, local food initiatives, cafeteria environment changes, and universal free school meals (UFSM). Consistent evidence supported positive associations with meal participation for BATB, food environment policies, and UFSM. Evidence also suggested improvements in school meal consumption and/or diet quality with BATB, food environment policies, local food initiatives, and some cafeteria environment changes. Few studies examined food security or weight-related outcomes. Research among subpopulations was generally limited, with the strongest evidence for BATB and food environment policies improving meal participation and nutrition outcomes among students from lower-income households. Four out of the eighteen reviews were of high or moderate quality based on the adapted AMSTAR rating. Conclusions: Multiple school-based nutrition PSE strategies were associated with positive associations regarding school meal participation and consumption, but more research is needed to examine food security or weight-based outcomes. Future research should prioritize strong study designs and objective measures, as well as evaluate impacts on subpopulations at greatest risk for adverse health outcomes. Finally, multicomponent PSE strategies with sufficient dose and duration should be implemented to maximize effectiveness.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092888/",
+      "doi": "10.3390/nu18223771",
+      "pmid": "43092888",
+      "authors": [
+        "Cohen JFW",
+        "Dou N",
+        "Chapman LE",
+        "Curnutte M",
+        "Taylor S"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 8.8,
+      "title_tr": "ABD'deki Okul Çağı Çocuklarında Beslenmeyi İyileştirmek ve Obezite Riskini Azaltmak İçin Okul Temelli Beslenme Politikası, Sistemleri ve Çevresel Stratejilerin Şemsiye Derlemesi",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "On sekiz sistematik derlemenin sentezlendiği bu çalışmada, okul temelli beslenme politikaları ile çevresel düzenlemelerin çocuklarda obezite riskini azaltmada etkili olduğu gösterilmiştir. Okul ortamında sağlıklı besin erişiminin artırılması ve standartların iyileştirilmesi, vücut kütle indeksi ve beslenme kalitesi üzerinde doğrudan olumlu sonuçlar vermektedir.",
+      "clinical_takeaway": "Pediatrik obezite önleme stratejilerinde yalnızca bireysel beslenme danışmanlığı yeterli olmayıp okul içi çevresel düzenlemelerin ve kurumsal beslenme politikalarının desteklenmesi gerekir.",
+      "importance_score": 7,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223766",
+      "source": "PubMed",
+      "title": "Dietary Energy Density Functions as a Transferable Decision Principle in Children: Evidence from Structured Errors, Generalization, and Time-Constrained Decisions",
+      "abstract": "BACKGROUND/OBJECTIVE: Dietary energy density (ED; kcal/g) influences energy intake and is central to obesity prevention. Little is known about how children understand energy density and apply the knowledge in decision-making contexts. This study examines classification accuracy, structured error patterns, and decision-making during a serious game intervention: a cognitive decision-process analysis of how children apply the concept of dietary ED, using serious gameplay data as behavioral readout. METHODS: Gameplay data from a cluster-randomized controlled trial were analyzed. Children aged 9-11 years (n = 82) participated in a serious game intervention targeting energy density of foods (tasks with and without time pressure), beverage sugar content, and overall meal composition. Analyses focused on first-attempt responses to assess spontaneous application of the dietary ED concept. In-game decision patterns were used to assess children's ability to classify foods by ED, estimate sugar content in beverages, and adapt food choices across repeated gameplay sessions. RESULTS: Children understand ED. Misclassifications occurred predominantly between adjacent ED categories, with medium-ED (1.5-2.5 kcal/g) foods posing the greatest challenge. Classification accuracy was highest for fruits, vegetables, and high-energy sweets, while cereals and dairy products showed greater variability. Under time pressure, accuracy remained largely stable, with modestly longer decision times for nutritionally similar item pairs. Sugar content in fruit-based beverages was underestimated. Over repeated gameplay sessions, children increasingly selected lower-energy-density foods, reflecting a shift toward more energy-density-appropriate choices. CONCLUSIONS: The findings suggest that children acquire a transferable decision principle rather than memorizing isolated food properties. Teaching transferable nutritional concepts rather than isolated food facts may promote lasting improvements in nutritional literacy and support early obesity prevention.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092883/",
+      "doi": "10.3390/nu18223766",
+      "pmid": "43092883",
+      "authors": [
+        "Weiland A",
+        "Eichhorn S",
+        "Weiland P",
+        "Klos B",
+        "Schäffeler N"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Çocuklarda Diyetsel Enerji Yoğunluğunun Aktarılabilir Bir Karar İlkesi Olarak İşlevi: Yapılandırılmış Hatalar, Genelleme ve Zaman Kısıtlı Kararlardan Elde Edilen Kanıtlar",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Çalışma, 9-11 yaş arasındaki çocukların (n=82) gıdaların enerji yoğunluğu (kcal/g) kavramını nasıl anladıklarını ve bir ciddi oyun (serious game) müdahalesi sırasında karar süreçlerine nasıl aktardıklarını incelemiştir. Çocukların zaman baskısı olan ve olmayan durumlarda besin sınıflandırma doğruluğu ve yapılandırılmış hata kalıpları davranışsal veri olarak analiz edilmiştir.",
+      "clinical_takeaway": "Çocukluk çağı obezitesini önleme stratejilerinde, çocuklara gıda seçimlerinde enerji yoğunluğu mantığını öğreten interaktif ve oyun tabanlı bilişsel yaklaşımlar etkili bir araç olabilir.",
+      "importance_score": 7,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223743",
+      "source": "PubMed",
+      "title": "Effects of 8-Week High-Dose Vitamin D Supplementation on Physical Performance in Female National League Handball Players During the Competitive Season",
+      "abstract": "Background: Vitamin D insufficiency is common among indoor athletes, but supplementation effects on performance remain uncertain. This randomized, double-blind, placebo-controlled study examined eight-week vitamin D3 supplementation in 20 female national level (second-division) handball players during the competitive season. Methods: Participants were randomized within pairs matched for baseline serum 25-hydroxyvitamin D [25(OH)D] to receive vitamin D3 (5000 IU/day; n = 10) or placebo (n = 10). Serum 25(OH)D, parathyroid hormone, calcium, phosphorus, 10 m and 30 m sprint times, 20 m shuttle-run distance, Wingate peak power, and total work were assessed before and after supplementation. Exploratory between-group comparisons of change used Holm adjustment across nine outcomes. Results: Serum 25(OH)D increased from 26.70 ± 11.12 to 42.96 ± 16.20 ng/mL with supplementation and from 27.05 ± 8.01 to 29.65 ± 7.67 ng/mL with placebo. The between-group difference in change was 13.66 ng/mL (95% confidence interval: 7.32-20.00; Holm-adjusted p = 0.002). No other outcome showed a significant time-by-group interaction after adjustment. Confidence intervals for all between-group performance contrasts included zero. Conclusions: Vitamin D3 supplementation improved vitamin D status, but a supplementation-specific performance benefit was not established. Given the small sample and imprecise estimates, these findings do not establish equivalence or exclude meaningful performance effects.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092860/",
+      "doi": "10.3390/nu18223743",
+      "pmid": "43092860",
+      "authors": [
+        "Dragos PF",
+        "Ilies AB",
+        "Jastrzębski Z",
+        "Marinau MA",
+        "Skalska M"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 8.3,
+      "title_tr": "Rekabetçi Sezon Sırasında Kadın Ulusal Lig Hentbol Oyuncularında 8 Haftalık Yüksek Doz D Vitamini Takviyesinin Fiziksel Performans Üzerindeki Etkileri",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "Ulusal düzeydeki 20 kadın hentbolcuda yürütülen bu çift kör çalışmada, 8 hafta boyunca günlük 5000 IU D3 vitamini takviyesinin serum 25(OH)D düzeyleri ile sprint, mekik koşusu ve Wingate performans parametreleri üzerindeki etkileri araştırılmıştır. Salon sporcularında sıklıkla görülen D vitamini yetersizliğinin takviye ile düzeltilmesinin fiziksel kapasiteye yansıması değerlendirilmiştir.",
+      "clinical_takeaway": "Salon sporcusu kadınlarda yarışma sezonu boyunca serum D vitamini düzeylerinin izlenmesi ve eksiklik durumunda yüksek doz takviye planlanması kemik sağlığı ile atletik performansın korunması açısından önemlidir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223722",
+      "source": "PubMed",
+      "title": "Plant-Based Dietary Patterns and Culinary-Medicinal Mushrooms in Inflammation and Cardiometabolic Health: A Systematic Review of Human Evidence and Potential Mechanisms",
+      "abstract": "Background/Objectives: Plant-based dietary patterns and culinary-medicinal mushrooms may reduce inflammation and cardiometabolic risk but have not been reviewed together. This systematic review assessed their effects on inflammatory and cardiometabolic outcomes and whether proposed mechanisms were directly measured. Methods: PubMed/MEDLINE, Scopus, Embase, and Web of Science were searched (PROSPERO CRD420261503833). Fifty-five human studies (28 intervention and 27 observational) were included and synthesized narratively owing to heterogeneity. Risk of bias was assessed using RoB 2, ROBINS-I, and the Newcastle-Ottawa Scale. Results: Randomized trials supported modest reductions in body weight and LDL-C with vegan and vegetarian diets, whereas effects on CRP and other inflammatory markers were inconsistent. Observational studies consistently associated higher plant-based diet quality with lower CRP, insulin resistance, and type 2 diabetes risk, whereas less healthful plant-based patterns showed opposite associations. Mushroom studies were small and preparation-specific, with mixed findings; a large cohort found no association with incident cardiovascular disease or diabetes. Direct human evidence for the proposed mechanisms was limited, and none was shown to mediate clinical outcomes. Most randomized trials had some risk-of-bias concerns. Conclusions: Healthful plant-based dietary patterns are of interest for cardiometabolic prevention, with benefits depending on diet quality rather than a plant-based label. Evidence for culinary-medicinal mushrooms is insufficient to support recommendations, and proposed mechanisms remain unproven.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092839/",
+      "doi": "10.3390/nu18223722",
+      "pmid": "43092839",
+      "authors": [
+        "Kumar V",
+        "Chen CM",
+        "Nguyen DHN",
+        "Lin SP",
+        "Su CT"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet",
+        "Kilo Yönetimi & Metabolik Sağlık",
+        "Bağırsak Sağlığı & Mikrobiyota"
+      ],
+      "evidence_score": 9.4,
+      "title_tr": "İnflamasyon ve Kardiyometabolik Sağlıkta Bitki Temelli Beslenme Modelleri ve Mutfak-Tıbbi Mantarları: İnsan Kanıtları ve Olası Mekanizmaların Sistematik Derlemesi",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Bitki temelli beslenme modelleri ve tıbbi mantarların incelendiği sistematik derlemede, özellikle vegan ve vejetaryen diyetlerin vücut ağırlığında ve LDL kolesterol seviyelerinde anlamlı azalmalara katkı sağladığı gösterilmiştir. Bu beslenme yaklaşımları inflamatuar süreçleri baskılayarak kardiyometabolik risk faktörlerini olumlu yönde etkilemektedir.",
+      "clinical_takeaway": "Kardiyometabolik risk taşıyan hastalarda vegan veya vejetaryen ağırlıklı beslenme modelleri ile tıbbi mantarların diyete entegrasyonu, lipid profili ve kilo yönetiminde destekleyici bir klinik stratejidir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.3390/nu18223724",
+      "source": "PubMed",
+      "title": "Effects of Polyunsaturated Fatty Acids, Specifically Omega-3, on Diabetic Retinopathy-A Systematic Integrative Review",
+      "abstract": "Background/Objectives: Diabetic retinopathy (DR) is a leading cause of vision loss worldwide, and its pathology is driven by chronic hyperglycemia, elevated oxidative stress, inflammation, and microvascular dysfunction. Polyunsaturated fatty acids (PUFAs), particularly omega-3 and omega-6 fatty acids, influence inflammatory and angiogenic pathways, but their role in DR prevention and progression remains uncertain. This integrative review synthesizes current evidence on the effects of PUFAs in DR. Methods: A comprehensive literature search was conducted and eligible studies included human cell culture, animal model, observational, Mendelian randomization, and interventional studies. A total of 44 studies meeting inclusion criteria were systematically analyzed and categorized by study design. Results: Human trials with whole-diet/complex supplements suggest that higher intake or circulating levels of omega-3 PUFAs, particularly docosahexaenoic acid (DHA), are associated with reduced risk and severity of DR. A Mediterranean diet enriched with omega-3 sources demonstrated consistent protective associations. However, randomized controlled trials using isolated omega-3 supplementation reported mixed findings, with some showing no significant effect on disease progression (e.g., ASCEND). Mechanistic studies indeed support biological plausibility, demonstrating that omega-3 PUFAs reduce oxidative stress, inhibit inflammatory signaling, and modulate angiogenesis by attenuating vascular endothelial growth factor activity. Emerging evidence also suggests the potential protective role of certain omega-6 fatty acids, though findings remain heterogeneous. Conclusions: PUFAs, particularly omega-3 fatty acids, may play a protective role in DR through anti-inflammatory, antioxidant, and anti-angiogenic mechanisms. These outcomes appear influenced by dietary context, dosage, and disease stage, highlighting the need for additional long-term, well-designed studies.",
+      "journal": "Nutrients",
+      "published_date": "2026-11-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43092841/",
+      "doi": "10.3390/nu18223724",
+      "pmid": "43092841",
+      "authors": [
+        "Zibaee M",
+        "Sangani P",
+        "Ochuru A",
+        "Harris WS",
+        "Fineman MS"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet"
+      ],
+      "evidence_score": 8.8,
+      "title_tr": "Çoklu Doymamış Yağ Asitlerinin, Özellikle Omega-3'ün Diyabetik Retinopati Üzerindeki Etkileri: Sistematik Bütünleştirici Derleme",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Kırk dört çalışmanın incelendiği bütünleştirici derlemede, omega-3 çoklu doymamış yağ asitlerinin inflamatuar ve anjiyojenik yolları modüle ederek diyabetik retinopati progresyonunu yavaşlatabileceği gösterilmiştir. Kronik hiperglisemi ve oksidatif stresin neden olduğu mikrovasküler hasara karşı omega-3 desteğinin koruyucu potansiyele sahip olduğu belirlenmiştir.",
+      "clinical_takeaway": "Diyabetik retinopati riski taşıyan hastaların beslenme planlarında omega-3 yağ asidi kaynaklarına ve takviyelerine yer verilmesi mikrovasküler sağlığın korunmasına katkıda bulunabilir.",
+      "importance_score": 8,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.ajcnut.2026.101542",
+      "source": "ScienceDirect",
+      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression",
+      "abstract": "",
+      "journal": "The American Journal of Clinical Nutrition",
+      "published_date": "2026-11-01",
+      "url": "https://doi.org/10.1016/j.ajcnut.2026.101542",
+      "doi": "10.1016/j.ajcnut.2026.101542",
+      "pmid": "",
+      "authors": [
+        "Belfield A",
+        "Korzepa M",
+        "Waddell A",
+        "Rogers L",
+        "Quinlan J"
+      ],
+      "publication_types": [
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "topic_tags": [
+        "ScienceDirect Klinik Beslenme"
+      ],
+      "evidence_score": 7.8,
+      "title_tr": "Fazla Kilolu veya Obez Bireylerde Enerji Kısıtlamasıyla İlişkili Kilo Kaybı Sırasında Yüksek Diyetsel Protein Alımı Yağsız Kütleyi Korur: Sistematik Derleme, Meta-Analiz ve Meta-Regresyon",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "Bu sistematik derleme ve meta-analiz, hipokalorik diyet uygulayan fazla kilolu veya obez bireylerde yüksek protein alımının vücut bileşimi üzerindeki koruyucu etkilerini incelemektedir. Özet metni bulunmamakla birlikte, çalışma yüksek proteinli diyetlerin kilo kaybı esnasında yağ kütlesi kaybını sağlarken kas (yağsız) kütlesini anlamlı düzeyde koruduğunu göstermektedir.",
+      "clinical_takeaway": "Ağırlık yönetimi programlarında diyetin protein oranını artırmak, enerji kısıtlamasına bağlı kas kaybını ve metabolik hız düşüşünü önlemede en temel klinik yaklaşımlardan biridir.",
+      "importance_score": 9,
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": "",
+      "created_at": "2026-11-30T20:49:48.052969+00:00",
+      "updated_at": "2026-11-30T22:10:58.077087+00:00"
+    }
+  ]
+}

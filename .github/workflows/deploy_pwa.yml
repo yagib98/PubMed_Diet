@@ -1,0 +1,75 @@
+name: 7/24 Mobil Uygulamayı Otomatik Güncelle (GitHub Pages)
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 08:00 (UTC 05:00) ve 18:00 (UTC 15:00)
+    - cron: "0 5,15 * * *"
+  workflow_dispatch:
+    inputs:
+      days_back:
+        description: "Geriye dönük taranacak gün sayısı"
+        required: false
+        default: "5"
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+
+      - name: Canlı tarama yap, Türkçeleştir ve mobil PWA oluştur
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
+          RECIPIENT_NAME: ${{ vars.RECIPIENT_NAME || 'Dyt. Aydan Bilgin' }}
+        run: |
+          python scripts/build_static_site.py --fetch-live --days-back "${{ github.event.inputs.days_back || '5' }}" --max-new 16
+
+      - name: Güncel mobil uygulama verilerini kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: günlük bilimsel çalışmalar güncellendi [skip ci]"
+            git push
+          fi
+
+      - name: GitHub Pages'e yayınla
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: update-and-deploy
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
