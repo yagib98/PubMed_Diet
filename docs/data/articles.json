@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-11-30T22:25:15.188116+00:00",
+    "updated_at": "2026-11-30T22:30:44.790195+00:00",
     "total_scanned": 152,
     "by_source": {
       "ScienceDirect": 12,
@@ -506,7 +506,7 @@
       "evidence_score": 14.1,
       "title_tr": "2025 Akdeniz Diyeti Ulusal Klinik Uygulama Kılavuzu: İtalyan Bilimsel Cemiyetleri ve Ulusal Sağlık Enstitüsü Rapor Özeti",
       "category": "Klinik Beslenme",
-      "evidence_level": "Klinik Kılavuz / Sistematik Derleme",
+      "evidence_level": "Klinik Kılavuz",
       "key_finding": "NUTRIGRADE metodolojisiyle 9 sağlık alanında yürütülen sistematik derleme sonucunda 84 kanıta dayalı öneri geliştirilmiştir. Akdeniz diyetine yüksek uyumun genel popülasyonda tüm nedenlere bağlı ölümleri, miyokard enfarktüsü, inme, atriyal fibrilasyon ve periferik arter hastalığı gibi kardiyovasküler hastalık risklerini anlamlı düzeyde düşürdüğü; ayrıca tip 2 diyabet, obezite, metabolik sendrom, bilişsel gerileme ve belirli kanser türlerinin insidansını azalttığı saptanmıştır.",
       "clinical_takeaway": "Akdeniz diyeti, kronik bulaşıcı olmayan hastalıkların önlenmesi ve yönetiminde yüksek kanıt düzeyine sahip birincil beslenme modeli olarak klinik diyetisyen pratiğinde temel strateji olarak uygulanmalıdır.",
       "importance_score": 10,
@@ -544,7 +544,7 @@
       "evidence_score": 9.3,
       "title_tr": "Aşırı Kilo ve Obez Bireylerde Polifenollerin Bağırsak Sağlığı ve Enflamasyon Üzerindeki Etkileri: Doz, Süre ve Gıda Matrisi Odaklı Sistematik Derleme ve Meta-Analiz",
       "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Meta-Analiz / Sistematik Derleme",
+      "evidence_level": "Meta-Analiz",
       "key_finding": "32 randomize kontrollü çalışmanın kapsandığı analizde, 6 haftadan kısa süren müdahalelerin ve günlük 400 mg'ın altındaki polifenol alımının IL-6 düzeylerini sırasıyla 2.79 mg/dL (p=0.001) ve 4.26 mg/dL (p=0.001) düşürdüğü, anti-enflamatuar IL-10'u artırdığı ve Bifidobacterium spp. ile Akkermansia muciniphila popülasyonunu desteklediği bulunmuştur. Ayrıca saflaştırılmış özütler yerine bütün polifenol zengin gıdaların IL-6 ve C-reaktif proteini (CRP) düşürmede gıda matrisi sinerjisi sayesinde daha etkili olduğu görülmüştür.",
       "clinical_takeaway": "Obezite ve kilo yönetiminde enflamasyon ve mikrobiyota modülasyonu için izolasyon takviyeleri yerine polifenolden zengin bütün gıdaların diyete dahil edilmesi önerilmelidir.",
       "importance_score": 9,
@@ -709,7 +709,7 @@
     {
       "id": "doi:10.1002/jcsm.70428",
       "source": "Europe PMC",
-      "title": "Sarcopenia Assessment in Patients Post Metabolic Surgery With Suboptimal Weight Loss and Outcomes of Subsequent Liraglutide 3.0 mg",
+      "title": "Sarcopenia Assessment in Patients Post Metabolic Surgery With Suboptimal Weight Loss and Outcomes of Subsequent Liraglutide 3.0 mg",
       "abstract": "Introduction Sarcopenia risk in post-metabolic surgery populations and in patients subsequently treated with Glucagon-like peptide-1 (GLP-1) RA raises clinical concern due to potential long-term risks of muscle atrophy, frailty and disability. The aims of secondary data analysis from the BARI-OPTIMISE trial were to determine prevalence of baseline sarcopenia risk and examine the effects of 24 weeks of liraglutide 3.0 mg versus placebo in patients with suboptimal weight loss (WL) post primary metabolic/bariatric surgery (MBS) (sleeve gastrectomy and Roux-en-Y Gastric Bypass) with a poor GLP-1 response. Methods Forty-three patients (46.4 ± 9.8 years, BMI: 42.9 ± 7.37 kg/m 2 ) ≥ 12 months post-MBS with suboptimal WL were given liraglutide 3.0 mg (n = 22), or placebo (n = 21) adjunct to lifestyle intervention (500-kcal daily deficit) for 24 weeks. DEXA measures for appendicular lean mass (ALM), arm lean mass (ARMLM) and body fat mass (BFM) and hand grip strength (HGS) were assessed at baseline and 24 weeks. Different sarcopenia risk methodologies/criteria were applied (EWGSOP2, FNIH and SDOC). Physical functioning tests (HGS, five-times sit-to-stand test [STS], STS power and 6 Minute Walk Test [6MWT]) were measured at baseline and 24 weeks. Results At baseline, using EWGSOP2 criteria for ALM, ALM index (ALMI) and HGS, 0%-36.4% of patients were at sarcopenia risk. Using weight/BMI adjusted criteria, such as FNIH and SDOC criteria, for ALM/BMI, HGS/Body mass (BM), HGS/BMI, HGS/ALM, HGS/BFM up to 100% of post-operative patients were at risk at baseline. At 24 weeks, placebo and liraglutide 3.0 mg groups had significant reductions (% change) in ALM (-2.06% vs. -7.31%) and ALMI (-2.50% vs. -5.96%), whereas BFM only significantly reduced in liraglutide 3.0 mg participants (+1.64% vs. -9.51%). HGS measurements were maintained in liraglutide 3.0 mg participants, including absolute HGS, HGS/BM, HGS/BMI, HGS/ALM, HGS/BFM, ARMLM and HGS/ARMLM. A significant reduction in HGS/BFM ratio (0.81 ± 0.21 vs. 0.61 ± 0.28, p Conclusions Using measures of muscle mass and strength adjusted for BM, BMI and BFM, a high sarcopenic risk profile was observed in post-MBS at baseline. Despite liraglutide 3.0 mg resulting in a reduction of total muscle mass, relative muscle and physical functioning were preserved when using weight-adjusted indexes.",
       "journal": "Journal of cachexia, sarcopenia and muscle",
       "published_date": "2026-12-01",
@@ -852,7 +852,7 @@
       "evidence_score": 6.6,
       "title_tr": "Tip 2 Diyabetli Yetişkinlerde Probiyotik Takviyesinin Bel Çevresi Üzerindeki Etkisi: Sistematik Derleme ve Meta-Analiz",
       "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz / Sistematik Derleme",
+      "evidence_level": "Meta-Analiz",
       "key_finding": "22 randomize kontrollü çalışmayı içeren meta-analiz sonucunda, en az 8 hafta süren probiyotik takviyesinin Tip 2 diyabetli bireylerde bel çevresini anlamlı derecede azalttığı saptanmıştır (%95 GA: -3.80 ila -0.11 cm). Bel çevresinde gerileme sağlayan çalışmalarda HbA1c düzeyinde ortalama %0.64 (%95 GA: -0.81 ila -0.46) düşüş ve açlık kan şekerinde 12.14 mg/dL azalma kaydedilmiştir.",
       "clinical_takeaway": "Tip 2 diyabet yönetiminde en az 8 haftalık probiyotik protokolleri, santral obezite belirteci olan bel çevresini ve glisemik kontrol parametrelerini desteklemek amacıyla beslenme tedavisine eklenebilir.",
       "importance_score": 8,
@@ -975,7 +975,7 @@
     {
       "id": "doi:10.36721/pjps.2026.39.12.357.1",
       "source": "Europe PMC",
-      "title": "&lt;b&gt;Effect of Chinese medicine compound on intestinal bifidobacteria recovery and CD4+ T-Cell activation in postoperative chemotherapy patients with breast cancer&lt;/b&gt;",
+      "title": "Effect of Chinese medicine compound on intestinal bifidobacteria recovery and CD4+ T-Cell activation in postoperative chemotherapy patients with breast cancer",
       "abstract": "Background Postoperative chemotherapy for breast cancer often leads to intestinal dysbiosis and immune suppression. Traditional Chinese medicine shows potential in regulating gut microbiota and enhancing immune function, offering a promising adjunctive therapeutic strategy. Objectives To explore the effects of a traditional Chinese medicine compound on the recovery of intestinal bifidobacteria and CD4+ T-cell activation in breast cancer patients undergoing postoperative chemotherapy. Methods Female patients with newly diagnosed breast cancer were randomly assigned to a control group (triamcinolone tablets) and an observation group (control treatment plus kidney-tonifying and compound traditional Chinese medicine soup). Intestinal flora and immune indices were measured and analyzed using SPSS 22.0. Results After chemotherapy, the observation group showed significant increases in bifidobacteria to 9.01±1.49 lg (CFU/g) and in CD4+ T-cell counts to 969/μL. The expression levels of peripheral blood CD4+ T cells and the differences in S2, nm23 and Her-2 indices were significant between the groups, with the observation group showing greater CD4+ T cell activation. The incidence of adverse reactions was significantly lower in the observation group (P-values: 0.002, 0.006 and 0.030). The observation group also demonstrated better control of gastrointestinal conditions and disease progression (P Conclusion The traditional Chinese medicine compound effectively maintained intestinal flora balance, promoted beneficial bacterial growth, reduced adverse reactions and offered better therapeutic prospects for breast cancer patients.",
       "journal": "Pakistan journal of pharmaceutical sciences",
       "published_date": "2026-12-01",
@@ -1699,7 +1699,7 @@
       "id": "doi:10.1080/15502783.2026.2727204",
       "source": "PubMed",
       "title": "Effects of caffeine ingestion on endurance performance in acute hypoxic conditions: a systematic review and meta-analysis",
-      "abstract": "BACKGROUND: Caffeine is a well-established aid for endurance performance under normoxic conditions. More recently, its ergogenic potential to improve endurance performance in hypoxia has attracted increasing interest, although findings remain inconsistent. This meta-analysis therefore evaluated the effects of caffeine on endurance performance under hypoxic conditions. METHODS: PubMed, Web of Science, Scopus, and the Cochrane Library were searched up to December 2025 for placebo-controlled, randomized crossover studies examining the impact of caffeine on endurance performance (e.g. time-trial and time-to-exhaustion) and physiological and/or metabolic responses (e.g. blood lactate concentration, heart rate, arterial oxygen saturation, and minute ventilation) in hypoxic conditions. Risk of bias was assessed with the Cochrane Risk of Bias tool. Meta-analyses were conducted in R software, comparing caffeine with placebo, with pooled effects calculated as Hedge's g using random-effects models. RESULTS: Nine studies were included (n = 117; female: n = 19). Caffeine significantly improved exercise performance in hypoxia, increasing exercise capacity across both time-to-exhaustion and time-trial tests (g = 0.76, 95% CI = 0.34 to 1.18, p < 0.001, low GRADE). Caffeine also increased heart rate, blood lactate concentration, and minute ventilation (g = 0.40 to 0.47, all p = 0.005, low GRADE). No significant effects were observed for ratings of perceived exertion or arterial oxygen saturation (g = -0.25 to 0.17, all p > 0.05, very low to low GRADE) under hypoxic conditions. CONCLUSION: This meta-analysis indicates that caffeine enhances endurance performance in hypoxic conditions and is accompanied by changes in key physiological and metabolic responses. Consequently, caffeine supplementation may serve as a practical strategy for attenuating hypoxia-induced performance impairments in athletes training or competing at altitude. Future high-quality, rigorously designed studies are warranted to further validate these effects.",
+      "abstract": "BACKGROUND: Caffeine is a well-established aid for endurance performance under normoxic conditions. More recently, its ergogenic potential to improve endurance performance in hypoxia has attracted increasing interest, although findings remain inconsistent. This meta-analysis therefore evaluated the effects of caffeine on endurance performance under hypoxic conditions. METHODS: PubMed, Web of Science, Scopus, and the Cochrane Library were searched up to December 2025 for placebo-controlled, randomized crossover studies examining the impact of caffeine on endurance performance (e.g. time-trial and time-to-exhaustion) and physiological and/or metabolic responses (e.g. blood lactate concentration, heart rate, arterial oxygen saturation, and minute ventilation) in hypoxic conditions. Risk of bias was assessed with the Cochrane Risk of Bias tool. Meta-analyses were conducted in R software, comparing caffeine with placebo, with pooled effects calculated as Hedge's g using random-effects models. RESULTS: Nine studies were included (n = 117; female: n = 19). Caffeine significantly improved exercise performance in hypoxia, increasing exercise capacity across both time-to-exhaustion and time-trial tests (g = 0.76, 95% CI = 0.34 to 1.18, p 0.05, very low to low GRADE) under hypoxic conditions. CONCLUSION: This meta-analysis indicates that caffeine enhances endurance performance in hypoxic conditions and is accompanied by changes in key physiological and metabolic responses. Consequently, caffeine supplementation may serve as a practical strategy for attenuating hypoxia-induced performance impairments in athletes training or competing at altitude. Future high-quality, rigorously designed studies are warranted to further validate these effects.",
       "journal": "Journal of the International Society of Sports Nutrition",
       "published_date": "2026-11-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43055249/",
@@ -2037,7 +2037,7 @@
       "id": "doi:10.1080/08037051.2026.2758949",
       "source": "PubMed",
       "title": "Association between dietary inflammatory index and high blood pressure in children: a meta-analysis",
-      "abstract": "BACKGROUND: Emerging evidence suggests an association between the dietary inflammatory index (DII) and cardiovascular health in children, but its relationship with high blood pressure (BP) remains inconsistent. We conducted a systematic review and meta-analysis to evaluate this association. METHODS: PubMed, Embase, Web of Science, Wanfang, and China National Knowledge Infrastructure were searched from inception to June 12, 2026. Observational studies involving individuals <18 years were included. Odds ratios (ORs) with 95% confidence intervals (CIs) were pooled using random-effects models. RESULTS: Six cross-sectional studies involving 56,741 participants (nine independent datasets) were included. Higher DII was associated with increased odds of high BP (OR: 1.33, 95% CI: 1.04-1.70; p = 0.02), with moderate heterogeneity (I² = 65%). Leave-one-study-out analyses yielded ORs ranging from 1.23 to 1.46, although statistical significance was lost after excluding certain studies. Subgroup analyses revealed no significant differences by geographic region, age, sex, DII cutoff, BMI adjustment, or study quality (all p > 0.05). Univariate meta-regression identified study quality as a significant moderator, with weaker associations in higher-quality studies (coefficient = -0.12, 95% CI: -0.23 to -0.01; p = 0.04). CONCLUSIONS: Higher DII may be associated with increased odds of high BP in children and adolescents. However, the cross-sectional designs, heterogeneous outcome definitions, and sensitivity of pooled estimates to individual studies limit the certainty of this association.",
+      "abstract": "BACKGROUND: Emerging evidence suggests an association between the dietary inflammatory index (DII) and cardiovascular health in children, but its relationship with high blood pressure (BP) remains inconsistent. We conducted a systematic review and meta-analysis to evaluate this association. METHODS: PubMed, Embase, Web of Science, Wanfang, and China National Knowledge Infrastructure were searched from inception to June 12, 2026. Observational studies involving individuals 0.05). Univariate meta-regression identified study quality as a significant moderator, with weaker associations in higher-quality studies (coefficient = -0.12, 95% CI: -0.23 to -0.01; p = 0.04). CONCLUSIONS: Higher DII may be associated with increased odds of high BP in children and adolescents. However, the cross-sectional designs, heterogeneous outcome definitions, and sensitivity of pooled estimates to individual studies limit the certainty of this association.",
       "journal": "Blood pressure",
       "published_date": "2026-11-14",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43016176/",
@@ -2097,7 +2097,7 @@
       "evidence_score": 8.8,
       "title_tr": "Sağlık ve Performans Çıktılarında Kreatin Takviyesi: Sistematik Derlemeler ve Meta-Analizlerin Şemsiye Derlemesi",
       "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Şemsiye Derleme (Umbrella Review)",
+      "evidence_level": "Şemsiye Derleme",
       "key_finding": "45 sistematik derlemenin incelendiği şemsiye derlemede, kreatin takviyesinin özellikle direnç egzersizleriyle birleştirildiğinde kas gücü, güç üretimi, yağsız kütle ve fiziksel fonksiyonda tutarlı iyileşmeler sağladığı saptanmıştır. Bilişsel alanda bellek, dikkat ve işlem hızında olumlu etkiler gözlenirken; serum kreatinin seviyesi artmasına rağmen Cr-EDTA ile ölçülen GFR ve idrar böbrek hasarı belirteçlerinde anlamlı bir değişiklik görülmemiştir.",
       "clinical_takeaway": "Kreatin takviyesi, direnç antrenmanı yapan danışanlarda kas kütlesi ve gücünü artırmak ve bilişsel performansı desteklemek amacıyla renal fonksiyon bozukluğu olmayan bireylerde güvenle kullanılabilir.",
       "importance_score": 9,
@@ -2136,7 +2136,7 @@
       "evidence_score": 9.6,
       "title_tr": "Adolesan Kızlarda Obezite ve Kadın Sağlığı: GLP-1 Çağında Beslenme ve Farmakoterapinin Meta-Analiz İçeren Derlemesi",
       "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Meta-Analiz / Sistematik Derleme",
+      "evidence_level": "Meta-Analiz",
       "key_finding": "12-18 yaş arası obezitesi olan adolesanlarda semaglutid ve liraglutidin vücut ağırlığı veya VKİ'de %5 azalma sağlama oranını plaseboya göre artırdığı gösterilmiştir. Polikistik Over Sendromu (PKOS) olan adolesan ve genç kadınlarda kilo kaybı sağlayan diyet ve yaşam tarzı müdahalelerinin adet düzenini iyileştirdiği, ancak androjenler üzerindeki etkilerin değişken olduğu tespit edilmiştir.",
       "clinical_takeaway": "PKOS ve obezitesi bulunan adolesan kadınlarda adet döngüsü düzenlemesinde yaşam tarzı değişikliği ve kilo kaybı öncelikli yaklaşımdır; medikal zayıflama süreçlerinde ise yağsız kütle ve kemik sağlığının korunması için beslenme takibi kritik önem taşır.",
       "importance_score": 8,
@@ -3813,7 +3813,9 @@
       "key_finding": "Hindistan'da hızla yaşlanan nüfusta tüberküloz yönetimi için hazırlanan bu kılavuz, 60 yaş ve üzeri bireyleri hedef almaktadır. Tedavi kararlarında kronolojik yaştan ziyade frajilite, çoklu komorbidite, fonksiyonel bağımlılık, bilişsel durum, beslenme ve organ rezervi ön planda tutulmaktadır.",
       "clinical_takeaway": "Yaşlı tüberküloz hastalarında tedavi yoğunluğu belirlenirken tek başına yaş kriter alınmamalı; hastanın beslenme durumu ve genel fizyolojik rezervleri kapsamlı şekilde değerlendirilmelidir.",
       "importance_score": 7,
-      "is_ai_summarized": true
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": ""
     },
     {
       "id": "doi:10.1016/j.ajcnut.2026.101539",
@@ -4287,7 +4289,7 @@
       ],
       "evidence_score": 5.8,
       "title_tr": "Ölçmek mi, Tahmin Etmek mi? Kurum Bakımındaki Yaşlılarda İstirahat Metabolizma Hızı İçin İndirekt Kalorimetri ile Tahmini Eşitliklerin Karşılaştırılması: Sistematik Bir Derleme",
-      "category": "Klinik Beslenme | Metabolik Sağlık & Obezite",
+      "category": "Metabolik Sağlık & Obezite",
       "evidence_level": "Sistematik Derleme",
       "key_finding": "Uzun süreli bakım tesislerinde kalan yaşlı bireylerde istirahat metabolizma hızını tahmin etmek için kullanılan denklemlerin doğruluğu belirsizliğini korumakta olup, bu durum beslenme yönetimini olumsuz etkileyebilmektedir.",
       "clinical_takeaway": "Kurum bakımındaki yaşlılarda doğru enerji gereksinimi tespiti için altın standart olan indirekt kalorimetri tercih edilmeli, tahmin denklemlerinin sınırlılıkları göz önünde bulundurulmalıdır.",
@@ -4445,7 +4447,9 @@
       "key_finding": "Tropikal bölgelerde görülen ve ihmal edilmiş bir kısıtlayıcı kardiyomiyopati olan endomiyokardiyal fibrozisin Mozambik'teki coğrafi dağılımı, klinik ve ekokardiyografik profili ile komplikasyonları derlenmiştir. Mevcut kanıtların coğrafi olarak yoğunlaşmış ve heterojen çalışmalara dayandığı gösterilmiştir.",
       "clinical_takeaway": "Nadir görülen bu kardiyomiyopati vakalarında bölgesel verilerin heterojenliği göz önünde bulundurularak klinik takip yapılmalıdır.",
       "importance_score": 6,
-      "is_ai_summarized": true
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": ""
     },
     {
       "id": "doi:10.1186/s12902-026-02448-y",
@@ -4479,7 +4483,9 @@
       "key_finding": "Tip 1 diyabetli çocuk ve ergenlerde D vitamini takviyesinin bağışıklık düzenlemesini desteklediği ve insülin duyarlılığını artırdığı incelenmiştir. Birincil sonlanım noktası olan toplam günlük insülin dozunda anlamlı düzeyde azalma sağlanmıştır.",
       "clinical_takeaway": "Tip 1 diyabet yönetiminde D vitamini takviyesi, günlük insülin gereksinimini azaltmada destekleyici bir klinik yaklaşım olarak değerlendirilebilir.",
       "importance_score": 9,
-      "is_ai_summarized": true
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": ""
     },
     {
       "id": "doi:10.1080/14767058.2026.2722830",
@@ -4550,7 +4556,9 @@
       "key_finding": "Hindistan'da halk sağlığı için önemli bir sorun olmaya devam eden aneminin farklı yaş gruplarındaki prevalansı nedenleri ve şiddetine göre incelenmiştir. Başta demir eksikliği olmak üzere beslenme kaynaklı anemilerin büyük bir halk sağlığı yükü oluşturduğu vurgulanmıştır.",
       "clinical_takeaway": "Beslenme kaynaklı anemi yönetiminde, demir eksikliği başta olmak üzere risk altındaki yaş gruplarına yönelik tarama ve müdahale stratejileri hayati önem taşımaktadır.",
       "importance_score": 8,
-      "is_ai_summarized": true
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": ""
     },
     {
       "id": "doi:10.1016/j.appet.2026.108774",
@@ -5636,7 +5644,9 @@
       "key_finding": "Deniz ürünlerinde bulunan bir omega-3 yağ asidi olan dokosaheksaenoik asidin (DHA) Alzheimer hastalığındaki potansiyel terapötik rolü incelenmiştir. DHA'nın inflamatuar yolları modüle ettiği, oksidatif stresi azalttığı, antioksidan enzim aktivitesini artırdığı ve nöronal membran akışkanlığını stabilize ettiği bildirilmiştir.",
       "clinical_takeaway": "Nörodejeneratif süreçlerin ve nöroinflamasyonun azaltılmasında DHA takviyesi bilişsel fonksiyonları destekleyici bir beslenme stratejisi olarak göz önünde bulundurulmalıdır.",
       "importance_score": 8,
-      "is_ai_summarized": true
+      "is_ai_summarized": true,
+      "is_bookmarked": false,
+      "user_note": ""
     },
     {
       "id": "doi:10.1080/15502783.2025.2605338",

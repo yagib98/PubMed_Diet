@@ -15,12 +15,14 @@ const TURKISH_MONTHS = [
 
 const LOCAL_BOOKMARKS_KEY = "aydan_diet_bookmarks_v1";
 const LOCAL_NOTES_KEY = "aydan_diet_notes_v1";
+const PAGE_SIZE = 20;
 
 const state = {
   staticMode: false,
   staticAllArticles: [],
   staticMeta: null,
   category: "Tümü",
+  dateRange: "all",
   evidenceLevel: "Tümü",
   source: "Tümü",
   sortBy: "newest",
@@ -28,6 +30,7 @@ const state = {
   bookmarkedOnly: false,
   showUntranslated: false,
   articles: [],
+  visibleCount: PAGE_SIZE,
   geminiConfigured: false,
   totalArticles: 0,
   aiSummarizedCount: 0,
@@ -38,34 +41,50 @@ const state = {
 
 const els = {
   recipientTitle: document.getElementById("recipientTitle"),
-  statTotal: document.getElementById("statTotal"),
-  statSources: document.getElementById("statSources"),
   statAi: document.getElementById("statAi"),
-  statGeminiStatus: document.getElementById("statGeminiStatus"),
+  statSources: document.getElementById("statSources"),
+  statSecondLabel: document.getElementById("statSecondLabel"),
+  statSecondValue: document.getElementById("statSecondValue"),
+  statSecondMeta: document.getElementById("statSecondMeta"),
   statBookmarked: document.getElementById("statBookmarked"),
   statLastScan: document.getElementById("statLastScan"),
+  statAutoMeta: document.getElementById("statAutoMeta"),
   geminiBanner: document.getElementById("geminiBanner"),
   articlesContainer: document.getElementById("articlesContainer"),
   resultsCount: document.getElementById("resultsCount"),
   searchInput: document.getElementById("searchInput"),
+  dateRangeFilter: document.getElementById("dateRangeFilter"),
   evidenceFilter: document.getElementById("evidenceFilter"),
   sourceFilter: document.getElementById("sourceFilter"),
   sortFilter: document.getElementById("sortFilter"),
   categoryPills: document.getElementById("categoryPills"),
   bookmarkToggle: document.getElementById("bookmarkToggle"),
   showUntranslatedToggle: document.getElementById("showUntranslatedToggle"),
+  clearFiltersBtn: document.getElementById("clearFiltersBtn"),
   daysBackSelect: document.getElementById("daysBackSelect"),
   liveScanGroup: document.getElementById("liveScanGroup"),
   scanBtn: document.getElementById("scanBtn"),
+  staticRefreshBtn: document.getElementById("staticRefreshBtn"),
+  mobileRefreshPill: document.getElementById("mobileRefreshPill"),
+  mobileRefreshText: document.getElementById("mobileRefreshText"),
   translateMoreBtn: document.getElementById("translateMoreBtn"),
   installAppBtn: document.getElementById("installAppBtn"),
   digestBtn: document.getElementById("digestBtn"),
   settingsBtn: document.getElementById("settingsBtn"),
   bannerSettingsBtn: document.getElementById("bannerSettingsBtn"),
+  loadMoreWrap: document.getElementById("loadMoreWrap"),
+  loadMoreBtn: document.getElementById("loadMoreBtn"),
+  scrollTopBtn: document.getElementById("scrollTopBtn"),
+  tabHome: document.getElementById("tabHome"),
+  tabFavorites: document.getElementById("tabFavorites"),
+  tabFavBadge: document.getElementById("tabFavBadge"),
+  tabDigest: document.getElementById("tabDigest"),
+  tabRefresh: document.getElementById("tabRefresh"),
+  tabInstall: document.getElementById("tabInstall"),
   digestModal: document.getElementById("digestModal"),
   digestLimit: document.getElementById("digestLimit"),
   digestPreviewText: document.getElementById("digestPreviewText"),
-  copyDigestBtn: document.getElementById("copyDigestBtn"),
+  shareDigestBtn: document.getElementById("shareDigestBtn"),
   settingsModal: document.getElementById("settingsModal"),
   installModal: document.getElementById("installModal"),
   settingsForm: document.getElementById("settingsForm"),
@@ -79,11 +98,22 @@ const els = {
   toast: document.getElementById("toast"),
 };
 
-// PWA Service Worker & Native Install Prompt
+// PWA Service Worker & Yükleme Yönetimi
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   });
+}
+
+const isStandalonePwa =
+  window.matchMedia("(display-mode: standalone)").matches ||
+  window.navigator.standalone === true;
+
+if (isStandalonePwa) {
+  els.installAppBtn?.classList.add("hidden");
+  els.tabInstall?.classList.add("hidden");
+  const tabbar = document.querySelector(".mobile-tabbar");
+  if (tabbar) tabbar.style.gridTemplateColumns = "repeat(4, minmax(0, 1fr))";
 }
 
 window.addEventListener("beforeinstallprompt", (e) => {
@@ -103,7 +133,7 @@ function saveLocalMap(key, obj) {
   try {
     localStorage.setItem(key, JSON.stringify(obj));
   } catch {
-    // ignore quota errors
+    // ignore storage quota errors
   }
 }
 
@@ -113,7 +143,7 @@ function showToast(message, isError = false) {
   els.toast.classList.toggle("toast-error", isError);
   els.toast.classList.remove("hidden");
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 4200);
+  toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 3800);
 }
 
 function escapeHtml(str) {
@@ -125,6 +155,17 @@ function escapeHtml(str) {
     .replace(/'/g, "&#39;");
 }
 
+function getCutoffIso(days) {
+  const dt = new Date();
+  dt.setDate(dt.getDate() - Number(days));
+  return dt.toISOString().slice(0, 10);
+}
+
+function isRecentStudy(dateStr) {
+  if (!dateStr) return false;
+  return dateStr >= getCutoffIso(7);
+}
+
 function formatDateTr(dateStr) {
   if (!dateStr) return "";
   const match = String(dateStr).match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -133,12 +174,11 @@ function formatDateTr(dateStr) {
   const monthIdx = Number(match[2]) - 1;
   const day = Number(match[3]);
   if (monthIdx < 0 || monthIdx > 11) return dateStr;
-  const formatted = `${day} ${TURKISH_MONTHS[monthIdx]} ${year}`;
   const todayIso = new Date().toISOString().slice(0, 10);
   if (dateStr > todayIso) {
     return `${TURKISH_MONTHS[monthIdx]} ${year} Sayısı (Erken Çevrimiçi)`;
   }
-  return formatted;
+  return `${day} ${TURKISH_MONTHS[monthIdx]} ${year}`;
 }
 
 function formatDateTimeTr(isoStr) {
@@ -147,7 +187,7 @@ function formatDateTimeTr(isoStr) {
     const dt = new Date(isoStr);
     return dt.toLocaleString("tr-TR", {
       day: "2-digit",
-      month: "long",
+      month: "short",
       hour: "2-digit",
       minute: "2-digit",
     });
@@ -158,7 +198,7 @@ function formatDateTimeTr(isoStr) {
 
 function evidenceBadgeClass(level) {
   const l = (level || "").toLowerCase();
-  if (l.includes("kılavuz") || l.includes("guideline")) return "badge-evidence-guideline";
+  if (l.includes("kılavuz")) return "badge-evidence-guideline";
   if (l.includes("meta") || l.includes("cochrane") || l.includes("sistematik") || l.includes("şemsiye")) {
     return "badge-evidence-meta";
   }
@@ -174,39 +214,73 @@ function applyStaticLocalState() {
   });
 }
 
-function updateStatsUI(data) {
+function syncMobileTabs() {
+  els.tabHome?.classList.toggle("active", !state.bookmarkedOnly);
+  els.tabFavorites?.classList.toggle("active", state.bookmarkedOnly);
+  els.bookmarkToggle?.classList.toggle("active", state.bookmarkedOnly);
+
+  const favCount = Number(els.statBookmarked.textContent || 0);
+  if (els.tabFavBadge) {
+    els.tabFavBadge.textContent = favCount;
+    els.tabFavBadge.classList.toggle("hidden", favCount <= 0);
+  }
+}
+
+function syncClearFiltersButton() {
+  const hasFilter =
+    state.category !== "Tümü" ||
+    state.dateRange !== "all" ||
+    state.evidenceLevel !== "Tümü" ||
+    state.source !== "Tümü" ||
+    Boolean(state.query.trim()) ||
+    state.bookmarkedOnly;
+  els.clearFiltersBtn?.classList.toggle("hidden", !hasFilter);
+}
+
+function updateStatsUI(data, recentCount = null) {
   state.geminiConfigured = Boolean(data.gemini_configured);
   state.totalArticles = Number(data.total_articles || 0);
   state.aiSummarizedCount = Number(data.ai_summarized_count || 0);
 
   els.recipientTitle.textContent = data.recipient_name || "Dyt. Aydan Bilgin";
-  els.statTotal.textContent = state.totalArticles;
   els.statAi.textContent = state.aiSummarizedCount;
   els.statBookmarked.textContent = data.bookmarked_count ?? 0;
 
   const src = data.by_source || {};
-  const parts = ["PubMed", "ScienceDirect", "Europe PMC"].map(
-    (name) => `${name}: ${src[name] || 0}`
-  );
-  els.statSources.textContent = parts.join(" • ");
+  els.statSources.textContent = `PubMed ${src.PubMed || 0} • ScienceDirect ${src.ScienceDirect || 0} • Europe PMC ${src["Europe PMC"] || 0}`;
+
+  if (recentCount !== null) {
+    els.statSecondLabel.textContent = "Son 7 Günde Yeni";
+    els.statSecondValue.textContent = recentCount;
+    els.statSecondMeta.textContent = "Bu haftanın güncel yayınları";
+  } else {
+    els.statSecondLabel.textContent = "Toplam Taranan";
+    els.statSecondValue.textContent = state.totalArticles;
+    els.statSecondMeta.textContent = "Son 1 yılın hakemli arşivi";
+  }
 
   if (state.staticMode) {
-    els.statGeminiStatus.textContent = "Otomatik günlük bulut güncellemesi";
     els.geminiBanner.classList.add("hidden");
     els.liveScanGroup.classList.add("hidden");
+    els.staticRefreshBtn.classList.remove("hidden");
     els.settingsBtn.classList.add("hidden");
     els.translateMoreBtn.classList.add("hidden");
     els.showUntranslatedToggle.classList.add("hidden");
+    els.statAutoMeta.textContent = "Her gün 08:00 & 18:00 otomatik";
+    els.mobileRefreshText.textContent = `${state.aiSummarizedCount} Çalışma`;
   } else {
-    els.statGeminiStatus.textContent = data.gemini_configured
-      ? "Türkçe özetleme aktif"
-      : "Anahtar bekleniyor";
+    els.staticRefreshBtn.classList.add("hidden");
     els.geminiBanner.classList.toggle("hidden", data.gemini_configured);
+    els.statAutoMeta.textContent = data.gemini_configured
+      ? "Canlı tarama + Türkçe özet aktif"
+      : "Gemini anahtarı bekleniyor";
+    els.mobileRefreshText.textContent = "Canlı Tara";
 
     const untranslatedCount = Math.max(0, state.totalArticles - state.aiSummarizedCount);
+    els.showUntranslatedToggle.classList.toggle("hidden", untranslatedCount === 0);
     if (state.geminiConfigured && untranslatedCount > 0) {
       els.translateMoreBtn.classList.remove("hidden");
-      els.translateMoreBtn.textContent = `✨ Türkçeleştir (+${Math.min(15, untranslatedCount)} / ${untranslatedCount} bekliyor)`;
+      els.translateMoreBtn.textContent = `✨ Türkçeleştir (+${Math.min(15, untranslatedCount)})`;
     } else {
       els.translateMoreBtn.classList.add("hidden");
     }
@@ -215,80 +289,100 @@ function updateStatsUI(data) {
   els.statLastScan.textContent = data.last_scan
     ? formatDateTimeTr(data.last_scan.scanned_at)
     : "Henüz yapılmadı";
+
+  syncMobileTabs();
 }
 
 function computeStaticStats() {
   const bySource = {};
   let bookmarked = 0;
   let aiCount = 0;
+  let recentCount = 0;
   state.staticAllArticles.forEach((a) => {
     bySource[a.source] = (bySource[a.source] || 0) + 1;
     if (a.is_bookmarked) bookmarked += 1;
     if (a.is_ai_summarized) aiCount += 1;
+    if (isRecentStudy(a.published_date)) recentCount += 1;
   });
   return {
-    recipient_name: state.staticMeta?.recipient_name || "Dyt. Aydan Bilgin",
-    total_articles: state.staticMeta?.total_scanned || state.staticAllArticles.length,
-    ai_summarized_count: aiCount,
-    bookmarked_count: bookmarked,
-    by_source: state.staticMeta?.by_source || bySource,
-    gemini_configured: true,
-    last_scan: state.staticMeta?.updated_at
-      ? { scanned_at: state.staticMeta.updated_at }
-      : null,
+    stats: {
+      recipient_name: state.staticMeta?.recipient_name || "Dyt. Aydan Bilgin",
+      total_articles: state.staticMeta?.total_scanned || state.staticAllArticles.length,
+      ai_summarized_count: aiCount,
+      bookmarked_count: bookmarked,
+      by_source: state.staticMeta?.by_source || bySource,
+      gemini_configured: true,
+      last_scan: state.staticMeta?.updated_at
+        ? { scanned_at: state.staticMeta.updated_at }
+        : null,
+    },
+    recentCount,
   };
 }
 
 async function fetchStats() {
   if (state.staticMode) {
-    updateStatsUI(computeStaticStats());
+    const { stats, recentCount } = computeStaticStats();
+    updateStatsUI(stats, recentCount);
     return;
   }
   const res = await fetch("/api/stats");
   const data = await res.json();
-  updateStatsUI(data);
+  updateStatsUI(data, null);
 }
 
-async function fetchArticles() {
-  if (state.staticMode) {
-    let items = [...state.staticAllArticles];
-    if (state.category !== "Tümü") {
-      items = items.filter((a) => a.category === state.category);
-    }
-    if (state.evidenceLevel !== "Tümü") {
-      const needle = state.evidenceLevel.toLowerCase();
-      items = items.filter((a) => (a.evidence_level || "").toLowerCase().includes(needle));
-    }
-    if (state.source !== "Tümü") {
-      items = items.filter((a) => a.source === state.source);
-    }
-    if (state.bookmarkedOnly) {
-      items = items.filter((a) => a.is_bookmarked);
-    }
-    if (state.query.trim()) {
-      const q = state.query.trim().toLowerCase();
-      items = items.filter((a) =>
-        [a.title_tr, a.title, a.journal, a.key_finding, a.clinical_takeaway, a.user_note]
-          .join(" ")
-          .toLowerCase()
-          .includes(q)
-      );
-    }
-    items.sort((a, b) => {
-      if (state.sortBy === "evidence") {
-        return (
-          (b.importance_score - a.importance_score) ||
-          (b.evidence_score - a.evidence_score) ||
-          String(b.published_date).localeCompare(String(a.published_date))
-        );
-      }
+function filterAndSortLocal(items) {
+  let result = [...items];
+  if (state.category !== "Tümü") {
+    result = result.filter((a) => a.category === state.category);
+  }
+  if (state.dateRange !== "all") {
+    const cutoff = getCutoffIso(state.dateRange);
+    result = result.filter((a) => (a.published_date || "") >= cutoff);
+  }
+  if (state.evidenceLevel !== "Tümü") {
+    const needle = state.evidenceLevel.toLowerCase();
+    result = result.filter((a) => (a.evidence_level || "").toLowerCase().includes(needle));
+  }
+  if (state.source !== "Tümü") {
+    result = result.filter((a) => a.source === state.source);
+  }
+  if (state.bookmarkedOnly) {
+    result = result.filter((a) => a.is_bookmarked);
+  }
+  if (state.query.trim()) {
+    const q = state.query.trim().toLowerCase();
+    result = result.filter((a) =>
+      [a.title_tr, a.title, a.journal, a.key_finding, a.clinical_takeaway, a.user_note]
+        .join(" ")
+        .toLowerCase()
+        .includes(q)
+    );
+  }
+  result.sort((a, b) => {
+    if (state.sortBy === "evidence") {
       return (
-        String(b.published_date).localeCompare(String(a.published_date)) ||
         (b.importance_score - a.importance_score) ||
-        (b.evidence_score - a.evidence_score)
+        (b.evidence_score - a.evidence_score) ||
+        String(b.published_date).localeCompare(String(a.published_date))
       );
-    });
-    state.articles = items;
+    }
+    return (
+      String(b.published_date).localeCompare(String(a.published_date)) ||
+      (b.importance_score - a.importance_score) ||
+      (b.evidence_score - a.evidence_score)
+    );
+  });
+  return result;
+}
+
+async function fetchArticles(resetPage = true) {
+  if (resetPage) state.visibleCount = PAGE_SIZE;
+  syncClearFiltersButton();
+  syncMobileTabs();
+
+  if (state.staticMode) {
+    state.articles = filterAndSortLocal(state.staticAllArticles);
     renderArticles();
     return;
   }
@@ -306,28 +400,33 @@ async function fetchArticles() {
 
   const res = await fetch(`/api/articles?${params.toString()}`);
   const data = await res.json();
-  state.articles = data.articles || [];
+  let items = data.articles || [];
+  if (state.dateRange !== "all") {
+    const cutoff = getCutoffIso(state.dateRange);
+    items = items.filter((a) => (a.published_date || "") >= cutoff);
+  }
+  state.articles = items;
   renderArticles();
 }
 
-function buildSingleWhatsappCard(art) {
+function buildSingleShareText(art) {
   const title = art.title_tr || art.title;
-  const summary = art.key_finding || "";
-  const note = art.clinical_takeaway || art.user_note || "";
   const lines = [
     `🩺 *${title}*`,
     `🏷️ _${art.category}_ | 🧬 _${art.evidence_level}_`,
     `📰 ${art.journal} (${art.source}) • ${formatDateTr(art.published_date)}`,
   ];
-  if (summary) lines.push(`📌 *Özet:* ${summary}`);
-  if (note) lines.push(`🩺 *Klinik Not:* ${note}`);
+  if (art.key_finding) lines.push(`📌 *Özet:* ${art.key_finding}`);
+  if (art.clinical_takeaway) lines.push(`🩺 *Klinik Not:* ${art.clinical_takeaway}`);
+  if (art.user_note) lines.push(`📝 *Not:* ${art.user_note}`);
   if (art.url) lines.push(`🔗 ${art.url}`);
   return lines.join("\n");
 }
 
-function buildStaticDigestText(limit) {
-  const top = state.staticAllArticles.slice(0, limit);
-  const recipient = state.staticMeta?.recipient_name || "Dyt. Aydan Bilgin";
+function buildDigestText(limit) {
+  const sourceList = state.staticMode ? state.staticAllArticles : state.articles;
+  const top = sourceList.slice(0, limit);
+  const recipient = els.recipientTitle.textContent || "Dyt. Aydan Bilgin";
   const now = new Date();
   const dateLabel = `${now.getDate()} ${TURKISH_MONTHS[now.getMonth()]} ${now.getFullYear()}`;
   const header =
@@ -336,51 +435,66 @@ function buildStaticDigestText(limit) {
     `🔬 *Kaynaklar:* PubMed • ScienceDirect • Europe PMC\n` +
     `────────────────────────\n\n`;
   const body = top
-    .map((art, idx) => `*${idx + 1}.* ${buildSingleWhatsappCard(art).replace(/^🩺 /, "")}`)
+    .map((art, idx) => `*${idx + 1}.* ${buildSingleShareText(art).replace(/^🩺 /, "")}`)
     .join("\n\n");
   return header + body;
 }
 
+async function shareOrCopy(title, text) {
+  if (navigator.share) {
+    try {
+      await navigator.share({ title, text });
+      return;
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
+  }
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast("Panoya kopyalandı — WhatsApp'a yapıştırabilirsiniz!");
+  } catch {
+    showToast("Paylaşım veya kopyalama başarısız oldu.", true);
+  }
+}
+
 function renderArticles() {
   const list = state.articles;
-  const onlyTurkish = state.staticMode || (!state.showUntranslated && state.aiSummarizedCount > 0);
-  els.resultsCount.textContent = onlyTurkish
-    ? `${list.length} Türkçe klinik çalışma gösteriliyor`
-    : `${list.length} çalışma listeleniyor`;
+  const visible = list.slice(0, state.visibleCount);
+
+  els.resultsCount.textContent =
+    list.length === visible.length
+      ? `${list.length} Türkçe klinik çalışma`
+      : `${list.length} çalışmadan ilk ${visible.length} tanesi gösteriliyor`;
 
   if (!list.length) {
-    const isInitialEmpty =
-      !state.staticMode &&
-      state.totalArticles === 0 &&
-      !state.query &&
-      state.category === "Tümü" &&
-      !state.bookmarkedOnly;
-
-    els.articlesContainer.innerHTML = isInitialEmpty
+    els.loadMoreWrap.classList.add("hidden");
+    els.articlesContainer.innerHTML = state.bookmarkedOnly
       ? `
         <div class="empty-state">
-          <div style="font-size: 2.2rem;">🔬</div>
-          <h3>Güncel Literatür Taramasına Hazırsınız</h3>
-          <p>PubMed, ScienceDirect ve Europe PMC üzerindeki son hakemli Meta-Analiz, Sistematik Derleme, Randomize Kontrollü Çalışma ve Klinik Kılavuzları tek tıkla çekip Türkçe özetleyebilirsiniz.</p>
-          <button class="btn btn-primary" id="firstScanBtn">↻ İlk Canlı Taramayı Başlat</button>
+          <div style="font-size: 2rem;">★</div>
+          <h3>Henüz favori çalışmanız yok</h3>
+          <p>Danışan görüşmelerinde saklamak istediğiniz çalışmaların sağ üstündeki <strong>☆</strong> yıldızına dokunarak kişisel klinik arşivinizi oluşturabilirsiniz.</p>
+          <button class="btn btn-primary" id="backToAllBtn">Tüm Çalışmalara Dön</button>
         </div>
       `
       : `
         <div class="empty-state">
           <div style="font-size: 1.9rem;">🔎</div>
           <h3>Bu filtrelere uygun çalışma bulunamadı</h3>
-          <p>Farklı bir uzmanlık alanı seçebilir veya arama filtresini temizleyebilirsiniz.</p>
+          <p>Farklı bir zaman aralığı veya uzmanlık alanı seçebilirsiniz.</p>
+          <button class="btn btn-secondary" id="resetEmptyFiltersBtn">Filtreleri Temizle</button>
         </div>
       `;
 
-    const firstScanBtn = document.getElementById("firstScanBtn");
-    if (firstScanBtn) {
-      firstScanBtn.addEventListener("click", triggerLiveScan);
-    }
+    document.getElementById("backToAllBtn")?.addEventListener("click", () => {
+      state.bookmarkedOnly = false;
+      fetchArticles();
+    });
+    document.getElementById("resetEmptyFiltersBtn")?.addEventListener("click", resetAllFilters);
     return;
   }
 
-  els.articlesContainer.innerHTML = list
+  els.articlesContainer.innerHTML = visible
     .map((art) => {
       const isTr = Boolean(art.is_ai_summarized && art.title_tr);
       const displayTitle = isTr ? art.title_tr : art.title;
@@ -388,25 +502,24 @@ function renderArticles() {
         art.authors && art.authors.length ? art.authors.slice(0, 3).join(", ") : "";
       const isOrigOpen = state.expandedOriginals.has(art.id);
       const isNoteOpen = state.openNotes.has(art.id);
+      const freshBadge = isRecentStudy(art.published_date)
+        ? '<span class="badge badge-new">YENİ</span>'
+        : "";
 
       return `
         <article class="article-card ${isTr ? "is-ai" : ""}" data-id="${escapeHtml(art.id)}">
           <div class="card-top">
             <div class="badges">
+              ${freshBadge}
               <span class="badge ${evidenceBadgeClass(art.evidence_level)}">🧬 ${escapeHtml(art.evidence_level)}</span>
               <span class="badge badge-category">🏷️ ${escapeHtml(art.category)}</span>
               <span class="badge badge-source">${escapeHtml(art.source)}</span>
               <span class="badge badge-score">Kanıt ${Number(art.evidence_score || 0).toFixed(1)}</span>
-              ${
-                isTr
-                  ? '<span class="badge badge-ai">✨ Türkçe Klinik Özet</span>'
-                  : '<span class="badge badge-pending">Çeviri Bekliyor</span>'
-              }
             </div>
             <button
               class="bookmark-btn ${art.is_bookmarked ? "active" : ""}"
               data-action="bookmark"
-              title="${art.is_bookmarked ? "Favorilerden çıkar" : "Klinik arşive kaydet"}"
+              aria-label="${art.is_bookmarked ? "Favorilerden çıkar" : "Favorilere ekle"}"
             >${art.is_bookmarked ? "★" : "☆"}</button>
           </div>
 
@@ -432,7 +545,7 @@ function renderArticles() {
               `
               : `
                 <div class="untranslated-box">
-                  Bu çalışma henüz Türkçeye çevrilmedi. Aşağıdaki <strong>✨ Türkçe Özetle</strong> butonuna tıklayarak anında Türkçe klinik özetini oluşturabilirsiniz.
+                  Bu çalışma henüz Türkçeye çevrilmedi. <strong>✨ Türkçe Özetle</strong> ile anında özetleyebilirsiniz.
                 </div>
               `
           }
@@ -459,7 +572,7 @@ function renderArticles() {
             isNoteOpen
               ? `
                 <div class="note-area">
-                  <textarea class="note-textarea" placeholder="Danışan görüşmeleri veya sunum için kişisel notunuzu yazın...">${escapeHtml(
+                  <textarea class="note-textarea" placeholder="Danışan görüşmeleri için kişisel klinik notunuzu yazın...">${escapeHtml(
                     art.user_note
                   )}</textarea>
                   <div class="note-actions">
@@ -480,14 +593,14 @@ function renderArticles() {
                     </button>`
                   : ""
               }
-              <button class="btn btn-ghost btn-sm" data-action="open-note">
-                📝 ${art.user_note ? "Notu Düzenle" : "Klinik Not Ekle"}
+              <button class="btn btn-ghost btn-sm" data-action="share-card">
+                📤 Paylaş
               </button>
-              <button class="btn btn-ghost btn-sm" data-action="copy-card">
-                📋 WhatsApp Kartı Kopyala
+              <button class="btn btn-ghost btn-sm" data-action="open-note">
+                📝 ${art.user_note ? "Notu Düzenle" : "Not Ekle"}
               </button>
               <button class="btn btn-ghost btn-sm" data-action="toggle-original">
-                ${isOrigOpen ? "Orijinal Metni Gizle ▲" : "Orijinal Kaynak Metni ▼"}
+                ${isOrigOpen ? "Orijinali Gizle ▲" : "Orijinal Metin ▼"}
               </button>
             </div>
             <div class="card-footer-right">
@@ -504,10 +617,56 @@ function renderArticles() {
       `;
     })
     .join("");
+
+  const remaining = list.length - visible.length;
+  if (remaining > 0) {
+    els.loadMoreWrap.classList.remove("hidden");
+    els.loadMoreBtn.textContent = `Daha Fazla Çalışma Göster (${remaining} çalışma daha)`;
+  } else {
+    els.loadMoreWrap.classList.add("hidden");
+  }
+}
+
+function resetAllFilters() {
+  state.category = "Tümü";
+  state.dateRange = "all";
+  state.evidenceLevel = "Tümü";
+  state.source = "Tümü";
+  state.query = "";
+  state.bookmarkedOnly = false;
+  els.searchInput.value = "";
+  els.dateRangeFilter.value = "all";
+  els.evidenceFilter.value = "Tümü";
+  els.sourceFilter.value = "Tümü";
+  els.categoryPills.querySelectorAll(".pill").forEach((p) => {
+    p.classList.toggle("active", p.dataset.category === "Tümü");
+  });
+  fetchArticles();
+}
+
+async function refreshStaticData() {
+  showToast("En güncel çalışmalar kontrol ediliyor...");
+  try {
+    const res = await fetch(`./data/articles.json?v=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("Veri alınamadı");
+    const payload = await res.json();
+    state.staticMeta = payload.meta || {};
+    state.staticAllArticles = payload.articles || [];
+    applyStaticLocalState();
+    await fetchStats();
+    await fetchArticles();
+    showToast(`Güncel! ${state.staticAllArticles.length} Türkçe çalışma yüklendi.`);
+  } catch {
+    showToast("Güncelleme kontrol edilemedi. İnternet bağlantınızı kontrol edin.", true);
+  }
 }
 
 async function triggerLiveScan() {
-  const daysBack = Number(els.daysBackSelect.value || 5);
+  if (state.staticMode) {
+    await refreshStaticData();
+    return;
+  }
+  const daysBack = Number(els.daysBackSelect.value || 7);
   const icon = els.scanBtn.querySelector(".btn-icon");
   const label = els.scanBtn.querySelector(".btn-label");
 
@@ -591,9 +750,9 @@ async function handleArticleAction(event) {
       saveLocalMap(LOCAL_BOOKMARKS_KEY, bms);
       art.is_bookmarked = nextVal;
       await fetchStats();
-      if (state.bookmarkedOnly && !nextVal) await fetchArticles();
+      if (state.bookmarkedOnly && !nextVal) await fetchArticles(false);
       else renderArticles();
-      showToast(nextVal ? "Bu cihazdaki klinik arşivinize eklendi." : "Favorilerden çıkarıldı.");
+      showToast(nextVal ? "Favorilerinize kaydedildi." : "Favorilerden çıkarıldı.");
       return;
     }
 
@@ -605,9 +764,9 @@ async function handleArticleAction(event) {
     if (res.ok) {
       art.is_bookmarked = nextVal;
       await fetchStats();
-      if (state.bookmarkedOnly && !nextVal) await fetchArticles();
+      if (state.bookmarkedOnly && !nextVal) await fetchArticles(false);
       else renderArticles();
-      showToast(nextVal ? "Klinik arşive (favorilere) eklendi." : "Favorilerden çıkarıldı.");
+      showToast(nextVal ? "Favorilerinize kaydedildi." : "Favorilerden çıkarıldı.");
     }
     return;
   }
@@ -635,7 +794,7 @@ async function handleArticleAction(event) {
       art.user_note = noteText;
       state.openNotes.delete(articleId);
       renderArticles();
-      showToast("Klinik notunuz bu cihaza kaydedildi.");
+      showToast("Klinik notunuz kaydedildi.");
       return;
     }
 
@@ -653,14 +812,8 @@ async function handleArticleAction(event) {
     return;
   }
 
-  if (action === "copy-card") {
-    const text = buildSingleWhatsappCard(art);
-    try {
-      await navigator.clipboard.writeText(text);
-      showToast("WhatsApp kartı panoya kopyalandı!");
-    } catch {
-      showToast("Panoya kopyalanamadı.", true);
-    }
+  if (action === "share-card") {
+    await shareOrCopy(art.title_tr || art.title, buildSingleShareText(art));
     return;
   }
 
@@ -701,7 +854,7 @@ async function loadDigestPreview() {
   els.digestPreviewText.textContent = "Günlük Türkçe bülten hazırlanıyor...";
   const limit = Number(els.digestLimit.value || 5);
   if (state.staticMode) {
-    els.digestPreviewText.textContent = buildStaticDigestText(limit);
+    els.digestPreviewText.textContent = buildDigestText(limit);
     return;
   }
   const res = await fetch(`/api/digest-preview?limit=${limit}`);
@@ -746,21 +899,49 @@ function closeModal(id) {
 
 // Olay Dinleyicileri
 els.scanBtn.addEventListener("click", triggerLiveScan);
+els.staticRefreshBtn.addEventListener("click", refreshStaticData);
+els.mobileRefreshPill.addEventListener("click", triggerLiveScan);
 els.translateMoreBtn.addEventListener("click", triggerBatchTranslate);
 els.installAppBtn.addEventListener("click", handleInstallClick);
 els.digestBtn.addEventListener("click", openDigestModal);
 els.settingsBtn.addEventListener("click", openSettingsModal);
 els.bannerSettingsBtn.addEventListener("click", openSettingsModal);
+els.clearFiltersBtn.addEventListener("click", resetAllFilters);
 els.articlesContainer.addEventListener("click", handleArticleAction);
 
+els.loadMoreBtn.addEventListener("click", () => {
+  state.visibleCount += PAGE_SIZE;
+  renderArticles();
+});
+
+els.scrollTopBtn.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+window.addEventListener("scroll", () => {
+  els.scrollTopBtn.classList.toggle("hidden", window.scrollY < 500);
+});
+
+// Mobil Alt Menü
+els.tabHome.addEventListener("click", () => {
+  state.bookmarkedOnly = false;
+  fetchArticles();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+els.tabFavorites.addEventListener("click", () => {
+  state.bookmarkedOnly = true;
+  fetchArticles();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+els.tabDigest.addEventListener("click", openDigestModal);
+els.tabRefresh.addEventListener("click", triggerLiveScan);
+els.tabInstall.addEventListener("click", handleInstallClick);
+
 els.digestLimit.addEventListener("change", loadDigestPreview);
-els.copyDigestBtn.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText(els.digestPreviewText.textContent);
-    showToast("Günlük Türkçe bülten panoya kopyalandı!");
-  } catch {
-    showToast("Kopyalama başarısız.", true);
-  }
+els.shareDigestBtn.addEventListener("click", () => {
+  shareOrCopy("Günlük Kanıta Dayalı Beslenme Bülteni", els.digestPreviewText.textContent);
 });
 
 document.querySelectorAll("[data-close]").forEach((el) => {
@@ -774,6 +955,11 @@ els.searchInput.addEventListener("input", () => {
     state.query = els.searchInput.value;
     fetchArticles();
   }, 220);
+});
+
+els.dateRangeFilter.addEventListener("change", () => {
+  state.dateRange = els.dateRangeFilter.value;
+  fetchArticles();
 });
 
 els.evidenceFilter.addEventListener("change", () => {
@@ -802,7 +988,6 @@ els.categoryPills.addEventListener("click", (e) => {
 
 els.bookmarkToggle.addEventListener("click", () => {
   state.bookmarkedOnly = !state.bookmarkedOnly;
-  els.bookmarkToggle.classList.toggle("active", state.bookmarkedOnly);
   fetchArticles();
 });
 
@@ -848,17 +1033,17 @@ els.settingsForm.addEventListener("submit", async (e) => {
     if (!probe.ok) throw new Error("Static mode");
     const statsData = await probe.json();
     state.staticMode = false;
-    updateStatsUI(statsData);
+    updateStatsUI(statsData, null);
     await fetchArticles();
   } catch {
     state.staticMode = true;
     try {
-      const res = await fetch(`./data/articles.json?v=${Date.now()}`);
+      const res = await fetch(`./data/articles.json?v=${Date.now()}`, { cache: "no-store" });
       const payload = await res.json();
       state.staticMeta = payload.meta || {};
       state.staticAllArticles = payload.articles || [];
       applyStaticLocalState();
-      updateStatsUI(computeStaticStats());
+      await fetchStats();
       await fetchArticles();
     } catch {
       showToast("Makale verisi yüklenemedi. Lütfen internet bağlantınızı kontrol edin.", true);

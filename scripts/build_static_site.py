@@ -8,8 +8,10 @@ Kullanım:
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import logging
+import re
 import shutil
 import sys
 from datetime import datetime, timedelta, timezone
@@ -25,7 +27,27 @@ from src.curator import (
     batch_translate_and_summarize,
     compute_evidence_score,
     is_human_clinical_study,
+    normalize_category,
+    normalize_evidence_level,
 )
+
+HTML_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _clean_text(text: str) -> str:
+    return " ".join(HTML_TAG_RE.sub(" ", html.unescape(text or "")).split())
+
+
+def _sanitize_public_article(art: dict[str, Any]) -> dict[str, Any]:
+    cleaned = dict(art)
+    cleaned["title"] = _clean_text(cleaned.get("title") or "")
+    cleaned["title_tr"] = _clean_text(cleaned.get("title_tr") or "")
+    cleaned["abstract"] = _clean_text(cleaned.get("abstract") or "")
+    cleaned["category"] = normalize_category(cleaned.get("category") or "")
+    cleaned["evidence_level"] = normalize_evidence_level(cleaned.get("evidence_level") or "")
+    cleaned["is_bookmarked"] = False
+    cleaned["user_note"] = ""
+    return cleaned
 from src.dedup import deduplicate_articles
 from src.fetchers import (
     fetch_europe_pmc_articles,
@@ -100,23 +122,32 @@ def _copy_pwa_assets() -> None:
 def build_from_local_db(settings: Settings) -> list[dict[str, Any]]:
     db = ArticleStore()
     rows = db.list_articles(ai_only=True, sort_by="newest", limit=300)
-    # Kişisel not/bookmark gibi yerel alanları temizle (her cihaz kendi localStorage'ını kullanır)
-    cleaned: list[dict[str, Any]] = []
+    # Mevcut bulut arşivindeki (GitHub Actions tarafından eklenen) yeni makaleleri de koru
+    merged: dict[str, dict[str, Any]] = {}
+    for aid, art in _load_existing_docs_articles().items():
+        merged[aid] = _sanitize_public_article(art)
     for r in rows:
-        item = dict(r)
-        item["is_bookmarked"] = False
-        item["user_note"] = ""
-        cleaned.append(item)
-    return cleaned
+        sanitized = _sanitize_public_article(r)
+        merged[sanitized["id"]] = sanitized
+    articles = list(merged.values())
+    articles.sort(
+        key=lambda a: (
+            a.get("published_date") or "",
+            int(a.get("importance_score") or 0),
+            float(a.get("evidence_score") or 0.0),
+        ),
+        reverse=True,
+    )
+    return articles[:300]
 
 
 def build_live(settings: Settings, days_back: int, max_new_translate: int) -> list[dict[str, Any]]:
     existing_map = _load_existing_docs_articles()
     cutoff = (datetime.now(timezone.utc) - timedelta(days=365)).strftime("%Y-%m-%d")
 
-    # 1 yıldan eski yayınları arşivden temizle
+    # 1 yıldan eski yayınları arşivden temizle ve alanları standartlaştır
     kept: dict[str, dict[str, Any]] = {
-        aid: art
+        aid: _sanitize_public_article(art)
         for aid, art in existing_map.items()
         if (art.get("published_date") or "") >= cutoff
     }

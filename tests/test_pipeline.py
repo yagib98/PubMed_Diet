@@ -4,7 +4,13 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
-from src.curator import compute_evidence_score, is_human_clinical_study, prefilter_and_rank
+from src.curator import (
+    compute_evidence_score,
+    is_human_clinical_study,
+    normalize_category,
+    normalize_evidence_level,
+    prefilter_and_rank,
+)
 from src.dedup import deduplicate_articles, load_seen_ids, save_seen_ids
 from src.fetchers.pubmed import parse_pubmed_xml
 from src.formatter import WHATSAPP_SAFE_CHAR_LIMIT, format_whatsapp_messages
@@ -187,3 +193,15 @@ def test_meta_template_payload_sanitization():
         assert "\n" not in p["text"]
         assert "\t" not in p["text"]
         assert "    " not in p["text"]
+
+
+def test_category_and_evidence_normalization():
+    assert normalize_category("Klinik Beslenme | Metabolik Sağlık & Obezite") == "Metabolik Sağlık & Obezite"
+    assert normalize_category("Kadın Sağlığı & Hormon") == "Kadın Sağlığı & Hormon"
+    assert normalize_category("Bağırsak Mikrobiyotası") == "Bağırsak & Mikrobiyota"
+    assert normalize_category("Bilinmeyen Kategori") == "Klinik Beslenme"
+
+    assert normalize_evidence_level("Şemsiye Derleme (Umbrella Review)") == "Şemsiye Derleme"
+    assert normalize_evidence_level("Klinik Kılavuz / Sistematik Derleme") == "Klinik Kılavuz"
+    assert normalize_evidence_level("Meta-Analiz / Sistematik Derleme") == "Meta-Analiz"
+    assert normalize_evidence_level("Randomize Kontrollü Çalışma (RCT)") == "Randomize Kontrollü Çalışma"

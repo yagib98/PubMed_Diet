@@ -64,6 +64,9 @@ jobs:
         run: |
           if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
             python -m src.main --dry-run
+          elif [ -z "$WHATSAPP_PROVIDER" ] || [ -z "$WHATSAPP_TO" ]; then
+            echo "WhatsApp sağlayıcısı (WHATSAPP_PROVIDER / WHATSAPP_TO) henüz yapılandırılmadı; günlük WhatsApp gönderimi güvenle atlandı."
+            exit 0
           else
             python -m src.main
           fi

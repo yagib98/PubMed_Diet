@@ -1,5 +1,5 @@
-const CACHE_NAME = "aydan-diet-pwa-v1";
-const CORE_ASSETS = ["./", "./manifest.json"];
+const CACHE_NAME = "aydan-diet-pwa-v2";
+const CORE_ASSETS = ["./", "./manifest.json", "./styles.css", "./app.js"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -17,11 +17,14 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// Network-first: her zaman en güncel makaleleri çeker, çevrimdışıysa son önbelleği gösterir
+// Network-first: özellikle articles.json her zaman taze çekilir; yalnızca çevrimdışıysa önbellek kullanılır
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
+  const url = new URL(event.request.url);
+  if (url.pathname.includes("/api/")) return;
+
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: url.pathname.endsWith("articles.json") ? "no-store" : "default" })
       .then((response) => {
         if (response && response.status === 200) {
           const clone = response.clone();

@@ -11,6 +11,51 @@ from src.models import Article, CuratedArticle
 
 logger = logging.getLogger(__name__)
 
+CANONICAL_CATEGORIES: tuple[str, ...] = (
+    "Klinik Beslenme",
+    "Metabolik Sağlık & Obezite",
+    "Bağırsak & Mikrobiyota",
+    "Kadın Sağlığı & Hormon",
+    "Sporcu Beslenmesi & Takviye",
+)
+
+
+def normalize_category(raw: str) -> str:
+    """Yapay zeka çıktısını her zaman 5 standart uzmanlık kategorisinden birine eşler."""
+    text = (raw or "").strip()
+    if text in CANONICAL_CATEGORIES:
+        return text
+    # Birden fazla kategori '|' veya '/' ile birleşmişse daha spesifik olanı seç
+    lower = text.lower()
+    if any(k in lower for k in ("kadın", "hormon", "pcos", "pkos", "gebe", "menopoz")):
+        return "Kadın Sağlığı & Hormon"
+    if any(k in lower for k in ("bağırsak", "mikrobiyota", "probiyotik", "fodmap")):
+        return "Bağırsak & Mikrobiyota"
+    if any(k in lower for k in ("sporcu", "takviye", "kreatin", "performans")):
+        return "Sporcu Beslenmesi & Takviye"
+    if any(k in lower for k in ("metabolik", "obezite", "kilo", "diyabet", "insülin")):
+        return "Metabolik Sağlık & Obezite"
+    return "Klinik Beslenme"
+
+
+def normalize_evidence_level(raw: str) -> str:
+    """Kanıt düzeyi etiketlerini %100 Türkçe ve standart hale getirir."""
+    text = (raw or "").strip()
+    lower = text.lower()
+    if "kılavuz" in lower or "guideline" in lower:
+        return "Klinik Kılavuz"
+    if "cochrane" in lower:
+        return "Cochrane Derlemesi"
+    if "şemsiye" in lower or "umbrella" in lower:
+        return "Şemsiye Derleme"
+    if "meta-analiz" in lower or "meta-analysis" in lower:
+        return "Meta-Analiz"
+    if "sistematik" in lower or "systematic" in lower:
+        return "Sistematik Derleme"
+    if "randomize" in lower or "rct" in lower or "rkç" in lower:
+        return "Randomize Kontrollü Çalışma"
+    return "Hakemli Klinik Çalışma"
+
 # Birincil model yoğunluk (503) veya 404 verirse sırayla denenecek aktif Gemini modelleri
 GEMINI_FALLBACK_MODELS: tuple[str, ...] = (
     "gemini-3.5-flash",
@@ -230,10 +275,10 @@ Aday Makaleler:
                 CuratedArticle(
                     article=ranked[idx],
                     title_tr=str(item.get("title_tr") or ranked[idx].title).strip(),
-                    category=str(item.get("category") or "Klinik Beslenme").strip(),
-                    evidence_level=str(
-                        item.get("evidence_level") or "Hakemli Klinik Çalışma"
-                    ).strip(),
+                    category=normalize_category(str(item.get("category") or "")),
+                    evidence_level=normalize_evidence_level(
+                        str(item.get("evidence_level") or "")
+                    ),
                     key_finding=str(item.get("key_finding") or "").strip(),
                     clinical_takeaway=str(item.get("clinical_takeaway") or "").strip(),
                     importance_score=int(item.get("importance_score") or 8),
@@ -299,8 +344,8 @@ Makale Bilgisi:
     return CuratedArticle(
         article=article,
         title_tr=str(data.get("title_tr") or article.title).strip(),
-        category=str(data.get("category") or "Klinik Beslenme").strip(),
-        evidence_level=str(data.get("evidence_level") or "Hakemli Klinik Çalışma").strip(),
+        category=normalize_category(str(data.get("category") or "")),
+        evidence_level=normalize_evidence_level(str(data.get("evidence_level") or "")),
         key_finding=str(data.get("key_finding") or "").strip(),
         clinical_takeaway=str(data.get("clinical_takeaway") or "").strip(),
         importance_score=int(data.get("importance_score") or 8),
@@ -372,10 +417,10 @@ Makaleler:
                         CuratedArticle(
                             article=chunk[idx],
                             title_tr=str(item.get("title_tr") or chunk[idx].title).strip(),
-                            category=str(item.get("category") or "Klinik Beslenme").strip(),
-                            evidence_level=str(
-                                item.get("evidence_level") or "Hakemli Klinik Çalışma"
-                            ).strip(),
+                            category=normalize_category(str(item.get("category") or "")),
+                            evidence_level=normalize_evidence_level(
+                                str(item.get("evidence_level") or "")
+                            ),
                             key_finding=str(item.get("key_finding") or "").strip(),
                             clinical_takeaway=str(item.get("clinical_takeaway") or "").strip(),
                             importance_score=int(item.get("importance_score") or 7),
