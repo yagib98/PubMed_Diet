@@ -115,6 +115,22 @@ def _copy_pwa_assets() -> None:
             shutil.copytree(item, dest)
         else:
             shutil.copy2(item, dest)
+
+    # Her dağıtımda tarayıcı/PWA önbellek uyumsuzluğunu tamamen önlemek için benzersiz sürüm damgası bas
+    build_ver = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
+    index_path = DOCS_DIR / "index.html"
+    if index_path.exists():
+        html_txt = index_path.read_text(encoding="utf-8")
+        html_txt = re.sub(r'\./styles\.css(\?v=[^"]*)?', f"./styles.css?v={build_ver}", html_txt)
+        html_txt = re.sub(r'\./app\.js(\?v=[^"]*)?', f"./app.js?v={build_ver}", html_txt)
+        index_path.write_text(html_txt, encoding="utf-8")
+
+    sw_path = DOCS_DIR / "sw.js"
+    if sw_path.exists():
+        sw_txt = sw_path.read_text(encoding="utf-8")
+        sw_txt = re.sub(r'const CACHE_NAME = "[^"]+";', f'const CACHE_NAME = "aydan-diet-pwa-{build_ver}";', sw_txt)
+        sw_path.write_text(sw_txt, encoding="utf-8")
+
     # GitHub Pages'te Jekyll işlemesini devre dışı bırak
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
 
