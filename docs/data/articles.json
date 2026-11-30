@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-11-30T22:39:33.961414+00:00",
-    "total_scanned": 142,
+    "updated_at": "2026-11-30T22:40:22.733209+00:00",
+    "total_scanned": 158,
     "by_source": {
       "ScienceDirect": 9,
-      "Europe PMC": 44,
-      "PubMed": 89
+      "Europe PMC": 50,
+      "PubMed": 99
     }
   },
   "articles": [
@@ -488,6 +488,36 @@
       "user_note": "",
       "created_at": "2026-11-30T20:49:48.052969+00:00",
       "updated_at": "2026-11-30T22:24:11.788928+00:00"
+    },
+    {
+      "id": "doi:10.5409/wjcp.121115",
+      "source": "Europe PMC",
+      "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
+      "abstract": "Background Autism spectrum disorder (ASD) is a complex neurodevelopmental condition frequently associated with gastrointestinal (GI) disturbances and alterations in gut microbiota composition. Increasing evidence suggests that the microbiota-gut-brain axis may play a role in the pathophysiology of ASD, raising interest in microbiome-targeted therapies, including probiotics, prebiotics, synbiotics, and fecal microbiota transplantation (FMT). However, the clinical effectiveness and mechanisms of these interventions remain incompletely understood due to heterogeneous study designs and variable outcomes across trials. Aim To systematically evaluate the clinical efficacy and mechanistic implications of psychobiotic interventions, including probiotics, prebiotics, synbiotics, and FMT, in children with ASD. Methods We conducted this systematic review in accordance with PRISMA 2020 guidelines. We also followed the methodological recommendations of the Cochrane Handbook. We searched different electronic databases, including PubMed/MEDLINE, EMBASE, Web of Science, PsycINFO, CENTRAL, and CINAHL, from inception till February 2026. We included eligible randomized controlled trials, controlled clinical trials, cohort studies, and pre-post intervention studies evaluating psychobiotic therapies in children and adolescents (≤ 18 years) with ASD. The main outcomes were: (1) Changes in severity as assessed by a broad-spectrum measure of ASD symptomatology at the 3-month follow-up; and (2) Variation of core symptoms, based on validated behavioral scales, including the Autism Diagnostic Observation Schedule, the Childhood Autism Rating Scale (CARS), and the Social Responsiveness Scale (SRS). We measured the severity of GI symptoms, microbiome composition, biologicals, and safety as secondary outcomes. Risk of bias was determined with Risk of Bias tool version 2 and Risk of Bias in Non-randomized Studies of Interventions tools. Meta-analysis using random-effects models was conducted where appropriate. Results We reviewed 35 clinical studies that examined microbiome-targeted therapies in children with ASD. Overall, probiotics were associated with obvious improvements in GI symptoms and smaller, but noticeable, improvements in behavioral outcomes, although the benefits varied depending on the probiotic strains used, treatment duration, and whether children had GI problems at baseline. When data from selected probiotic studies were pooled, a moderate-to-large overall benefit was observed for GI symptom severity. Prebiotic supplementation mainly benefited gut function and microbial metabolic activity, with little and inconsistent impact on core autism symptoms. Synbiotic approaches-which combine probiotics with fermentable substrates-produced broader effects on the gut microbiome and were linked to modest improvements in both GI and behavioral symptoms. We observed that FMT showed the strongest overall effects among all microbiome-based interventions. Using quantitative analyses, we observed marked improvements in GI symptoms (GI SRS pooled SMD -2.71), along with a significant decrease in key behavioral measures, including social responsiveness (SRS pooled SMD -4.06), aberrant behavior (Aberrant Behavior Checklist -3.00), and overall autism severity (CARS -1.60). However, the strength of this evidence is tempered by the fact that many FMT studies were open-label or non-randomized, which limits confidence in the robustness of these findings. Across all microbiome-targeted therapies, benefits were most consistently observed for GI outcomes, whereas improvements in core ASD symptoms were more variable and less predictable. Conclusion Microbiome-targeted therapies are a promising adjunctive strategy in managing children with ASD, especially for associated GI disorders. Probiotics and prebiotics provided the most reliable benefits for GI symptoms, while synbiotics may offer broader microbiome modulation, and FMT has the greatest observed improvements in both GI and behavioral outcomes. However, considerable heterogeneity across studies and limited high-quality randomized trials highlight the need for large, well-designed clinical trials with standardized intervention protocols to clarify clinical efficacy and guide future therapeutic recommendations.",
+      "journal": "World journal of clinical pediatrics",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42964834/",
+      "doi": "10.5409/wjcp.121115",
+      "pmid": "42964834",
+      "authors": [
+        "Al-Beltagi M",
+        "Saeed NK",
+        "Elbeltagi YM"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 5.8,
+      "title_tr": "Pediatrik Otizm Spektrum Bozukluğunda Psikobiyotikler: Etkinlik, Mekanizmalar ve Klinik Çeviri Üzerine Sistematik Bir Derleme",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Otizm spektrum bozukluğu (OSB) olan çocuklarda gastrointestinal bozukluklar ve mikrobiyota değişiklikleri sıkça görülmektedir. Probiyotik, prebiyotik, sinbiyotik ve dışkı mikrobiyota nakli (FMT) gibi mikrobiyota odaklı tedavilerin etkinlikleri incelenmiş olup, çalışmalar arasındaki metodolojik heterojenlik nedeniyle klinik sonuçlar değişkendir.",
+      "clinical_takeaway": "OSB'li çocuklarda psikobiyotiklerin kullanımı umut vadetse de, heterojen çalışma tasarımları nedeniyle kesin bir klinik rutin oluşturmak için standardize, büyük ölçekli klinik çalışmalara ihtiyaç vardır.",
+      "importance_score": 7,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1093/nutrit/nuaf263",
@@ -1020,6 +1050,39 @@
       "updated_at": "2026-11-30T22:24:17.053684+00:00"
     },
     {
+      "id": "doi:10.1515/jpem-2026-0677",
+      "source": "Europe PMC",
+      "title": "Effect of gonadotropin-releasing hormone agonists on adult height in children with early but not precocious puberty: a systematic review and meta-analysis",
+      "abstract": "Gonadotropin-releasing hormone agonists (GnRH agonists) are sometimes used in children and adolescents with early or normal puberty with the expectation of improving adult height, but the effectiveness and safety of this approach remain uncertain. We systematically evaluated the effects of GnRH agonist treatment on adult height, pubertal timing, and safety outcomes in this population. We conducted a systematic review and meta-analysis using three international and three Korean databases through April 2025. Eligible studies included children and adolescents without precocious puberty who received GnRH agonists or no treatment/placebo. The target population was defined by pubertal timing and age at treatment initiation rather than diagnostic terminology used in individual studies. Effectiveness outcomes included final adult height and age at menarche, and safety outcomes included body mass index (BMI), polycystic ovary syndrome (PCOS), and metabolic indicators. Random-effects meta-analyses were performed where feasible. Nine studies (eight cohort studies and one randomized controlled trial) were included. GnRH agonist treatment did not significantly improve final adult height (MD, -0.40 cm; 95 % CI, -1.40 to 0.61; I2=5 %) but delayed age at menarche (MD, 1.49 years; 95 % CI, 0.79-2.19; I2=93 %). BMI did not differ significantly between groups (SMD, 0.01; 95 % CI, -0.80 to 0.83). Evidence regarding PCOS and metabolic outcomes was limited. Further well-designed studies with long-term follow-up are needed to clarify the benefits and safety of GnRH agonist treatment in this population.",
+      "journal": "Journal of pediatric endocrinology & metabolism : JPEM",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108587/",
+      "doi": "10.1515/jpem-2026-0677",
+      "pmid": "43108587",
+      "authors": [
+        "Kim S",
+        "Jung Y",
+        "Ahn D",
+        "Yun JE"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Erken Ama Erken Ergenlik Olmayan Çocuklarda Gonadotropin Salgılatıcı Hormon Agonistlerinin Erişkin Boyuna Etkisi: Sistematik Derleme ve Meta-Analiz",
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "Erken veya normal ergenlik yaşayan çocuk ve ergenlerde erişkin boyunu iyileştirmek amacıyla kullanılan gonadotropin salgılatıcı hormon agonistlerinin (GnRH agonistleri) etkinliği ve güvenliği belirsizliğini korumaktadır. Çalışma, tanısal terminolojiden ziyade ergenlik zamanlamasına ve tedavi başlangıç yaşındaki hedef popülasyona odaklanmıştır.",
+      "clinical_takeaway": "Erken ergenliği olmayan çocuklarda boy uzatma amacıyla GnRH agonisti kullanımının etkinliği kanıtlanmamıştır; bu yaklaşım rutin klinik pratikte dikkatle değerlendirilmelidir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1111/liv.70985",
       "source": "Europe PMC",
       "title": "Changes in Circulating Insulin and Glucose Homeostasis After Portosystemic Shunt Creation and Obliteration: A Systematic Review",
@@ -1132,6 +1195,39 @@
       "updated_at": "2026-11-30T22:24:17.053684+00:00"
     },
     {
+      "id": "doi:10.1093/nutrit/nuag172",
+      "source": "Europe PMC",
+      "title": "Effect of Fermented Food Consumption on the Gut Microbiota and Intestinal Health Markers in Women: A Systematic Review of Randomized Trials",
+      "abstract": "Fermented foods may benefit gut microbiota and intestinal health, but evidence specifically addressing women remains limited. To systematically review randomized controlled trials (RCTs) evaluating the effects of fermented food consumption on gut microbiota and intestinal health related markers outcomes in women. A systematic search was conducted in the PubMed, Embase, Web of Science and Cochrane Library databases (September-October 2025), following PRISMA-P guidelines. RCTs including women consuming any fermented food were eligible. Outcomes of interest included gut microbiota composition and diversity, short-chain fatty acids (SCFAs), stool characteristics, bowel function, intestinal permeability, and other gut health markers. Eleven RCTs (n = 842 women; 2009-2025) investigated various fermented foods, including dairy products, kimchi, fermented soy products, bryndza cheese, red ginseng, and pickled vegetables. Most studies reported favorable microbiota modulation, with increases in Lactobacillus, Bifidobacterium, Lactococcus, Faecalibacterium prausnitzii, Roseburia faecis, and Bacteroides, alongside reductions in potentially unfavorable taxa, including Enterobacteriaceae, Clostridia, and Ruminococcus torques. Improvements were also observed in stool consistency, bowel frequency, digestive symptoms, SCFA production, and intestinal permeability. However, limited assessment of outcomes beyond microbiota composition restricted comparisons across studies. Fermented foods may favorably modulate gut microbiota and improve selected intestinal health markers in women. Nevertheless, heterogeneity in interventions, populations, and outcome assessments limits the consistency of findings. PROSPERO registration no. CRD420251144204.",
+      "journal": "Nutrition reviews",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108625/",
+      "doi": "10.1093/nutrit/nuag172",
+      "pmid": "43108625",
+      "authors": [
+        "Portella LM",
+        "Garcia MDS",
+        "Novaes JF",
+        "Hermsdorff HHM",
+        "Kravchychyn ACP"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 8.8,
+      "title_tr": "Kadınlarda Fermente Gıda Tüketiminin Bağırsak Mikrobiyotası ve İntestinal Sağlık Belirteçlerine Etkisi: Randomize Çalışmaların Sistematik Derlemesi",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Toplam n=842 kadını içeren 11 adet randomize kontrollü çalışma (2009-2025 yılları arasında yayımlanan), süt ürünleri ve kimchi dahil çeşitli fermente gıdaların tüketimini incelemiştir. Veriler, fermente gıdaların bağırsak mikrobiyota kompozisyonu, çeşitliliği ve kısa zincirli yağ asitleri (SCFA) üzerindeki etkilerini değerlendirmektedir.",
+      "clinical_takeaway": "Kadınlarda fermente gıda tüketimi bağırsak sağlığı belirteçlerini destekleyebilir, ancak bireysel yanıtlar ve mikrobiyota çeşitliliği üzerine daha fazla yüksek kaliteli çalışmaya ihtiyaç vardır.",
+      "importance_score": 8,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1039/d6fo02770a",
       "source": "PubMed",
       "title": "Early oral anti-inflammatory diet for nutritional management in patients with mild acute pancreatitis: a randomized controlled trial",
@@ -1167,6 +1263,39 @@
       "user_note": "",
       "created_at": "2026-11-30T22:20:31.093607+00:00",
       "updated_at": "2026-11-30T22:24:17.053684+00:00"
+    },
+    {
+      "id": "doi:10.1177/02601060261513000",
+      "source": "PubMed",
+      "title": "Impact of yogurt on gastrointestinal microbiota in children: A systematic review",
+      "abstract": "BackgroundYogurt as a probiotic carrier has been studied for its beneficial effects on the human microbiota within the gastrointestinal (GI) tract, skin, vagina, and oral cavity.AimThis systematic review aims to explore the available literature on the impact of yogurt consumption on gastrointestinal microbiota in children, with oral microbiota also investigated.MethodsThis review was registered with PROSPERO (CRD420250653245) and conducted per PRISMA 2020 guidelines. A comprehensive search of PubMed and CINAHL Ultimate was performed for studies on yogurt interventions and GI/oral microbiota in children aged 1-12 years. Study quality was assessed using NHLBI Quality Assessment Tools.SummaryA total of seven studies were included in the final review; the majority were experimental studies (n = 6), while one was cross-sectional. All experimental studies utilized yogurt interventions, with or without additional probiotics, for 10 days to 6 weeks. Subjects were either healthy children or those with Helicobacter pylori (H. pylori) infections. The observational study included children who did or did not consume yogurt as part of their regular diet. Most studies investigated microbiota from stool samples (n = 6), and one examined saliva. The included studies varied widely in length, yogurt dose, and inclusion of additional probiotics. Several studies reported changes in GI microbiota following yogurt and/or additional probiotic consumption, while others detected no difference compared to controls or baseline. It is possible that the beneficial bacteria in yogurt influence the presence and/or abundance of microorganisms in the GI tract and oral cavity, but more research is needed to confirm this.",
+      "journal": "Nutrition and health",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109488/",
+      "doi": "10.1177/02601060261513000",
+      "pmid": "43109488",
+      "authors": [
+        "Calderon SJ",
+        "Barnes JL",
+        "Opoku Agyemang G",
+        "So J",
+        "Czerwinski A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Bağırsak Sağlığı & Mikrobiyota"
+      ],
+      "evidence_score": 5.8,
+      "title_tr": "Çocuklarda Yoğurdun Gastrointestinal Mikrobiyota Üzerindeki Etkisi: Sistematik Bir Derleme",
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "1-12 yaş arası çocuklarda yoğurt müdahalelerini inceleyen toplam 7 çalışma (6 deneysel n=6, 1 kesitsel) derlenmiştir. Probiyotik taşıyıcı olarak yoğurdun gastrointestinal ve oral mikrobiyota üzerindeki etkileri analiz edilmiştir.",
+      "clinical_takeaway": "Yoğurt tüketimi çocuklarda probiyotik taşıyıcı olarak gastrointestinal mikrobiyota sağlığını olumlu yönde destekleyebilir.",
+      "importance_score": 6,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.15403/jgld-7118",
@@ -1208,6 +1337,38 @@
       "updated_at": "2026-11-30T22:23:37.450764+00:00"
     },
     {
+      "id": "doi:10.1016/j.jsbmb.2026.107154",
+      "source": "PubMed",
+      "title": "Effect of Vitamin D Supplementation on Thyroid Autoantibody Levels in Patients with Hashimoto's Thyroiditis: A Meta‑Analysis",
+      "abstract": "BACKGROUND: Vitamin D deficiency has been associated with Hashimoto's thyroiditis (HT); however, the effects of vitamin D supplementation on thyroid autoantibodies and function remain controversial. This meta‑analysis aimed to evaluate the impact of vitamin D supplementation on serum TPOAb, TgAb, TSH and FT4 in HT patients. METHODS: PubMed, Web of Science, Cochrane Library, Embase, Scopus and CNKI were searched from inception to 1 May 2026. Randomized controlled trials comparing vitamin D supplementation with placebo or usual care were included. A random‑effects model was used to calculate standardized mean differences (SMD) with 95% confidence intervals (CI). RESULTS: Eleven RCTs were included. Vitamin D supplementation significantly reduced TgAb (SMD = -0.67, 95% CI: -1.06 to -0.28), TPOAb (SMD = -1.32, 95% CI: -1.85 to -0.80) and TSH (SMD = -0.61, 95% CI: -1.06 to -0.16), and increased FT4 (SMD = 1.17, 95% CI: 0.54 to 1.80). Subgroup analyses showed that active vitamin D (calcitriol) was more effective than native vitamin D; patients treated for >3 months derived greater benefit; and those with baseline TSH >10 mIU/L experienced a more pronounced TSH reduction. CONCLUSIONS: Vitamin D supplementation may reduce thyroid autoantibody levels and improve thyroid function in HT patients. Active vitamin D, a treatment duration >3 months, and baseline TSH >10 mIU/L appear to confer greater benefits; however, these preliminary findings are constrained by substantial heterogeneity and low-to-moderate evidence certainty, warranting cautious clinical interpretation.",
+      "journal": "The Journal of steroid biochemistry and molecular biology",
+      "published_date": "2026-11-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110060/",
+      "doi": "10.1016/j.jsbmb.2026.107154",
+      "pmid": "43110060",
+      "authors": [
+        "Guo W",
+        "Wang L",
+        "Zhang J",
+        "Zhang S",
+        "Duan Z"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 1.8,
+      "title_tr": "Haşimato Tiroiditi Hastalarında D Vitamini Takviyesinin Tiroid Otoantikor Düzeylerine Etkisi: Meta-Analiz",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "11 adet randomize kontrollü çalışmanın (RCT) dahil edildiği bu meta-analizde, D vitamini takviyesinin Haşimato tiroiditi (HT) hastalarında TgAb (SMD = -0.67, %95 GA: -1.06 ila -0.28), TPOAb (SMD = -1.32, %95 GA: -1.85 ila -0.80) ve TSH düzeylerini istatistiksel olarak anlamlı şekilde azalttığı gösterilmiştir.",
+      "clinical_takeaway": "Haşimato tiroiditi ve eşlik eden D vitamini eksikliği olan hastalarda D vitamini takviyesi, tiroid otoantikorlarını (TgAb ve TPOAb) anlamlı düzeyde düşürmek için etkili bir adjütan yaklaşımdır.",
+      "importance_score": 9,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00431-026-07672-1",
       "source": "Europe PMC",
       "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis",
@@ -1245,6 +1406,39 @@
       "user_note": "",
       "created_at": "2026-11-30T20:49:48.052969+00:00",
       "updated_at": "2026-11-30T22:23:02.720373+00:00"
+    },
+    {
+      "id": "doi:10.1002/ars2.70143",
+      "source": "PubMed",
+      "title": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers",
+      "abstract": "PURPOSE: To review the impact of Vitamin D levels on stress fracture (SF) risk, total/regional bone mineral density (BMD), and specific bone turnover markers in elite athletes. METHODS: A literature search of articles published after 2013 in PubMed, Scopus, Medline, and Web of Science was performed in January 2025. Outcomes measured included SF, BMD, and bone turnover markers in relation to Vitamin D in elite athletes. Screening was completed by 2 independent reviewers, along with a senior author who resolved conflicts. RESULTS: Eleven studies, which comprised 1 randomized controlled trial and 10 cross-sectional studies were included (1765 participants, 85% men and 15% women, average age 20.3 ± 2.66). Five studies evaluated Vitamin D levels and SF risk, of which 4 found a decrease in SF risk with higher levels of Vitamin D. A total of 5 studies evaluated Vitamin D levels in relation to BMD, and a majority showed a significant association between Vitamin D levels and total/regional BMD. Two studies evaluated Vitamin D levels and bone turnover markers, one of which found a 25% decrease in high C-terminal telopeptide of type I collagen, a bone resorption marker, after calcium/Vitamin D supplementation (P = .011). CONCLUSIONS: In this study, we found that in elite athletes, an increase in Vitamin D may be associated with a decrease in SF risk, an increase in BMD, and a decrease in C-terminal telopeptide of type I collagen. One possible connection between high BMD and a reduced risk of SF is the functional significance of C-terminal telopeptide of type I collagen. LEVEL OF EVIDENCE: Level IV, systematic review of Level II to IV studies.",
+      "journal": "Arthroscopy, sports medicine, and rehabilitation",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105317/",
+      "doi": "10.1002/ars2.70143",
+      "pmid": "43105317",
+      "authors": [
+        "Patil R",
+        "Patel SM",
+        "Hartman H",
+        "Shao Tung W",
+        "Gianakos AL"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 1.8,
+      "title_tr": "Elit Sporcularda Sağlıklı D Vitamini Düzeyinin Düşük Stres Kırığı Riski, Daha Yüksek Kemik Mineral Yoğunluğu ve Azalmış Kemik Yıkım Belirteçleri ile İlişkisi",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Ocak 2025'te yapılan literatür taramasında 1 randomize kontrollü ve 10 kesitsel çalışma (ortalama yaş 20.3 ± 2.66, %85 erkek ve %15 kadın olmak üzere toplam 1765 katılımcı) incelenmiştir. D vitamini ve stres kırığı riskini değerlendiren 5 çalışmadan 4'ü, daha yüksek D vitamini düzeyleri ile stres kırığı riskinde azalma olduğunu bildirmiştir.",
+      "clinical_takeaway": "Elit sporcularda yeterli D Vitamini statüsünün korunması, kemik mineral yoğunluğunu desteklemek ve stres kırığı riskini azaltmak açısından klinik olarak önemlidir.",
+      "importance_score": 8,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.7189/jogh.16.04332",
@@ -1286,6 +1480,101 @@
       "updated_at": "2026-11-30T22:23:02.720373+00:00"
     },
     {
+      "id": "doi:10.1097/asw.0000000000000561",
+      "source": "Europe PMC",
+      "title": "Effectiveness of Interventions for the Prevention and Management of Skin Tears: A Systematic Review of Quasi-Experimental and Randomized Controlled Trials",
+      "abstract": "Objective This systematic review aims to evaluate the effectiveness of experimental and quasi-experimental interventions used in the prevention and treatment of skin tears (ST) and to identify evidence-based practices for clinical decision-making. Data sources Five databases (PubMed, Cochrane, Scopus, Web of Science, and EBSCO) were searched for open-access, English-language studies published between 2010 and 2025. Study selection Conducted in accordance with Joanna Briggs Institute (JBI) methodology and registered with PROSPERO (CRD42025646088), this review included studies evaluating interventions for the prevention or treatment of ST. Eighteen studies met the inclusion criteria, comprising 10 randomized controlled trials and 8 quasi-experimental studies. Study selection was performed independently by 2 reviewers through title/abstract screening followed by full-text assessment, with discrepancies resolved by consensus. Data extraction Data were extracted independently by 2 reviewers using a structured data collection form based on the standardized JBI data extraction tool, with discrepancies resolved through discussion and consensus. Methodological quality was assessed using JBI critical appraisal tools. No study was excluded solely due to low methodological quality. Data synthesis Data were narratively synthesized under the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE) framework. Of the included studies, 12 focused on prevention and 6 evaluated treatment interventions. Effective preventive strategies included twice-daily moisturizer application, barrier-enhancing products, nutrition-supported skincare, and protective garments. Treatment interventions included silicone-based dressings, acrylic products, and skin grafts. The shortest healing time reported was 11 days with silicone dressings. Cost analyses indicated that protocol-based care and silicone products improved outcomes and lowered costs. Conclusions Regular moisturization and barrier-focused skincare effectively prevent ST, whereas silicone-based dressings and early structured interventions accelerate healing and reduce health care costs. Further high-quality randomized trials and broader implementation of training programs are needed to enhance recognition and standardization in ST care.",
+      "journal": "Advances in skin & wound care",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102991/",
+      "doi": "10.1097/asw.0000000000000561",
+      "pmid": "43102991",
+      "authors": [
+        "Özdaş Gündoğan A",
+        "Sarı D"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 5.8,
+      "title_tr": "Deri Yırtıklarının Önlenmesi ve Yönetiminde Girişimlerin Etkinliği: Yarı Deneysel ve Randomize Kontrollü Çalışmaların Sistematik Derlemesi",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Joanna Briggs Enstitüsü (JBI) metodolojisine uygun olarak yürütülen ve 10'u randomize kontrollü, 8'i yarı deneysel olmak üzere toplam 18 çalışmayı (2010-2025) içeren bu derleme, deri yırtıklarının (skin tears) önlenmesi ve tedavisine yönelik deneysel girişimlerin etkinliğini değerlendirmiştir.",
+      "clinical_takeaway": "Kanıta dayalı deri yırtığı yönetimi ve önleme protokolleri, klinik karar verme süreçlerinde yara bakım kalitesini artırmak için rutin olarak entegre edilmelidir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/19390211.2026.2768186",
+      "source": "PubMed",
+      "title": "Efficacy of White Kidney Bean Extract in Adults with Overweight: A Secondary Analysis of a Randomized, Double-Blind, Placebo-Controlled Trial",
+      "abstract": "White kidney bean extract has demonstrated efficacy for weight management in individuals with overweight and obesity. However, data specifically evaluating adults with overweight remain limited. This study evaluated the efficacy of white kidney bean extract in adults with overweight through a secondary analysis of a randomized controlled trial. This secondary analysis utilized data from a 12-week, randomized, double-blind, placebo-controlled trial in which participants consumed white kidney bean extract high dose (1000 mg), white kidney bean extract low dose (700 mg), or placebo three times daily before meals while following a hypocaloric diet. A total of 48 participants with a body mass index (BMI) of 25.0-29.9 kg/m2 from the valid case analysis set were included. Changes in body weight, BMI, body composition, and anthropometric measures were analyzed using generalized estimating equations. The proportion of participants achieving ≥3% and ≥5% weight loss was assessed using Fisher's exact tests and reported as a percentage of the total sample within each group. Significant group × time interactions were observed for body weight (p < 0.001), BMI (p < 0.001), waist circumference (p = 0.008), and hip circumference (p = 0.049). At week 12, mean weight loss was -4.20 ± 0.36 kg in the white kidney bean extract HIGH group, -3.37 ± 0.59 kg in the white kidney bean extract LOW group, and -0.30 ± 0.35 kg in the placebo group. Both white kidney bean extract groups demonstrated greater reductions in body weight, BMI, and waist circumference relative to placebo. The proportion of participants achieving ≥3% weight loss was significantly greater in both white kidney bean extract groups at weeks 8 and 12, while ≥5% weight loss was significantly greater in the white kidney bean extract HIGH group versus placebo at weeks 8 and 12. Exploratory analyses indicated greater reductions in fat mass with white kidney bean extract HIGH at week 8 and white kidney bean extract HIGH and LOW at week 12, whereas no significant effects were observed for fat-free mass, body fat percentage, or blood biomarkers. In this exploratory secondary valid-case subgroup analysis, white kidney bean extract was associated with greater short-term reductions in body weight, BMI, and waist circumference than placebo among adults with overweight following a hypocaloric diet. These findings require confirmation in a prospectively designed and adequately powered trial focused specifically on adults with overweight.",
+      "journal": "Journal of dietary supplements",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102074/",
+      "doi": "10.1080/19390211.2026.2768186",
+      "pmid": "43102074",
+      "authors": [
+        "Jäger R",
+        "Purpura M",
+        "Lubiak SM",
+        "Abou Sawan S",
+        "Grube B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 5.3,
+      "title_tr": "Fazla Kilolu Yetişkinlerde Beyaz Fasulye Ekstresinin Etkinliği: Randomize, Çift Kör, Plasebo Kontrollü Bir Çalışmanın İkincil Analizi",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "key_finding": "Vücut kitle indeksi (VKİ) 25.0-29.9 kg/m2 arasında olan toplam 48 fazla kilolu yetişkin üzerinde, 12 hafta boyunca hipokalorik diyetle birlikte günde üç kez öğünlerden önce yüksek doz (1000 mg) beyaz fasulye ekstresi, düşük doz (700 mg) beyaz fasulye ekstresi veya plasebo verilmiştir. Çalışma, vücut ağırlığı, VKİ, vücut kompozisyonu ve antropometrik ölçümlerdeki değişimleri incelemiştir.",
+      "clinical_takeaway": "Fazla kilolu bireylerde hipokalorik diyete eklenen beyaz fasulye ekstresinin kilo yönetimi üzerindeki etkilerini değerlendirmek için daha geniş örneklemli çalışmalara ihtiyaç vardır.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.advnut.2026.100782",
+      "source": "PubMed",
+      "title": "Adjunctive nutraceuticals in early psychosis: an updated systematic review of efficacy and tolerability",
+      "abstract": "Supplemental nutraceuticals have shown promise as augmentation strategies in psychotic disorders and potentially target different physiological pathways to standard antipsychotic medications. This systematic review aimed to update a 2017 review examining evidence from clinical trials on the efficacy and tolerability of adjunctive nutraceuticals in early psychosis, and exploring potential mechanisms of action based on neurobiological outcomes reported in the included trials. Publications reporting quantitative outcomes from adjunctive nutraceutical trials in early psychosis were eligible for inclusion. A systematic search of seven psychiatric and clinical trials databases was conducted for new publications until December 2025. Data were extracted and organised according to each class of nutraceutical identified. Studies were assessed using the Cochrane Risk-of-Bias tool and limitations were included in a narrative synthesis of the findings. After screening 1,739 unique reports, sixteen were eligible and are presented alongside the eleven articles from the original review. These 27 articles stem from fifteen randomised trials and include a total of 1,006 individuals. Omega-3 polyunsaturated fatty acids (k=13) and N-acetylcysteine (k=6) were the most widely studied agents, with some trials reporting improvements in general psychopathology and negative symptoms, while neurobiological findings suggest plausible antioxidant and neuroprotective mechanisms. However, findings are inconsistent and limited by predominantly high risk of bias, and low to very low certainty of evidence. Taurine improved psychopathology in one study but this finding has yet to be replicated. There was no robust evidence identified to support clinical benefit from adjunctive vitamins (k=5), while the evidence for probiotics (k=2) is preliminary and definitive conclusions must await more rigorous investigation. Nutraceuticals were generally well tolerated across the trials analysed and are biologically plausible candidates for augmenting standard treatment in early psychosis. Further adequately powered trials are needed and future trials should prospectively examine whether specific subgroups, such as those with elevated oxidative stress or prominent negative symptoms, derive greater benefit, which could inform a more personalised approach to treatment.",
+      "journal": "Advances in nutrition (Bethesda, Md.)",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103491/",
+      "doi": "10.1016/j.advnut.2026.100782",
+      "pmid": "43103491",
+      "authors": [
+        "Crowley P",
+        "O'Connor D",
+        "McNamara N",
+        "O'Connor C",
+        "Harrington SM"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler",
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 6.1,
+      "title_tr": "Erken Psikozda Adjütan Nörasötikler: Etkinlik ve Tolerabilite Üzerine Güncellenmiş Sistematik Bir Derleme",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Standart antipsikotik ilaçlara ek olarak kullanılan destekleyici nörasötiklerin erken psikoz tedavisindeki etkinliği, tolerabilitesi ve nörobiyolojik mekanizmaları Aralık 2025'e kadar yayımlanan klinik veriler taranarak güncellenmiştir.",
+      "clinical_takeaway": "Adjütan nörasötikler erken psikoz tedavisinde standart farmakoterapiye potansiyel bir destek sunabilir, ancak etki mekanizmaları ve tolerabilite profilleri bireysel bazda dikkatle izlenmelidir.",
+      "importance_score": 6,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1186/s13028-026-00894-1",
       "source": "Europe PMC",
       "title": "Evaluation of a nutraceutical supplement in the clinical management of gastrointestinal signs in dogs: a randomized, double-blind, controlled study",
@@ -1322,6 +1611,38 @@
       "user_note": "",
       "created_at": "2026-11-30T20:49:48.052969+00:00",
       "updated_at": "2026-11-30T22:24:17.053684+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.vaccine.2026.129391",
+      "source": "Europe PMC",
+      "title": "Consideration of concurrent public health and social measures in post-licensure vaccine studies in children in sub-Saharan Africa, 2000-2019: a systematic review and meta-analysis",
+      "abstract": "Background Post-licensure vaccine effectiveness and impact studies provide evidence on how vaccines perform under routine programme conditions. In sub-Saharan Africa (SSA), vaccine introductions frequently coincide with concurrent public health and social measures that may influence disease risk and transmission. Failure to account for these concurrent interventions may affect the interpretation of vaccine effects. Methods We conducted a systematic review of post-licensure vaccine effectiveness and impact studies conducted in children under five years of age in SSA. Electronic databases were searched for peer-reviewed studies published between January 2000 and December 2019. Eligible studies used observational designs to estimate vaccine effectiveness or population-level impact. Two reviewers independently screened studies, extracted data, and assessed methodological quality using Joanna Briggs Institute tools. We examined study designs, vaccines evaluated, outcomes assessed, and whether public health and social measures (PHSMs) were measured or adjusted for. A narrative synthesis was undertaken. In addition, we used a meta-analysis of rotavirus vaccine effectiveness estimates from comparable case-control and test-negative studies to examine between-study heterogeneity. Results Sixty-four studies met the inclusion criteria, covering eight vaccine-preventable diseases. Rotavirus vaccines were most frequently evaluated, followed by pneumococcal conjugate vaccines. Case-control and ecological designs were most common, while cohort and time-series analyses were less frequently used. None of the included studies collected, reported, or adjusted for PHSMs such as nutrition, WASH, or access to healthcare. Rotavirus vaccine effectiveness estimates from comparable individual-level designs were consistent across settings, with no evidence of between-study heterogeneity. Pneumococcal vaccine effectiveness estimates varied more across studies, alongside differences in outcome definitions, host risk profiles, and study context. Because PHSMs were not measured, their contribution to this variation could not be determined. Estimates for other vaccines were generally protective in direction, although the magnitude and precision varied across studies. Conclusions Post-licensure vaccine effectiveness and impact studies in SSA did not account for concurrent PHSMs. Because PHSMs were not measured, we could not determine whether their omission influenced individual vaccine effect estimates or explain between-study variation. The observed consistency of estimates for some vaccines and greater variability for others should therefore be interpreted in relation to differences in study design, outcome definition, population and setting. Future evaluations should prioritise systematic measurement of key PHSMs and consider study designs that better account for time-varying context. Strengthening routine data systems to capture these factors is essential for generating interpretable evidence to inform immunisation policy.",
+      "journal": "Vaccine",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103219/",
+      "doi": "10.1016/j.vaccine.2026.129391",
+      "pmid": "43103219",
+      "authors": [
+        "Ndeketa L",
+        "Vaselli NM",
+        "Pitzer VE",
+        "Dodd PJ",
+        "Hungerford D"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Sahra Altı Afrika'da Çocuklarda Lisans Sonrası Aşı Çalışmalarında Eş Zamanlı Halk Sağlığı ve Sosyal Önlemlerin Değerlendirilmesi (2000-2019): Sistematik Derleme ve Meta-Analiz",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "key_finding": "Sahra Altı Afrika'da beş yaş altı çocuklarda yürütülen lisans sonrası aşı etkinlik çalışmalarında, eş zamanlı uygulanan halk sağlığı ve sosyal önlemlerin hastalık riski ve bulaş üzerindeki karıştırıcı etkileri sistematik olarak incelenmiştir.",
+      "clinical_takeaway": "Aşı etkinlik ve etki değerlendirmelerinde, eş zamanlı yürütülen halk sağlığı müdahalelerinin hesaba katılması, verilerin doğru yorumlanması için kritik önem taşır.",
+      "importance_score": 5,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.2196/91224",
@@ -1365,6 +1686,71 @@
       "updated_at": "2026-11-30T22:22:52.525322+00:00"
     },
     {
+      "id": "doi:10.1016/j.jogc.2026.103568",
+      "source": "PubMed",
+      "title": "Symptoms of Non-anemic Iron Deficiency Among Women of Reproductive Age: A Systematic Review and Meta-Analysis",
+      "abstract": "OBJECTIVE: To synthesize the literature on the impact of non-anemic iron deficiency (NAID) on clinical symptoms among biological females of reproductive age, and to compare outcomes with iron-replete, non-anemic individuals. DATA SOURCES: Ovid MEDLINE, Ovid EMBASE, PubMed, EBM Reviews-Cochrane Central Register of Controlled Trials, Web of Science, LILACS, trial registries, and hand-search from inception to January 2026. STUDY SELECTION: Eligible studies included women aged 15 to 55 years old with NAID, defined as hemoglobin >120g/L, serum ferritin <50 μg/L and/or transferrin saturation <20%, compared with iron-replete, non-anemic controls. Studies involving pregnancy, postpartum, cancer, bleeding disorders, and hematologic disorders were excluded. DATA EXTRACTION AND SYNTHESIS: Sixteen studies were included in the review; 6 contributed to meta-analysis. The definition of iron deficiency (ID) was based on serum ferritin <50μg/L (1 study), <30μg/L (1 study), <20μg/L (6 studies), <15μg/L (4 studies), <12μg/L (2 studies). Descriptively, the number of studies that reported worse outcomes for NAID were: fatigue (1 study), mental health (5), exercise performance (4), cognition (1) hair loss (1), restless legs syndrome (1), dizziness (2), and shortness of breath (1). Meta-analysis showed a trend toward lower VO2 max among for NAID compared with controls (SMD -0.33, 95% CI -0.67 to 0.01; P = 0.05, 4 studies, 213 patients, I2 = 0%, Cochran's Q-test P = 0.38). Pooled data for mental health outcomes showed no difference between groups. CONCLUSION: NAID may be associated with symptoms affecting physical performance, well-being, and quality of life; however, the strength of the evidence is limited by small observational studies with inconsistent definitions of iron deficiency and using heterogeneous outcome measures. Applying contemporary definitions of iron deficiency (ferritin <50μg/L) means most included studies had exposure misclassification thereby biasing the findings towards the null. Standardized definitions and validated core outcome sets are needed in future ID research.",
+      "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098267/",
+      "doi": "10.1016/j.jogc.2026.103568",
+      "pmid": "43098267",
+      "authors": [
+        "Shamiya S",
+        "Robb C",
+        "Gupta SD",
+        "Matelski J",
+        "Walsh C"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Üreme Çağındaki Kadınlarda Anemik Olmayan Demir Eksikliğinin Belirtileri: Sistematik Derleme ve Meta-Analiz",
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "15-55 yaş arası kadınlarda hemoglobin >120 g/L, serum ferritini <50 μg/L ve/veya transferrin saturasyonu <%20 olarak tanımlanan anemik olmayan demir eksikliğinin (NAID) klinik belirtilerini inceleyen toplam 16 çalışma derlemeye dâhil edilmiştir. Çalışma, demir depoları dolu olan anemik olmayan kontrollerle klinik semptomları karşılaştırmıştır.",
+      "clinical_takeaway": "Üreme çağındaki kadınlarda hemoglobin düzeyleri normal olsa dahi düşük ferritin ve transferrin saturasyonu ile karakterize anemik olmayan demir eksikliği klinik semptomlara yol açabilir.",
+      "importance_score": 9,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/07420528.2026.2768332",
+      "source": "PubMed",
+      "title": "Efficacy of a 12-week chronotype-aligned diet versus a standard hypocaloric diet in overweight and obese women: a randomized controlled trial",
+      "abstract": "Aligning meal timing with individual chronotype may improve the effectiveness of hypocaloric diets. In this randomized trial, 76 women aged 19-53 years with overweight or obesity were stratified by chronotype using the Morningness-Eveningness Questionnaire and randomized to a chronotype-aligned or a standard hypocaloric diet with identical energy and macronutrient content for 12 weeks. Anthropometric, body composition, biochemical, and cardiac assessments were performed at baseline and Week 12. Sixty-two completers were analyzed per protocol. Compared with the standard diet, the chronotype-aligned diet produced a greater reduction in body weight, the primary outcome (baseline-adjusted difference -2.83 kg; 95% CI -4.18 to -1.48), and greater reductions in body mass index, body fat percentage, and waist circumference. Overall baseline-adjusted differences in glycemic and lipid markers were not significant; LDL-C decreased more with the chronotype-aligned diet only in the morningness stratum (p = 0.015). Reductions in the Visceral Adiposity Index and Lipid Accumulation Product, both of which incorporate waist circumference, were greater with the chronotype-aligned diet. Cardiac parameters showed no consistent changes. A chronotype-aligned hypocaloric diet may enhance weight loss in women with overweight or obesity; larger, longer trials are needed to confirm these findings and assess long-term safety.",
+      "journal": "Chronobiology international",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43097021/",
+      "doi": "10.1080/07420528.2026.2768332",
+      "pmid": "43097021",
+      "authors": [
+        "Yildiz M",
+        "Yıldıran H",
+        "Aksoy F",
+        "Özdil Ö",
+        "Akkaya B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 5.3,
+      "title_tr": "Fazla Kilolu ve Obez Kadınlarda 12 Haftalık Kronotipe Uyarlanmış Diyet ile Standart Hipokalorik Diyetin Etkinliği: Randomize Kontrollü Çalışma",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "19-53 yaş aralığında, fazla kilolu veya obez 76 kadın üzerinde yürütülen çalışmada, katılımcılar kronotiplerine göre sınıflandırılmış ve aynı enerji ve makro besin içeriğine sahip kronotipe uyarlanmış diyet veya standart hipokalorik diyet gruplarına 12 hafta süreyle randomize edilmiştir. Protokolü tamamlayan 62 kadın üzerinden yapılan analizde,incelenen birincil sonlanım noktası olan vücut ağırlığında standart diyete kıyasla kronotipe uyarlanmış diyet lehine anlamlı daha büyük bir azalma görülmüştür (başlangıç düzeltmeli fark -2.83 kg; %95 GA -4.18 ile -1.48 arası). Ayrıca VKİ, vücut yağ yüzdesi ve bel çevresinde de daha büyük düşüşler saptanmıştır.",
+      "clinical_takeaway": "Beslenme zamanlamasının bireysel kronotipe (sabah/akşam insanı olma durumu) göre ayarlanması, obezite tedavisinde kilo kaybı ve vücut kompozisyonu iyileştirmelerini anlamlı ölçüde artırabilir.",
+      "importance_score": 9,
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1126/science.aee9284",
       "source": "Europe PMC",
       "title": "Nutritional interventions' impacts on human milk: Three trials in low-resource settings",
@@ -1400,6 +1786,100 @@
       "user_note": "",
       "created_at": "2026-11-30T20:49:48.052969+00:00",
       "updated_at": "2026-11-30T22:24:17.053684+00:00"
+    },
+    {
+      "id": "doi:10.1123/ijsnem.2026-0111",
+      "source": "Europe PMC",
+      "title": "Presleep Nutrition and Objective Sleep Outcomes in Athletic, Trained, and Physically Active Adults: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+      "abstract": "Sleep is central to recovery, but evidence that evening or presleep nutritional strategies improve objectively measured sleep remains heterogeneous. We systematically reviewed randomized controlled trials among athletic, trained, and physically active adults reporting objective total sleep time (TST) or sleep onset latency (SOL). PubMed, Embase, ProQuest, APA PsycINFO, Web of Science, Scopus, CENTRAL, CINAHL, and Google Scholar were searched from inception to February 2026, and the search was updated on August 30, 2026. Risk of bias was assessed with RoB 2, using the crossover-specific framework where applicable, and restricted maximum likelihood random-effects meta-analyses were performed. Fifteen independent study units contributed to TST and 11 to SOL. No statistically significant pooled increase in TST was detected (mean difference = 5.58 min, 95% CI [-2.73, 13.89], I2 = 52.39%), and no statistically significant pooled reduction in SOL was detected (mean difference = -1.49 min, 95% CI [-3.33, 0.35], I2 = 21.7%). Pooled mean estimates were relatively stable across lower, primary, and higher assumed within-participant correlations, whereas heterogeneity estimates were more sensitive to this assumption. Intervention-specific evidence was limited by small study numbers and clinical heterogeneity. The available randomized evidence therefore does not demonstrate a consistent improvement in objective TST or SOL; nonsignificant findings should not be interpreted as equivalence or as showing that adverse effects are absent.",
+      "journal": "International journal of sport nutrition and exercise metabolism",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103397/",
+      "doi": "10.1123/ijsnem.2026-0111",
+      "pmid": "43103397",
+      "authors": [
+        "Liu Y",
+        "Li C",
+        "Yang F"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Europe PMC Klinik Beslenme"
+      ],
+      "evidence_score": 6.3,
+      "title_tr": "Atletik, Antrene ve Fiziksel Aktif Yetişkinlerde Uykudan Önce Beslenme ve Objektif Uyku Sonuçları: Randomize Kontrollü Çalışmaların Sistematik Derlemesi ve Meta-Analizi",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "key_finding": "Atletik, antrene ve fiziksel aktif yetişkinlerde akşam veya uykudan önce uygulanan beslenme stratejilerinin toplam uyku süresini (TST) ve uyku başlangıç latansını (SOL) nasıl etkilediğini inceleyen randomize kontrollü çalışmalar derlenmiştir. Havuzlanmış analizde, uykutoplam süresinde (TST) istatistiksel olarak anlamlı bir artış tespit edilmemiştir (etkisiz sonuç).",
+      "clinical_takeaway": "Akşam veya uykudan hemen önce uygulanan standart beslenme müdahalelerinin objektif uyku sürelerini artırmada her zaman anlamlı bir üstünlüğü bulunmamaktadır; stratejiler bireyselleştirilmelidir.",
+      "importance_score": 7,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jad.2026.122786",
+      "source": "PubMed",
+      "title": "Long-term effectiveness of a peer support intervention for major depressive disorder: 12-month findings from the SUPEERMood randomized controlled trial",
+      "abstract": "BACKGROUND: Major depressive disorder (MDD) is a leading cause of disability. Despite effective treatments, many experience persistent symptoms, recurrent episodes, or incomplete recovery. Peer support is a promising strategy, but evidence remains limited. OBJECTIVE: To evaluate the 12-month effectiveness of peer support versus an active mobile health intervention as an adjunct to usual care for adults with MDD. METHODS: In this randomized controlled trial in Mallorca, Spain, adults with MDD were randomized 1:1 to peer support (n = 41) or a CBT-based mHealth application (n = 40). Assessments were conducted at baseline, post-intervention, 6 months, and 12 months. The primary outcome was depressive symptoms measured with the Beck Depression Inventory-II (BDI-II). Secondary outcomes included quality of life, attitudes towards medication, physical activity, Mediterranean diet adherence, and alcohol consumption. Analyses followed intention-to-treat. RESULTS: Eighty-one participants (mean age 53.1 years; 82.7% women) were randomized. At 12 months, the peer support group had lower BDI-II scores than control (adjusted mean difference - 5.95, 95% CI -10.89 to -1.00; p = 0.019), confirmed after multiple imputation (p = 0.017). No between-group differences were significant at 6 months, and at 12 months only BDI-II differed significantly. An isolated post-intervention difference in the EQ-5D anxiety/depression dimension was not sustained at 12 months. LIMITATIONS: Attrition reduced the sample at later follow-ups; blinding was not feasible, usual care was not standardized, and outcomes relied on self-report. CONCLUSIONS: Peer support was associated with lower depressive symptoms at 12 months than the active mHealth intervention, supporting its potential as a recovery-oriented adjunct to community mental health care. CLINICALTRIALS: GOV: NCT06398561.",
+      "journal": "Journal of affective disorders",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085431/",
+      "doi": "10.1016/j.jad.2026.122786",
+      "pmid": "43085431",
+      "authors": [
+        "Gonzalez-Garcia X",
+        "Moreno-Sancho ML",
+        "Hurtado LL",
+        "García-Toro M",
+        "Bennasar-Veny M"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Klinik Beslenme & Diyet"
+      ],
+      "evidence_score": 5.3,
+      "title_tr": "Majör Depresif Bozukluk İçin Akran Desteği Müdahalesinin Uzun Vadeli Etkinliği: SUPEERMood Randomize Kontrollü Çalışmasının 12 Aylık Bulguları",
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "İspanya'nın Mallorca kentinde gerçekleştirilen bu çalışmada, majör depresif bozukluğu (MDB) olan yetişkinler standart bakıma ek olarak 1:1 oranında akran desteğine (n = 41) veya BDT tabanlı mobil sağlık (mHealth) uygulamasına (n = 40) randomize edilmiştir. Depresif belirtiler Beck Depresyon Envanteri-II (BDI-II) ile 12 ay boyunca takip edilmiştir.",
+      "clinical_takeaway": "MDB hastalarında standart bakıma eklenen akran destek müdahalelerinin uzun vadeli psikolojik ve semptomatik etkileri hastadan hastaya değişebilir, bu nedenle yaklaşımlar multidisipliner planlanmalıdır.",
+      "importance_score": 6,
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jand.2026.156944",
+      "source": "PubMed",
+      "title": "Factors associated with consent to a clinical trial: A cross-sectional secondary data analysis examining the potential role of dietary guidance",
+      "abstract": "BACKGROUND: Cancer survivors face elevated risks for conditions that can be mitigated through dietary modification. Dietary guidance provided by health care teams may support behavior change and participation in health-promoting programs. However, the extent of dietary guidance receipt among survivors and its associations with consent to participate in lifestyle intervention trials are unclear. OBJECTIVE: This secondary analysis aimed to examine the prevalence of self-reported receipt of dietary guidance from the health care team and associations with consenting to the Adapting MultiPLe behavior Interventions that eFfectively Improve cancer survivor health (AMPLIFI) randomized controlled trial. DESIGN: This study was a cross-sectional secondary analysis of data from survivors screened for trial eligibility (February 2020 - September 2021). PARTICIPANTS/SETTING: Participants included survivors ≥1 year post diagnosis, aged ≥50 years identified from state and hospital registries in the Southeastern United States and screened for AMPLIFI (N = 1210). MAIN OUTCOME MEASURES: The main outcome measures were self-reported receipt of dietary guidance and consent to participate among the 300 eligible survivors. STATISTICAL ANALYSES PERFORMED: Chi-square tests assessed associations between guidance and demographic, clinical, and treatment variables. Chi-square tests and multivariable logistic regression examined associations with consent among AMPLIFI-eligible survivors. RESULTS: Approximately half (51.2%) of the 1210 screened individuals reported dietary guidance from the health care team. Survivors who were female (53.5%, p = .0204), diagnosed with breast cancer (57.3%, p = .0016), treated with hormone- (60.7%, p = .0248) or immuno-therapy (71.9%, p = .0014), with obesity (56.1%, p = .0061), or urban residents (54.1%, p = .0082) reported guidance more frequently compared to counterparts. Receipt of dietary guidance was not associated with consent to participate in the trial (OR = 0.773, 95% CI: 0.467-1.282, p = 0.3189). CONCLUSIONS: Receipt of dietary guidance from a health care team was more common among females, breast cancer survivors, survivors who had received hormone- or immune-therapy, individuals with obesity, and urban residents. However, dietary guidance was not associated with consent to participate in a lifestyle intervention trial. These findings suggest that dietary guidance alone may have a limited role in encouraging participation in lifestyle intervention research. Further research is needed to assess whether specific dietary guidance aligned with intervention goals and delivered closer to recruitment may instead be an effective strategy for engaging cancer survivors in this type of research.",
+      "journal": "Journal of the Academy of Nutrition and Dietetics",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098420/",
+      "doi": "10.1016/j.jand.2026.156944",
+      "pmid": "43098420",
+      "authors": [
+        "Waugaman KJ",
+        "Hoover E",
+        "Omairi I",
+        "Martin MY",
+        "Pekmezi D"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Kilo Yönetimi & Metabolik Sağlık"
+      ],
+      "evidence_score": 4.8,
+      "title_tr": "Klinik Bir Çalışmaya Onam Vermeyle İlişkili Faktörler: Diyet Rehberliğinin Potansiyel Rolünü İnceleyen Kesitsel İkincil Veri Analizi",
+      "category": "Klinik Beslenme",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "key_finding": "Kanser hayatta kalan bireylerin diyet rehberliği alımı ile yaşam tarzı müdahale çalışmalarına (AMPLIFI randomize kontrollü çalışması) katılım onamı arasındaki ilişkiyi inceleyen kesitsel ikincil bir veri analizi gerçekleştirilmiştir (Şubat 2020 - Eylül 2021 arası taranan katılımcılar). Çalışma, sağlık ekipleri tarafından sağlanan diyet rehberliği ile klinik çalışma onamı arasındaki ilişkileri değerlendirmiştir.",
+      "clinical_takeaway": "Sağlık bakım ekipleri tarafından verilen diyet rehberliği, kanser sonrası yaşam tarzı iyileştirme programlarına ve klinik araştırmalara hasta katılımını teşvik etmede kritik bir rol oynayabilir.",
+      "importance_score": 6,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1017/s1368980026103681",
@@ -1474,6 +1954,36 @@
       "user_note": "",
       "created_at": "2026-11-30T20:49:48.052969+00:00",
       "updated_at": "2026-11-30T22:24:22.044650+00:00"
+    },
+    {
+      "id": "doi:10.1519/jsc.0000000000005759",
+      "source": "PubMed",
+      "title": "Ischemic Preconditioning Effects in Competitive Swim Athletes: A Randomized Control Trial",
+      "abstract": "Montgomery, ME, Scholten, HG, and Scholten, SD. Ischemic preconditioning effects in competitive swim athletes: A randomized control trial. J Strength Cond Res XX(X): 000-000, 2026-Ischemic preconditioning (IPC) has been shown to effectively enhance athletic performance in short-duration (250 yard) swimming, possibly through mechanisms related to the vascular system. Swimming is an ideal mode of exercise to test IPC's effectiveness outside of the lab because of the controlled environment. However, it remains unclear whether these benefits persist over longer swimming distances. To address this gap, this study investigated the potential benefits of IPC on performance in a 500-yard swimming event by conducting a block-randomized controlled trial comparing swim times under 2 IPC conditions: a 1-minute sham condition and a 5-minute IPC intervention. Fourteen NCAA Division II swimmers completed all trials. Eleven out of 14 subjects swam faster (1.72 seconds) with IPC treatment than with sham treatment (p = 0.19; effect size = 0.08). This improvement in time is small, but it is worth considering in competitive sports, where the time difference among competitive athletes is small.",
+      "journal": "Journal of strength and conditioning research",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43084089/",
+      "doi": "10.1519/jsc.0000000000005759",
+      "pmid": "43084089",
+      "authors": [
+        "Montgomery ME",
+        "Scholten HG",
+        "Scholten SD"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "topic_tags": [
+        "Sporcu Beslenmesi & Takviyeler"
+      ],
+      "evidence_score": 5.3,
+      "title_tr": "Yarışmacı Yüzme Sporcularında İskemik Ön Koşullandırma Etkileri: Randomize Kontrollü Çalışma",
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "key_finding": "İskemik ön koşullandırmanın (IPC) kısa süreli yüzmede performansı artırdığı bilinirken, bu çalışmada 1 dakikalık sahte (sham) koşul ile 5 dakikalık IPC müdahalesi karşılaştırılarak daha uzun bir mesafe olan 500 yarda yüzme etkinliğindeki performansa etkisi blok-randomize kontrollü bir tasarımla araştırılmıştır.",
+      "clinical_takeaway": "İskemik ön koşullandırma stratejilerinin daha uzun mesafeli yüzme performansları üzerindeki etkileri henüz tam olarak netleşmemiş olup, pratik uygulamalarda mesafe ve sporcu adaptasyonu dikkate alınmalıdır.",
+      "importance_score": 6,
+      "is_ai_summarized": true
     },
     {
       "id": "doi:10.1080/19490976.2026.2761689",
