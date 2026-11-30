@@ -40,7 +40,7 @@ jobs:
       - name: Canlı tarama yap, Türkçeleştir ve mobil PWA oluştur
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}

@@ -79,11 +79,12 @@ def main() -> None:
     new_added = db.upsert_articles(selected)
     logger.info("Veritabanına %d yeni yüksek kanıtlı çalışma eklendi (toplam aday: %d).", new_added, len(selected))
 
-    # Veritabanındaki çevrilmemiş TÜM makaleleri paket paket Türkçeleştir
+    # Veritabanındaki çevrilmemiş TÜM makaleleri hızlı paketlerle Türkçeleştir
+    fast_settings = Settings(**{**base.__dict__, "gemini_model": "gemini-3.5-flash-lite"})
     total_translated = 0
     batch_num = 0
     while True:
-        untranslated_rows = db.list_untranslated(limit=10)
+        untranslated_rows = db.list_untranslated(limit=6)
         if not untranslated_rows:
             break
         batch_num += 1
@@ -105,14 +106,14 @@ def main() -> None:
             for r in untranslated_rows
         ]
         logger.info("Türkçeleştirme paketi #%d (%d çalışma) işleniyor...", batch_num, len(arts))
-        curated = batch_translate_and_summarize(arts, base, batch_size=10)
+        curated = batch_translate_and_summarize(arts, fast_settings, batch_size=6)
         saved = db.save_curated_summaries(curated, mark_ai=True)
         total_translated += saved
         logger.info("Paket #%d tamamlandı (%d kaydedildi, toplam: %d).", batch_num, saved, total_translated)
         if saved == 0:
-            logger.warning("Paket 0 kayıt döndürdü; sonsuz döngüyü önlemek için durduruluyor.")
+            logger.warning("Paket 0 kayıt döndürdü; durduruluyor.")
             break
-        time.sleep(1.0)
+        time.sleep(0.5)
 
     # Çevrilmemiş kalan varsa (API hatası yüzünden atlanan tekil kayıtlar) temiz tut
     stats = db.get_stats()
