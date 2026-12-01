@@ -62,7 +62,7 @@ class Article:
 
 @dataclass
 class CuratedArticle:
-    """Yapay zeka tarafından seçilip Türkçe klinik özet çıkarılan makale."""
+    """Yapay zeka tarafından seçilip PICO odaklı Türkçe klinik özet çıkarılan makale."""
 
     article: Article
     title_tr: str
@@ -72,3 +72,8 @@ class CuratedArticle:
     clinical_takeaway: str
     importance_score: int  # 1-10
     is_ai: bool = True
+    population: str = ""
+    intervention: str = ""
+    limitations: str = ""
+    tags: list[str] = field(default_factory=list)
+    prompt_version: str = "v2.0"

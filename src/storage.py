@@ -54,6 +54,11 @@ class ArticleStore:
                     is_ai_summarized INTEGER NOT NULL DEFAULT 0,
                     is_bookmarked INTEGER NOT NULL DEFAULT 0,
                     user_note TEXT NOT NULL DEFAULT '',
+                    population TEXT NOT NULL DEFAULT '',
+                    intervention TEXT NOT NULL DEFAULT '',
+                    limitations TEXT NOT NULL DEFAULT '',
+                    tags_json TEXT NOT NULL DEFAULT '[]',
+                    prompt_version TEXT NOT NULL DEFAULT 'v1.0',
                     created_at TEXT NOT NULL,
                     updated_at TEXT NOT NULL
                 );
@@ -73,6 +78,21 @@ class ArticleStore:
                     ON articles(is_bookmarked);
                 """
             )
+            # Mevcut veritabanları için güvenli şema göçü (migration)
+            existing_cols = {
+                row["name"]
+                for row in conn.execute("PRAGMA table_info(articles)").fetchall()
+            }
+            migrations = [
+                ("population", "TEXT NOT NULL DEFAULT ''"),
+                ("intervention", "TEXT NOT NULL DEFAULT ''"),
+                ("limitations", "TEXT NOT NULL DEFAULT ''"),
+                ("tags_json", "TEXT NOT NULL DEFAULT '[]'"),
+                ("prompt_version", "TEXT NOT NULL DEFAULT 'v1.0'"),
+            ]
+            for col_name, col_def in migrations:
+                if col_name not in existing_cols:
+                    conn.execute(f"ALTER TABLE articles ADD COLUMN {col_name} {col_def}")
 
     @staticmethod
     def _infer_category(article: Article) -> str:
@@ -199,6 +219,11 @@ class ArticleStore:
                         clinical_takeaway = ?,
                         importance_score = ?,
                         is_ai_summarized = ?,
+                        population = ?,
+                        intervention = ?,
+                        limitations = ?,
+                        tags_json = ?,
+                        prompt_version = ?,
                         updated_at = ?
                     WHERE id = ?
                     """,
@@ -210,6 +235,11 @@ class ArticleStore:
                         item.clinical_takeaway,
                         item.importance_score,
                         1 if mark_ai else 0,
+                        item.population,
+                        item.intervention,
+                        item.limitations,
+                        json.dumps(item.tags, ensure_ascii=False),
+                        item.prompt_version,
                         now,
                         cid,
                     ),
@@ -254,6 +284,11 @@ class ArticleStore:
             "is_ai_summarized": bool(row["is_ai_summarized"]),
             "is_bookmarked": bool(row["is_bookmarked"]),
             "user_note": row["user_note"],
+            "population": row["population"] if "population" in row.keys() else "",
+            "intervention": row["intervention"] if "intervention" in row.keys() else "",
+            "limitations": row["limitations"] if "limitations" in row.keys() else "",
+            "tags": json.loads(row["tags_json"] or "[]") if "tags_json" in row.keys() else [],
+            "prompt_version": row["prompt_version"] if "prompt_version" in row.keys() else "v1.0",
             "created_at": row["created_at"],
             "updated_at": row["updated_at"],
         }

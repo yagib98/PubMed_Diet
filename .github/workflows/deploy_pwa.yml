@@ -45,6 +45,9 @@ jobs:
           NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
           ELSEVIER_API_KEY: ${{ secrets.ELSEVIER_API_KEY }}
           RECIPIENT_NAME: ${{ vars.RECIPIENT_NAME || 'Dyt. Aydan Bilgin' }}
+          TELEGRAM_ALERT_BOT_TOKEN: ${{ secrets.TELEGRAM_ALERT_BOT_TOKEN }}
+          TELEGRAM_ALERT_CHAT_ID: ${{ secrets.TELEGRAM_ALERT_CHAT_ID }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
         run: |
           python scripts/build_static_site.py --fetch-live --days-back "${{ github.event.inputs.days_back || '5' }}" --max-new 16
 

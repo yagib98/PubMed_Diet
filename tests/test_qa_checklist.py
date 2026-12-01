@@ -318,3 +318,57 @@ def test_mobile_pwa_has_no_embedded_api_keys_and_has_disclaimer_and_deeplink():
     app_js = (static_dir / "app.js").read_text(encoding="utf-8")
     assert "#calisma=" in app_js
     assert "focusDeepLinkedArticle" in app_js
+    assert "formatApaCitation" in app_js
+    assert "formatVancouverCitation" in app_js
+
+    # HTML <-> JS statik ID bütünlüğü testi (null-reference çökmesini önler)
+    ids_in_html = set(re.findall(r'id="([^"]+)"', index_html))
+    ids_in_js = set(re.findall(r'getElementById\("([^"]+)"\)', app_js))
+    dynamic_ids = {"backToExploreBtn", "resetEmptyBtn"}
+    assert (ids_in_js - dynamic_ids) <= ids_in_html, f"Eksik HTML ID: {(ids_in_js - dynamic_ids) - ids_in_html}"
+
+
+def test_pico_v2_relevance_filter_and_copyright_safe_export():
+    """Alakasız makale reddi (clinical_nutrition_relevant=False) ve public pakette ham abstract olmaması."""
+    from scripts.build_static_site import _sanitize_public_article
+    from src.curator import _parse_pico_curated
+
+    art = Article(
+        source="ScienceDirect",
+        title="Effects of Fiber on Gut Microbiota",
+        abstract="Telifli orijinal İngilizce özet metni burada yer alır ve public JSON'a gitmemelidir.",
+        journal="Clinical Nutrition",
+        published_date="2026-12-01",
+        url="https://doi.org/10.1016/j.clnu.2026.01.001",
+        doi="10.1016/j.clnu.2026.01.001",
+    )
+
+    # Alakasız makale reddedilmeli
+    assert _parse_pico_curated(art, {"clinical_nutrition_relevant": False, "key_finding": "x"}) is None
+
+    # PICO v2.0 alanları doğru ayrıştırılmalı
+    parsed = _parse_pico_curated(
+        art,
+        {
+            "clinical_nutrition_relevant": True,
+            "title_tr": "Diyet Lifinin Bağırsak Mikrobiyotasına Etkisi",
+            "category": "Bağırsak & Mikrobiyota",
+            "evidence_level": "Meta-Analiz",
+            "population": "Sağlıklı yetişkinler (14 RKÇ, n=1.120)",
+            "intervention": "Günlük 15 g prebiyotik lif, 8 hafta",
+            "key_finding": "Bifidobacterium artışı anlamlı (p<0.001).",
+            "clinical_takeaway": "Günlük lif alımı kademeli artırılabilir.",
+            "limitations": "Kısa takip süresi (8 hafta)",
+            "tags": ["#Mikrobiyota", "Diyet Lifi"],
+            "importance_score": 9,
+        },
+    )
+    assert parsed is not None
+    assert parsed.prompt_version == "v2.0"
+    assert parsed.population.startswith("Sağlıklı")
+    assert parsed.limitations == "Kısa takip süresi (8 hafta)"
+    assert parsed.tags == ["Mikrobiyota", "Diyet Lifi"]
+
+    # Telif koruması: public JSON sözlüğünde 'abstract' anahtarı bulunmamalı!
+    public_dict = _sanitize_public_article({"id": art.canonical_id, "abstract": art.abstract, "title": art.title})
+    assert "abstract" not in public_dict

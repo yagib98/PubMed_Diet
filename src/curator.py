@@ -19,6 +19,7 @@ from src.models import Article, CuratedArticle
 logger = logging.getLogger(__name__)
 
 MIN_ABSTRACT_CHARS = 80
+PROMPT_VERSION = "v2.0"
 
 CANONICAL_CATEGORIES: tuple[str, ...] = (
     "Klinik Beslenme",
@@ -328,12 +329,49 @@ def _fallback_curate(candidates: list[Article], max_articles: int) -> list[Curat
     return curated
 
 
-CLINICAL_ACCURACY_RULES = """Klinik Doğruluk ve Kanıta Dayalı Özetleme Kuralları (KESİN UYULACAK):
-1. Örneklem sayısı (n=...), çalışma süresi, dozaj ve p-değeri / %95 güven aralığı (GA) özette geçiyorsa AYNEN ve DOĞRU aktar.
-2. Hedef popülasyonu ASLA aşırı genelleme (ör. "Tip 2 diyabetli postmenopozal kadınlar" üzerinde yapılan çalışmayı "tüm yetişkinler" diye yazma; tam grubu belirt).
-3. İstatistiksel olarak anlamlı OLMAYAN sonuçları (p > 0.05 veya "no significant difference") ASLA olumlu etki varmış gibi abartma; etkisiz/anlamsız olduğunu açıkça yaz.
-4. Yalnızca verilen başlık ve özetteki gerçek bulguları kullan; veride olmayan sayısal bilgi UYDURMA.
-5. Tüm alanlar %100 akıcı ve profesyonel Türkçe olsun."""
+def _clean_tags(raw_tags: object) -> list[str]:
+    if not isinstance(raw_tags, list):
+        return []
+    cleaned: list[str] = []
+    for t in raw_tags[:4]:
+        val = str(t or "").strip().lstrip("#")
+        if val and val not in cleaned:
+            cleaned.append(val[:28])
+    return cleaned
+
+
+def _parse_pico_curated(article: Article, item: dict, default_score: int = 7) -> CuratedArticle | None:
+    """Gemini PICO v2.0 JSON çıktısını güvenli şekilde CuratedArticle nesnesine çevirir."""
+    if item.get("clinical_nutrition_relevant") is False:
+        return None
+    key_finding = str(item.get("key_finding") or "").strip()
+    if not key_finding:
+        return None
+    return CuratedArticle(
+        article=article,
+        title_tr=str(item.get("title_tr") or article.title).strip(),
+        category=normalize_category(str(item.get("category") or "")),
+        evidence_level=normalize_evidence_level(str(item.get("evidence_level") or "")),
+        key_finding=key_finding,
+        clinical_takeaway=str(item.get("clinical_takeaway") or "").strip()
+        or "Klinik uygulama için orijinal hakemli yayını inceleyiniz.",
+        importance_score=_safe_int_score(item.get("importance_score"), default_score),
+        is_ai=True,
+        population=str(item.get("population") or "").strip()[:160],
+        intervention=str(item.get("intervention") or "").strip()[:180],
+        limitations=str(item.get("limitations") or "").strip()[:180],
+        tags=_clean_tags(item.get("tags")),
+        prompt_version=PROMPT_VERSION,
+    )
+
+
+CLINICAL_ACCURACY_RULES = """Klinik Doğruluk ve PICO Özetleme Kuralları (KESİN UYULACAK):
+1. Örneklem sayısı (n=...), çalışma süresi, dozaj ve p-değeri / %95 GA özette geçiyorsa AYNEN ve DOĞRU aktar.
+2. Hedef popülasyonu ASLA aşırı genelleme (ör. "Tip 2 diyabetli postmenopozal kadınlar" grubunu "tüm yetişkinler" diye yazma).
+3. İstatistiksel olarak anlamlı OLMAYAN sonuçları (p > 0.05) ASLA olumlu etki varmış gibi abartma; etkisiz olduğunu açıkça belirt.
+4. Kısıtlılık veya fonlama/çıkar çatışması (COI) özette geçiyorsa "limitations" alanına kısa tek satır olarak yaz; geçmiyorsa boş string ("") bırak, ASLA uydurma.
+5. Makale klinik beslenme / diyetetik ile açıkça ilgisizse (ör. beslenme dışı cerrahi/farmakoloji) "clinical_nutrition_relevant": false döndür.
+6. Tüm alanlar %100 akıcı Türkçe olsun."""
 
 
 def curate_and_summarize(
@@ -380,11 +418,16 @@ Yalnızca aşağıdaki şemaya uyan geçerli bir JSON dizisi döndür:
 [
   {{
     "id": 0,
+    "clinical_nutrition_relevant": true,
     "title_tr": "Profesyonel Türkçe başlık",
     "category": "Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye",
     "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Şemsiye Derleme | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma",
-    "key_finding": "Popülasyonu, müdahaleyi/dozajı, n sayısını ve istatistiksel sonuçları doğru aktaran 2-3 cümlelik Türkçe özet.",
-    "clinical_takeaway": "1-2 cümlelik 'Klinik Pratik Notu': Diyetisyen bu bulguyu danışan görüşmelerinde nasıl (ve hangi grupta) değerlendirebilir?",
+    "population": "Örneklem ve tam hedef grup (ör. Tip 2 diyabetli yetişkinler, 22 RKÇ, n=1.980)",
+    "intervention": "Müdahale, dozaj ve süre (ör. Günlük probiyotik takviyesi, ≥8 hafta)",
+    "key_finding": "Temel klinik bulgu ve p-değeri / %95 GA (1-2 net cümle)",
+    "clinical_takeaway": "Klinik Pratik Notu: Diyetisyen bu bulguyu danışan pratiğinde nasıl değerlendirebilir? (1-2 cümle)",
+    "limitations": "Özette geçiyorsa tek satır kısıtlılık veya fonlama/COI bilgisi; geçmiyorsa boş bırak (\"\")",
+    "tags": ["Diyabet", "Probiyotik"],
     "importance_score": 9
   }}
 ]
@@ -410,24 +453,11 @@ Aday Makaleler:
                 continue
             if idx < 0 or idx >= len(ranked) or idx in used_ids:
                 continue
-            key_finding = str(item.get("key_finding") or "").strip()
-            clinical_takeaway = str(item.get("clinical_takeaway") or "").strip()
-            if not key_finding:
+            parsed = _parse_pico_curated(ranked[idx], item, default_score=8)
+            if parsed is None:
                 continue
             used_ids.add(idx)
-            curated.append(
-                CuratedArticle(
-                    article=ranked[idx],
-                    title_tr=str(item.get("title_tr") or ranked[idx].title).strip(),
-                    category=normalize_category(str(item.get("category") or "")),
-                    evidence_level=normalize_evidence_level(str(item.get("evidence_level") or "")),
-                    key_finding=key_finding,
-                    clinical_takeaway=clinical_takeaway
-                    or "Detaylı metodoloji ve klinik uygulama için orijinal makaleyi inceleyiniz.",
-                    importance_score=_safe_int_score(item.get("importance_score"), 8),
-                    is_ai=True,
-                )
-            )
+            curated.append(parsed)
             if len(curated) >= settings.max_articles:
                 break
 
@@ -462,11 +492,16 @@ def summarize_single_article(article: Article, settings: Settings) -> CuratedArt
 
 Yalnızca aşağıdaki JSON nesnesini döndür:
 {{
+  "clinical_nutrition_relevant": true,
   "title_tr": "Profesyonel Türkçe başlık",
   "category": "Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye",
   "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Şemsiye Derleme | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma",
-  "key_finding": "Popülasyonu, müdahale/dozajı, örneklem sayısını ve istatistiksel sonuçları eksiksiz aktaran 3-4 cümlelik Türkçe özet.",
-  "clinical_takeaway": "2 cümlelik 'Klinik Pratik Notu': Diyetisyen danışan görüşmelerinde nasıl değerlendirebilir?",
+  "population": "Örneklem ve tam hedef popülasyon",
+  "intervention": "Müdahale, dozaj ve takip süresi",
+  "key_finding": "Temel klinik bulgu ve p-değeri / %95 GA (2-3 net cümle)",
+  "clinical_takeaway": "Klinik Pratik Notu (1-2 net cümle)",
+  "limitations": "Özette belirtilen kısıtlılık veya fonlama/COI (yoksa boş string)",
+  "tags": ["Etiket1", "Etiket2"],
   "importance_score": 9
 }}
 
@@ -486,18 +521,14 @@ Makale Bilgisi:
     items = _extract_json_array(raw)
     if not items:
         raise ValueError("Gemini geçerli özet JSON çıktısı üretemedi.")
-    data = items[0]
-
-    return CuratedArticle(
-        article=article,
-        title_tr=str(data.get("title_tr") or article.title).strip(),
-        category=normalize_category(str(data.get("category") or "")),
-        evidence_level=normalize_evidence_level(str(data.get("evidence_level") or "")),
-        key_finding=str(data.get("key_finding") or "").strip(),
-        clinical_takeaway=str(data.get("clinical_takeaway") or "").strip(),
-        importance_score=_safe_int_score(data.get("importance_score"), 8),
-        is_ai=True,
-    )
+    parsed = _parse_pico_curated(article, items[0], default_score=8)
+    if parsed is None:
+        # Tekil kullanıcı isteğinde relevance false gelse bile zorla üret
+        items[0]["clinical_nutrition_relevant"] = True
+        parsed = _parse_pico_curated(article, items[0], default_score=7)
+    if parsed is None:
+        raise ValueError("Gemini geçerli özet metni döndürmedi.")
+    return parsed
 
 
 def batch_translate_and_summarize(
@@ -538,11 +569,16 @@ Yalnızca şu JSON dizisini döndür:
 [
   {{
     "id": 0,
+    "clinical_nutrition_relevant": true,
     "title_tr": "Profesyonel Türkçe başlık",
     "category": "Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye",
     "evidence_level": "Klinik Kılavuz | Cochrane Derlemesi | Şemsiye Derleme | Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma | Hakemli Klinik Çalışma",
-    "key_finding": "Popülasyonu, örneklem/dozajı ve anlamlı/anlamsız sonuçları doğru aktaran 2-3 cümlelik Türkçe özet.",
-    "clinical_takeaway": "1-2 cümlelik Türkçe klinik pratik notu.",
+    "population": "Örneklem ve tam hedef grup (kısa, net)",
+    "intervention": "Müdahale, dozaj ve süre (kısa, net)",
+    "key_finding": "Temel klinik bulgu ve p-değeri / istatistiksel sonuç (1-2 net cümle)",
+    "clinical_takeaway": "Klinik pratik notu (1-2 net cümle)",
+    "limitations": "Özette geçiyorsa kısıtlılık/fonlama (yoksa boş string)",
+    "tags": ["Etiket1", "Etiket2"],
     "importance_score": 8
   }}
 ]
@@ -563,24 +599,9 @@ Makaleler:
                 except (TypeError, ValueError):
                     continue
                 if 0 <= idx < len(chunk):
-                    key_finding = str(item.get("key_finding") or "").strip()
-                    if not key_finding:
-                        continue
-                    results.append(
-                        CuratedArticle(
-                            article=chunk[idx],
-                            title_tr=str(item.get("title_tr") or chunk[idx].title).strip(),
-                            category=normalize_category(str(item.get("category") or "")),
-                            evidence_level=normalize_evidence_level(
-                                str(item.get("evidence_level") or "")
-                            ),
-                            key_finding=key_finding,
-                            clinical_takeaway=str(item.get("clinical_takeaway") or "").strip()
-                            or "Klinik değerlendirme için orijinal yayını inceleyiniz.",
-                            importance_score=_safe_int_score(item.get("importance_score"), 7),
-                            is_ai=True,
-                        )
-                    )
+                    parsed = _parse_pico_curated(chunk[idx], item, default_score=7)
+                    if parsed is not None:
+                        results.append(parsed)
         except Exception as exc:
             logger.warning("Toplu Türkçe çeviri paketi başarısız oldu (%d-%d): %s", start, start + len(chunk), exc)
     return results
