@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-01T22:20:09.729702+00:00",
-    "total_scanned": 180,
+    "updated_at": "2026-12-01T23:38:57.320421+00:00",
+    "total_scanned": 184,
     "by_source": {
       "ScienceDirect": 9,
       "Europe PMC": 52,
-      "PubMed": 119
+      "PubMed": 123
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.0"
@@ -846,6 +846,48 @@
         "Tip 2 Diyabet",
         "Bel Çevresi",
         "Antropometri"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/15502783.2026.2769222",
+      "source": "PubMed",
+      "title": "Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty",
+      "title_tr": "Boks Çalışmalarında Hızlı Kilo Kaybı: Büyüklük ve Kanıt Kesinliğine Dair Sistematik Bir Derleme ve Çok Düzeyli Meta-Analiz",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118392/",
+      "doi": "10.1080/15502783.2026.2769222",
+      "pmid": "43118392",
+      "pmcid": "",
+      "authors": [
+        "Sun Y",
+        "Zhang T",
+        "Yu Z",
+        "Li L",
+        "Han X"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "evidence_score": 6.6,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "population": "Boksörler (birincil modelde 202 katılımcı gözlemi: 137 erkek, 23 kadın, 42 katılımcının cinsiyeti belirtilmemiş)",
+      "intervention": "Kısa süreli vücut kütlesi kaybı (hızlı kilo düşme protokolleri)",
+      "key_finding": "Boksörlerde kısa süreli hızlı kilo kaybının büyüklüğü ve kanıt kesinliği incelenmiş olup, çakışan örneklemler nedeniyle net bir toplam katılımcı sayısı verilememiştir.",
+      "clinical_takeaway": "Sporcularda hızlı kilo kaybı yaygındır ancak metabolik ve fizyolojik riskler barındırdığından dikkatle yönetilmelidir.",
+      "limitations": "Çakışan örneklemler ve sınırlı veri setleri mevcuttur.",
+      "tags": [
+        "Hızlı Kilo Kaybı",
+        "Boks",
+        "Sporcu Beslenmesi",
+        "Meta-Analiz"
       ],
       "importance_score": 8,
       "prompt_version": "v2.0",
@@ -3227,6 +3269,44 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fpubh.2026.1948809",
+      "source": "PubMed",
+      "title": "Heart rate variability changes following exercise interventions in children and adolescents with overweight or obesity: a systematic review and meta-analysis",
+      "title_tr": "Fazla Kilolu veya Obez Çocuk ve Ergenlerde Egzersiz Müdahalelerini Takiben Kalp Hızı Değişkenliği Değişiklikleri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Frontiers in public health",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115257/",
+      "doi": "10.3389/fpubh.2026.1948809",
+      "pmid": "43115257",
+      "pmcid": "PMC13817145",
+      "authors": [
+        "Wu K",
+        "Song H"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Fazla kilolu veya obez çocuklar ve ergenler",
+      "intervention": "Çeşitli egzersiz reçetesi kategorileri",
+      "key_finding": "Egzersiz müdahalelerinin kalp hızı değişkenliği (HRV) üzerindeki ön-son değişimleri incelenmiştir.",
+      "clinical_takeaway": "Obez veya fazla kilolu çocuklarda egzersiz reçeteleri otonom sinir sistemi regülasyonunu (HRV) iyileştirmek için planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Kalp Hızı Değişkenliği",
+        "Obezite",
+        "Egzersiz",
+        "Çocuk Sağlığı"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s13668-026-00805-w",
       "source": "PubMed",
       "title": "What Do Australian Children and Adolescents Eat? A Systematic Review of Dietary Patterns and Adverse Health and Cognitive Outcomes",
@@ -3262,6 +3342,46 @@
       ],
       "importance_score": 8,
       "prompt_version": "v1.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1995686",
+      "source": "PubMed",
+      "title": "Protein-source foods and male semen quality, sperm function, and fertility outcomes: a systematic review",
+      "title_tr": "Protein Kaynağı Gıdalar ve Erkek Semen Kalitesi, Sperm Fonksiyonu ve Doğurganlık Sonuçları: Sistematik Bir Derleme",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115178/",
+      "doi": "10.3389/fnut.2026.1995686",
+      "pmid": "43115178",
+      "pmcid": "PMC13816758",
+      "authors": [
+        "Zhu W",
+        "Zhou Y",
+        "Wang P",
+        "Liu Q",
+        "Chen S"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Erkek katılımcılar (35 rapor)",
+      "intervention": "Farklı protein kaynağı gıdaların alımı, işlenme biçimleri ve gıda ikame modelleri",
+      "key_finding": "Protein kaynaklarının üreme sağlığı üzerindeki etkileri gıda kaynağına ve işleme yöntemine göre değişmektedir; semen kalitesindeki değişimlerin her zaman canlı doğum oranına yansımayabileceği belirtilmiştir.",
+      "clinical_takeaway": "Erkek doğurganlığı için diyet planlanırken sadece toplam protein miktarı değil, proteinin kaynağı ve işlenme düzeyi de dikkate alınmalıdır.",
+      "limitations": "Kantitatif havuzlama yapılmamış, yapılandırılmış anlatı sentezi kullanılmıştır.",
+      "tags": [
+        "Protein Kaynakları",
+        "Semen Kalitesi",
+        "Doğurganlık",
+        "Erkek Sağlığı"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
       "is_ai_summarized": true
     },
     {
@@ -5595,6 +5715,45 @@
       ],
       "importance_score": 8,
       "prompt_version": "v1.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s40795-026-01470-6",
+      "source": "PubMed",
+      "title": "Effect of nutrition interventions on quality of life and functional outcomes in patients with heart failure: a systematic review and meta-analysis of randomized controlled trials",
+      "title_tr": "Kalp Yetersizliği Hastalarında Beslenme Müdahalelerinin Yaşam Kalitesi ve Fonksiyonel Sonuçlara Etkisi: Randomize Kontrollü Çalışmaların Sistematik Derlemesi ve Meta-Analizi",
+      "journal": "BMC nutrition",
+      "published_date": "2026-09-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114618/",
+      "doi": "10.1186/s40795-026-01470-6",
+      "pmid": "43114618",
+      "pmcid": "",
+      "authors": [
+        "Towfig MF",
+        "Salih M",
+        "Ahmed M",
+        "Elkaoud M",
+        "Ali S"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Kalp yetersizliği olan yetişkin hastalar",
+      "intervention": "Oral beslenme müdahaleleri",
+      "key_finding": "Kalp yetersizliğinde oral beslenme stratejilerinin yaşam kalitesi ve fonksiyonel sonuçlar üzerindeki etkileri randomize kontrollü çalışmalar üzerinden derlenmiştir.",
+      "clinical_takeaway": "Kalp yetersizliği hastalarında sık görülen malnütrisyonun önlenmesi için bireyselleştirilmiş oral beslenme desteği klinik yönetimin ayrılmaz bir parçası olmalıdır.",
+      "limitations": "Klinik olarak farklı beslenme stratejilerinin çeşitliliği mevcuttur.",
+      "tags": [
+        "Kalp Yetersizliği",
+        "Klinik Beslenme",
+        "Yaşam Kalitesi",
+        "Malnütrisyon"
+      ],
+      "importance_score": 9,
+      "prompt_version": "v2.0",
       "is_ai_summarized": true
     },
     {
