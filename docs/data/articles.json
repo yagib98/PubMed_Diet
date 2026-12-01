@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-01T22:19:21.428310+00:00",
-    "total_scanned": 166,
+    "updated_at": "2026-12-01T22:20:09.729702+00:00",
+    "total_scanned": 180,
     "by_source": {
       "ScienceDirect": 9,
-      "Europe PMC": 50,
-      "PubMed": 107
+      "Europe PMC": 52,
+      "PubMed": 119
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.0"
@@ -922,6 +922,85 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1515/hmbci-2026-0083",
+      "source": "PubMed",
+      "title": "Vitamin D supplementation-associated hypercalcemia in granulomatous diseases: a systematic review of the 25(OH)D-1,25(OH)2D patterns",
+      "title_tr": "Granülomatöz Hastalıklarda D Vitamini Takviyesine Bağlı Hiperkalsemi: 25(OH)D ve 1,25(OH)2D Düzenlerinin Sistematik Derlemesi",
+      "journal": "Hormone molecular biology and clinical investigation",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114053/",
+      "doi": "10.1515/hmbci-2026-0083",
+      "pmid": "43114053",
+      "pmcid": "",
+      "authors": [
+        "Nadeem S",
+        "Nadeem R",
+        "Nadeem N"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "n=16 granülomatöz hastalıklı hasta (12 çalışma)",
+      "intervention": "D vitamini takviyesi sonrasında hiperkalsemi geliştiren granülomatöz hastatların biyokimyasal örüntülerinin incelenmesi",
+      "key_finding": "Analize alınan 10/10 hastanın başlangıç 25-hidroksivitamin D konsantrasyonlarının 20 ng/mL altında olduğu ve takviye sonrası yeni veya kötüleşen hiperkalsemi geliştiği tespit edilmiştir.",
+      "clinical_takeaway": "Granülomatöz hastalıklarda ekstrarenal dönüşüm nedeniyle düşük 25(OH)D düzeyleri aktif D vitamini durumunu yansıtmayabilir; D vitamini takviyesi dikkatle ve kalsiyum takibiyle yapılmalıdır.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "Hiperkalsemi",
+        "Granülomatöz Hastalık",
+        "Mikronütrisyon"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s00520-026-11541-w",
+      "source": "PubMed",
+      "title": "Effects of Mind-Body Medicine on endocrine therapy-related side effects in women with breast cancer: a randomized controlled trial",
+      "title_tr": "Meme Kanserli Kadınlarda Zihin-Beden Tıbbının Endokrin Tedavi İlişkili Yan Etkilerine Etkisi: Randomize Kontrollü Çalışma",
+      "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113798/",
+      "doi": "10.1007/s00520-026-11541-w",
+      "pmid": "43113798",
+      "pmcid": "",
+      "authors": [
+        "Haller H",
+        "Kohl-Heckl WK",
+        "Özdemir Z",
+        "Paul A",
+        "Lange S"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "IM"
+      ],
+      "evidence_score": 5.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "n=68 meme kanserli kadın (yaş ortalaması 54.7 ± 9.3, TNM evre I-III, endokrin tedavi alan)",
+      "intervention": "11 hafta boyunca haftalık 6.5 saatlik MICOM onkoloji grup seansları (farkındalık, yoga/egzersiz, beslenme, tamamlayıcı öz bakım, bilişsel yeniden yapılandırma, auriküler akupunktur",
+      "key_finding": "Birincil sonuç ölçütü menopoz derecelendirme ölçeği (MRS) ile değerlendirilmiş olup, müdahale grubundaki klinik etkiler takip edilmiştir; ancak özette net p değeri verilmemiştir.",
+      "clinical_takeaway": "Meme kanseri tedavisinde medikal beslenme tedavisini de içeren bütüncül zihin-beden yaklaşımları, endokrin tedavinin yan etkilerini yönetmede ve yaşam kalitesini artırmada destekleyici bir rol oynayabilir.",
+      "limitations": "",
+      "tags": [
+        "Meme Kanseri",
+        "Onkoloji Beslenmesi",
+        "Zihin-Beden Tıbbı",
+        "RCT"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1002/jcsm.70445",
       "source": "Europe PMC",
       "title": "Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity",
@@ -1117,6 +1196,46 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1111/ggi.70939",
+      "source": "PubMed",
+      "title": "Associated Factors and Prediction Models for Frailty in Maintenance Hemodialysis Patients: A Systematic Review and Meta-Analysis",
+      "title_tr": "İdame Hemodiyaliz Hastalarında Kırılganlık İçin İlişkili Faktörler ve Tahmin Modelleri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Geriatrics & gerontology international",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116904/",
+      "doi": "10.1111/ggi.70939",
+      "pmid": "43116904",
+      "pmcid": "",
+      "authors": [
+        "Luo S",
+        "Jiang J",
+        "Zou J",
+        "Yuan H"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "n=14.986 yetişkin idame hemodiyaliz hastası (26 çalışma)",
+      "intervention": "İdame hemodiyaliz hastalarında kırılganlıkla ilişkili faktörlerin ve tahmin modellerinin sistematik değerlendirilmesi",
+      "key_finding": "Çalışmada hemodiyaliz hastalarındaki kırılganlık risk faktörleri ve AUC (eğri altındaki alan) değerleri incelenmiş olup, klinik heterojenite nedeniyle spesifik istatistiksel sonuçlar özet metninde tam olarak rakamsal verilmemiştir.",
+      "clinical_takeaway": "Hemodiyaliz hastalarında kırılganlığın erken tespiti ve yönetimi için multidisipliner beslenme ve yaşam tarzı stratejileri kritik önem taşımaktadır.",
+      "limitations": "Klinik ve metodolojik heterojenite mevcut olup fonlama bilgisi özette geçmemektedir.",
+      "tags": [
+        "Hemodiyaliz",
+        "Kırılganlık",
+        "Meta-Analiz",
+        "Klinik Beslenme"
+      ],
+      "importance_score": 7,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.3349/ymj.2026.0075",
       "source": "PubMed",
       "title": "Nutritional Modification of Air Pollution Effects on Cardiometabolic and Cognitive Health: A Systematic Review",
@@ -1266,6 +1385,127 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1007/s00394-026-04168-4",
+      "source": "PubMed",
+      "title": "Bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management: a randomized, placebo-controlled, clinical trial",
+      "title_tr": "Primer Sklerozan Kolanjit Varlığında ve Yokluğunda Ülseratif Kolit Tedavisinde Bromelain Takviyesi: Randomize, Plasebo Kontrollü Klinik Çalışma",
+      "journal": "European journal of nutrition",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111620/",
+      "doi": "10.1007/s00394-026-04168-4",
+      "pmid": "43111620",
+      "pmcid": "",
+      "authors": [
+        "Samieyan R",
+        "Sadeghi A",
+        "Pasand MJ",
+        "Rahmanian M",
+        "Mohammadi P"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 8.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "n=70 ülseratif kolit hastası (primer sklerozan kolanjiti olan ve olmayanlar)",
+      "intervention": "8 hafta boyunca günde 600 mg bromelain veya aynı miktarda plasebo takviyesi",
+      "key_finding": "Bromelain takviyesinin ülseratif kolit hastalarında inflamatuar ve klinik parametrelerde (TNF-α, hs-CRP, TAC, bilirubin, fekal kalprotektin, IBDQ ve SCCAI skorları) anlamlı düzeyde azalma/iyileşme sağladığı gösterilmiştir (p < 0.05).",
+      "clinical_takeaway": "Proteolitik bir enzim olan bromelain, ülseratif kolit tedavisinde inflamasyonu azaltmak ve klinik semptomları iyileştirmek için umut vadeden güvenli bir destekleyici takviye seçeneği olabilir.",
+      "limitations": "",
+      "tags": [
+        "Bromelain",
+        "Ülseratif Kolit",
+        "İnflamatuar Bağırsak Hastalı",
+        "Klinik Beslenme"
+      ],
+      "importance_score": 9,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.advnut.2026.100783",
+      "source": "PubMed",
+      "title": "Does Neutropenic Diet Increase Gastrointestinal Complications in Haematopoietic Stem Cell Transplant Recipients? A Systematic Review and Meta-analysis",
+      "title_tr": "Nötropenik Diyet Hematopoietik Kök Hücre Nakli Alıcılarında Gastrointestinal Komplikasyonları Artırır mı? Sistematik Derleme ve Meta-Analiz",
+      "journal": "Advances in nutrition (Bethesda, Md.)",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112967/",
+      "doi": "10.1016/j.advnut.2026.100783",
+      "pmid": "43112967",
+      "pmcid": "",
+      "authors": [
+        "Mandal S",
+        "Maji M",
+        "Dhali A",
+        "Miller L",
+        "Mohan AK"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "IM"
+      ],
+      "evidence_score": 6.6,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "Hematopoietik kök hücre nakli (HSCT) geçiren çocuk ve yetişkin hastalar",
+      "intervention": "Nötropenik diyetin serbest veya gıda güvenliği temelli diyetlerle karşılaştırılması",
+      "key_finding": "Nötropenik diyetin enfeksiyon, akut graft-versus-host hastalığı (GVHD) ve diğer gastrointestinal/beslenme sonuçları üzerindeki etkileri incelenmiş, mevcut kanıtların sınırlı olduğu vurgulanmıştır.",
+      "clinical_takeaway": "Hematopoietik kök hücre nakli sonrasında mikrobiyal maruziyeti azaltmak için yaygın olarak kullanılan nötropenik diyetin sınırlı kanıt sunması nedeniyle, hastaya özgü daha esnek ve gıda güvenliğine dayalı diyet yaklaşımları değerlendirilmelidir.",
+      "limitations": "Destekleyici kanıtların sınırlı olması.",
+      "tags": [
+        "Nötropenik Diyet",
+        "Kök Hücre Nakli",
+        "Onkoloji Beslenmesi",
+        "Meta-Analiz"
+      ],
+      "importance_score": 9,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.chom.2026.11.007",
+      "source": "PubMed",
+      "title": "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized controlled trial",
+      "title_tr": "Fazla Vücut Ağırlığına Sahip Yetişkinlerde Diyet Lifine Fermantasyondan Bağımsız ve Mikrobiyota Bağlantılı Bireyselleştirilmiş Klinik Yanıtlar: Bir Randomize Kontrollü Çalışma",
+      "journal": "Cell host & microbe",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112835/",
+      "doi": "10.1016/j.chom.2026.11.007",
+      "pmid": "43112835",
+      "pmcid": "",
+      "authors": [
+        "Armet AM",
+        "Li F",
+        "Deehan EC",
+        "Nikolaeva DD",
+        "Delannoy-Bruno O"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "IM"
+      ],
+      "evidence_score": 5.9,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Fazla vücut ağırlığına sahip 195 yetişkin",
+      "intervention": "6 haftalık paralel kollu randomize kontrollü çalışmada fermente akasya zamkı (AG), dirençli nişasta tip IV (RS4) ve fermente olmayan mikrokristalin selüloz karşılaştırması",
+      "key_finding": "AG ve RS4 bağırsak mikrobiyotasında yapıya özgü değişimler ile kısa zincirli yağ asitlerinde oynamalar yapsa da bu değişimler fizyolojik sonuçlarla ilişkili bulunmamış ve hiçbir lif kardiyometabolik belirteçleri iyileştirmemiştir; tüm kollarda bağırsak enflamasyonu, bağırsak bariyer fonksiyonu ve tokluk iyileşmiştir.",
+      "clinical_takeaway": "Diyet lifi takviyelerinin kardiyometabolik belirteçler üzerindeki etkilerinin fermantasyondan bağımsız mekanizmalar içerebileceği ve bireysel farklılıklar gösterebileceği unutulmamalıdır.",
+      "limitations": "",
+      "tags": [
+        "Diyet Lifi",
+        "Bağırsak Mikrobiyotası",
+        "Kardiyometabolik Sağlık",
+        "Fermantasyon"
+      ],
+      "importance_score": 9,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/nutrit/nuag172",
       "source": "Europe PMC",
       "title": "Effect of Fermented Food Consumption on the Gut Microbiota and Intestinal Health Markers in Women: A Systematic Review of Randomized Trials",
@@ -1297,6 +1537,86 @@
       "limitations": "",
       "tags": [
         "Mikrobiyota"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1111/dom.71608",
+      "source": "Europe PMC",
+      "title": "Comparative Gastrointestinal Safety of CagriSema, Survodutide, Mazdutide, Retatrutide and Cotadutide in Adults With Overweight or Obesity: A Systematic Review and Network Meta-Analysis",
+      "title_tr": "Fazla Kilolu veya Obez Yetişkinlerde CagriSema, Survodutide, Mazdutide, Retatrutide ve Cotadutide'in Karşılaştırmalı Gastrointestinal Güvenliği: Bir Sistematik Derleme ve Ağ Meta-Analizi",
+      "journal": "Diabetes, obesity & metabolism",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114904/",
+      "doi": "10.1111/dom.71608",
+      "pmid": "43114904",
+      "pmcid": "",
+      "authors": [
+        "Akram HT",
+        "Khan BW",
+        "Amjad MM",
+        "Qazi TI",
+        "Yahya M"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Fazla kilolu veya obez yetişkinler",
+      "intervention": "CagriSema, retatrutide, survodutide, mazdutide, cotadutide ve plasebo",
+      "key_finding": "Çalışmada 19 randomize kontrollü çalışma dahil edilmiş olup, GLP-1 tabanlı çoklu agonistlerin gastrointestinal advers olayları (bulantı ve ishal) risk oranları (RR) ve %95 güven aralıkları (GA) ile ağ meta-analizi yöntemiyle karşılaştırılmıştır.",
+      "clinical_takeaway": "Obezite tedavisinde kullanılan yeni nesil GLP-1 tabanlı çoklu agonistlerin tolerabilite ve gastrointestinal yan etki profillerinin hastaya göre değerlendirilmesi gerekmektedir.",
+      "limitations": "",
+      "tags": [
+        "GLP-1",
+        "Obezite",
+        "Gastrointestinal Güvenlik",
+        "Ağ Meta-Analizi"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1111/vox.70431",
+      "source": "PubMed",
+      "title": "Prevalence, clinical impact and therapeutic management of anaemia and iron deficiency in patients awaiting liver transplant: A systematic review",
+      "title_tr": "Karaciğer Nakli Bekleyen Hastalarda Anemi ve Demir Eksikliğinin Prevalansı, Klinik Etkisi ve Terapötik Yönetimi: Bir Sistematik Derleme",
+      "journal": "Vox sanguinis",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113162/",
+      "doi": "10.1111/vox.70431",
+      "pmid": "43113162",
+      "pmcid": "",
+      "authors": [
+        "Colomina MJ",
+        "Llauradó S",
+        "Morales LZM",
+        "Caballero M",
+        "Pérez L"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Karaciğer nakli (LT) adayları olan yetişkin hastalar (6 gözlemsel çalışmadan toplam 1548 hasta)",
+      "intervention": "Anemi ve demir eksikliğinin prevalansı, klinik sonuçlarla ilişkisi ve terapötik girişimlerin değerlendirilmesi",
+      "key_finding": "1999-2023 yılları arasındaki 6 gözlemsel çalışmayı içeren derlemede, anemi prevalansının %18.9 ile %85.2 arasında değiştiği saptanmış olup randomize kontrollü çalışma bulunamamıştır.",
+      "clinical_takeaway": "Karaciğer nakli bekleyen hastalarda yüksek oranlarda görülen anemi ve demir eksikliğinin erken tespiti ve yönetimi klinik sonuçlar açısından kritik önem taşır.",
+      "limitations": "Hiçbir randomize kontrollü çalışma (RCT) tanımlanamamıştır.",
+      "tags": [
+        "Karaciğer Nakli",
+        "Anemi",
+        "Demir Eksikliği",
+        "Klinik Beslenme"
       ],
       "importance_score": 8,
       "prompt_version": "v2.0",
@@ -1337,6 +1657,86 @@
       ],
       "importance_score": 8,
       "prompt_version": "v1.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1177/27683605261510801",
+      "source": "Europe PMC",
+      "title": "Effects of Ginger (Zingiber officinale) Supplementation on Glycemic Control and Lipid Profile in Adults with Type 2 Diabetes Mellitus: A Systematic Review and Meta-Analysis of Randomized Clinical Trials",
+      "title_tr": "Tip 2 Diyabetli Yetişkinlerde Zencefil (Zingiber officinale) Takviyesinin Glisemik Kontrol ve Lipid Profili Üzerindeki Etkileri: Bir Sistematik Derleme ve Meta-Analiz",
+      "journal": "Journal of integrative and complementary medicine",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114039/",
+      "doi": "10.1177/27683605261510801",
+      "pmid": "43114039",
+      "pmcid": "",
+      "authors": [
+        "Zhang W",
+        "Li Y",
+        "Xu P",
+        "Chen J",
+        "Xia W"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Tip 2 diyabet mellitus tanısı almış yetişkinler",
+      "intervention": "Zencefil (Zingiber officinale) takviyesi",
+      "key_finding": "11 yayını temsil eden 9 randomize klinik çalışmanın verileri havuzlanmış, zencefil takviyesinin glisemik kontrol ve lipid profili üzerindeki etkilerindeki tutarsızlıklar değerlendirilmiştir.",
+      "clinical_takeaway": "Tip 2 diyabette zencefil takviyesinin destekleyici olarak kullanımı incelenmiş olup, klinik pratikte bireysel yanıtlara dikkat edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "Zencefil",
+        "Glisemik Kontrol",
+        "Lipid Profili"
+      ],
+      "importance_score": 7,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s40618-026-03013-z",
+      "source": "PubMed",
+      "title": "Cognitive dietary restraint and hormonal variations in women of reproductive age: a systematic review",
+      "title_tr": "Üreme Çağındaki Kadınlarda Bilişsel Diyet Kısıtlaması ve Hormonal Varyasyonlar: Bir Sistematik Derleme",
+      "journal": "Journal of endocrinological investigation",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111714/",
+      "doi": "10.1007/s40618-026-03013-z",
+      "pmid": "43111714",
+      "pmcid": "",
+      "authors": [
+        "De Fazio M",
+        "Mocini E",
+        "Greco F",
+        "Giannetta E",
+        "Tarsitano MG"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Premenopozal / üreme çağındaki kadınlar",
+      "intervention": "Bilişsel diyet kısıtlaması (CDR) ve hormonal parametreler arası ilişkinin incelenmesi",
+      "key_finding": "Üreme çağındaki kadınlarda yaygın görülen bilişsel diyet kısıtlamasının hormonal parametrelerle ilişkisi PRISMA 2020 rehberliğinde ve PROSPERO (CRD420251276025) kaydıyla taranmıştır.",
+      "clinical_takeaway": "Bilişsel diyet kısıtlamasının hormonal düzeyler üzerindeki etkilerini netleştirmek için psikometrik araçlarla desteklenen daha ileri çalışmalara ihtiyaç vardır.",
+      "limitations": "",
+      "tags": [
+        "Bilişsel Diyet Kısıtlaması",
+        "Hormonlar",
+        "Kadın Sağlığı",
+        "Premenopozal"
+      ],
+      "importance_score": 7,
+      "prompt_version": "v2.0",
       "is_ai_summarized": true
     },
     {
@@ -2104,6 +2504,46 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.4014/jmb.2610.10019",
+      "source": "PubMed",
+      "title": "Hamstring Strength, Circulating Short-Chain Fatty Acids, and Gut Microbial Responses to KM2-HPB01 in Older Adults: A Randomized, Double-Blind, Placebo-Controlled Trial",
+      "title_tr": "Yaşlı Yetişkinlerde KM2-HPB01'in Hamstring Kuvveti, Dolaşımdaki Kısa Zincirli Yağ Asitleri ve Bağırsak Mikrobiyal Yanıtları Üzerindeki Etkileri: Randomize, Çift Kör, Plasebo Kontrollü Bir Çalışma",
+      "journal": "Journal of microbiology and biotechnology",
+      "published_date": "2026-11-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113154/",
+      "doi": "10.4014/jmb.2610.10019",
+      "pmid": "43113154",
+      "pmcid": "",
+      "authors": [
+        "Song HS",
+        "Jeong Y",
+        "Kim JH",
+        "Jin C",
+        "Kim JE"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "50 yaş ve üzeri yetişkinler (Protokole uyan popülasyon n=66)",
+      "intervention": "12 hafta boyunca ısıl işlem görmüş Lactiplantibacillus plantarum KM2 fermente kültür kompleksi (KM2-HPB01) takviyesi vs plasebo",
+      "key_finding": "Protokole uyan popülasyonda (n=66) yapılan birleştirilmiş bacak analizinde, KM2-HPB01 takviyesi plaseboya kıyasla hamstring fleksör kuvvetinde daha büyük bir iyileşme ile ilişkilendirilmiştir (p = 0.027); bu duruma dolaşımdaki kısa zincirli yağ asitlerindeki (SCFA) değişimler eşlik etmiştir.",
+      "clinical_takeaway": "Yaşlı yetişkinlerde iskelet kası kuvvetinin korunmasında belirli probiyotik fermente kültür komplekslerinin dolaşımdaki SCFA'lar aracılığıyla destekleyici bir rol oynayabileceği görülmektedir.",
+      "limitations": "",
+      "tags": [
+        "Yaşlı Sağlığı",
+        "Kas Kuvveti",
+        "Probiyotik",
+        "Kısa Zincirli Yağ Asitleri"
+      ],
+      "importance_score": 9,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1177/15598276261509587",
       "source": "PubMed",
       "title": "Mediterranean Diet vs. DASH Diet in Long-Term Blood Pressure Control and Cardiovascular Risk Reduction in Adults With Hypertension: A Literature Review",
@@ -2633,6 +3073,46 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fendo.2026.1982147",
+      "source": "PubMed",
+      "title": "Gut microbiome alterations and depression in patients with diabetes mellitus: a systematic review and narrative synthesis of the gut-metabolic-brain axis",
+      "title_tr": "Diyabet Hastalarında Bağırsak Mikrobiyomu Değişiklikleri ve Depresyon: Bağırsak-Metabolik-Beyin Ekseninin Sistematik Derlemesi",
+      "journal": "Frontiers in endocrinology",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115131/",
+      "doi": "10.3389/fendo.2026.1982147",
+      "pmid": "43115131",
+      "pmcid": "PMC13816803",
+      "authors": [
+        "Albasheer O",
+        "Ahmed AE",
+        "Awaf AA",
+        "Hamdi A",
+        "Alharbi AA"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.1,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Diyabet mellitus tanısı ve depresif semptomları olan bireyler",
+      "intervention": "Bağırsak mikrobiyomu değişikliklerinin bağırsak-metabolik-beyin ekseni çerçevesinde incelenmesi",
+      "key_finding": "Diyabet ve depresyon birlikteliğinde bağırsak mikrobiyota değişikliklerinin inflamatuar ve nöroendokrin yaklar üzerinden köprü görevi görebileceği, ancak insan çalışmalarındaki kanıtların sınırlı olduğu vurgulanmıştır.",
+      "clinical_takeaway": "Diyabetik hastalarda depresif semptomların yönetiminde bağırsak mikrobiyotasını hedefleyen tıbbi beslenme tedavileri ve probiyotik yaklaşımları umut vadetmektedir ancak daha fazla klinik çalışmaya ihtiyaç vardır.",
+      "limitations": "Popülasyondaki doğrudan insan kanıtlarının sınırlı olduğu belirtilmiştir.",
+      "tags": [
+        "Bağırsak Mikrobiyotası",
+        "Tip 2 Diyabet",
+        "Depresyon",
+        "Bağırsak-Beyin Ekseni"
+      ],
+      "importance_score": 9,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.3390/nu18223802",
       "source": "PubMed",
       "title": "Seed Oils, Dietary Linoleic Acid, and Omega-6 Biomarkers in Adult Health: An Umbrella Review of Systematic Reviews and Meta-Analyses",
@@ -2707,6 +3187,46 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fruro.2026.1825649",
+      "source": "PubMed",
+      "title": "Systematic evaluation and network meta-analysis of the effects of different dietary patterns on erectile dysfunction and testosterone in men",
+      "title_tr": "Farklı Diyet Modellerinin Erkeklerde Erektil Disfonksiyon ve Testosteron Üzerine Etkilerinin Sistematik Değerlendirmesi ve Ağ Meta-Analizi",
+      "journal": "Frontiers in urology",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115125/",
+      "doi": "10.3389/fruro.2026.1825649",
+      "pmid": "43115125",
+      "pmcid": "PMC13816707",
+      "authors": [
+        "Yang J",
+        "Wang Y",
+        "Ma X",
+        "Zhang J",
+        "Luo C"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Erektil disfonksiyonu bulunan yetişkin erkekler",
+      "intervention": "Akdeniz diyeti, kalori kısıtlaması, çok düşük kalorili diyet ile birleştirilmiş öğün değişimi ve aralıklı kalori kısıtlaması",
+      "key_finding": "Akdeniz diyeti ve kalori kısıtlaması gibi diyet modellerinin yetişkin erkeklerde erektil fonksiyonu ve testosteron metabolizmasını iyileştirmede etkili olduğu bildirilmiştir.",
+      "clinical_takeaway": "Erektil disfonksiyon yönetiminde birinci basamak yaşam tarzı müdahalesi olarak Akdeniz diyeti ve kalori kısıtlaması diyetisyenler tarafından planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Erektil Disfonksiyon",
+        "Akdeniz Diyeti",
+        "Testosteron",
+        "Kalori Kısıtlaması"
+      ],
+      "importance_score": 8,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s13668-026-00805-w",
       "source": "PubMed",
       "title": "What Do Australian Children and Adolescents Eat? A Systematic Review of Dietary Patterns and Adverse Health and Cognitive Outcomes",
@@ -2776,6 +3296,46 @@
       "limitations": "",
       "tags": [
         "Sporcu"
+      ],
+      "importance_score": 7,
+      "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fmicb.2026.1973614",
+      "source": "PubMed",
+      "title": "Exploring gut probiotics in metabolic dysfunction-associated steatotic liver disease: a multi-database bibliometric analysis of research evolution, hotspots, and frontiers",
+      "title_tr": "Metabolik Disfonksiyon ile İlişkili Steatotik Karaciğer Hastalığında Bağırsak Probiyotiklerinin İncelenmesi: Çok Veritabanlı Bibliyometrik Analiz",
+      "journal": "Frontiers in microbiology",
+      "published_date": "2026-11-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115494/",
+      "doi": "10.3389/fmicb.2026.1973614",
+      "pmid": "43115494",
+      "pmcid": "PMC13817205",
+      "authors": [
+        "Li D",
+        "Li Y",
+        "Zhang Z",
+        "Gao X",
+        "Zhang J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.1,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Metabolik disfonksiyon ile ilişkili steatotik karaciğer hastalığı (MASLD) alanındaki 2003-2026 yılları arası yayımlanan literatür",
+      "intervention": "Bibliyometrik analiz ve araştırma evrimi, odak noktaları ve sınırların haritalandırılması",
+      "key_finding": "MASLD tedavisinde bağırsak probiyotiklerinin rolüne ilişkin araştırmaların 2003-2026 döneminde belirgin şekilde arttığı ve mekanistik ile klinik araştırmaların odak noktası haline geldiği tespit edilmiştir.",
+      "clinical_takeaway": "Diyetisyenler MASLD hastalarının tıbbi beslenme tedavisinde bağırsak mikrobiyotasını destekleyen probiyotik stratejilerini güncel literatür eşliğinde değerlendirmelidir.",
+      "limitations": "Çalışma veri havuzundan ziyade veritabanı tutarlılığı ve bibliyometrik haritalandırma odaklıdır.",
+      "tags": [
+        "MASLD",
+        "Probiyotikler",
+        "Bağırsak Mikrobiyotası",
+        "Bibliyometrik Analiz"
       ],
       "importance_score": 7,
       "prompt_version": "v2.0",
