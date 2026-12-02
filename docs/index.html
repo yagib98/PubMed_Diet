@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <link rel="stylesheet" href="./styles.css?v=20261202214659" />
+  <link rel="stylesheet" href="./styles.css?v=20261202221956" />
 </head>
 <body>
   <!-- Üst Uygulama Barı (iOS Native Minimal) -->
@@ -25,7 +25,7 @@
         </div>
       </div>
 
-      <!-- Masaüstü Sekme Gezintisi -->
+      <!-- Masaüstü Sekmeler -->
       <nav class="desktop-nav desktop-only" aria-label="Ana sekmeler">
         <button class="dnav-btn active" data-view="explore">Keşfet</button>
         <button class="dnav-btn" data-view="ask">Klinik Sor</button>
@@ -47,11 +47,11 @@
           <span id="activeFilterDot" class="active-dot hidden"></span>
         </button>
 
-        <button id="desktopDigestBtn" class="icon-btn" title="Günlük Bülten" aria-label="Günlük Bülten">
+        <button id="desktopDigestBtn" class="icon-btn" title="Günlük WhatsApp Bülteni" aria-label="Günlük Bülten">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
         </button>
 
-        <button id="themeToggleBtn" class="icon-btn" title="Gece / Gündüz teması" aria-label="Tema değiştir">
+        <button id="themeToggleBtn" class="icon-btn" title="Tema: Açık / Sepya / Koyu" aria-label="Tema değiştir">
           <svg id="themeIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
           <svg id="themeIconSun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
@@ -65,24 +65,6 @@
         </button>
       </div>
     </div>
-
-    <!-- Yalnızca Keşfet / Klasörler görünümünde açılan Segmented + Kategori Şeridi -->
-    <div class="shell subbar" id="feedSubbar">
-      <div class="segmented" role="tablist" aria-label="Sıralama ve görünüm">
-        <button class="seg-btn active" data-segment="value">Danışan Öncelikli</button>
-        <button class="seg-btn" data-segment="newest">En Yeni</button>
-        <button class="seg-btn" data-segment="week">Son 7 Gün</button>
-      </div>
-
-      <div class="category-strip" id="categoryPills" role="tablist" aria-label="Uzmanlık alanları">
-        <button class="cat-chip active" data-category="Tümü">Tümü</button>
-        <button class="cat-chip" data-category="Klinik Beslenme">Klinik Beslenme</button>
-        <button class="cat-chip" data-category="Metabolik Sağlık & Obezite">Kilo ve Metabolik</button>
-        <button class="cat-chip" data-category="Bağırsak & Mikrobiyota">Mikrobiyota</button>
-        <button class="cat-chip" data-category="Kadın Sağlığı & Hormon">Kadın ve Hormon</button>
-        <button class="cat-chip" data-category="Sporcu Beslenmesi & Takviye">Sporcu ve Takviye</button>
-      </div>
-    </div>
   </header>
 
   <main class="shell main-content">
@@ -94,22 +76,43 @@
 
     <!-- ==================== GÖRÜNÜM 1: KEŞFET & KLASÖRLER ==================== -->
     <section id="viewFeed">
-      <!-- Haftalık Sesli Özet & Poliklinik Seçkisi Kartı (MediSummary Audio + Weekly Digest) -->
-      <div id="briefingBanner" class="briefing-card">
-        <div class="briefing-main">
-          <div>
-            <div class="briefing-kicker">Poliklinik ve Bireysel Beslenme Seçkisi</div>
-            <h2 class="briefing-title" id="briefingHeadline">Yolda dinleyebileceğiniz 3 dakikalık haftalık özet</h2>
-            <p class="briefing-sub" id="briefingSub">En yüksek kanıtlı 5 danışan pratiği çalışması sesli özet için hazır.</p>
+      <!-- BÖLÜM A: EN BAŞTA "SON 1 YILIN KLİNİK ÖZETİ" (ÖNCE METİN, YANINDA STÜDYO KADIN SESİ) -->
+      <div id="yearlyOverviewBlock" class="overview-stack">
+        <!-- 1. Stüdyo Kadın Sesi Haftalık Özet Şeridi -->
+        <div class="briefing-card">
+          <div class="briefing-main">
+            <div>
+              <div class="briefing-kicker">60 Saniyede Poliklinik Özeti · Stüdyo Türkçe Kadın Sesi</div>
+              <h2 class="briefing-title">Son 1 Yılda Pratiği Değiştiren Çalışmalar</h2>
+              <p class="briefing-sub" id="briefingSub">En değerli 10 yazılı klinik karar aşağıda, 3 dakikalık doğal kadın sesli özet tek dokunuşta.</p>
+            </div>
+            <button id="playBriefingBtn" class="btn-primary btn-audio">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <span>Sesli Dinle</span>
+            </button>
           </div>
-          <button id="playBriefingBtn" class="btn-primary btn-audio">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-            <span>Dinle</span>
-          </button>
+          <div class="briefing-progress">
+            <span id="weeklyHabitText">Bu hafta: 0 okuma · 0 sesli özet · 0 bilgi kartı</span>
+            <button id="refreshCloudBtn" class="text-action-btn">Güncelle</button>
+          </div>
         </div>
-        <div class="briefing-progress">
-          <span id="weeklyHabitText">Bu hafta: 0 okuma · 0 sesli özet · 0 bilgi kartı</span>
-          <button id="refreshCloudBtn" class="text-action-btn">Güncelle</button>
+
+        <!-- 2. "Son 1 Yılda Pratiği Değiştiren Top 10" Yatay Özet Şeridi -->
+        <div class="section-block">
+          <div class="section-head">
+            <h3 class="section-title">Pratiği Değiştiren Top 10</h3>
+            <span class="section-hint">Yana kaydır · Dokun ve oku</span>
+          </div>
+          <div id="top10Strip" class="top10-strip" role="list"></div>
+        </div>
+
+        <!-- 3. "8 Canlı Klinik Konu Dosyası" (1 Yıllık Sentez) -->
+        <div class="section-block">
+          <div class="section-head">
+            <h3 class="section-title">8 Klinik Konu Dosyası (Son 1 Yıl)</h3>
+            <span class="section-hint">Birleştirilmiş sentez + sesli özet</span>
+          </div>
+          <div id="topicsGrid" class="topics-grid"></div>
         </div>
       </div>
 
@@ -117,21 +120,35 @@
       <section id="folderBar" class="folder-bar hidden" aria-label="Klinik klasörler">
         <div class="folder-bar-head">
           <span class="folder-bar-title">Klinik Klasörlerim</span>
-          <div class="folder-bar-actions">
-            <button id="exportFolderReviewBtn" class="text-action-btn">Derleme Taslağı (.doc)</button>
-            <button id="createFolderBtn" class="text-action-btn">+ Yeni Klasör</button>
-          </div>
+          <button id="createFolderBtn" class="text-action-btn">+ Yeni Klasör</button>
         </div>
         <div id="folderChips" class="category-strip"></div>
       </section>
 
-      <!-- Arama -->
-      <div class="search-wrap">
-        <svg class="search-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input type="search" id="searchInput" placeholder="Konu, etken madde, dergi veya not ara (ör. PKOS, GLP-1, probiyotik)..." autocomplete="off" />
-        <button id="clearSearchBtn" class="clear-x hidden" aria-label="Temizle">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+      <!-- Tüm Makale Akışı Başlığı + Kontroller -->
+      <div class="feed-controls-card">
+        <div class="segmented" role="tablist" aria-label="Sıralama">
+          <button class="seg-btn active" data-segment="value">Danışan Öncelikli</button>
+          <button class="seg-btn" data-segment="newest">En Yeni</button>
+          <button class="seg-btn" data-segment="week">Son 7 Gün</button>
+        </div>
+
+        <div class="category-strip" id="categoryPills" role="tablist" aria-label="Uzmanlık alanları">
+          <button class="cat-chip active" data-category="Tümü">Tümü</button>
+          <button class="cat-chip" data-category="Klinik Beslenme">Klinik Beslenme</button>
+          <button class="cat-chip" data-category="Metabolik Sağlık & Obezite">Kilo ve Metabolik</button>
+          <button class="cat-chip" data-category="Bağırsak & Mikrobiyota">Mikrobiyota</button>
+          <button class="cat-chip" data-category="Kadın Sağlığı & Hormon">Kadın ve Hormon</button>
+          <button class="cat-chip" data-category="Sporcu Beslenmesi & Takviye">Sporcu ve Takviye</button>
+        </div>
+
+        <div class="search-wrap">
+          <svg class="search-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" placeholder="Çalışma, dergi, etken madde veya not ara..." autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-x hidden" aria-label="Temizle">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
       </div>
 
       <div class="feed-meta-row">
@@ -139,6 +156,7 @@
         <div class="active-chips" id="activeFilterChips"></div>
       </div>
 
+      <!-- 3 Saniyede Taranan Sade Çalışma Kartları (Dokun -> Reader View) -->
       <section id="articlesContainer" class="cards-stack" aria-live="polite"></section>
 
       <div id="loadMoreWrap" class="load-more-wrap hidden">
@@ -146,19 +164,15 @@
       </div>
     </section>
 
-    <!-- ==================== GÖRÜNÜM 2: KAYNAKÇALI KLİNİK SORU & LİNK ÖZETLE ==================== -->
+    <!-- ==================== GÖRÜNÜM 2: KAYNAKÇALI KLİNİK SORU ==================== -->
     <section id="viewAsk" class="panel-stack hidden">
       <div class="tool-card">
-        <div class="tool-head">
-          <div>
-            <div class="briefing-kicker">Kaynakçalı Klinik Asistan</div>
-            <h2 class="tool-title">Klinik soru sorun, gerçek PubMed kaynaklarıyla yanıt alın</h2>
-            <p class="tool-sub">Önce 1 yıllık Türkçe arşivinizi ve canlı PubMed / Europe PMC literatürünü tarar; her iddia gerçek bir yayına bağlanır.</p>
-          </div>
-        </div>
+        <div class="briefing-kicker">Kaynakçalı Klinik Asistan</div>
+        <h2 class="tool-title">Klinik soru sorun, gerçek PubMed kaynaklarıyla yanıt alın</h2>
+        <p class="tool-sub">1 yıllık arşivinizi ve canlı PubMed / Europe PMC literatürünü tarar; her bulgu açabileceğiniz gerçek bir yayına bağlanır.</p>
 
         <form id="askForm" class="ask-form">
-          <textarea id="askInput" class="ios-textarea" rows="2" placeholder="Örn: PKOS'ta miyo-inozitol dozu nedir? veya GLP-1 kullanırken kas kaybı nasıl önlenir?"></textarea>
+          <textarea id="askInput" class="ios-textarea" rows="3" placeholder="Örn: PKOS'ta miyo-inozitol dozu ve süresi nedir? veya GLP-1 kullanırken kas kaybı nasıl önlenir?"></textarea>
           <div class="ask-form-footer">
             <span id="askModeHint" class="field-hint">Arşiv + canlı PubMed / Europe PMC</span>
             <button type="submit" id="askSubmitBtn" class="btn-primary btn-compact">Yanıtla</button>
@@ -174,29 +188,16 @@
 
         <div id="askResultBox" class="ask-result hidden"></div>
       </div>
-
-      <!-- PubMed / DOI Linki Yapıştır -> PICO Özetle -->
-      <div class="tool-card">
-        <div class="briefing-kicker">Makale Özetleyici</div>
-        <h2 class="tool-title">PubMed bağlantısı, PMID veya DOI yapıştırın</h2>
-        <p class="tool-sub">Okumayı ertelediğiniz herhangi bir makaleyi saniyeler içinde PICO Türkçe özetine ve sesli özete dönüştürün.</p>
-        <form id="linkSummarizeForm" class="inline-create-row">
-          <input type="text" id="linkInput" class="ios-input" placeholder="https://pubmed.ncbi.nlm.nih.gov/... veya 10.1016/..." />
-          <button type="submit" id="linkSubmitBtn" class="btn-primary btn-compact">Özetle</button>
-        </form>
-        <div id="linkResultBox" class="hidden" style="margin-top: 12px;"></div>
-      </div>
     </section>
 
-    <!-- ==================== GÖRÜNÜM 3: ÇALIŞMA MODU (BİLGİ KARTLARI + SESLİ NOT) ==================== -->
+    <!-- ==================== GÖRÜNÜM 3: ÇALIŞMA MODU (SM-2 BİLGİ KARTLARI) ==================== -->
     <section id="viewStudy" class="panel-stack hidden">
-      <!-- Haftalık İlerleme -->
       <div class="tool-card">
         <div class="briefing-kicker">Haftalık Klinik Gelişim</div>
-        <h2 class="tool-title">Bilginizi haftada 10 dakikada kalıcı hale getirin</h2>
+        <h2 class="tool-title">Öğrendiklerinizi haftada 10 dakikada kalıcı hale getirin</h2>
         <div class="habit-grid">
           <div class="habit-item">
-            <span class="habit-label">İncelenen Makale</span>
+            <span class="habit-label">Okunan Çalışma</span>
             <strong class="habit-num" id="habitReads">0 / 5</strong>
           </div>
           <div class="habit-item">
@@ -210,7 +211,6 @@
         </div>
       </div>
 
-      <!-- SM-2 Aralıklı Tekrarlı Bilgi Kartları -->
       <div class="tool-card">
         <div class="tool-head-row">
           <div>
@@ -219,36 +219,7 @@
           </div>
           <span class="fc-counter" id="fcCounter">0 / 0</span>
         </div>
-
         <div id="flashcardStage" class="fc-stage"></div>
-      </div>
-
-      <!-- Sesli Not Asistanı (Kongre / Eğitim / Klinik Dikte) -->
-      <div class="tool-card">
-        <div class="tool-head-row">
-          <div>
-            <div class="briefing-kicker">Sesli Not Asistanı</div>
-            <h2 class="tool-title">Eğitim, kongre veya vaka notunu sesle dikte edin</h2>
-            <p class="tool-sub">Konuşmanız anında Türkçe metne dökülür; cihazınızda saklanır ve yapılandırılmış nota dönüştürülebilir.</p>
-          </div>
-        </div>
-
-        <div class="voice-controls">
-          <button id="voiceRecordBtn" class="btn-primary btn-audio">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
-            <span id="voiceRecordLabel">Kayda Başla</span>
-          </button>
-          <span id="voiceStatus" class="field-hint">Mikrofona hazır</span>
-        </div>
-
-        <textarea id="voiceTranscript" class="ios-textarea" rows="4" placeholder="Dikte edilen not burada görünür veya doğrudan yazabilirsiniz..."></textarea>
-
-        <div class="voice-actions">
-          <button id="structureVoiceBtn" class="btn-outline btn-compact">Yapay Zeka ile Düzenle</button>
-          <button id="saveVoiceNoteBtn" class="btn-primary btn-compact">Notu Kaydet</button>
-        </div>
-
-        <div id="savedVoiceNotesList" class="voice-notes-list"></div>
       </div>
     </section>
 
@@ -258,28 +229,35 @@
     </footer>
   </main>
 
-  <!-- Mini Sesli Özet Oynatıcı (Yalnızca dinlerken açılır) -->
+  <!-- ==================== GELİŞMİŞ MİNİ SESLİ OYNATICI (HTML5 <audio> + MediaSession) ==================== -->
+  <audio id="nativeAudio" preload="none"></audio>
   <div id="audioBar" class="audio-bar hidden" role="region" aria-label="Sesli özet oynatıcı">
     <div class="audio-bar-inner">
-      <div class="audio-info">
-        <span class="audio-kicker" id="audioTrackPos">Sesli Özet</span>
-        <strong class="audio-title" id="audioTrackTitle">Hazırlanıyor...</strong>
+      <div class="audio-top-row">
+        <div class="audio-info">
+          <span class="audio-kicker" id="audioTrackPos">Stüdyo Kadın Sesi</span>
+          <strong class="audio-title" id="audioTrackTitle">Hazırlanıyor...</strong>
+        </div>
+        <div class="audio-controls">
+          <button id="audioBack15Btn" class="audio-btn" title="15 saniye geri" aria-label="15 saniye geri">-15</button>
+          <button id="audioPlayPauseBtn" class="audio-btn audio-btn-main" aria-label="Oynat veya Duraklat">
+            <svg id="audioIconPause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+            <svg id="audioIconPlay" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          </button>
+          <button id="audioFwd15Btn" class="audio-btn" title="15 saniye ileri" aria-label="15 saniye ileri">+15</button>
+          <button id="audioNextBtn" class="audio-btn" title="Sonraki bölüm" aria-label="Sonraki bölüm">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"/><rect x="17" y="4" width="2" height="16"/></svg>
+          </button>
+          <button id="audioRateBtn" class="audio-rate-btn" title="Oynatma hızı">1.0x</button>
+          <button id="audioCloseBtn" class="audio-btn" aria-label="Kapat">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
       </div>
-      <div class="audio-controls">
-        <button id="audioPrevBtn" class="audio-btn" aria-label="Önceki">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="19 20 9 12 19 4 19 20"/><rect x="5" y="4" width="2" height="16"/></svg>
-        </button>
-        <button id="audioPlayPauseBtn" class="audio-btn audio-btn-main" aria-label="Duraklat veya Oynat">
-          <svg id="audioIconPause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
-          <svg id="audioIconPlay" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-        </button>
-        <button id="audioNextBtn" class="audio-btn" aria-label="Sonraki">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"/><rect x="17" y="4" width="2" height="16"/></svg>
-        </button>
-        <button id="audioRateBtn" class="audio-rate-btn" title="Okuma hızı">1.0x</button>
-        <button id="audioCloseBtn" class="audio-btn" aria-label="Kapat">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+      <div class="audio-scrubber-row">
+        <span class="audio-time" id="audioCurrentTime">00:00</span>
+        <input type="range" id="audioScrubber" class="audio-scrubber" min="0" max="100" value="0" step="0.1" aria-label="Ses ilerleme çubuğu" />
+        <span class="audio-time" id="audioDuration">00:00</span>
       </div>
     </div>
   </div>
@@ -311,6 +289,50 @@
       <span>Klasörler</span>
     </button>
   </nav>
+
+  <!-- ==================== APPLE NEWS KALİTESİNDE READER VIEW (MAKALE OKUMA EKRANI) ==================== -->
+  <div id="readerModal" class="reader-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-topbar">
+      <button id="readerCloseBtn" class="reader-back-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <span>Geri</span>
+      </button>
+
+      <div class="reader-controls">
+        <div class="font-size-group" role="group" aria-label="Yazı boyutu">
+          <button id="readerFontDown" class="rc-btn" title="Yazıyı küçült">A-</button>
+          <button id="readerFontUp" class="rc-btn" title="Yazıyı büyüt">A+</button>
+        </div>
+        <div class="theme-pills" role="group" aria-label="Okuma modu">
+          <button class="rc-theme-btn" data-set-theme="light">Açık</button>
+          <button class="rc-theme-btn" data-set-theme="sepia">Sepya</button>
+          <button class="rc-theme-btn" data-set-theme="dark">Koyu</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reader-scroll">
+      <article id="readerArticleBody" class="reader-prose"></article>
+    </div>
+
+    <!-- Alt Sabit Aksiyon Çubuğu -->
+    <div class="reader-bottom-bar" id="readerBottomBar"></div>
+  </div>
+
+  <!-- ==================== KONU DOSYASI OKUMA MODALI (8 CANLI SENTEZ) ==================== -->
+  <div id="topicModal" class="reader-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="topicModalTitle">
+    <div class="reader-topbar">
+      <button id="topicCloseBtn" class="reader-back-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        <span>Geri</span>
+      </button>
+      <span class="reader-bar-label">Son 1 Yılın Konu Sentezi</span>
+      <button id="topicPlayAudioBtn" class="btn-primary btn-compact hidden">Sesli Dinle</button>
+    </div>
+    <div class="reader-scroll">
+      <article id="topicModalBody" class="reader-prose"></article>
+    </div>
+  </div>
 
   <!-- ==================== FİLTRE ALT SAYFASI ==================== -->
   <div id="filterSheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle">
@@ -360,28 +382,6 @@
           <button id="resetFiltersSheetBtn" class="btn-outline">Temizle</button>
           <button class="btn-primary" data-close="filterSheet">Uygula</button>
         </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== 4 SLAYTLIK SUNUM / DANIŞAN KARTI MODALI ==================== -->
-  <div id="slidesModal" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="slidesModalTitle">
-    <div class="sheet-backdrop" data-close="slidesModal"></div>
-    <div class="sheet-panel sheet-lg">
-      <div class="sheet-handle"></div>
-      <div class="sheet-header">
-        <h2 id="slidesModalTitle">Sunum ve Danışan Özeti</h2>
-        <button class="sheet-close" data-close="slidesModal">Kapat</button>
-      </div>
-      <div class="sheet-body">
-        <div class="digest-toolbar">
-          <span class="field-hint">4 slaytlık hazır klinik özet</span>
-          <div class="folder-bar-actions">
-            <button id="downloadSlideDocBtn" class="btn-outline btn-compact">Word (.doc) İndir</button>
-            <button id="printSlidesBtn" class="btn-primary btn-compact">PDF / Yazdır</button>
-          </div>
-        </div>
-        <div id="slidesContainer" class="slides-stack"></div>
       </div>
     </div>
   </div>
@@ -479,7 +479,7 @@
     </div>
   </div>
 
-  <!-- ==================== AYARLAR (CİHAZ İÇİ GEMİNİ ANAHTARI + LOKAL) ==================== -->
+  <!-- ==================== AYARLAR ==================== -->
   <div id="settingsModal" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
     <div class="sheet-backdrop" data-close="settingsModal"></div>
     <div class="sheet-panel">
@@ -495,15 +495,15 @@
         </div>
         <div class="field-group">
           <label for="inputGeminiKey">Ücretsiz Google Gemini Anahtarı (İsteğe Bağlı)</label>
-          <input type="password" id="inputGeminiKey" class="ios-input" placeholder="Telefonda canlı Klinik Sor ve Link Özetle için..." />
+          <input type="password" id="inputGeminiKey" class="ios-input" placeholder="Klinik Sor canlı sentezi için..." />
           <small id="geminiKeyHint" class="field-hint">Yalnızca bu cihazın tarayıcı hafızasında tutulur; asla sunucuya gönderilmez.</small>
         </div>
         <div class="field-group">
-          <label for="inputGeminiModel">Model</label>
+          <label for="inputGeminiModel">Doğrulanmış Gemini Modeli</label>
           <select id="inputGeminiModel" class="ios-select">
-            <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash Lite (Hızlı — Önerilen)</option>
-            <option value="gemini-3.5-flash">Gemini 3.5 Flash</option>
-            <option value="gemini-3.8-flash">Gemini 3.8 Flash</option>
+            <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Hızlı — Önerilen)</option>
+            <option value="gemini-3.5-flash">gemini-3.5-flash</option>
+            <option value="gemini-3.8-flash">gemini-3.8-flash</option>
           </select>
         </div>
         <div class="sheet-actions">
@@ -516,6 +516,6 @@
 
   <div id="toast" class="toast hidden" role="status"></div>
 
-  <script src="./app.js?v=20261202214659"></script>
+  <script src="./app.js?v=20261202221956"></script>
 </body>
 </html>

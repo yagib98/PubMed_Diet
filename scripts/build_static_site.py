@@ -27,6 +27,14 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+from src.audio import (
+    DEFAULT_FEMALE_VOICE,
+    audio_slug_for_id,
+    build_article_podcast_script,
+    build_topic_synthesis_script,
+    build_weekly_briefing_script,
+    synthesize_mp3,
+)
 from src.config import Settings
 from src.curator import (
     batch_translate_and_summarize,
@@ -43,6 +51,7 @@ from src.fetchers import (
 )
 from src.models import Article, CuratedArticle
 from src.storage import ArticleStore
+from src.synthesis import generate_yearly_synthesis
 
 logging.basicConfig(
     level=logging.INFO,
@@ -53,6 +62,8 @@ logger = logging.getLogger("build_static_site")
 STATIC_SRC = PROJECT_ROOT / "src" / "web" / "static"
 DOCS_DIR = PROJECT_ROOT / "docs"
 DOCS_DATA_PATH = DOCS_DIR / "data" / "articles.json"
+DOCS_SYNTHESIS_PATH = DOCS_DIR / "data" / "yearly_synthesis.json"
+DOCS_AUDIO_DIR = DOCS_DIR / "assets" / "audio"
 HTML_TAG_RE = re.compile(r"<[^>]+>")
 
 SUB_TAG_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
@@ -122,6 +133,7 @@ def _sanitize_public_article(art: dict[str, Any]) -> dict[str, Any]:
         "client_relevance_score": int(art.get("client_relevance_score") or art.get("importance_score") or 8),
         "flashcard_q": _clean_text(art.get("flashcard_q") or ""),
         "flashcard_a": _clean_text(art.get("flashcard_a") or ""),
+        "audio_url": (art.get("audio_url") or "").strip(),
         "importance_score": int(art.get("importance_score") or 7),
         "prompt_version": art.get("prompt_version") or "v2.1",
         "is_ai_summarized": True,
@@ -389,11 +401,99 @@ def build_live(
     return final_list, metrics
 
 
+def _generate_studio_audio_assets(
+    articles: list[dict[str, Any]],
+    synthesis: dict[str, Any],
+    recipient_name: str,
+    max_study_mp3s: int = 16,
+    refresh_topic_audio: bool = False,
+) -> int:
+    """Haftalık özet, 8 konu dosyası ve en değerli çalışmalar için doğal Türkçe kadın sesi MP3'leri üretir."""
+    DOCS_AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+    active_files: set[str] = set()
+    generated_count = 0
+
+    # 1. En değerli 16 çalışma için tekil MP3 (öncelik Top 10 + en yüksek puanlılar)
+    by_id = {a["id"]: a for a in articles}
+    priority_ids: list[str] = [t["id"] for t in synthesis.get("top_10", []) if t.get("id") in by_id]
+    for art in articles:
+        if art["id"] not in priority_ids:
+            priority_ids.append(art["id"])
+        if len(priority_ids) >= max_study_mp3s:
+            break
+
+    for aid in priority_ids:
+        art = by_id[aid]
+        fname = audio_slug_for_id(aid)
+        fpath = DOCS_AUDIO_DIR / fname
+        active_files.add(fname)
+        if not fpath.exists():
+            script = build_article_podcast_script(art)
+            if synthesize_mp3(script, fpath, voice=DEFAULT_FEMALE_VOICE):
+                generated_count += 1
+        if fpath.exists():
+            art["audio_url"] = f"./assets/audio/{fname}"
+
+    # Top 10 kartlarına da audio_url ekle
+    for card in synthesis.get("top_10", []):
+        art = by_id.get(card["id"])
+        if art and art.get("audio_url"):
+            card["audio_url"] = art["audio_url"]
+
+    # 2. Haftalık 3 dakikalık sesli özet (Top 5 çalışma)
+    weekly_fname = "weekly_briefing.mp3"
+    weekly_path = DOCS_AUDIO_DIR / weekly_fname
+    active_files.add(weekly_fname)
+    top5 = [by_id[c["id"]] for c in synthesis.get("top_10", [])[:5] if c.get("id") in by_id] or articles[:5]
+    if top5:
+        weekly_script = build_weekly_briefing_script(top5, recipient_name=recipient_name)
+        if synthesize_mp3(weekly_script, weekly_path, voice=DEFAULT_FEMALE_VOICE):
+            generated_count += 1
+        if weekly_path.exists():
+            synthesis["weekly_audio_url"] = f"./assets/audio/{weekly_fname}"
+            synthesis["weekly_chapters"] = [
+                {
+                    "id": a["id"],
+                    "title_tr": a.get("title_tr") or a.get("title"),
+                    "category": a.get("category"),
+                    "audio_url": a.get("audio_url") or "",
+                }
+                for a in top5
+            ]
+
+    # 3. 8 Canlı Klinik Konu Dosyası MP3'leri
+    for topic in synthesis.get("topics", []):
+        if int(topic.get("study_count") or 0) <= 0:
+            continue
+        tfname = f"topic_{topic['slug']}.mp3"
+        tpath = DOCS_AUDIO_DIR / tfname
+        active_files.add(tfname)
+        if refresh_topic_audio or not tpath.exists():
+            tscript = build_topic_synthesis_script(topic)
+            if synthesize_mp3(tscript, tpath, voice=DEFAULT_FEMALE_VOICE):
+                generated_count += 1
+        if tpath.exists():
+            topic["audio_url"] = f"./assets/audio/{tfname}"
+
+    # Artık kullanılmayan eski MP3 dosyalarını temizle
+    for old_mp3 in DOCS_AUDIO_DIR.glob("*.mp3"):
+        if old_mp3.name not in active_files:
+            try:
+                old_mp3.unlink()
+            except OSError:
+                pass
+
+    logger.info("Stüdyo Türkçe kadın sesi (%s): %d yeni MP3 üretildi, toplam %d aktif dosya.", DEFAULT_FEMALE_VOICE, generated_count, len(active_files))
+    return generated_count
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Statik 7/24 mobil PWA derleyici")
     parser.add_argument("--fetch-live", action="store_true", help="Canlı kaynakları tarayıp Gemini ile Türkçeleştirir.")
     parser.add_argument("--days-back", type=int, default=5, help="Canlı tarama gün penceresi.")
     parser.add_argument("--max-new", type=int, default=16, help="Her çalışmada Türkçeleştirilecek maks yeni çalışma.")
+    parser.add_argument("--skip-audio", action="store_true", help="MP3 üretimini atlar (hızlı test için).")
+    parser.add_argument("--refresh-synthesis", action="store_true", help="8 konu sentezini ve Top 10'u yeniden üretir.")
     args = parser.parse_args()
 
     settings = Settings.from_env()
@@ -403,6 +503,29 @@ def main() -> None:
         articles, metrics = build_live(settings, days_back=args.days_back, max_new_translate=args.max_new)
     else:
         articles, metrics = build_from_local_db(settings)
+
+    # Mevcut sentezi yükle veya yeni çalışma geldiyse / istendiyse yeniden üret
+    should_regen_synthesis = (
+        args.refresh_synthesis
+        or not DOCS_SYNTHESIS_PATH.exists()
+        or metrics.get("translated_new", 0) > 0
+    )
+    if should_regen_synthesis:
+        synthesis = generate_yearly_synthesis(articles, settings)
+    else:
+        try:
+            synthesis = json.loads(DOCS_SYNTHESIS_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            synthesis = generate_yearly_synthesis(articles, settings)
+
+    if not args.skip_audio:
+        _generate_studio_audio_assets(
+            articles=articles,
+            synthesis=synthesis,
+            recipient_name=settings.recipient_name,
+            max_study_mp3s=16,
+            refresh_topic_audio=should_regen_synthesis,
+        )
 
     by_source: dict[str, int] = {}
     for art in articles:
@@ -416,7 +539,8 @@ def main() -> None:
             "total_scanned": len(articles),
             "by_source": by_source,
             "repo_url": "https://github.com/yagib98/PubMed_Diet",
-            "schema_version": "2.0",
+            "schema_version": "2.2",
+            "tts_voice": DEFAULT_FEMALE_VOICE,
         },
         "articles": articles,
     }
@@ -424,6 +548,10 @@ def main() -> None:
     DOCS_DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DOCS_DATA_PATH.write_text(
         json.dumps(payload, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+    DOCS_SYNTHESIS_PATH.write_text(
+        json.dumps(synthesis, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
     _emit_pipeline_report(metrics)

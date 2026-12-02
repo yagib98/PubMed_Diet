@@ -1,47 +1,40 @@
 /* ==========================================================================
-   Dyt. Aydan Bilgin — Klinik Beslenme Literatür Asistanı (iOS Native Minimal)
-   Özellikler: Poliklinik Öncelikli PICO Akışı, Sesli Özet Oynatıcı (Podcast),
-   Kaynakçalı Klinik Soru-Cevap (Arşiv + Canlı PubMed/Europe PMC), PubMed/DOI
-   Link Özetleyici, SM-2 Aralıklı Tekrar Bilgi Kartları, Sesli Not Asistanı,
-   4 Slaytlık Sunum / Word (.doc) Dışa Aktarım, APA 7 & Vancouver Kaynakça.
+   Dyt. Aydan Bilgin — Faz 1: Klinik Özet, Stüdyo Kadın Sesi MP3 (<audio> +
+   MediaSession API), Apple News Reader View (A-/A+, Sepya/Koyu), Top 10,
+   8 Konu Dosyası, Kaynakçalı Klinik Sor, SM-2 Bilgi Kartları, Klasörler
    ========================================================================== */
 
-const TURKISH_MONTHS_SHORT = [
-  "Oca", "Şub", "Mar", "Nis", "May", "Haz",
-  "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara",
-];
-
-const TURKISH_MONTHS_FULL = [
-  "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
-  "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık",
-];
+const TURKISH_MONTHS_SHORT = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
+const TURKISH_MONTHS_FULL = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
 
 const STORAGE_KEYS = {
   folders: "aydan_folders_v2",
   articleFolders: "aydan_article_folders_v2",
   notes: "aydan_diet_notes_v1",
-  theme: "aydan_theme_v1",
+  theme: "aydan_theme_v2",
+  fontSize: "aydan_reader_font_v1",
   offlineCache: "aydan_offline_articles_v2",
+  offlineSynthesis: "aydan_offline_synthesis_v1",
   legacyBookmarks: "aydan_diet_bookmarks_v1",
   deviceGeminiKey: "aydan_device_gemini_key_v1",
   deviceGeminiModel: "aydan_device_gemini_model_v1",
-  customArticles: "aydan_custom_articles_v1",
   flashcardState: "aydan_flashcards_sm2_v1",
   weeklyHabits: "aydan_weekly_habits_v1",
-  voiceNotes: "aydan_voice_notes_v1",
 };
 
 const DEFAULT_FOLDERS = ["Favorilerim", "PKOS Danışanları", "Sunum Kaynakları"];
 const PAGE_SIZE = 20;
-const AUDIO_RATES = [0.9, 1.0, 1.25, 1.5];
+const AUDIO_RATES = [0.9, 1.0, 1.2, 1.5];
+const FONT_SIZES = [15, 16.5, 18.5, 20];
 
 const state = {
   staticMode: false,
   activeView: "explore", // explore | ask | study | folders
   allArticles: [],
   filteredArticles: [],
+  synthesis: null,
   meta: {},
-  segment: "value", // value (Danışan Öncelikli) | newest | week
+  segment: "value", // value | newest | week
   category: "Tümü",
   dateRange: "all",
   evidenceLevel: "Tümü",
@@ -50,40 +43,38 @@ const state = {
   query: "",
   activeFolder: "Tümü",
   visibleCount: PAGE_SIZE,
-  openNotes: new Set(),
   folders: [],
   articleFolders: {},
   notes: {},
-  voiceNotes: [],
   flashcardProgress: {},
   flashcardQueue: [],
   flashcardIndex: 0,
   flashcardRevealed: false,
   weeklyHabits: { weekKey: "", reads: [], audios: 0, cards: 0 },
-  audioQueue: [],
+  audioPlaylist: [], // [{ title, subtitle, audioUrl, fallbackScript }]
   audioIndex: 0,
   audioRateIdx: 1,
-  audioPaused: false,
-  activeSlideArticle: null,
+  usingSpeechFallback: false,
+  readerArticle: null,
+  readerFontIdx: 1,
+  activeTopic: null,
   assignArticleId: null,
   deferredInstallPrompt: null,
-  recognition: null,
-  isRecording: false,
 };
 
 const els = {
   recipientTitle: document.getElementById("recipientTitle"),
   headerMeta: document.getElementById("headerMeta"),
-  feedSubbar: document.getElementById("feedSubbar"),
   viewFeed: document.getElementById("viewFeed"),
   viewAsk: document.getElementById("viewAsk"),
   viewStudy: document.getElementById("viewStudy"),
-  briefingBanner: document.getElementById("briefingBanner"),
-  briefingHeadline: document.getElementById("briefingHeadline"),
+  yearlyOverviewBlock: document.getElementById("yearlyOverviewBlock"),
   briefingSub: document.getElementById("briefingSub"),
   playBriefingBtn: document.getElementById("playBriefingBtn"),
   weeklyHabitText: document.getElementById("weeklyHabitText"),
   refreshCloudBtn: document.getElementById("refreshCloudBtn"),
+  top10Strip: document.getElementById("top10Strip"),
+  topicsGrid: document.getElementById("topicsGrid"),
   liveScanBtn: document.getElementById("liveScanBtn"),
   settingsBtn: document.getElementById("settingsBtn"),
   desktopFavCount: document.getElementById("desktopFavCount"),
@@ -99,7 +90,6 @@ const els = {
   folderBar: document.getElementById("folderBar"),
   folderChips: document.getElementById("folderChips"),
   createFolderBtn: document.getElementById("createFolderBtn"),
-  exportFolderReviewBtn: document.getElementById("exportFolderReviewBtn"),
   searchInput: document.getElementById("searchInput"),
   clearSearchBtn: document.getElementById("clearSearchBtn"),
   resultsCount: document.getElementById("resultsCount"),
@@ -115,42 +105,42 @@ const els = {
   askModeHint: document.getElementById("askModeHint"),
   askSuggestions: document.getElementById("askSuggestions"),
   askResultBox: document.getElementById("askResultBox"),
-  linkSummarizeForm: document.getElementById("linkSummarizeForm"),
-  linkInput: document.getElementById("linkInput"),
-  linkSubmitBtn: document.getElementById("linkSubmitBtn"),
-  linkResultBox: document.getElementById("linkResultBox"),
   habitReads: document.getElementById("habitReads"),
   habitAudios: document.getElementById("habitAudios"),
   habitCards: document.getElementById("habitCards"),
   fcCounter: document.getElementById("fcCounter"),
   flashcardStage: document.getElementById("flashcardStage"),
-  voiceRecordBtn: document.getElementById("voiceRecordBtn"),
-  voiceRecordLabel: document.getElementById("voiceRecordLabel"),
-  voiceStatus: document.getElementById("voiceStatus"),
-  voiceTranscript: document.getElementById("voiceTranscript"),
-  structureVoiceBtn: document.getElementById("structureVoiceBtn"),
-  saveVoiceNoteBtn: document.getElementById("saveVoiceNoteBtn"),
-  savedVoiceNotesList: document.getElementById("savedVoiceNotesList"),
+  nativeAudio: document.getElementById("nativeAudio"),
   audioBar: document.getElementById("audioBar"),
   audioTrackPos: document.getElementById("audioTrackPos"),
   audioTrackTitle: document.getElementById("audioTrackTitle"),
-  audioPrevBtn: document.getElementById("audioPrevBtn"),
+  audioBack15Btn: document.getElementById("audioBack15Btn"),
   audioPlayPauseBtn: document.getElementById("audioPlayPauseBtn"),
   audioIconPause: document.getElementById("audioIconPause"),
   audioIconPlay: document.getElementById("audioIconPlay"),
+  audioFwd15Btn: document.getElementById("audioFwd15Btn"),
   audioNextBtn: document.getElementById("audioNextBtn"),
   audioRateBtn: document.getElementById("audioRateBtn"),
   audioCloseBtn: document.getElementById("audioCloseBtn"),
+  audioCurrentTime: document.getElementById("audioCurrentTime"),
+  audioScrubber: document.getElementById("audioScrubber"),
+  audioDuration: document.getElementById("audioDuration"),
+  readerModal: document.getElementById("readerModal"),
+  readerCloseBtn: document.getElementById("readerCloseBtn"),
+  readerFontDown: document.getElementById("readerFontDown"),
+  readerFontUp: document.getElementById("readerFontUp"),
+  readerArticleBody: document.getElementById("readerArticleBody"),
+  readerBottomBar: document.getElementById("readerBottomBar"),
+  topicModal: document.getElementById("topicModal"),
+  topicCloseBtn: document.getElementById("topicCloseBtn"),
+  topicPlayAudioBtn: document.getElementById("topicPlayAudioBtn"),
+  topicModalBody: document.getElementById("topicModalBody"),
   filterSheet: document.getElementById("filterSheet"),
   dateRangeFilter: document.getElementById("dateRangeFilter"),
   evidenceFilter: document.getElementById("evidenceFilter"),
   sourceFilter: document.getElementById("sourceFilter"),
   subTagPicker: document.getElementById("subTagPicker"),
   resetFiltersSheetBtn: document.getElementById("resetFiltersSheetBtn"),
-  slidesModal: document.getElementById("slidesModal"),
-  slidesContainer: document.getElementById("slidesContainer"),
-  downloadSlideDocBtn: document.getElementById("downloadSlideDocBtn"),
-  printSlidesBtn: document.getElementById("printSlidesBtn"),
   citationModal: document.getElementById("citationModal"),
   citationApaText: document.getElementById("citationApaText"),
   citationVancouverText: document.getElementById("citationVancouverText"),
@@ -179,29 +169,22 @@ const els = {
 // ==================== YARDIMCILAR ====================
 
 function loadJson(key, fallback) {
-  try {
-    const raw = localStorage.getItem(key);
-    return raw ? JSON.parse(raw) : fallback;
-  } catch {
-    return fallback;
-  }
+  try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; } catch { return fallback; }
 }
-
 function saveJson(key, value) {
-  try {
-    localStorage.setItem(key, JSON.stringify(value));
-  } catch {
-    // ignore quota errors
-  }
+  try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* ignore */ }
+}
+function escapeHtml(str) {
+  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
-function escapeHtml(str) {
-  return String(str || "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
+function highlightClinicalNumbers(rawText) {
+  // Doz (2000 mg, 15 g/gün), süre (12 hafta, 6 ay), oran (%18, -%0.64) ve n=2.410 ifadelerini kalın vurgular
+  const safe = escapeHtml(rawText);
+  return safe.replace(
+    /(-?%\s?\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s?%|\bn\s*=\s*[\d.,]+|\b\d+(?:[.,]\d+)?\s?(?:mg\/gün|g\/gün|mcg\/gün|mg|mcg|IU|kcal|hafta|ay|yıl|gün|kg|cm|mmHg|mg\/dL)\b)/gi,
+    '<strong class="num-hl">$1</strong>'
+  );
 }
 
 let toastTimer = null;
@@ -210,7 +193,7 @@ function showToast(msg, isError = false) {
   els.toast.classList.toggle("toast-error", isError);
   els.toast.classList.remove("hidden");
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 3500);
+  toastTimer = setTimeout(() => els.toast.classList.add("hidden"), 3400);
 }
 
 function getCutoffIso(days) {
@@ -226,14 +209,11 @@ function isRecentStudy(dateStr) {
 function formatDateShort(dateStr) {
   const m = String(dateStr || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
   if (!m) return dateStr || "";
-  const year = Number(m[1]);
-  const monthIdx = Number(m[2]) - 1;
-  const day = Number(m[3]);
+  const year = Number(m[1]), monthIdx = Number(m[2]) - 1, day = Number(m[3]);
   if (monthIdx < 0 || monthIdx > 11) return dateStr;
   const todayIso = new Date().toISOString().slice(0, 10);
   if (dateStr > todayIso) return `${TURKISH_MONTHS_SHORT[monthIdx]} ${year} (Erken)`;
-  const currentYear = new Date().getFullYear();
-  return year === currentYear
+  return year === new Date().getFullYear()
     ? `${day} ${TURKISH_MONTHS_SHORT[monthIdx]}`
     : `${day} ${TURKISH_MONTHS_SHORT[monthIdx]} ${year}`;
 }
@@ -242,13 +222,17 @@ function formatUpdatedLabel(isoStr) {
   if (!isoStr) return "";
   try {
     const dt = new Date(isoStr);
-    const now = new Date();
     const hhmm = dt.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" });
-    if (dt.toDateString() === now.toDateString()) return `Bugün ${hhmm}`;
+    if (dt.toDateString() === new Date().toDateString()) return `Bugün ${hhmm}`;
     return `${dt.getDate()} ${TURKISH_MONTHS_SHORT[dt.getMonth()]} ${hhmm}`;
-  } catch {
-    return "";
-  }
+  } catch { return ""; }
+}
+
+function formatTimeSec(sec) {
+  if (!Number.isFinite(sec) || sec < 0) return "00:00";
+  const m = Math.floor(sec / 60);
+  const s = Math.floor(sec % 60);
+  return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
 }
 
 function evidenceClass(level) {
@@ -268,22 +252,15 @@ function shortEvidenceLabel(level) {
 function getCurrentWeekKey() {
   const d = new Date();
   const onejan = new Date(d.getFullYear(), 0, 1);
-  const week = Math.ceil(((d - onejan) / 86400000 + onejan.getDay() + 1) / 7);
-  return `${d.getFullYear()}-W${week}`;
+  return `${d.getFullYear()}-W${Math.ceil(((d - onejan) / 86400000 + onejan.getDay() + 1) / 7)}`;
 }
 
 function recordHabit(type, id = null) {
   const wk = getCurrentWeekKey();
-  if (state.weeklyHabits.weekKey !== wk) {
-    state.weeklyHabits = { weekKey: wk, reads: [], audios: 0, cards: 0 };
-  }
-  if (type === "read" && id && !state.weeklyHabits.reads.includes(id)) {
-    state.weeklyHabits.reads.push(id);
-  } else if (type === "audio") {
-    state.weeklyHabits.audios += 1;
-  } else if (type === "card") {
-    state.weeklyHabits.cards += 1;
-  }
+  if (state.weeklyHabits.weekKey !== wk) state.weeklyHabits = { weekKey: wk, reads: [], audios: 0, cards: 0 };
+  if (type === "read" && id && !state.weeklyHabits.reads.includes(id)) state.weeklyHabits.reads.push(id);
+  else if (type === "audio") state.weeklyHabits.audios += 1;
+  else if (type === "card") state.weeklyHabits.cards += 1;
   saveJson(STORAGE_KEYS.weeklyHabits, state.weeklyHabits);
   renderWeeklyHabits();
 }
@@ -292,38 +269,39 @@ function renderWeeklyHabits() {
   const r = (state.weeklyHabits.reads || []).length;
   const a = state.weeklyHabits.audios || 0;
   const c = state.weeklyHabits.cards || 0;
-  if (els.weeklyHabitText) {
-    els.weeklyHabitText.textContent = `Bu hafta: ${r} inceleme · ${a} sesli özet · ${c} bilgi kartı`;
-  }
+  if (els.weeklyHabitText) els.weeklyHabitText.textContent = `Bu hafta: ${r} okuma · ${a} sesli özet · ${c} bilgi kartı`;
   if (els.habitReads) els.habitReads.textContent = `${r} / 5`;
   if (els.habitAudios) els.habitAudios.textContent = `${a} / 3`;
   if (els.habitCards) els.habitCards.textContent = `${c} / 10`;
 }
 
-// ==================== TEMA, PWA & GÖRÜNÜM GEÇİŞİ ====================
+// ==================== TEMA, YAZI BOYUTU & PWA ====================
 
 function applyTheme(theme) {
-  const isDark = theme === "dark";
-  document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
-  els.themeIconMoon?.classList.toggle("hidden", isDark);
-  els.themeIconSun?.classList.toggle("hidden", !isDark);
-  const metaTheme = document.querySelector('meta[name="theme-color"]');
-  if (metaTheme) metaTheme.setAttribute("content", isDark ? "#0e1110" : "#0f5e4d");
-  saveJson(STORAGE_KEYS.theme, theme);
+  const valid = ["light", "sepia", "dark"].includes(theme) ? theme : "light";
+  document.documentElement.setAttribute("data-theme", valid);
+  els.themeIconMoon?.classList.toggle("hidden", valid === "dark");
+  els.themeIconSun?.classList.toggle("hidden", valid !== "dark");
+  document.querySelectorAll("[data-set-theme]").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.setTheme === valid);
+  });
+  const colors = { light: "#0f5e4d", sepia: "#255a49", dark: "#0e1110" };
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", colors[valid]);
+  saveJson(STORAGE_KEYS.theme, valid);
+}
+
+function applyReaderFontSize(idx) {
+  state.readerFontIdx = Math.max(0, Math.min(FONT_SIZES.length - 1, idx));
+  document.documentElement.style.setProperty("--reader-font-size", `${FONT_SIZES[state.readerFontIdx]}px`);
+  saveJson(STORAGE_KEYS.fontSize, state.readerFontIdx);
 }
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
 }
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); state.deferredInstallPrompt = e; });
 
-window.addEventListener("beforeinstallprompt", (e) => {
-  e.preventDefault();
-  state.deferredInstallPrompt = e;
-});
-
-function updateOnlineStatus() {
-  els.offlineBanner?.classList.toggle("hidden", navigator.onLine !== false);
-}
+function updateOnlineStatus() { els.offlineBanner?.classList.toggle("hidden", navigator.onLine !== false); }
 window.addEventListener("online", () => { updateOnlineStatus(); showToast("İnternet bağlantısı geri geldi."); });
 window.addEventListener("offline", () => { updateOnlineStatus(); showToast("Çevrimdışı mod aktif."); });
 updateOnlineStatus();
@@ -332,45 +310,375 @@ function switchView(view) {
   state.activeView = view;
   const isFeedLike = view === "explore" || view === "folders";
   els.viewFeed.classList.toggle("hidden", !isFeedLike);
-  els.feedSubbar.classList.toggle("hidden", !isFeedLike);
   els.filterSheetBtn.classList.toggle("hidden", !isFeedLike);
   els.viewAsk.classList.toggle("hidden", view !== "ask");
   els.viewStudy.classList.toggle("hidden", view !== "study");
-  els.briefingBanner.classList.toggle("hidden", view !== "explore");
+  els.yearlyOverviewBlock.classList.toggle("hidden", view !== "explore");
   els.folderBar.classList.toggle("hidden", view !== "folders");
 
-  document.querySelectorAll("[data-view]").forEach((btn) => {
-    btn.classList.toggle("active", btn.dataset.view === view);
-  });
-
+  document.querySelectorAll("[data-view]").forEach((btn) => btn.classList.toggle("active", btn.dataset.view === view));
   if (isFeedLike) applyFiltersAndRender();
-  if (view === "study") {
-    buildFlashcardQueue();
-    renderFlashcard();
-    renderVoiceNotes();
-    renderWeeklyHabits();
-  }
+  if (view === "study") { buildFlashcardQueue(); renderFlashcard(); renderWeeklyHabits(); }
   if (view === "ask") updateAskModeHint();
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-// ==================== KLASÖR, NOT & CİHAZ GEMİNİ ANAHTARI ====================
+// ==================== STÜDYO KADIN SESİ MP3 OYNATICI (HTML5 <audio> + MediaSession API) ====================
+
+function syncPlayPauseIcon(isPlaying) {
+  els.audioIconPause.classList.toggle("hidden", !isPlaying);
+  els.audioIconPlay.classList.toggle("hidden", isPlaying);
+}
+
+function updateMediaSession(track) {
+  if (!("mediaSession" in navigator)) return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: track.title,
+      artist: `${state.meta.recipient_name || "Dyt. Aydan Bilgin"} · Klinik Özet`,
+      album: track.subtitle || "Kanıta Dayalı Beslenme",
+      artwork: [
+        { src: "./icons/icon-192.png", sizes: "192x192", type: "image/png" },
+        { src: "./icons/icon-512.png", sizes: "512x512", type: "image/png" },
+      ],
+    });
+    navigator.mediaSession.setActionHandler("play", () => els.nativeAudio.play().catch(() => {}));
+    navigator.mediaSession.setActionHandler("pause", () => els.nativeAudio.pause());
+    navigator.mediaSession.setActionHandler("seekbackward", () => { els.nativeAudio.currentTime = Math.max(0, els.nativeAudio.currentTime - 15); });
+    navigator.mediaSession.setActionHandler("seekforward", () => { els.nativeAudio.currentTime = Math.min(els.nativeAudio.duration || 0, els.nativeAudio.currentTime + 15); });
+    navigator.mediaSession.setActionHandler("nexttrack", () => playNextAudioChapter());
+  } catch { /* ignore unsupported handlers */ }
+}
+
+function stopAudioPlayer() {
+  els.nativeAudio.pause();
+  els.nativeAudio.removeAttribute("src");
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  state.audioPlaylist = [];
+  state.usingSpeechFallback = false;
+  els.audioBar.classList.add("hidden");
+}
+
+function startAudioPlaylist(tracks, startIdx = 0) {
+  if (!tracks || !tracks.length) {
+    showToast("Bu içerik için sesli özet henüz hazır değil.", true);
+    return;
+  }
+  state.audioPlaylist = tracks;
+  state.audioIndex = startIdx;
+  els.audioBar.classList.remove("hidden");
+  playCurrentAudioTrack();
+}
+
+function playCurrentAudioTrack() {
+  const track = state.audioPlaylist[state.audioIndex];
+  if (!track) { stopAudioPlayer(); return; }
+
+  els.audioTrackPos.textContent =
+    state.audioPlaylist.length > 1
+      ? `Stüdyo Kadın Sesi · Bölüm ${state.audioIndex + 1} / ${state.audioPlaylist.length}`
+      : `Stüdyo Kadın Sesi · ${track.subtitle || "Klinik Özet"}`;
+  els.audioTrackTitle.textContent = track.title;
+  els.audioScrubber.value = 0;
+  els.audioCurrentTime.textContent = "00:00";
+  els.audioDuration.textContent = "00:00";
+
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+
+  if (track.audioUrl) {
+    state.usingSpeechFallback = false;
+    els.nativeAudio.src = track.audioUrl;
+    els.nativeAudio.playbackRate = AUDIO_RATES[state.audioRateIdx] || 1.0;
+    updateMediaSession(track);
+    els.nativeAudio
+      .play()
+      .then(() => syncPlayPauseIcon(true))
+      .catch(() => {
+        syncPlayPauseIcon(false);
+        showToast("Ses başlatılamadı; oynat tuşuna dokunun.");
+      });
+    return;
+  }
+
+  // MP3 bulunmayan eski tekil kartlar için kadın ses tercihli yedek okuma
+  if ("speechSynthesis" in window && track.fallbackScript) {
+    state.usingSpeechFallback = true;
+    const utter = new SpeechSynthesisUtterance(track.fallbackScript);
+    utter.lang = "tr-TR";
+    utter.rate = AUDIO_RATES[state.audioRateIdx] || 1.0;
+    const voices = window.speechSynthesis.getVoices();
+    const preferredFemale =
+      voices.find((v) => /emel|yelda|seda|filiz|google türkçe/i.test(v.name || "")) ||
+      voices.find((v) => (v.lang || "").toLowerCase().startsWith("tr"));
+    if (preferredFemale) utter.voice = preferredFemale;
+    utter.onend = () => { recordHabit("audio"); playNextAudioChapter(); };
+    syncPlayPauseIcon(true);
+    window.speechSynthesis.speak(utter);
+  } else {
+    showToast("Bu çalışma için ses dosyası hazırlanıyor.", true);
+    stopAudioPlayer();
+  }
+}
+
+function playNextAudioChapter() {
+  if (state.audioIndex + 1 < state.audioPlaylist.length) {
+    state.audioIndex += 1;
+    playCurrentAudioTrack();
+  } else {
+    showToast("Sesli özet tamamlandı.");
+    stopAudioPlayer();
+  }
+}
+
+els.nativeAudio.addEventListener("timeupdate", () => {
+  const cur = els.nativeAudio.currentTime || 0;
+  const dur = els.nativeAudio.duration || 0;
+  els.audioCurrentTime.textContent = formatTimeSec(cur);
+  if (dur > 0) {
+    els.audioDuration.textContent = formatTimeSec(dur);
+    els.audioScrubber.value = (cur / dur) * 100;
+  }
+});
+els.nativeAudio.addEventListener("loadedmetadata", () => {
+  if (els.nativeAudio.duration) els.audioDuration.textContent = formatTimeSec(els.nativeAudio.duration);
+});
+els.nativeAudio.addEventListener("play", () => syncPlayPauseIcon(true));
+els.nativeAudio.addEventListener("pause", () => syncPlayPauseIcon(false));
+els.nativeAudio.addEventListener("ended", () => {
+  recordHabit("audio");
+  playNextAudioChapter();
+});
+els.audioScrubber.addEventListener("input", () => {
+  if (!state.usingSpeechFallback && els.nativeAudio.duration) {
+    els.nativeAudio.currentTime = (Number(els.audioScrubber.value) / 100) * els.nativeAudio.duration;
+  }
+});
+
+// ==================== SON 1 YILIN ÖZETİ: TOP 10 & 8 KONU DOSYASI ====================
+
+function renderYearlyOverview() {
+  const syn = state.synthesis;
+  if (!syn) return;
+
+  // 1. Top 10 Yatay Özet Şeridi
+  const top10 = syn.top_10 || [];
+  els.top10Strip.innerHTML = top10
+    .map(
+      (c, i) => `
+      <div class="top10-card" role="listitem" data-open-study="${escapeHtml(c.id)}">
+        <div class="top10-head">
+          <span class="top10-rank">${String(i + 1).padStart(2, "0")}</span>
+          <span class="ev-pill ${evidenceClass(c.evidence_level)}">${escapeHtml(shortEvidenceLabel(c.evidence_level))}</span>
+        </div>
+        <h4 class="top10-title">${escapeHtml(c.title_tr)}</h4>
+        <p class="top10-decision">${highlightClinicalNumbers(c.decision_line)}</p>
+        <div class="top10-patient"><strong>Danışana:</strong> ${escapeHtml(c.patient_script)}</div>
+      </div>`
+    )
+    .join("");
+
+  // 2. 8 Canlı Klinik Konu Dosyası
+  const topics = syn.topics || [];
+  els.topicsGrid.innerHTML = topics
+    .map(
+      (t) => `
+      <button type="button" class="topic-tile" data-open-topic="${escapeHtml(t.slug)}">
+        <span class="topic-tile-title">${escapeHtml(t.short_title || t.title)}</span>
+        <span class="topic-tile-meta">
+          <span>${Number(t.study_count || 0)} çalışma</span>
+          ${t.audio_url ? '<span class="topic-audio-dot">Sesli</span>' : ""}
+        </span>
+      </button>`
+    )
+    .join("");
+}
+
+function openTopicModal(slug) {
+  const topic = (state.synthesis?.topics || []).find((t) => t.slug === slug);
+  if (!topic) return;
+  state.activeTopic = topic;
+  els.topicPlayAudioBtn.classList.toggle("hidden", !topic.audio_url);
+
+  const related = (topic.article_ids || [])
+    .map((id) => state.allArticles.find((a) => a.id === id))
+    .filter(Boolean);
+
+  const relatedHtml = related
+    .map(
+      (a) => `
+      <button type="button" class="ask-source-item" style="width:100%;text-align:left;cursor:pointer;" data-topic-open-article="${escapeHtml(a.id)}">
+        <div class="ask-source-title">${escapeHtml(a.title_tr || a.title)}</div>
+        <div class="ask-source-meta">${escapeHtml(a.evidence_level)} · ${escapeHtml(a.journal)} · ${escapeHtml(formatDateShort(a.published_date))}</div>
+      </button>`
+    )
+    .join("");
+
+  els.topicModalBody.innerHTML = `
+    <div class="reader-kicker-row">
+      <span class="ev-pill ev-sys">1 Yıllık Klinik Sentez</span>
+      <span class="cat-label">${Number(topic.study_count || 0)} hakemli çalışma</span>
+    </div>
+    <h1 class="reader-h1" id="topicModalTitle">${escapeHtml(topic.title)}</h1>
+    <div class="tldr-box">
+      <div class="tldr-label">Son 1 Yılda Ne Değişti?</div>
+      <p style="margin:0;">${highlightClinicalNumbers(topic.what_changed || topic.executive_summary)}</p>
+    </div>
+    <div class="pico-blocks">
+      <div class="pico-block pb-res">
+        <div class="pico-block-head">Genel Kanıt Özeti</div>
+        <p>${highlightClinicalNumbers(topic.executive_summary)}</p>
+      </div>
+      <div class="pico-block pb-int">
+        <div class="pico-block-head">Pratik Doz ve Porsiyon Yaklaşımı</div>
+        <p>${highlightClinicalNumbers(topic.practical_protocol)}</p>
+      </div>
+      <div class="pico-block pb-prac">
+        <div class="pico-block-head">Danışana Nasıl Anlatılır?</div>
+        <p>${escapeHtml(topic.patient_explanation)}</p>
+      </div>
+      ${
+        topic.watchouts
+          ? `<div class="pico-block pb-warn"><div class="pico-block-head">Dikkat Edilecek Kısıtlılıklar</div><p>${escapeHtml(topic.watchouts)}</p></div>`
+          : ""
+      }
+    </div>
+    ${
+      relatedHtml
+        ? `<div class="reader-section-divider"><div class="briefing-kicker" style="margin-bottom:10px;">Dayanak Çalışmalar (${related.length})</div><div class="ask-sources">${relatedHtml}</div></div>`
+        : ""
+    }
+  `;
+  els.topicModal.classList.remove("hidden");
+}
+
+// ==================== APPLE NEWS READER VIEW (TAM OKUMA EKRANI) ====================
+
+function buildWhatsappPatientSummary(art) {
+  // Danışana doğrudan WhatsApp'tan gönderilebilecek 2-3 cümlelik sade Türkçe özet
+  const top10Match = (state.synthesis?.top_10 || []).find((c) => c.id === art.id);
+  const simpleBody = top10Match?.patient_script || art.clinical_takeaway || art.key_finding;
+  const year = (art.published_date || "").slice(0, 4);
+  return (
+    `Merhaba, güncel bilimsel çalışmalardan sizinle paylaşmak istediğim kısa bir not:\n\n` +
+    `*${art.title_tr || art.title}*\n` +
+    `${simpleBody}\n\n` +
+    `Kaynak: ${art.journal}${year ? ` (${year})` : ""}${art.url ? ` · ${art.url}` : ""}`
+  );
+}
+
+function openReaderView(art) {
+  if (!art) return;
+  state.readerArticle = art;
+  recordHabit("read", art.id);
+
+  const year = (art.published_date || "").slice(0, 4);
+  const assignedFolders = getFoldersForArticle(art.id);
+  const userNote = state.notes[art.id] || art.user_note || "";
+
+  els.readerArticleBody.innerHTML = `
+    <div class="reader-kicker-row">
+      <span class="ev-pill ${evidenceClass(art.evidence_level)}">${escapeHtml(art.evidence_level)}</span>
+      <span class="cat-label">${escapeHtml(art.category)}</span>
+      <span class="date-label">${escapeHtml(formatDateShort(art.published_date))}</span>
+    </div>
+    <h1 class="reader-h1" id="readerTitle">${escapeHtml(art.title_tr || art.title)}</h1>
+    <p class="reader-byline">${escapeHtml(art.journal)} · ${escapeHtml(art.source)}${year ? ` · ${escapeHtml(year)}` : ""}</p>
+
+    <!-- Önce Sonuç (TL;DR) -->
+    <div class="tldr-box">
+      <div class="tldr-label">Önce Sonuç (Klinik Özet)</div>
+      <ul class="tldr-list">
+        <li>${highlightClinicalNumbers(art.key_finding)}</li>
+        <li><strong>Poliklinik Notu:</strong> ${highlightClinicalNumbers(art.clinical_takeaway)}</li>
+      </ul>
+    </div>
+
+    <!-- İkonlu Yapılandırılmış PICO Blokları -->
+    <div class="pico-blocks">
+      ${
+        art.population
+          ? `<div class="pico-block pb-pop"><div class="pico-block-head">Kimler? (Popülasyon)</div><p>${highlightClinicalNumbers(art.population)}</p></div>`
+          : ""
+      }
+      ${
+        art.intervention
+          ? `<div class="pico-block pb-int"><div class="pico-block-head">Ne Yapıldı? (Müdahale ve Doz)</div><p>${highlightClinicalNumbers(art.intervention)}</p></div>`
+          : ""
+      }
+      <div class="pico-block pb-res">
+        <div class="pico-block-head">Ne Bulundu? (Sayısal Sonuç)</div>
+        <p>${highlightClinicalNumbers(art.key_finding)}</p>
+      </div>
+      <div class="pico-block pb-prac">
+        <div class="pico-block-head">Poliklinik Notu</div>
+        <p>${highlightClinicalNumbers(art.clinical_takeaway)}</p>
+      </div>
+      ${
+        art.limitations
+          ? `<div class="pico-block pb-warn"><div class="pico-block-head">Kısıtlılık ve Fonlama Uyarısı</div><p>${escapeHtml(art.limitations)}</p></div>`
+          : ""
+      }
+    </div>
+
+    <!-- Kişisel Not & Hata Bildir -->
+    <div class="reader-section-divider">
+      <div class="field-group">
+        <label for="readerNoteInput">Kişisel Klinik Notunuz</label>
+        <textarea id="readerNoteInput" class="reader-note-textarea" placeholder="Danışan görüşmesi için kısa notunuz...">${escapeHtml(userNote)}</textarea>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;">
+          <a class="text-action-btn" style="color:var(--text-muted);" href="${escapeHtml(buildErrorReportUrl(art))}" target="_blank" rel="noopener">Özet kaynakla uyuşmuyor / Hata bildir</a>
+          <button id="saveReaderNoteBtn" class="btn-outline btn-compact">Notu Kaydet</button>
+        </div>
+      </div>
+    </div>
+  `;
+
+  const isSaved = assignedFolders.length > 0;
+  els.readerBottomBar.innerHTML = `
+    <button id="rbListenBtn" class="rb-btn rb-primary">Dinle${art.audio_url ? " (MP3)" : ""}</button>
+    <button id="rbWhatsappBtn" class="rb-btn">Danışana WhatsApp Özeti</button>
+    <button id="rbFolderBtn" class="rb-btn">${isSaved ? "Klasörde Kayıtlı" : "Klasöre Kaydet"}</button>
+    <button id="rbCitationBtn" class="rb-btn">Kaynakça</button>
+    ${art.url ? `<a class="rb-btn" href="${escapeHtml(art.url)}" target="_blank" rel="noopener">PubMed ↗</a>` : ""}
+  `;
+
+  document.getElementById("saveReaderNoteBtn")?.addEventListener("click", () => {
+    const val = (document.getElementById("readerNoteInput")?.value || "").trim();
+    if (val) state.notes[art.id] = val; else delete state.notes[art.id];
+    saveJson(STORAGE_KEYS.notes, state.notes);
+    showToast("Klinik not kaydedildi.");
+  });
+
+  document.getElementById("rbListenBtn")?.addEventListener("click", () => {
+    startAudioPlaylist(
+      [{ title: art.title_tr || art.title, subtitle: art.category, audioUrl: art.audio_url || "", fallbackScript: `${art.title_tr}. ${art.key_finding} ${art.clinical_takeaway}` }],
+      0
+    );
+  });
+
+  document.getElementById("rbWhatsappBtn")?.addEventListener("click", () => {
+    shareOrCopy(art.title_tr || art.title, buildWhatsappPatientSummary(art));
+  });
+
+  document.getElementById("rbFolderBtn")?.addEventListener("click", () => openFolderAssignModal(art));
+  document.getElementById("rbCitationBtn")?.addEventListener("click", () => openCitationModal(art));
+
+  els.readerModal.classList.remove("hidden");
+  els.readerModal.querySelector(".reader-scroll").scrollTop = 0;
+}
+
+// ==================== KLASÖR, CİHAZ GEMİNİ, KAYNAKÇA ====================
 
 function initUserLocalData() {
   const savedFolders = loadJson(STORAGE_KEYS.folders, null);
-  state.folders = Array.isArray(savedFolders) && savedFolders.length
-    ? savedFolders
-    : [...DEFAULT_FOLDERS];
+  state.folders = Array.isArray(savedFolders) && savedFolders.length ? savedFolders : [...DEFAULT_FOLDERS];
   state.articleFolders = loadJson(STORAGE_KEYS.articleFolders, {});
   state.notes = loadJson(STORAGE_KEYS.notes, {});
-  state.voiceNotes = loadJson(STORAGE_KEYS.voiceNotes, []);
   state.flashcardProgress = loadJson(STORAGE_KEYS.flashcardState, {});
 
   const wk = getCurrentWeekKey();
   const savedHabits = loadJson(STORAGE_KEYS.weeklyHabits, null);
-  state.weeklyHabits = savedHabits && savedHabits.weekKey === wk
-    ? savedHabits
-    : { weekKey: wk, reads: [], audios: 0, cards: 0 };
+  state.weeklyHabits = savedHabits && savedHabits.weekKey === wk ? savedHabits : { weekKey: wk, reads: [], audios: 0, cards: 0 };
 
   const legacyBm = loadJson(STORAGE_KEYS.legacyBookmarks, {});
   let migrated = false;
@@ -383,31 +691,21 @@ function initUserLocalData() {
   if (migrated) saveJson(STORAGE_KEYS.articleFolders, state.articleFolders);
 }
 
-function getDeviceGeminiKey() {
-  return String(localStorage.getItem(STORAGE_KEYS.deviceGeminiKey) || "").trim();
-}
-
-function getDeviceGeminiModel() {
-  return String(localStorage.getItem(STORAGE_KEYS.deviceGeminiModel) || "gemini-3.5-flash-lite").trim();
-}
+function getDeviceGeminiKey() { return String(localStorage.getItem(STORAGE_KEYS.deviceGeminiKey) || "").trim(); }
+function getDeviceGeminiModel() { return String(localStorage.getItem(STORAGE_KEYS.deviceGeminiModel) || "gemini-3.5-flash-lite").trim(); }
 
 function updateAskModeHint() {
-  if (!state.staticMode) {
-    els.askModeHint.textContent = "Lokal sunucu + canlı PubMed / Europe PMC aktif";
-  } else if (getDeviceGeminiKey()) {
-    els.askModeHint.textContent = "Canlı PubMed + Gemini kaynakçalı sentez aktif";
-  } else {
-    els.askModeHint.textContent = "Arşiv + canlı PubMed aktif (AI sentez için Ayarlar'dan ücretsiz Gemini anahtarı ekleyin)";
-  }
+  if (!state.staticMode) els.askModeHint.textContent = "Lokal sunucu + canlı PubMed / Europe PMC aktif";
+  else if (getDeviceGeminiKey()) els.askModeHint.textContent = "Canlı PubMed + Gemini kaynakçalı sentez aktif";
+  else els.askModeHint.textContent = "Arşiv + canlı PubMed aktif (AI sentez için Ayarlar'dan ücretsiz Gemini anahtarı ekleyin)";
 }
 
 async function callDeviceGeminiJson(prompt) {
   const key = getDeviceGeminiKey();
   if (!key) throw new Error("NO_DEVICE_KEY");
-  const models = [getDeviceGeminiModel(), "gemini-3.5-flash-lite", "gemini-3.5-flash"];
-  const uniqueModels = [...new Set(models.filter(Boolean))];
+  const models = [...new Set([getDeviceGeminiModel(), "gemini-3.5-flash-lite", "gemini-3.5-flash"].filter(Boolean))];
   let lastErr = null;
-  for (const model of uniqueModels) {
+  for (const model of models) {
     try {
       const res = await fetch(
         `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(key)}`,
@@ -429,237 +727,74 @@ async function callDeviceGeminiJson(prompt) {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       const text = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-      if (text.trim()) {
-        const cleaned = text.trim().replace(/^```(?:json)?\s*/i, "").replace(/```$/, "").trim();
-        return JSON.parse(cleaned);
-      }
-    } catch (err) {
-      lastErr = err;
-    }
+      if (text.trim()) return JSON.parse(text.trim().replace(/^```(?:json)?\s*/i, "").replace(/```$/, "").trim());
+    } catch (err) { lastErr = err; }
   }
   throw lastErr || new Error("Gemini yanıt veremedi.");
 }
 
-function getFoldersForArticle(articleId) {
-  return state.articleFolders[articleId] || [];
-}
-
-function getTotalSavedCount() {
-  return Object.values(state.articleFolders).filter((arr) => Array.isArray(arr) && arr.length > 0).length;
-}
-
-function toggleArticleInFolder(articleId, folderName) {
-  const current = new Set(getFoldersForArticle(articleId));
-  if (current.has(folderName)) current.delete(folderName);
-  else current.add(folderName);
-  const next = Array.from(current);
-  if (next.length) state.articleFolders[articleId] = next;
-  else delete state.articleFolders[articleId];
+function getFoldersForArticle(aid) { return state.articleFolders[aid] || []; }
+function getTotalSavedCount() { return Object.values(state.articleFolders).filter((a) => Array.isArray(a) && a.length > 0).length; }
+function toggleArticleInFolder(aid, fname) {
+  const s = new Set(getFoldersForArticle(aid));
+  if (s.has(fname)) s.delete(fname); else s.add(fname);
+  const arr = Array.from(s);
+  if (arr.length) state.articleFolders[aid] = arr; else delete state.articleFolders[aid];
   saveJson(STORAGE_KEYS.articleFolders, state.articleFolders);
   updateSavedBadges();
 }
-
 function addNewFolder(name) {
-  const cleaned = String(name || "").trim();
-  if (!cleaned) return null;
-  if (!state.folders.includes(cleaned)) {
-    state.folders.push(cleaned);
-    saveJson(STORAGE_KEYS.folders, state.folders);
-  }
+  const c = String(name || "").trim();
+  if (!c) return null;
+  if (!state.folders.includes(c)) { state.folders.push(c); saveJson(STORAGE_KEYS.folders, state.folders); }
   renderFolderChips();
-  return cleaned;
+  return c;
 }
-
 function updateSavedBadges() {
   const count = getTotalSavedCount();
-  [els.desktopFavCount, els.mobileFavBadge].forEach((badge) => {
-    if (!badge) return;
-    badge.textContent = count;
-    badge.classList.toggle("hidden", count <= 0);
-  });
+  [els.desktopFavCount, els.mobileFavBadge].forEach((b) => { if (b) { b.textContent = count; b.classList.toggle("hidden", count <= 0); } });
 }
-
 function renderFolderChips() {
   const counts = { Tümü: getTotalSavedCount() };
   state.folders.forEach((f) => { counts[f] = 0; });
-  Object.values(state.articleFolders).forEach((list) => {
-    (list || []).forEach((f) => { counts[f] = (counts[f] || 0) + 1; });
-  });
+  Object.values(state.articleFolders).forEach((l) => (l || []).forEach((f) => { counts[f] = (counts[f] || 0) + 1; }));
   els.folderChips.innerHTML = ["Tümü", ...state.folders]
-    .map(
-      (name) => `
-      <button class="cat-chip ${state.activeFolder === name ? "active" : ""}" data-folder="${escapeHtml(name)}">
-        ${escapeHtml(name)} (${counts[name] || 0})
-      </button>`
-    )
+    .map((n) => `<button class="cat-chip ${state.activeFolder === n ? "active" : ""}" data-folder="${escapeHtml(n)}">${escapeHtml(n)} (${counts[n] || 0})</button>`)
     .join("");
 }
 
-// ==================== SESLİ ÖZET OYNATICI (PODCAST MODU) ====================
-
-function buildSpokenScript(art) {
-  const parts = [`${art.title_tr || art.title}.`, `${art.evidence_level}, ${art.journal}.`];
-  if (art.population) parts.push(`Popülasyon: ${art.population}.`);
-  if (art.intervention) parts.push(`Müdahale: ${art.intervention}.`);
-  if (art.key_finding) parts.push(`Temel bulgu: ${art.key_finding}`);
-  if (art.clinical_takeaway) parts.push(`Klinik pratik notu: ${art.clinical_takeaway}`);
-  return parts.join(" ");
+function formatApaCitation(art) {
+  const year = (art.published_date || "").slice(0, 4) || "t.y.";
+  const authors = (art.authors || []).length ? art.authors.slice(0, 3).join(", ") + (art.authors.length > 3 ? ", et al." : "") : art.source || "Yazar belirtilmemiş";
+  return `${authors} (${year}). ${art.title}. ${art.journal}.${art.doi ? ` https://doi.org/${art.doi}` : art.url ? ` ${art.url}` : ""}`;
+}
+function formatVancouverCitation(art) {
+  const year = (art.published_date || "").slice(0, 4) || "";
+  const authors = (art.authors || []).length ? art.authors.slice(0, 3).join(", ") + (art.authors.length > 3 ? ", et al" : "") : art.source || "";
+  return `${authors}. ${art.title}. ${art.journal}. ${year}.${art.doi ? ` doi:${art.doi}.` : ""}${art.pmid ? ` PMID: ${art.pmid}.` : ""}`.trim();
+}
+function openCitationModal(art) {
+  els.citationApaText.textContent = formatApaCitation(art);
+  els.citationVancouverText.textContent = formatVancouverCitation(art);
+  els.citationModal.classList.remove("hidden");
+}
+function buildErrorReportUrl(art) {
+  const repo = state.meta.repo_url || "https://github.com/yagib98/PubMed_Diet";
+  return `${repo}/issues/new?title=${encodeURIComponent(`Özet Düzeltme: ${(art.title_tr || art.title).slice(0, 60)}`)}&body=${encodeURIComponent(`Makale ID: ${art.id}\nKaynak: ${art.url || "-"}\n\nNot:\n- `)}`;
 }
 
-function stopAudioPlayback() {
-  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-  state.audioQueue = [];
-  state.audioPaused = false;
-  els.audioBar.classList.add("hidden");
-}
+// ==================== KAYNAKÇALI KLİNİK SOR ====================
 
-function playAudioQueue(articles, startIndex = 0) {
-  if (!("speechSynthesis" in window)) {
-    showToast("Bu tarayıcı sesli okuma özelliğini desteklemiyor.", true);
-    return;
-  }
-  if (!articles.length) {
-    showToast("Dinlenecek çalışma bulunamadı.", true);
-    return;
-  }
-  state.audioQueue = articles;
-  state.audioIndex = startIndex;
-  state.audioPaused = false;
-  els.audioBar.classList.remove("hidden");
-  speakCurrentTrack();
-}
-
-function speakCurrentTrack() {
-  window.speechSynthesis.cancel();
-  const art = state.audioQueue[state.audioIndex];
-  if (!art) {
-    stopAudioPlayback();
-    return;
-  }
-  els.audioTrackPos.textContent = `Sesli Özet · ${state.audioIndex + 1} / ${state.audioQueue.length}`;
-  els.audioTrackTitle.textContent = art.title_tr || art.title;
-  els.audioIconPause.classList.remove("hidden");
-  els.audioIconPlay.classList.add("hidden");
-  state.audioPaused = false;
-
-  const utter = new SpeechSynthesisUtterance(buildSpokenScript(art));
-  utter.lang = "tr-TR";
-  utter.rate = AUDIO_RATES[state.audioRateIdx] || 1.0;
-
-  const voices = window.speechSynthesis.getVoices();
-  const trVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("tr"));
-  if (trVoice) utter.voice = trVoice;
-
-  utter.onend = () => {
-    recordHabit("audio");
-    if (state.audioIndex + 1 < state.audioQueue.length) {
-      state.audioIndex += 1;
-      speakCurrentTrack();
-    } else {
-      showToast("Sesli özet tamamlandı.");
-      stopAudioPlayback();
-    }
-  };
-  utter.onerror = () => {};
-  window.speechSynthesis.speak(utter);
-}
-
-// ==================== SUNUM (4 SLAYT) & WORD (.DOC) DERLEME YAZICI ====================
-
-function openSlidesModal(art) {
-  state.activeSlideArticle = art;
-  recordHabit("read", art.id);
-  const slides = [
-    {
-      num: "Slayt 1 / 4 · Başlık ve Kaynak",
-      title: art.title_tr || art.title,
-      body: `${art.evidence_level} · ${art.category}<br/>${art.journal} (${(art.published_date || "").slice(0, 4)}) · ${art.source}`,
-    },
-    {
-      num: "Slayt 2 / 4 · Popülasyon ve Müdahale (PICO)",
-      title: "Çalışma Tasarımı",
-      body: `<strong>Popülasyon:</strong> ${escapeHtml(art.population || "Orijinal makalede tanımlanan yetişkin klinik grup")}<br/><br/><strong>Müdahale ve Süre:</strong> ${escapeHtml(art.intervention || "Beslenme / diyetetik müdahale protokolü")}`,
-    },
-    {
-      num: "Slayt 3 / 4 · Temel Kanıtlar",
-      title: "Ana Bulgular",
-      body: `${escapeHtml(art.key_finding)}${art.limitations ? `<br/><br/><strong>Kısıtlılık / Not:</strong> ${escapeHtml(art.limitations)}` : ""}`,
-    },
-    {
-      num: "Slayt 4 / 4 · Klinik Pratik ve Kaynakça",
-      title: "Danışan Görüşmesinde Uygulama",
-      body: `${escapeHtml(art.clinical_takeaway)}<br/><br/><small><strong>APA 7:</strong> ${escapeHtml(formatApaCitation(art))}</small>`,
-    },
-  ];
-  els.slidesContainer.innerHTML = slides
-    .map(
-      (s) => `
-      <div class="slide-card">
-        <div class="slide-num">${s.num}</div>
-        <h3>${escapeHtml(s.title)}</h3>
-        <p>${s.body}</p>
-      </div>`
-    )
-    .join("");
-  els.slidesModal.classList.remove("hidden");
-}
-
-function downloadWordHtml(filename, title, htmlBody) {
-  const docHtml = `<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>${escapeHtml(title)}</title>
-  <style>body{font-family:Calibri,Arial,sans-serif;line-height:1.55;color:#111827;max-width:720px;margin:24px auto;}h1{color:#0f5e4d;font-size:20pt;}h2{color:#0f5e4d;font-size:13pt;margin-top:18pt;}p{font-size:11pt;}hr{border:none;border-top:1px solid #d1d5db;margin:16pt 0;}</style>
-  </head><body>${htmlBody}<hr/><p style="font-size:9pt;color:#6b7280;">Hazırlayan: ${escapeHtml(state.meta.recipient_name || "Dyt. Aydan Bilgin")} Literatür Asistanı · Bilgilendirme ve eğitim amaçlıdır.</p></body></html>`;
-  const blob = new Blob(["\ufeff", docHtml], { type: "application/msword;charset=utf-8" });
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(blob);
-  a.download = filename;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
-}
-
-function exportActiveFolderReviewDoc() {
-  const list = state.filteredArticles;
-  if (!list.length) {
-    showToast("Bu klasörde derleme oluşturulacak çalışma yok.", true);
-    return;
-  }
-  const folderTitle = state.activeFolder === "Tümü" ? "Klinik Beslenme Seçkisi" : state.activeFolder;
-  const sections = list
-    .map(
-      (art, idx) => `
-      <h2>${idx + 1}. ${escapeHtml(art.title_tr || art.title)} [${idx + 1}]</h2>
-      <p><strong>Kanıt Düzeyi:</strong> ${escapeHtml(art.evidence_level)} · ${escapeHtml(art.journal)} (${escapeHtml((art.published_date || "").slice(0, 4))})</p>
-      ${art.population ? `<p><strong>Popülasyon:</strong> ${escapeHtml(art.population)}</p>` : ""}
-      ${art.intervention ? `<p><strong>Müdahale:</strong> ${escapeHtml(art.intervention)}</p>` : ""}
-      <p><strong>Temel Bulgu:</strong> ${escapeHtml(art.key_finding)} [${idx + 1}]</p>
-      <p><strong>Klinik Pratik Notu:</strong> ${escapeHtml(art.clinical_takeaway)}</p>`
-    )
-    .join("");
-  const refs = list
-    .map((art, idx) => `<p>[${idx + 1}] ${escapeHtml(formatApaCitation(art))}</p>`)
-    .join("");
-  const fullHtml = `<h1>${escapeHtml(folderTitle)} — Kanıta Dayalı Derleme Taslağı</h1>${sections}<hr/><h2>Kaynakça (APA 7)</h2>${refs}`;
-  downloadWordHtml(`${folderTitle.replace(/\s+/g, "_")}_Derleme.doc`, folderTitle, fullHtml);
-  showToast("Kaynakçalı Word (.doc) derleme taslağı indirildi.");
-}
-
-// ==================== KAYNAKÇALI KLİNİK SORU-CEVAP & LİNK ÖZETLEYİCİ ====================
-
-async function searchEuropePmcLive(queryStr, pageSize = 5) {
-  const url =
-    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" +
-    new URLSearchParams({
-      query: `(${queryStr}) AND (SRC:MED) AND (PUB_TYPE:"Meta-Analysis" OR PUB_TYPE:"Systematic Review" OR PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Practice Guideline")`,
-      format: "json",
-      resultType: "core",
-      pageSize: String(pageSize),
-      sort: "P_PDATE_D desc",
-    }).toString();
+async function searchEuropePmcLive(queryStr, pageSize = 4) {
+  const url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + new URLSearchParams({
+    query: `(${queryStr}) AND (SRC:MED) AND (PUB_TYPE:"Meta-Analysis" OR PUB_TYPE:"Systematic Review" OR PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Practice Guideline")`,
+    format: "json", resultType: "core", pageSize: String(pageSize), sort: "P_PDATE_D desc",
+  });
   const res = await fetch(url);
   if (!res.ok) return [];
   const data = await res.json();
   return (data?.resultList?.result || []).map((item) => {
-    const pmid = String(item.pmid || "").trim();
-    const doi = String(item.doi || "").trim();
+    const pmid = String(item.pmid || "").trim(), doi = String(item.doi || "").trim();
     return {
       title: String(item.title || "").replace(/<[^>]+>/g, "").trim(),
       journal: item.journalTitle || "Europe PMC",
@@ -680,25 +815,18 @@ async function handleClinicalAsk(question) {
   els.askResultBox.innerHTML = `<p class="field-hint">1 yıllık arşiviniz ve canlı PubMed / Europe PMC literatürü taranıyor...</p>`;
 
   try {
-    // 1. Lokal FastAPI sunucusu varsa doğrudan backend /api/ask kullan
     if (!state.staticMode) {
-      const res = await fetch("/api/ask", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: q }),
-      });
+      const res = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q }) });
       const data = await res.json();
       renderAskResult(data.answer, data.sources || []);
       return;
     }
 
-    // 2. Statik Mobil PWA modu: yerel arşiv + canlı Europe PMC + opsiyonel cihaz içi Gemini sentez
     const words = q.toLowerCase().split(/\s+/).filter((w) => w.length >= 3);
     const localScored = state.allArticles
       .map((art) => {
         const hay = [art.title_tr, art.title, art.key_finding, art.clinical_takeaway, art.population, art.intervention, (art.tags || []).join(" ")].join(" ").toLowerCase();
-        const hits = words.reduce((acc, w) => acc + (hay.includes(w) ? 1 : 0), 0);
-        return { art, hits };
+        return { art, hits: words.reduce((acc, w) => acc + (hay.includes(w) ? 1 : 0), 0) };
       })
       .filter((x) => x.hits > 0)
       .sort((a, b) => b.hits - a.hits || (b.art.client_relevance_score || 0) - (a.art.client_relevance_score || 0))
@@ -716,45 +844,25 @@ async function handleClinicalAsk(question) {
     try {
       const liveItems = await searchEuropePmcLive(q, 4);
       const seenUrl = new Set(sources.map((s) => s.url));
-      liveItems.forEach((it) => {
-        if (it.url && !seenUrl.has(it.url) && sources.length < 6) {
-          seenUrl.add(it.url);
-          sources.push(it);
-        }
-      });
-    } catch {
-      // offline fallback
-    }
+      liveItems.forEach((it) => { if (it.url && !seenUrl.has(it.url) && sources.length < 6) { seenUrl.add(it.url); sources.push(it); } });
+    } catch { /* offline */ }
 
     if (!sources.length) {
-      renderAskResult("Bu soruyla doğrudan eşleşen hakemli bir çalışma bulunamadı. Daha genel veya İngilizce etken madde adıyla (ör. inositol, probiotics, GLP-1) deneyebilirsiniz.", []);
+      renderAskResult("Bu soruyla doğrudan eşleşen hakemli bir çalışma bulunamadı. Farklı anahtar kelimelerle tekrar deneyebilirsiniz.", []);
       return;
     }
 
     let answerText = "";
     if (getDeviceGeminiKey()) {
       const numbered = sources.map((s, i) => `[${i + 1}] ${s.title} (${s.journal}, ${s.year}): ${s.summary}`).join("\n");
-      const prompt = `Sen kanıta dayalı klinik beslenme uzmanısın. Aşağıdaki klinik soruyu YALNIZCA verilen numaralı gerçek kaynaklara dayanarak Türkçe yanıtla.
-- Her önemli bulgunun sonuna ilgili kaynak numarasını [1], [2] şeklinde yaz.
-- Kaynaklarda olmayan bilgi veya referans ASLA uydurma; dozaj, süre ve p-değeri varsa belirt.
-Yalnızca şu JSON nesnesini döndür: {"answer": "Net, paragraflı ve [1], [2] atıflı Türkçe yanıt."}
-
-Soru: ${q}
-Kaynaklar:
-${numbered}`;
-      try {
-        const parsed = await callDeviceGeminiJson(prompt);
-        answerText = parsed.answer || "";
-      } catch {
-        answerText = "Aşağıdaki gerçek bilimsel kaynaklar sorunuzla eşleşti:";
-      }
+      const prompt = `Sen kanıta dayalı klinik beslenme uzmanısın. Soruyu YALNIZCA verilen numaralı gerçek kaynaklara dayanarak Türkçe yanıtla; her bulgunun sonuna [1], [2] koy. Uydurma bilgi ekleme. Yalnızca {"answer":"..."} JSON döndür.\nSoru: ${q}\nKaynaklar:\n${numbered}`;
+      try { answerText = (await callDeviceGeminiJson(prompt)).answer || ""; } catch { answerText = "Eşleşen doğrulanmış bilimsel kaynaklar aşağıda listelendi:"; }
     } else {
-      answerText =
-        "Aşağıdaki gerçek hakemli çalışmalar sorunuzla eşleşti. Yapay zekanın bu kaynakları tek bir klinik yanıtta sentezlemesi için sağ üstteki Ayarlar simgesinden ücretsiz Gemini anahtarınızı bu cihaza ekleyebilirsiniz.";
+      answerText = "Aşağıdaki gerçek hakemli çalışmalar sorunuzla eşleşti. Tek bir klinik sentez yanıtı almak için Ayarlar'dan ücretsiz Gemini anahtarınızı bu cihaza ekleyebilirsiniz.";
     }
     renderAskResult(answerText, sources);
-  } catch (err) {
-    renderAskResult("Sorgu sırasında bir hata oluştu. İnternet bağlantınızı kontrol edin.", []);
+  } catch {
+    renderAskResult("Sorgu sırasında hata oluştu. İnternet bağlantınızı kontrol edin.", []);
   } finally {
     els.askSubmitBtn.disabled = false;
     els.askSubmitBtn.textContent = "Yanıtla";
@@ -763,168 +871,43 @@ ${numbered}`;
 
 function renderAskResult(answer, sources) {
   const srcHtml = sources
-    .map(
-      (s, i) => `
-      <a class="ask-source-item" href="${escapeHtml(s.url || "#")}" target="_blank" rel="noopener">
-        <div class="ask-source-title">[${i + 1}] ${escapeHtml(s.title)}</div>
-        <div class="ask-source-meta">${escapeHtml(s.evidence_level || "")} · ${escapeHtml(s.journal || "")} ${s.year ? `· ${escapeHtml(s.year)}` : ""}</div>
-      </a>`
-    )
+    .map((s, i) => `<a class="ask-source-item" href="${escapeHtml(s.url || "#")}" target="_blank" rel="noopener"><div class="ask-source-title">[${i + 1}] ${escapeHtml(s.title)}</div><div class="ask-source-meta">${escapeHtml(s.evidence_level || "")} · ${escapeHtml(s.journal || "")} ${s.year ? `· ${escapeHtml(s.year)}` : ""}</div></a>`)
     .join("");
-
-  els.askResultBox.innerHTML = `
-    <div class="ask-answer">${escapeHtml(answer)}</div>
-    ${srcHtml ? `<div class="ask-sources"><div class="briefing-kicker">Doğrulanmış Kaynaklar (${sources.length})</div>${srcHtml}</div>` : ""}
-  `;
+  els.askResultBox.innerHTML = `<div class="ask-answer">${highlightClinicalNumbers(answer)}</div>${srcHtml ? `<div class="ask-sources"><div class="briefing-kicker">Doğrulanmış Kaynaklar (${sources.length})</div>${srcHtml}</div>` : ""}`;
 }
 
-async function handleSummarizeLink(identifier) {
-  const ident = identifier.trim();
-  if (!ident) return;
-  els.linkSubmitBtn.disabled = true;
-  els.linkSubmitBtn.textContent = "Özetleniyor...";
-  els.linkResultBox.classList.remove("hidden");
-  els.linkResultBox.innerHTML = `<p class="field-hint">Makale PubMed / Europe PMC üzerinden çekiliyor...</p>`;
-
-  try {
-    let artObj = null;
-    if (!state.staticMode) {
-      const res = await fetch("/api/summarize-link", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ identifier: ident }),
-      });
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.detail || "Özetlenemedi.");
-      artObj = data.article;
-    } else {
-      const pmidM = ident.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/i);
-      const doiM = ident.match(/(10\.\d{4,9}\/[^\s]+)/i);
-      let q = "";
-      if (pmidM) q = `EXT_ID:${pmidM[1]} AND SRC:MED`;
-      else if (/^\d+$/.test(ident)) q = `EXT_ID:${ident} AND SRC:MED`;
-      else if (doiM) q = `DOI:"${doiM[1].replace(/\.$/, "")}"`;
-      else throw new Error("Geçerli bir PubMed bağlantısı, PMID veya DOI girin.");
-
-      const epRes = await fetch(
-        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" +
-          new URLSearchParams({ query: q, format: "json", resultType: "core", pageSize: "1" })
-      );
-      const epData = await epRes.json();
-      const item = epData?.resultList?.result?.[0];
-      if (!item) throw new Error("Bu PMID veya DOI ile eşleşen makale bulunamadı.");
-
-      const pmid = String(item.pmid || "").trim();
-      const doi = String(item.doi || "").trim();
-      const rawTitle = String(item.title || "").replace(/<[^>]+>/g, "").trim();
-      const rawAbstract = String(item.abstractText || "").replace(/<[^>]+>/g, " ").trim();
-      if (rawAbstract.length < 60) throw new Error("Bu makalenin özet (abstract) metni kaynakta henüz boş.");
-      if (!getDeviceGeminiKey()) {
-        throw new Error("Telefondan anlık link özetlemek için sağ üstteki Ayarlar simgesinden ücretsiz Gemini anahtarınızı ekleyin.");
-      }
-
-      const prompt = `Sen klinik beslenme editörüsün. Bu makaleyi Türkçe PICO formatında özetle. Uydurma veri ekleme; p-değeri ve n sayısını koru.
-Yalnızca şu JSON nesnesini döndür:
-{"title_tr":"...","category":"Klinik Beslenme | Metabolik Sağlık & Obezite | Bağırsak & Mikrobiyota | Kadın Sağlığı & Hormon | Sporcu Beslenmesi & Takviye","evidence_level":"Meta-Analiz | Sistematik Derleme | Randomize Kontrollü Çalışma | Klinik Kılavuz","population":"...","intervention":"...","key_finding":"...","clinical_takeaway":"...","limitations":"","tags":["..."],"flashcard_q":"...","flashcard_a":"..."}
-Başlık: ${rawTitle}
-Özet: ${rawAbstract.slice(0, 2600)}`;
-
-      const parsed = await callDeviceGeminiJson(prompt);
-      artObj = {
-        id: doi ? `doi:${doi.toLowerCase()}` : `pmid:${pmid}`,
-        source: pmid ? "PubMed" : "Europe PMC",
-        title: rawTitle,
-        title_tr: parsed.title_tr || rawTitle,
-        journal: item.journalTitle || "PubMed",
-        published_date: String(item.firstPublicationDate || "").slice(0, 10),
-        url: pmid ? `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` : `https://doi.org/${doi}`,
-        doi,
-        pmid,
-        authors: (item.authorList?.author || []).slice(0, 5).map((a) => a.fullName).filter(Boolean),
-        category: parsed.category || "Klinik Beslenme",
-        evidence_level: parsed.evidence_level || "Hakemli Klinik Çalışma",
-        population: parsed.population || "",
-        intervention: parsed.intervention || "",
-        key_finding: parsed.key_finding || "",
-        clinical_takeaway: parsed.clinical_takeaway || "",
-        limitations: parsed.limitations || "",
-        tags: parsed.tags || [],
-        flashcard_q: parsed.flashcard_q || "",
-        flashcard_a: parsed.flashcard_a || "",
-        client_relevance_score: 10,
-        importance_score: 9,
-        is_ai_summarized: true,
-      };
-      const custom = loadJson(STORAGE_KEYS.customArticles, []);
-      const filteredCustom = custom.filter((c) => c.id !== artObj.id);
-      filteredCustom.unshift(artObj);
-      saveJson(STORAGE_KEYS.customArticles, filteredCustom.slice(0, 40));
-    }
-
-    if (artObj) {
-      state.allArticles = [artObj, ...state.allArticles.filter((a) => a.id !== artObj.id)];
-      renderHeaderMeta();
-      els.linkResultBox.innerHTML = `
-        <div class="ask-source-item">
-          <div class="ask-source-title">${escapeHtml(artObj.title_tr || artObj.title)}</div>
-          <div class="ask-source-meta">${escapeHtml(artObj.evidence_level)} · ${escapeHtml(artObj.journal)}</div>
-          <p class="tool-sub" style="margin-top:8px;"><strong>Bulgu:</strong> ${escapeHtml(artObj.key_finding)}</p>
-          <p class="tool-sub" style="color:var(--primary);"><strong>Pratik Not:</strong> ${escapeHtml(artObj.clinical_takeaway)}</p>
-        </div>`;
-      els.linkInput.value = "";
-      showToast("Makale PICO formatında özetlendi ve kütüphanenize eklendi.");
-    }
-  } catch (err) {
-    els.linkResultBox.innerHTML = `<p class="field-hint" style="color:#b91c1c;">${escapeHtml(err.message || "Özetleme başarısız.")}</p>`;
-  } finally {
-    els.linkSubmitBtn.disabled = false;
-    els.linkSubmitBtn.textContent = "Özetle";
-  }
-}
-
-// ==================== ÇALIŞMA MODU: SM-2 BİLGİ KARTLARI ====================
+// ==================== SM-2 BİLGİ KARTLARI ====================
 
 function buildFlashcardQueue() {
   const now = Date.now();
-  const candidates = state.allArticles
+  state.flashcardQueue = state.allArticles
     .filter((a) => a.key_finding && a.clinical_takeaway)
     .map((art) => {
-      const prog = state.flashcardProgress[art.id] || { due: 0, interval: 0 };
-      const q =
-        art.flashcard_q ||
-        `${art.population ? art.population + " grubunda " : ""}${art.title_tr || art.title} çalışmasının temel klinik bulgusu nedir?`;
-      const a = art.flashcard_a || `${art.key_finding} Klinik not: ${art.clinical_takeaway}`;
-      return { art, q, a, due: prog.due || 0 };
+      const prog = state.flashcardProgress[art.id] || { due: 0 };
+      return {
+        art,
+        q: art.flashcard_q || `${art.title_tr || art.title} çalışmasının poliklinik sonucu nedir?`,
+        a: art.flashcard_a || `${art.key_finding} ${art.clinical_takeaway}`,
+        due: prog.due || 0,
+      };
     })
-    .filter((item) => item.due <= now)
-    .sort((x, y) => (y.art.client_relevance_score || 0) - (x.art.client_relevance_score || 0));
-
-  state.flashcardQueue = candidates.slice(0, 20);
+    .filter((x) => x.due <= now)
+    .sort((a, b) => (b.art.client_relevance_score || 0) - (a.art.client_relevance_score || 0))
+    .slice(0, 20);
   state.flashcardIndex = 0;
   state.flashcardRevealed = false;
 }
 
 function renderFlashcard() {
-  const queue = state.flashcardQueue;
-  if (!queue.length || state.flashcardIndex >= queue.length) {
+  const q = state.flashcardQueue;
+  if (!q.length || state.flashcardIndex >= q.length) {
     els.fcCounter.textContent = "Tamamlandı";
-    els.flashcardStage.innerHTML = `
-      <div class="empty-state" style="padding:26px 16px;">
-        <h3>Bugünkü bilgi kartlarınız tamamlandı</h3>
-        <p>Aralıklı tekrar planına göre kartlarınız zamanı geldiğinde yeniden karşınıza çıkacak.</p>
-        <button class="btn-outline btn-compact" id="resetFlashcardsBtn">Kartları Yeniden Karıştır</button>
-      </div>`;
-    document.getElementById("resetFlashcardsBtn")?.addEventListener("click", () => {
-      state.flashcardProgress = {};
-      saveJson(STORAGE_KEYS.flashcardState, {});
-      buildFlashcardQueue();
-      renderFlashcard();
-    });
+    els.flashcardStage.innerHTML = `<div class="empty-state" style="padding:26px 16px;"><h3>Bugünkü bilgi kartlarınız tamamlandı</h3><p>Aralıklı tekrar planına göre kartlar zamanı geldiğinde yeniden açılacak.</p><button class="btn-outline btn-compact" id="resetFlashcardsBtn">Kartları Yeniden Karıştır</button></div>`;
+    document.getElementById("resetFlashcardsBtn")?.addEventListener("click", () => { state.flashcardProgress = {}; saveJson(STORAGE_KEYS.flashcardState, {}); buildFlashcardQueue(); renderFlashcard(); });
     return;
   }
-
-  const cur = queue[state.flashcardIndex];
-  els.fcCounter.textContent = `${state.flashcardIndex + 1} / ${queue.length}`;
+  const cur = q[state.flashcardIndex];
+  els.fcCounter.textContent = `${state.flashcardIndex + 1} / ${q.length}`;
   els.flashcardStage.innerHTML = `
     <div class="fc-card">
       <div class="card-meta-left">
@@ -934,36 +917,23 @@ function renderFlashcard() {
       <div class="fc-question">${escapeHtml(cur.q)}</div>
       ${
         state.flashcardRevealed
-          ? `
-            <div class="fc-answer">
-              <strong>Kanıta Dayalı Yanıt:</strong><br/>${escapeHtml(cur.a)}
-            </div>
-            <div class="fc-ratings">
-              <button class="fc-rate-btn" data-fc-days="0">Tekrar<small>&lt;1 dk</small></button>
-              <button class="fc-rate-btn" data-fc-days="1">Zor<small>1 gün</small></button>
-              <button class="fc-rate-btn" data-fc-days="3">İyi<small>3 gün</small></button>
-              <button class="fc-rate-btn" data-fc-days="7">Kolay<small>7 gün</small></button>
-            </div>
-          `
+          ? `<div class="fc-answer"><strong>Kanıta Dayalı Yanıt:</strong><br/>${highlightClinicalNumbers(cur.a)}</div>
+             <div class="fc-ratings">
+               <button class="fc-rate-btn" data-fc-days="0">Tekrar<small>&lt;1 dk</small></button>
+               <button class="fc-rate-btn" data-fc-days="1">Zor<small>1 gün</small></button>
+               <button class="fc-rate-btn" data-fc-days="3">İyi<small>3 gün</small></button>
+               <button class="fc-rate-btn" data-fc-days="7">Kolay<small>7 gün</small></button>
+             </div>`
           : `<button class="btn-primary btn-compact" id="revealFcBtn">Yanıtı Göster</button>`
       }
     </div>`;
-
-  document.getElementById("revealFcBtn")?.addEventListener("click", () => {
-    state.flashcardRevealed = true;
-    renderFlashcard();
-  });
-
+  document.getElementById("revealFcBtn")?.addEventListener("click", () => { state.flashcardRevealed = true; renderFlashcard(); });
   els.flashcardStage.querySelectorAll("[data-fc-days]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const days = Number(btn.dataset.fcDays || 0);
-      if (days === 0) {
-        state.flashcardQueue.push(cur);
-      } else {
-        state.flashcardProgress[cur.art.id] = {
-          due: Date.now() + days * 86400000,
-          interval: days,
-        };
+      if (days === 0) state.flashcardQueue.push(cur);
+      else {
+        state.flashcardProgress[cur.art.id] = { due: Date.now() + days * 86400000, interval: days };
         saveJson(STORAGE_KEYS.flashcardState, state.flashcardProgress);
         recordHabit("card");
       }
@@ -974,123 +944,13 @@ function renderFlashcard() {
   });
 }
 
-// ==================== SESLİ NOT ASİSTANI ====================
-
-function toggleVoiceRecording() {
-  const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SpeechRec) {
-    showToast("Bu tarayıcıda sesli dikte desteklenmiyor; Chrome veya Safari kullanabilirsiniz.", true);
-    return;
-  }
-  if (state.isRecording && state.recognition) {
-    state.recognition.stop();
-    return;
-  }
-  const rec = new SpeechRec();
-  rec.lang = "tr-TR";
-  rec.continuous = true;
-  rec.interimResults = true;
-  let finalBuf = els.voiceTranscript.value ? els.voiceTranscript.value + "\n" : "";
-
-  rec.onstart = () => {
-    state.isRecording = true;
-    els.voiceRecordBtn.classList.add("recording");
-    els.voiceRecordLabel.textContent = "Kaydı Durdur";
-    els.voiceStatus.textContent = "Dinleniyor (Türkçe)...";
-  };
-  rec.onresult = (event) => {
-    let interim = "";
-    for (let i = event.resultIndex; i < event.results.length; i += 1) {
-      const t = event.results[i][0].transcript;
-      if (event.results[i].isFinal) finalBuf += t + " ";
-      else interim += t;
-    }
-    els.voiceTranscript.value = (finalBuf + interim).trim();
-  };
-  rec.onerror = () => {
-    state.isRecording = false;
-    els.voiceRecordBtn.classList.remove("recording");
-    els.voiceRecordLabel.textContent = "Kayda Başla";
-    els.voiceStatus.textContent = "Mikrofon izni gerekli";
-  };
-  rec.onend = () => {
-    state.isRecording = false;
-    els.voiceRecordBtn.classList.remove("recording");
-    els.voiceRecordLabel.textContent = "Kayda Başla";
-    els.voiceStatus.textContent = "Kayıt tamamlandı";
-  };
-  state.recognition = rec;
-  rec.start();
-}
-
-function renderVoiceNotes() {
-  if (!state.voiceNotes.length) {
-    els.savedVoiceNotesList.innerHTML = "";
-    return;
-  }
-  els.savedVoiceNotesList.innerHTML = state.voiceNotes
-    .map(
-      (n, idx) => `
-      <div class="voice-note-item">
-        <div class="voice-note-head">
-          <span>${escapeHtml(n.date)}</span>
-          <button class="text-action-btn" data-del-voice="${idx}">Sil</button>
-        </div>
-        <div style="white-space:pre-line;">${escapeHtml(n.text)}</div>
-      </div>`
-    )
-    .join("");
-}
-
-// ==================== KAYNAKÇA (APA 7 & VANCOUVER) ====================
-
-function formatApaCitation(art) {
-  const year = (art.published_date || "").slice(0, 4) || "t.y.";
-  const authors = (art.authors || []).length
-    ? art.authors.slice(0, 3).join(", ") + (art.authors.length > 3 ? ", et al." : "")
-    : art.source || "Yazar belirtilmemiş";
-  const doiPart = art.doi ? ` https://doi.org/${art.doi}` : art.url ? ` ${art.url}` : "";
-  return `${authors} (${year}). ${art.title}. ${art.journal}.${doiPart}`;
-}
-
-function formatVancouverCitation(art) {
-  const year = (art.published_date || "").slice(0, 4) || "";
-  const authors = (art.authors || []).length
-    ? art.authors.slice(0, 3).join(", ") + (art.authors.length > 3 ? ", et al" : "")
-    : art.source || "";
-  const doiPart = art.doi ? ` doi:${art.doi}.` : "";
-  const pmidPart = art.pmid ? ` PMID: ${art.pmid}.` : "";
-  return `${authors}. ${art.title}. ${art.journal}. ${year}.${doiPart}${pmidPart}`.trim();
-}
-
-function openCitationModal(art) {
-  els.citationApaText.textContent = formatApaCitation(art);
-  els.citationVancouverText.textContent = formatVancouverCitation(art);
-  els.citationModal.classList.remove("hidden");
-}
-
-function buildErrorReportUrl(art) {
-  const repo = state.meta.repo_url || "https://github.com/yagib98/PubMed_Diet";
-  const title = encodeURIComponent(`Özet Düzeltme Talebi: ${(art.title_tr || art.title).slice(0, 65)}`);
-  const body = encodeURIComponent(
-    `Makale ID: ${art.id}\nTürkçe Başlık: ${art.title_tr || art.title}\nKaynak: ${art.url || "-"}\nPrompt: ${art.prompt_version || "v2.1"}\n\nDüzeltme notu:\n- `
-  );
-  return `${repo}/issues/new?title=${title}&body=${body}`;
-}
-
-// ==================== FİLTRELEME, SIRALAMA & KART RENDER ====================
+// ==================== FİLTRELEME & 3 KATMANLI SADE KARTLAR ====================
 
 function renderSubTagPicker() {
   const counts = {};
   state.allArticles.forEach((a) => (a.tags || []).forEach((t) => { counts[t] = (counts[t] || 0) + 1; }));
-  const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 14);
-  els.subTagPicker.innerHTML = sorted
-    .map(
-      ([tag, cnt]) => `
-      <button type="button" class="cat-chip ${state.subTag === tag ? "active" : ""}" data-subtag="${escapeHtml(tag)}">
-        #${escapeHtml(tag)} (${cnt})
-      </button>`
-    )
+  els.subTagPicker.innerHTML = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 14)
+    .map(([t, c]) => `<button type="button" class="cat-chip ${state.subTag === t ? "active" : ""}" data-subtag="${escapeHtml(t)}">#${escapeHtml(t)} (${c})</button>`)
     .join("");
 }
 
@@ -1101,9 +961,7 @@ function updateActiveFilterIndicators() {
   if (state.source !== "Tümü") chips.push({ key: "source", label: state.source });
   if (state.subTag) chips.push({ key: "subTag", label: `#${state.subTag}` });
   els.activeFilterDot?.classList.toggle("hidden", chips.length === 0);
-  els.activeFilterChips.innerHTML = chips
-    .map((c) => `<button class="filter-tag" data-clear="${c.key}">${escapeHtml(c.label)} ×</button>`)
-    .join("");
+  els.activeFilterChips.innerHTML = chips.map((c) => `<button class="filter-tag" data-clear="${c.key}">${escapeHtml(c.label)} ×</button>`).join("");
 }
 
 function applyFiltersAndRender(resetPage = true) {
@@ -1113,57 +971,33 @@ function applyFiltersAndRender(resetPage = true) {
   if (state.activeView === "folders") renderFolderChips();
 
   let items = [...state.allArticles];
-
   if (state.activeView === "folders") {
     items = items.filter((a) => {
-      const assigned = getFoldersForArticle(a.id);
-      return state.activeFolder === "Tümü" ? assigned.length > 0 : assigned.includes(state.activeFolder);
+      const f = getFoldersForArticle(a.id);
+      return state.activeFolder === "Tümü" ? f.length > 0 : f.includes(state.activeFolder);
     });
   }
-  if (state.segment === "week") {
-    items = items.filter((a) => (a.published_date || "") >= getCutoffIso(7));
-  }
-  if (state.category !== "Tümü") {
-    items = items.filter((a) => a.category === state.category);
-  }
-  if (state.dateRange !== "all") {
-    items = items.filter((a) => (a.published_date || "") >= getCutoffIso(state.dateRange));
-  }
+  if (state.segment === "week") items = items.filter((a) => (a.published_date || "") >= getCutoffIso(7));
+  if (state.category !== "Tümü") items = items.filter((a) => a.category === state.category);
+  if (state.dateRange !== "all") items = items.filter((a) => (a.published_date || "") >= getCutoffIso(state.dateRange));
   if (state.evidenceLevel !== "Tümü") {
     const needle = state.evidenceLevel.toLowerCase();
     items = items.filter((a) => (a.evidence_level || "").toLowerCase().includes(needle));
   }
-  if (state.source !== "Tümü") {
-    items = items.filter((a) => a.source === state.source);
-  }
-  if (state.subTag) {
-    items = items.filter((a) => (a.tags || []).includes(state.subTag));
-  }
+  if (state.source !== "Tümü") items = items.filter((a) => a.source === state.source);
+  if (state.subTag) items = items.filter((a) => (a.tags || []).includes(state.subTag));
   if (state.query.trim()) {
     const q = state.query.trim().toLowerCase();
-    items = items.filter((a) => {
-      const note = state.notes[a.id] || a.user_note || "";
-      return [a.title_tr, a.title, a.journal, a.population, a.intervention, a.key_finding, a.clinical_takeaway, a.limitations, (a.tags || []).join(" "), note]
-        .join(" ")
-        .toLowerCase()
-        .includes(q);
-    });
+    items = items.filter((a) =>
+      [a.title_tr, a.title, a.journal, a.population, a.intervention, a.key_finding, a.clinical_takeaway, (a.tags || []).join(" "), state.notes[a.id] || ""].join(" ").toLowerCase().includes(q)
+    );
   }
 
   items.sort((a, b) => {
     if (state.segment === "value") {
-      // Danışan Pratiği Öncelikli: Poliklinik değeri -> Klinik önem -> Güncellik
-      return (
-        (Number(b.client_relevance_score || 7) - Number(a.client_relevance_score || 7)) ||
-        (Number(b.importance_score || 7) - Number(a.importance_score || 7)) ||
-        String(b.published_date || "").localeCompare(String(a.published_date || ""))
-      );
+      return (Number(b.client_relevance_score || 7) - Number(a.client_relevance_score || 7)) || (Number(b.importance_score || 7) - Number(a.importance_score || 7)) || String(b.published_date || "").localeCompare(String(a.published_date || ""));
     }
-    return (
-      String(b.published_date || "").localeCompare(String(a.published_date || "")) ||
-      (Number(b.client_relevance_score || 7) - Number(a.client_relevance_score || 7)) ||
-      (Number(b.evidence_score || 0) - Number(a.evidence_score || 0))
-    );
+    return String(b.published_date || "").localeCompare(String(a.published_date || "")) || (Number(b.client_relevance_score || 7) - Number(a.client_relevance_score || 7));
   });
 
   state.filteredArticles = items;
@@ -1192,35 +1026,19 @@ function renderCards() {
     els.loadMoreWrap.classList.add("hidden");
     els.articlesContainer.innerHTML =
       state.activeView === "folders"
-        ? `<div class="empty-state"><h3>Bu klasörde henüz kayıtlı çalışma yok</h3><p>Kartlardaki yer imi simgesine dokunarak klasöre ekleyebilirsiniz.</p><button class="btn-primary btn-compact" id="backToExploreBtn">Keşfet Akışına Dön</button></div>`
+        ? `<div class="empty-state"><h3>Bu klasörde henüz kayıtlı çalışma yok</h3><p>Herhangi bir çalışma kartındaki yer imi simgesine dokunarak kaydedebilirsiniz.</p><button class="btn-primary btn-compact" id="backToExploreBtn">Keşfet Akışına Dön</button></div>`
         : `<div class="empty-state"><h3>Seçili filtrelere uygun çalışma bulunamadı</h3><p>Arama kelimesini değiştirebilir veya filtreleri temizleyebilirsiniz.</p><button class="btn-outline btn-compact" id="resetEmptyBtn">Filtreleri Temizle</button></div>`;
     document.getElementById("backToExploreBtn")?.addEventListener("click", () => switchView("explore"));
     document.getElementById("resetEmptyBtn")?.addEventListener("click", resetAllFilters);
     return;
   }
 
+  // 3 Saniyelik Kart Hiyerarşisi: 1. Meta Satırı, 2. Sade 2-Satır Başlık, 3. Tek Cümle Klinik Çıkarım
   els.articlesContainer.innerHTML = visible
     .map((art) => {
-      const assignedFolders = getFoldersForArticle(art.id);
-      const isSaved = assignedFolders.length > 0;
-      const userNote = state.notes[art.id] || art.user_note || "";
-      const isNoteOpen = state.openNotes.has(art.id);
+      const isSaved = getFoldersForArticle(art.id).length > 0;
       const fresh = isRecentStudy(art.published_date);
-      const title = art.title_tr || art.title;
-      const year = (art.published_date || "").slice(0, 4);
-
-      const picoRows = [];
-      if (art.population) picoRows.push(`<div class="pico-row"><span class="pico-key">Popülasyon</span><span class="pico-val">${escapeHtml(art.population)}</span></div>`);
-      if (art.intervention) picoRows.push(`<div class="pico-row"><span class="pico-key">Müdahale</span><span class="pico-val">${escapeHtml(art.intervention)}</span></div>`);
-      if (art.key_finding) picoRows.push(`<div class="pico-row"><span class="pico-key">Bulgu</span><span class="pico-val">${escapeHtml(art.key_finding)}</span></div>`);
-      if (art.clinical_takeaway) picoRows.push(`<div class="pico-row pico-practice"><span class="pico-key">Pratik Not</span><span class="pico-val">${escapeHtml(art.clinical_takeaway)}</span></div>`);
-      if (art.limitations) picoRows.push(`<div class="pico-row pico-limit"><span class="pico-key">Kısıtlılık</span><span class="pico-val">${escapeHtml(art.limitations)}</span></div>`);
-
-      const tagsHtml = [
-        ...assignedFolders.map((f) => `<span class="folder-tag">${escapeHtml(f)}</span>`),
-        ...(art.tags || []).map((t) => `<button class="sub-tag" data-action="filter-tag" data-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`),
-      ].join("");
-
+      const shortTakeaway = art.clinical_takeaway || art.key_finding || "";
       return `
         <article class="study-card" data-id="${escapeHtml(art.id)}">
           <div class="card-meta-top">
@@ -1230,35 +1048,26 @@ function renderCards() {
             </div>
             <div class="card-meta-right">
               <span class="date-label ${fresh ? "is-fresh" : ""}">${escapeHtml(formatDateShort(art.published_date))}</span>
-              <button class="save-icon-btn ${isSaved ? "saved" : ""}" data-action="open-folder-assign" aria-label="Klasöre kaydet" title="Klasöre kaydet">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <button class="save-icon-btn ${isSaved ? "saved" : ""}" data-action="save-folder" aria-label="Klasöre kaydet" title="Klasöre kaydet">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
               </button>
             </div>
           </div>
 
-          <h3 class="study-title">${escapeHtml(title)}</h3>
-          <p class="study-journal">${escapeHtml(art.journal)} · ${escapeHtml(art.source)}${year ? ` · ${escapeHtml(year)}` : ""}</p>
+          <h3 class="study-title">${escapeHtml(art.title_tr || art.title)}</h3>
 
-          <div class="pico-grid">${picoRows.join("")}</div>
-          ${tagsHtml ? `<div class="card-tags-row">${tagsHtml}</div>` : ""}
-          ${userNote && !isNoteOpen ? `<div class="saved-note"><strong>Not:</strong> ${escapeHtml(userNote)}</div>` : ""}
+          <div class="card-takeaway-pill">${highlightClinicalNumbers(shortTakeaway)}</div>
 
-          ${
-            isNoteOpen
-              ? `<div class="note-editor"><textarea class="note-textarea" placeholder="Danışan pratiği veya sunum için kısa notunuz...">${escapeHtml(userNote)}</textarea><div class="note-editor-actions"><button class="btn-outline btn-compact" data-action="close-note">Vazgeç</button><button class="btn-primary btn-compact" data-action="save-note">Kaydet</button></div></div>`
-              : ""
-          }
-
-          <div class="card-actions">
-            <div class="card-actions-left">
-              <button class="card-action-btn" data-action="listen">Dinle</button>
-              <button class="card-action-btn" data-action="slides">Sunum</button>
-              <button class="card-action-btn" data-action="citation">Kaynakça</button>
-              <button class="card-action-btn" data-action="open-note">${userNote ? "Notu Düzenle" : "Not"}</button>
-              <button class="card-action-btn" data-action="share">Paylaş</button>
-              <a class="card-action-btn" href="${escapeHtml(buildErrorReportUrl(art))}" target="_blank" rel="noopener">Hata</a>
+          <div class="card-compact-foot">
+            <div class="card-foot-badges">
+              <span>${escapeHtml(art.journal)}</span>
+              ${
+                art.audio_url
+                  ? `<button class="audio-ready-chip" data-action="quick-listen">Dinle (MP3)</button>`
+                  : ""
+              }
             </div>
-            ${art.url ? `<a class="card-read-link" data-action="track-read" href="${escapeHtml(art.url)}" target="_blank" rel="noopener">Yayına Git →</a>` : ""}
+            <span class="read-cue">Özeti Oku →</span>
           </div>
         </article>`;
     })
@@ -1275,70 +1084,45 @@ function renderCards() {
 
 // ==================== PAYLAŞIM, BÜLTEN & DEEP LINK ====================
 
-function buildShareText(art) {
-  const deepLink = `${window.location.origin}${window.location.pathname}#calisma=${encodeURIComponent(art.id)}`;
-  const lines = [`*${art.title_tr || art.title}*`, `${art.evidence_level} · ${art.category} · ${art.journal}`];
-  if (art.population) lines.push(`Popülasyon: ${art.population}`);
-  if (art.intervention) lines.push(`Müdahale: ${art.intervention}`);
-  if (art.key_finding) lines.push(`Bulgu: ${art.key_finding}`);
-  if (art.clinical_takeaway) lines.push(`Klinik Not: ${art.clinical_takeaway}`);
-  if (art.url) lines.push(`Kaynak: ${art.url}`);
-  lines.push(`Uygulamada Aç: ${deepLink}`);
-  return lines.join("\n");
-}
-
 function buildDigestText(limit) {
   const top = [...state.allArticles]
     .sort((a, b) => (Number(b.client_relevance_score || 7) - Number(a.client_relevance_score || 7)) || String(b.published_date || "").localeCompare(String(a.published_date || "")))
     .slice(0, limit);
-  const recipient = state.meta.recipient_name || "Dyt. Aydan Bilgin";
   const now = new Date();
   const dateLabel = `${now.getDate()} ${TURKISH_MONTHS_FULL[now.getMonth()]} ${now.getFullYear()}`;
-  const header = `*Günlük Kanıta Dayalı Beslenme Bülteni*\n${recipient} · ${dateLabel}\nKaynaklar: PubMed · ScienceDirect · Europe PMC\n────────────────────\n\n`;
-  return header + top.map((art, i) => `${i + 1}. ${buildShareText(art)}`).join("\n\n") + "\n\n────────────────────\nBilgilendirme amaçlıdır; bireysel tıbbi tanı veya tedavi yerine geçmez.";
+  const header = `*Günlük Kanıta Dayalı Beslenme Bülteni*\n${state.meta.recipient_name || "Dyt. Aydan Bilgin"} · ${dateLabel}\n────────────────────\n\n`;
+  const body = top.map((a, i) => `${i + 1}. *${a.title_tr || a.title}*\n${a.evidence_level} · ${a.journal}\nBulgu: ${a.key_finding}\nPratik Not: ${a.clinical_takeaway}\n${a.url || ""}`).join("\n\n");
+  return header + body + "\n\n────────────────────\nBilgilendirme amaçlıdır; bireysel tıbbi tanı veya tedavi yerine geçmez.";
 }
 
 async function shareOrCopy(title, text) {
   if (navigator.share) {
-    try {
-      await navigator.share({ title, text });
-      return;
-    } catch (err) {
-      if (err && err.name === "AbortError") return;
-    }
+    try { await navigator.share({ title, text }); return; } catch (err) { if (err && err.name === "AbortError") return; }
   }
-  try {
-    await navigator.clipboard.writeText(text);
-    showToast("Panoya kopyalandı.");
-  } catch {
-    showToast("Kopyalama başarısız oldu.", true);
-  }
+  try { await navigator.clipboard.writeText(text); showToast("Panoya kopyalandı — WhatsApp'a yapıştırabilirsiniz."); } catch { showToast("Kopyalama başarısız oldu.", true); }
 }
 
 function focusDeepLinkedArticle() {
   const hash = window.location.hash || "";
   if (!hash.startsWith("#calisma=")) return;
   const targetId = decodeURIComponent(hash.slice("#calisma=".length));
-  if (!targetId) return;
-  const idx = state.filteredArticles.findIndex((a) => a.id === targetId);
-  if (idx === -1) return;
-  if (idx >= state.visibleCount) { state.visibleCount = idx + 5; renderCards(); }
-  const el = Array.from(els.articlesContainer.querySelectorAll(".study-card")).find((c) => c.dataset.id === targetId);
-  if (el) {
-    el.classList.add("is-highlighted");
-    el.scrollIntoView({ behavior: "smooth", block: "center" });
-    setTimeout(() => el.classList.remove("is-highlighted"), 4000);
-  }
+  const art = state.allArticles.find((a) => a.id === targetId);
+  if (art) openReaderView(art);
 }
 window.addEventListener("hashchange", focusDeepLinkedArticle);
 
 // ==================== VERİ YÜKLEME ====================
 
-function mergeCustomArticles(articles) {
-  const custom = loadJson(STORAGE_KEYS.customArticles, []);
-  if (!custom.length) return articles;
-  const seen = new Set(articles.map((a) => a.id));
-  return [...custom.filter((c) => !seen.has(c.id)), ...articles];
+async function loadSynthesis() {
+  try {
+    const res = await fetch(`./data/yearly_synthesis.json?v=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("No synthesis");
+    state.synthesis = await res.json();
+    saveJson(STORAGE_KEYS.offlineSynthesis, state.synthesis);
+  } catch {
+    state.synthesis = loadJson(STORAGE_KEYS.offlineSynthesis, null);
+  }
+  renderYearlyOverview();
 }
 
 async function loadStaticArchive(showSuccessToast = false) {
@@ -1347,19 +1131,20 @@ async function loadStaticArchive(showSuccessToast = false) {
     if (!res.ok) throw new Error("Veri alınamadı");
     const payload = await res.json();
     state.meta = payload.meta || {};
-    state.allArticles = mergeCustomArticles(payload.articles || []);
+    state.allArticles = payload.articles || [];
     saveJson(STORAGE_KEYS.offlineCache, payload);
     if (showSuccessToast) showToast(`Güncel: ${state.allArticles.length} Türkçe çalışma yüklendi.`);
   } catch {
     const cached = loadJson(STORAGE_KEYS.offlineCache, null);
     if (cached && Array.isArray(cached.articles)) {
       state.meta = cached.meta || {};
-      state.allArticles = mergeCustomArticles(cached.articles);
+      state.allArticles = cached.articles;
       showToast("Çevrimdışı önbellekten yüklendi.");
     } else {
       showToast("Çalışmalar yüklenemedi. İnternet bağlantınızı kontrol edin.", true);
     }
   }
+  await loadSynthesis();
   renderHeaderMeta();
   renderSubTagPicker();
   renderWeeklyHabits();
@@ -1367,18 +1152,12 @@ async function loadStaticArchive(showSuccessToast = false) {
 }
 
 async function loadFromLocalApi(showSuccessToast = false) {
-  const [statsRes, artsRes] = await Promise.all([
-    fetch("/api/stats"),
-    fetch("/api/articles?ai_only=true&limit=300"),
-  ]);
+  const [statsRes, artsRes] = await Promise.all([fetch("/api/stats"), fetch("/api/articles?ai_only=true&limit=300")]);
   const stats = await statsRes.json();
   const arts = await artsRes.json();
-  state.meta = {
-    recipient_name: stats.recipient_name,
-    updated_at: stats.last_scan?.scanned_at || "",
-    repo_url: "https://github.com/yagib98/PubMed_Diet",
-  };
+  state.meta = { recipient_name: stats.recipient_name, updated_at: stats.last_scan?.scanned_at || "", repo_url: "https://github.com/yagib98/PubMed_Diet" };
   state.allArticles = arts.articles || [];
+  await loadSynthesis();
   renderHeaderMeta();
   renderSubTagPicker();
   renderWeeklyHabits();
@@ -1387,66 +1166,39 @@ async function loadFromLocalApi(showSuccessToast = false) {
 }
 
 async function triggerRefresh() {
-  if (state.staticMode) {
-    showToast("Güncellemeler kontrol ediliyor...");
-    await loadStaticArchive(true);
-    return;
-  }
+  if (state.staticMode) { showToast("Güncellemeler kontrol ediliyor..."); await loadStaticArchive(true); return; }
   showToast("Kaynaklar canlı taranıyor...");
   try {
-    const res = await fetch("/api/scan", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ days_back: 7, max_ai_articles: 12, run_ai: true }),
-    });
+    const res = await fetch("/api/scan", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ days_back: 7, max_ai_articles: 12, run_ai: true }) });
     const data = await res.json();
     if (!res.ok) throw new Error(data.detail || "Tarama başarısız.");
     await loadFromLocalApi(false);
     showToast(`Tamamlandı: ${data.new_added} yeni çalışma.`);
-  } catch (err) {
-    showToast(err.message || "Tarama başarısız.", true);
-  }
+  } catch (err) { showToast(err.message || "Tarama başarısız.", true); }
 }
 
 function resetAllFilters() {
-  state.category = "Tümü";
-  state.dateRange = "all";
-  state.evidenceLevel = "Tümü";
-  state.source = "Tümü";
-  state.subTag = "";
-  state.query = "";
-  state.segment = "value";
-  els.searchInput.value = "";
-  els.clearSearchBtn.classList.add("hidden");
-  els.dateRangeFilter.value = "all";
-  els.evidenceFilter.value = "Tümü";
-  els.sourceFilter.value = "Tümü";
+  state.category = "Tümü"; state.dateRange = "all"; state.evidenceLevel = "Tümü"; state.source = "Tümü"; state.subTag = ""; state.query = ""; state.segment = "value";
+  els.searchInput.value = ""; els.clearSearchBtn.classList.add("hidden"); els.dateRangeFilter.value = "all"; els.evidenceFilter.value = "Tümü"; els.sourceFilter.value = "Tümü";
   document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.segment === "value"));
   els.categoryPills.querySelectorAll(".cat-chip").forEach((c) => c.classList.toggle("active", c.dataset.category === "Tümü"));
   renderSubTagPicker();
   applyFiltersAndRender();
 }
 
-function closeSheet(id) {
-  document.getElementById(id)?.classList.add("hidden");
-}
-
+function closeSheet(id) { document.getElementById(id)?.classList.add("hidden"); }
 function openFolderAssignModal(art) {
   state.assignArticleId = art.id;
   els.folderAssignArticleTitle.textContent = art.title_tr || art.title;
   renderFolderAssignList();
   els.folderAssignModal.classList.remove("hidden");
 }
-
 function renderFolderAssignList() {
   const assigned = new Set(getFoldersForArticle(state.assignArticleId));
   els.folderAssignList.innerHTML = state.folders
-    .map(
-      (f) => `<button type="button" class="folder-check-row ${assigned.has(f) ? "checked" : ""}" data-assign-folder="${escapeHtml(f)}"><span>${escapeHtml(f)}</span><span>${assigned.has(f) ? "Kayıtlı" : "+ Ekle"}</span></button>`
-    )
+    .map((f) => `<button type="button" class="folder-check-row ${assigned.has(f) ? "checked" : ""}" data-assign-folder="${escapeHtml(f)}"><span>${escapeHtml(f)}</span><span>${assigned.has(f) ? "Kayıtlı" : "+ Ekle"}</span></button>`)
     .join("");
 }
-
 async function handleInstallClick() {
   if (state.deferredInstallPrompt) {
     state.deferredInstallPrompt.prompt();
@@ -1462,6 +1214,7 @@ async function handleInstallClick() {
 
 document.querySelectorAll("[data-close]").forEach((el) => el.addEventListener("click", () => closeSheet(el.dataset.close)));
 document.querySelectorAll("[data-view]").forEach((btn) => btn.addEventListener("click", () => switchView(btn.dataset.view)));
+document.querySelectorAll("[data-set-theme]").forEach((btn) => btn.addEventListener("click", () => applyTheme(btn.dataset.setTheme)));
 
 document.querySelectorAll(".seg-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
@@ -1481,77 +1234,115 @@ els.categoryPills.addEventListener("click", (e) => {
   applyFiltersAndRender();
 });
 
+// Top 10 ve 8 Konu Dosyası tıklama
+els.top10Strip.addEventListener("click", (e) => {
+  const card = e.target.closest("[data-open-study]");
+  if (!card) return;
+  const art = state.allArticles.find((a) => a.id === card.dataset.openStudy);
+  if (art) openReaderView(art);
+});
+
+els.topicsGrid.addEventListener("click", (e) => {
+  const tile = e.target.closest("[data-open-topic]");
+  if (tile) openTopicModal(tile.dataset.openTopic);
+});
+
+els.topicModalBody.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-topic-open-article]");
+  if (!btn) return;
+  const art = state.allArticles.find((a) => a.id === btn.dataset.topicOpenArticle);
+  if (art) { els.topicModal.classList.add("hidden"); openReaderView(art); }
+});
+
+els.topicCloseBtn.addEventListener("click", () => els.topicModal.classList.add("hidden"));
+els.topicPlayAudioBtn.addEventListener("click", () => {
+  if (state.activeTopic?.audio_url) {
+    startAudioPlaylist([{ title: state.activeTopic.title, subtitle: "1 Yıllık Konu Sentezi", audioUrl: state.activeTopic.audio_url }], 0);
+  }
+});
+
+// Reader View Kontrolleri
+els.readerCloseBtn.addEventListener("click", () => els.readerModal.classList.add("hidden"));
+els.readerFontDown.addEventListener("click", () => applyReaderFontSize(state.readerFontIdx - 1));
+els.readerFontUp.addEventListener("click", () => applyReaderFontSize(state.readerFontIdx + 1));
+
+// Haftalık Stüdyo MP3 Oynat (Bölüm atlamalı Top 5)
 els.playBriefingBtn.addEventListener("click", () => {
-  const top5 = state.filteredArticles.slice(0, 5);
-  playAudioQueue(top5, 0);
+  const syn = state.synthesis;
+  const chapters = (syn?.weekly_chapters || []).filter((c) => c.audio_url);
+  if (syn?.weekly_audio_url) {
+    const playlist = [
+      { title: "Haftalık 3 Dakikalık Poliklinik Özeti (Top 5)", subtitle: "Haftalık Bülten", audioUrl: syn.weekly_audio_url },
+      ...chapters.map((c) => ({ title: c.title_tr, subtitle: c.category, audioUrl: c.audio_url })),
+    ];
+    startAudioPlaylist(playlist, 0);
+    return;
+  }
+  const topWithMp3 = state.allArticles.filter((a) => a.audio_url).slice(0, 5);
+  startAudioPlaylist(
+    topWithMp3.map((a) => ({ title: a.title_tr || a.title, subtitle: a.category, audioUrl: a.audio_url })),
+    0
+  );
+});
+
+// Mini Oynatıcı Kontrolleri
+els.audioPlayPauseBtn.addEventListener("click", () => {
+  if (state.usingSpeechFallback && "speechSynthesis" in window) {
+    if (window.speechSynthesis.paused) { window.speechSynthesis.resume(); syncPlayPauseIcon(true); }
+    else { window.speechSynthesis.pause(); syncPlayPauseIcon(false); }
+    return;
+  }
+  if (els.nativeAudio.paused) els.nativeAudio.play().catch(() => {});
+  else els.nativeAudio.pause();
+});
+els.audioBack15Btn.addEventListener("click", () => { if (!state.usingSpeechFallback) els.nativeAudio.currentTime = Math.max(0, (els.nativeAudio.currentTime || 0) - 15); });
+els.audioFwd15Btn.addEventListener("click", () => { if (!state.usingSpeechFallback && els.nativeAudio.duration) els.nativeAudio.currentTime = Math.min(els.nativeAudio.duration, (els.nativeAudio.currentTime || 0) + 15); });
+els.audioNextBtn.addEventListener("click", playNextAudioChapter);
+els.audioRateBtn.addEventListener("click", () => {
+  state.audioRateIdx = (state.audioRateIdx + 1) % AUDIO_RATES.length;
+  const r = AUDIO_RATES[state.audioRateIdx];
+  els.audioRateBtn.textContent = `${r}x`;
+  if (!state.usingSpeechFallback) els.nativeAudio.playbackRate = r;
+});
+els.audioCloseBtn.addEventListener("click", stopAudioPlayer);
+
+// Çalışma Kartları tıklama (Kart -> Reader View, Yıldız -> Klasör, Dinle -> MP3)
+els.articlesContainer.addEventListener("click", (e) => {
+  const card = e.target.closest(".study-card");
+  if (!card) return;
+  const art = state.filteredArticles.find((a) => a.id === card.dataset.id);
+  if (!art) return;
+
+  const actionEl = e.target.closest("[data-action]");
+  if (actionEl) {
+    e.stopPropagation();
+    const act = actionEl.dataset.action;
+    if (act === "save-folder") openFolderAssignModal(art);
+    else if (act === "quick-listen") {
+      startAudioPlaylist([{ title: art.title_tr || art.title, subtitle: art.category, audioUrl: art.audio_url || "" }], 0);
+    }
+    return;
+  }
+  openReaderView(art);
 });
 
 els.refreshCloudBtn.addEventListener("click", triggerRefresh);
 els.liveScanBtn.addEventListener("click", triggerRefresh);
-
-els.audioPrevBtn.addEventListener("click", () => {
-  if (state.audioIndex > 0) { state.audioIndex -= 1; speakCurrentTrack(); }
-});
-els.audioNextBtn.addEventListener("click", () => {
-  if (state.audioIndex + 1 < state.audioQueue.length) { state.audioIndex += 1; speakCurrentTrack(); }
-});
-els.audioPlayPauseBtn.addEventListener("click", () => {
-  if (!("speechSynthesis" in window)) return;
-  if (state.audioPaused) {
-    window.speechSynthesis.resume();
-    state.audioPaused = false;
-    els.audioIconPause.classList.remove("hidden");
-    els.audioIconPlay.classList.add("hidden");
-  } else {
-    window.speechSynthesis.pause();
-    state.audioPaused = true;
-    els.audioIconPause.classList.add("hidden");
-    els.audioIconPlay.classList.remove("hidden");
-  }
-});
-els.audioRateBtn.addEventListener("click", () => {
-  state.audioRateIdx = (state.audioRateIdx + 1) % AUDIO_RATES.length;
-  els.audioRateBtn.textContent = `${AUDIO_RATES[state.audioRateIdx]}x`;
-  if (state.audioQueue.length) speakCurrentTrack();
-});
-els.audioCloseBtn.addEventListener("click", stopAudioPlayback);
-
-els.folderChips.addEventListener("click", (e) => {
-  const chip = e.target.closest(".cat-chip");
-  if (!chip) return;
-  state.activeFolder = chip.dataset.folder;
-  applyFiltersAndRender();
-});
-
-els.createFolderBtn.addEventListener("click", () => {
-  const name = window.prompt("Yeni klasör adı (ör. Gebelik Diyabeti):");
-  if (name && addNewFolder(name)) {
-    state.activeFolder = name.trim();
-    applyFiltersAndRender();
-    showToast(`"${name.trim()}" klasörü oluşturuldu.`);
-  }
-});
-
-els.exportFolderReviewBtn.addEventListener("click", exportActiveFolderReviewDoc);
-
+els.folderChips.addEventListener("click", (e) => { const c = e.target.closest(".cat-chip"); if (c) { state.activeFolder = c.dataset.folder; applyFiltersAndRender(); } });
+els.createFolderBtn.addEventListener("click", () => { const n = window.prompt("Yeni klasör adı:"); if (n && addNewFolder(n)) { state.activeFolder = n.trim(); applyFiltersAndRender(); showToast(`"${n.trim()}" klasörü oluşturuldu.`); } });
 els.folderAssignList.addEventListener("click", (e) => {
-  const row = e.target.closest("[data-assign-folder]");
-  if (!row || !state.assignArticleId) return;
-  toggleArticleInFolder(state.assignArticleId, row.dataset.assignFolder);
+  const r = e.target.closest("[data-assign-folder]");
+  if (!r || !state.assignArticleId) return;
+  toggleArticleInFolder(state.assignArticleId, r.dataset.assignFolder);
   renderFolderAssignList();
   applyFiltersAndRender(false);
 });
-
 els.addFolderConfirmBtn.addEventListener("click", () => {
-  const name = addNewFolder(els.newFolderInput.value);
-  if (!name) return;
+  const n = addNewFolder(els.newFolderInput.value);
+  if (!n) return;
   els.newFolderInput.value = "";
-  if (state.assignArticleId) {
-    toggleArticleInFolder(state.assignArticleId, name);
-    renderFolderAssignList();
-    applyFiltersAndRender(false);
-  }
-  showToast(`"${name}" klasörü eklendi.`);
+  if (state.assignArticleId) { toggleArticleInFolder(state.assignArticleId, n); renderFolderAssignList(); applyFiltersAndRender(false); }
+  showToast(`"${n}" klasörü eklendi.`);
 });
 
 let searchTimer = null;
@@ -1560,27 +1351,14 @@ els.searchInput.addEventListener("input", () => {
   clearTimeout(searchTimer);
   searchTimer = setTimeout(() => { state.query = els.searchInput.value; applyFiltersAndRender(); }, 180);
 });
-
-els.clearSearchBtn.addEventListener("click", () => {
-  els.searchInput.value = "";
-  els.clearSearchBtn.classList.add("hidden");
-  state.query = "";
-  applyFiltersAndRender();
-});
+els.clearSearchBtn.addEventListener("click", () => { els.searchInput.value = ""; els.clearSearchBtn.classList.add("hidden"); state.query = ""; applyFiltersAndRender(); });
 
 els.filterSheetBtn.addEventListener("click", () => { renderSubTagPicker(); els.filterSheet.classList.remove("hidden"); });
 els.dateRangeFilter.addEventListener("change", () => { state.dateRange = els.dateRangeFilter.value; applyFiltersAndRender(); });
 els.evidenceFilter.addEventListener("change", () => { state.evidenceLevel = els.evidenceFilter.value; applyFiltersAndRender(); });
 els.sourceFilter.addEventListener("change", () => { state.source = els.sourceFilter.value; applyFiltersAndRender(); });
-els.subTagPicker.addEventListener("click", (e) => {
-  const chip = e.target.closest("[data-subtag]");
-  if (!chip) return;
-  state.subTag = state.subTag === chip.dataset.subtag ? "" : chip.dataset.subtag;
-  renderSubTagPicker();
-  applyFiltersAndRender();
-});
+els.subTagPicker.addEventListener("click", (e) => { const c = e.target.closest("[data-subtag]"); if (c) { state.subTag = state.subTag === c.dataset.subtag ? "" : c.dataset.subtag; renderSubTagPicker(); applyFiltersAndRender(); } });
 els.resetFiltersSheetBtn.addEventListener("click", () => { resetAllFilters(); closeSheet("filterSheet"); });
-
 els.activeFilterChips.addEventListener("click", (e) => {
   const tag = e.target.closest("[data-clear]");
   if (!tag) return;
@@ -1592,113 +1370,23 @@ els.activeFilterChips.addEventListener("click", (e) => {
   applyFiltersAndRender();
 });
 
-els.articlesContainer.addEventListener("click", async (e) => {
-  const el = e.target.closest("[data-action]");
-  if (!el) return;
-  const card = el.closest(".study-card");
-  if (!card) return;
-  const aid = card.dataset.id;
-  const art = state.filteredArticles.find((a) => a.id === aid);
-  if (!art) return;
-  const action = el.dataset.action;
-
-  if (action === "open-folder-assign") openFolderAssignModal(art);
-  else if (action === "listen") playAudioQueue([art], 0);
-  else if (action === "slides") openSlidesModal(art);
-  else if (action === "citation") openCitationModal(art);
-  else if (action === "track-read") recordHabit("read", aid);
-  else if (action === "share") await shareOrCopy(art.title_tr || art.title, buildShareText(art));
-  else if (action === "filter-tag") { state.subTag = state.subTag === el.dataset.tag ? "" : el.dataset.tag; applyFiltersAndRender(); }
-  else if (action === "open-note") { state.openNotes.add(aid); renderCards(); }
-  else if (action === "close-note") { state.openNotes.delete(aid); renderCards(); }
-  else if (action === "save-note") {
-    const val = (card.querySelector(".note-textarea")?.value || "").trim();
-    if (val) state.notes[aid] = val; else delete state.notes[aid];
-    saveJson(STORAGE_KEYS.notes, state.notes);
-    if (!state.staticMode) {
-      fetch(`/api/articles/${encodeURIComponent(aid)}/note`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ note: val }) }).catch(() => {});
-    }
-    state.openNotes.delete(aid);
-    renderCards();
-    showToast("Klinik not kaydedildi.");
-  }
-});
-
-// Klinik Sor & Link Özetle
 els.askForm.addEventListener("submit", (e) => { e.preventDefault(); handleClinicalAsk(els.askInput.value); });
-els.askSuggestions.addEventListener("click", (e) => {
-  const btn = e.target.closest(".suggest-chip");
-  if (!btn) return;
-  els.askInput.value = btn.textContent;
-  handleClinicalAsk(btn.textContent);
-});
-els.linkSummarizeForm.addEventListener("submit", (e) => { e.preventDefault(); handleSummarizeLink(els.linkInput.value); });
-
-// Sesli Not
-els.voiceRecordBtn.addEventListener("click", toggleVoiceRecording);
-els.saveVoiceNoteBtn.addEventListener("click", () => {
-  const txt = els.voiceTranscript.value.trim();
-  if (!txt) return;
-  state.voiceNotes.unshift({ date: new Date().toLocaleString("tr-TR"), text: txt });
-  saveJson(STORAGE_KEYS.voiceNotes, state.voiceNotes.slice(0, 30));
-  els.voiceTranscript.value = "";
-  renderVoiceNotes();
-  showToast("Sesli not kaydedildi.");
-});
-els.structureVoiceBtn.addEventListener("click", async () => {
-  const txt = els.voiceTranscript.value.trim();
-  if (!txt) return;
-  if (!getDeviceGeminiKey()) {
-    showToast("Yapılandırma için Ayarlar'dan ücretsiz Gemini anahtarı ekleyebilirsiniz.", true);
-    return;
-  }
-  els.structureVoiceBtn.disabled = true;
-  els.structureVoiceBtn.textContent = "Düzenleniyor...";
-  try {
-    const parsed = await callDeviceGeminiJson(
-      `Aşağıdaki dikte edilmiş diyetisyen kongre/eğitim notunu düzenli Türkçe maddelere (Özet, Ana Fikirler, Yapılacaklar) dönüştür. Yalnızca {"structured": "..."} JSON döndür.\nNot: ${txt}`
-    );
-    if (parsed.structured) els.voiceTranscript.value = parsed.structured;
-    showToast("Not yapılandırıldı.");
-  } catch {
-    showToast("Düzenleme başarısız oldu.", true);
-  } finally {
-    els.structureVoiceBtn.disabled = false;
-    els.structureVoiceBtn.textContent = "Yapay Zeka ile Düzenle";
-  }
-});
-els.savedVoiceNotesList.addEventListener("click", (e) => {
-  const btn = e.target.closest("[data-del-voice]");
-  if (!btn) return;
-  state.voiceNotes.splice(Number(btn.dataset.delVoice), 1);
-  saveJson(STORAGE_KEYS.voiceNotes, state.voiceNotes);
-  renderVoiceNotes();
-});
-
-// Sunum, Kaynakça, Bülten, Ayarlar
-els.printSlidesBtn.addEventListener("click", () => window.print());
-els.downloadSlideDocBtn.addEventListener("click", () => {
-  if (!state.activeSlideArticle) return;
-  const art = state.activeSlideArticle;
-  const title = art.title_tr || art.title;
-  const html = `<h1>${escapeHtml(title)}</h1><p><strong>${escapeHtml(art.evidence_level)}</strong> · ${escapeHtml(art.journal)} (${escapeHtml((art.published_date || "").slice(0, 4))})</p>${art.population ? `<h2>Popülasyon</h2><p>${escapeHtml(art.population)}</p>` : ""}${art.intervention ? `<h2>Müdahale</h2><p>${escapeHtml(art.intervention)}</p>` : ""}<h2>Temel Bulgular</h2><p>${escapeHtml(art.key_finding)}</p><h2>Klinik Pratik Notu</h2><p>${escapeHtml(art.clinical_takeaway)}</p>${art.limitations ? `<h2>Kısıtlılık</h2><p>${escapeHtml(art.limitations)}</p>` : ""}<h2>Kaynakça (APA 7)</h2><p>${escapeHtml(formatApaCitation(art))}</p>`;
-  downloadWordHtml(`Sunum_${art.id.replace(/[^a-z0-9]/gi, "_")}.doc`, title, html);
-  showToast("Word (.doc) sunum özeti indirildi.");
-});
+els.askSuggestions.addEventListener("click", (e) => { const b = e.target.closest(".suggest-chip"); if (b) { els.askInput.value = b.textContent; handleClinicalAsk(b.textContent); } });
 
 els.copyApaBtn.addEventListener("click", async () => { await navigator.clipboard.writeText(els.citationApaText.textContent); showToast("APA 7 kaynakçası kopyalandı."); });
 els.copyVancouverBtn.addEventListener("click", async () => { await navigator.clipboard.writeText(els.citationVancouverText.textContent); showToast("Vancouver kaynakçası kopyalandı."); });
-
-els.desktopDigestBtn.addEventListener("click", () => {
-  els.digestModal.classList.remove("hidden");
-  els.digestPreviewText.textContent = buildDigestText(Number(els.digestLimit.value || 5));
-});
+els.desktopDigestBtn.addEventListener("click", () => { els.digestModal.classList.remove("hidden"); els.digestPreviewText.textContent = buildDigestText(Number(els.digestLimit.value || 5)); });
 els.digestLimit.addEventListener("change", () => { els.digestPreviewText.textContent = buildDigestText(Number(els.digestLimit.value || 5)); });
 els.shareDigestBtn.addEventListener("click", () => shareOrCopy("Günlük Beslenme Bülteni", els.digestPreviewText.textContent));
 
 els.installAppBtn.addEventListener("click", handleInstallClick);
 els.openInstallFromSettings.addEventListener("click", () => { closeSheet("settingsModal"); handleInstallClick(); });
-els.themeToggleBtn.addEventListener("click", () => applyTheme((document.documentElement.getAttribute("data-theme") || "light") === "dark" ? "light" : "dark"));
+els.themeToggleBtn.addEventListener("click", () => {
+  const cur = document.documentElement.getAttribute("data-theme") || "light";
+  const next = cur === "light" ? "sepia" : cur === "sepia" ? "dark" : "light";
+  applyTheme(next);
+  showToast(next === "sepia" ? "Sepya okuma modu" : next === "dark" ? "Koyu okuma modu" : "Açık tema");
+});
 els.loadMoreBtn.addEventListener("click", () => { state.visibleCount += PAGE_SIZE; renderCards(); });
 els.scrollTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 window.addEventListener("scroll", () => els.scrollTopBtn.classList.toggle("hidden", window.scrollY < 450));
@@ -1717,9 +1405,7 @@ els.settingsBtn.addEventListener("click", async () => {
     els.inputGeminiKey.value = "";
     els.inputGeminiModel.value = getDeviceGeminiModel();
     const k = getDeviceGeminiKey();
-    els.geminiKeyHint.textContent = k
-      ? `Bu cihazda kayıtlı Gemini anahtarı aktif (...${k.slice(-5)}). Yalnızca bu cihazda saklanır.`
-      : "İsteğe bağlı: Canlı Klinik Sor ve Link Özetle için ücretsiz Gemini anahtarınızı bu cihaza kaydedebilirsiniz.";
+    els.geminiKeyHint.textContent = k ? `Bu cihazda kayıtlı anahtar aktif (...${k.slice(-5)}).` : "İsteğe bağlı: Canlı Klinik Sor sentezi için ücretsiz Gemini anahtarınızı kaydedin.";
   }
 });
 
@@ -1744,6 +1430,7 @@ els.settingsForm.addEventListener("submit", async (e) => {
 (async function init() {
   initUserLocalData();
   applyTheme(loadJson(STORAGE_KEYS.theme, "light"));
+  applyReaderFontSize(loadJson(STORAGE_KEYS.fontSize, 1));
   try {
     const probe = await fetch("/api/stats");
     if (!probe.ok) throw new Error("Static");

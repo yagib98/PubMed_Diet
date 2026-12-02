@@ -51,10 +51,6 @@ class ClinicalAskRequest(BaseModel):
     question: str = Field(..., min_length=3, max_length=600)
 
 
-class SummarizeLinkRequest(BaseModel):
-    identifier: str = Field(..., min_length=4, max_length=300)
-
-
 class BookmarkRequest(BaseModel):
     bookmarked: bool
 
@@ -121,6 +117,12 @@ def create_app(store: ArticleStore | None = None) -> FastAPI:
         icons_dir = STATIC_DIR / "icons"
         if icons_dir.exists():
             app.mount("/icons", StaticFiles(directory=str(icons_dir)), name="icons")
+    docs_assets = PROJECT_ROOT / "docs" / "assets"
+    if docs_assets.exists():
+        app.mount("/assets", StaticFiles(directory=str(docs_assets)), name="assets")
+    docs_data = PROJECT_ROOT / "docs" / "data"
+    if docs_data.exists():
+        app.mount("/data", StaticFiles(directory=str(docs_data)), name="data")
 
     @app.get("/", include_in_schema=False)
     def serve_index() -> FileResponse:
@@ -457,61 +459,6 @@ Kaynaklar:
                 "answer": "İlgili gerçek bilimsel kaynaklar aşağıda listelendi.",
                 "sources": sources,
             }
-
-    @app.post("/api/summarize-link")
-    def summarize_link(req: SummarizeLinkRequest) -> dict[str, Any]:
-        """PubMed URL, PMID veya DOI vererek tek tıkla Türkçe PICO özeti üretir."""
-        import re as re_lib
-        import requests as req_lib
-
-        ident = req.identifier.strip()
-        pmid_m = re_lib.search(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", ident)
-        doi_m = re_lib.search(r"(10\.\d{4,9}/[^\s]+)", ident)
-        if pmid_m:
-            query = f"EXT_ID:{pmid_m.group(1)} AND SRC:MED"
-        elif ident.isdigit():
-            query = f"EXT_ID:{ident} AND SRC:MED"
-        elif doi_m:
-            query = f'DOI:"{doi_m.group(1).rstrip(".")}"'
-        else:
-            raise HTTPException(status_code=400, detail="Geçerli bir PubMed bağlantısı, PMID veya DOI giriniz.")
-
-        resp = req_lib.get(
-            "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-            params={"query": query, "format": "json", "resultType": "core", "pageSize": "1"},
-            timeout=15,
-        )
-        results = resp.json().get("resultList", {}).get("result", []) if resp.ok else []
-        if not results:
-            raise HTTPException(status_code=404, detail="Bu PMID/DOI ile eşleşen makale bulunamadı.")
-
-        item = results[0]
-        pmid = str(item.get("pmid") or "").strip()
-        doi = str(item.get("doi") or "").strip()
-        art = Article(
-            source="PubMed" if pmid else "Europe PMC",
-            title=(item.get("title") or "").strip().rstrip("."),
-            abstract=(item.get("abstractText") or "").strip(),
-            journal=item.get("journalTitle") or "PubMed",
-            published_date=(item.get("firstPublicationDate") or "")[:10],
-            url=f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/" if pmid else f"https://doi.org/{doi}",
-            doi=doi,
-            pmid=pmid,
-            pmcid=str(item.get("pmcid") or "").strip(),
-            authors=[a.get("fullName", "") for a in (item.get("authorList", {}).get("author") or [])[:5] if a.get("fullName")],
-            publication_types=[pt for pt in (item.get("pubTypeList", {}).get("pubType") or []) if pt],
-        )
-        art.evidence_score = compute_evidence_score(art)
-        db.upsert_articles([art])
-
-        load_dotenv(ENV_FILE, override=True)
-        settings = Settings.from_env()
-        try:
-            curated = summarize_single_article(art, settings)
-            db.save_curated_summaries([curated], mark_ai=True)
-            return {"article": db.get_article(art.canonical_id)}
-        except ValueError as exc:
-            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
     return app
 

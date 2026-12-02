@@ -324,20 +324,53 @@ def test_mobile_pwa_has_no_embedded_api_keys_and_has_disclaimer_and_deeplink():
     # HTML <-> JS statik ID bütünlüğü testi (null-reference çökmesini önler)
     ids_in_html = set(re.findall(r'id="([^"]+)"', index_html))
     ids_in_js = set(re.findall(r'getElementById\("([^"]+)"\)', app_js))
-    dynamic_ids = {"backToExploreBtn", "resetEmptyBtn", "resetFlashcardsBtn", "revealFcBtn"}
+    dynamic_ids = {
+        "backToExploreBtn",
+        "resetEmptyBtn",
+        "resetFlashcardsBtn",
+        "revealFcBtn",
+        "readerNoteInput",
+        "saveReaderNoteBtn",
+        "rbListenBtn",
+        "rbWhatsappBtn",
+        "rbFolderBtn",
+        "rbCitationBtn",
+    }
     assert (ids_in_js - dynamic_ids) <= ids_in_html, f"Eksik HTML ID: {(ids_in_js - dynamic_ids) - ids_in_html}"
 
-    # MediSummary seviyesi özelliklerin varlığı
-    for required_symbol in (
-        "playAudioQueue",
-        "handleClinicalAsk",
+    # Sıfır emoji kuralı (iOS Native Sağlık Minimal tasarım)
+    css_txt = (static_dir / "styles.css").read_text(encoding="utf-8")
+    emoji_pat = re.compile(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]")
+    for fname, content in (("index.html", index_html), ("app.js", app_js), ("styles.css", css_txt)):
+        assert not emoji_pat.search(content), f"{fname} içinde emoji bulundu!"
+
+    # Kaldırılan 3 dağınık modülün tamamen temizlendiğini doğrula
+    for removed_symbol in (
         "handleSummarizeLink",
-        "buildFlashcardQueue",
+        "toggleVoiceRecording",
         "openSlidesModal",
         "exportActiveFolderReviewDoc",
-        "toggleVoiceRecording",
+        "linkSummarizeForm",
+        "voiceRecordBtn",
+        "slidesModal",
     ):
-        assert required_symbol in app_js, f"Eksik özellik: {required_symbol}"
+        assert removed_symbol not in app_js, f"Kaldırılan modül JS'te kalmış: {removed_symbol}"
+        assert removed_symbol not in index_html, f"Kaldırılan modül HTML'de kalmış: {removed_symbol}"
+
+    # FAZ 1 özellikleri: Top 10, 8 Konu Dosyası, Okuyucu Görünümü, Kadın Sesi MP3 & WhatsApp özeti
+    for required_symbol in (
+        "startAudioPlaylist",
+        "updateMediaSession",
+        "openReaderView",
+        "openTopicModal",
+        "highlightClinicalNumbers",
+        "buildWhatsappPatientSummary",
+        "handleClinicalAsk",
+        "buildFlashcardQueue",
+    ):
+        assert required_symbol in app_js, f"Eksik FAZ 1 özelliği: {required_symbol}"
+    for required_id in ("nativeAudio", "audioScrubber", "top10Strip", "topicsGrid", "readerModal", "topicModal"):
+        assert f'id="{required_id}"' in index_html, f"Eksik FAZ 1 HTML öğesi: {required_id}"
 
 
 def test_pico_v2_relevance_filter_and_copyright_safe_export():
@@ -390,3 +423,91 @@ def test_pico_v2_relevance_filter_and_copyright_safe_export():
     # Telif koruması: public JSON sözlüğünde 'abstract' anahtarı bulunmamalı!
     public_dict = _sanitize_public_article({"id": art.canonical_id, "abstract": art.abstract, "title": art.title})
     assert "abstract" not in public_dict
+
+
+# ==============================================================================
+# 5. FAZ 1: TÜRKÇE KADIN SESİ TELAFFUZ MOTORU & YILLIK SENTEZ (TOP 10 + 8 KONU)
+# ==============================================================================
+
+
+def test_turkish_medical_tts_normalization_and_weekly_script():
+    """Tıbbi kısaltmalar, yüzdeler ve istatistikler doğal Türkçe konuşma diline çevrilir."""
+    from src.audio import (
+        DEFAULT_FEMALE_VOICE,
+        audio_slug_for_id,
+        build_weekly_briefing_script,
+        normalize_for_turkish_tts,
+    )
+
+    assert DEFAULT_FEMALE_VOICE == "tr-TR-EmelNeural"
+    raw = "PKOS hastalarında (n=180) GLP-1 ve 2000 mg/gün miyo-inozitol HbA1c'yi -%0.6 düşürdü (p<0.01); RKÇ ve IBS bulguları."
+    spoken = normalize_for_turkish_tts(raw)
+    assert "polikistik over sendromu" in spoken
+    assert "G L P bir" in spoken
+    assert "hemoglobin A bir C" in spoken
+    assert "miligram bölü gün" in spoken
+    assert "eksi yüzde 0.6" in spoken
+    assert "istatistiksel olarak anlamlı" in spoken
+    assert "toplam 180 katılımcı" in spoken
+    assert "randomize kontrollü çalışma" in spoken
+    assert "irritabl bağırsak sendromu" in spoken
+    assert audio_slug_for_id("doi:10.1000/xyz").endswith(".mp3")
+
+    script = build_weekly_briefing_script(
+        [
+            {
+                "category": "Kadın Sağlığı & Hormon",
+                "title_tr": "PKOS'ta İnozitol RKÇ Sonuçları",
+                "key_finding": "HbA1c %0.5 düştü (p<0.05).",
+                "clinical_takeaway": "Poliklinikte 2000 mg/gün değerlendirilebilir.",
+            }
+        ],
+        recipient_name="Dyt. Aydan Bilgin",
+    )
+    assert "Dyt. Aydan Bilgin" in script
+    assert "polikistik over sendromu" in script
+    assert "yüzde 0.5" in script
+
+
+def test_yearly_synthesis_top10_and_8_topics_fallback():
+    """Top 10 seçimi poliklinik odaklı ve kategoriler arası dengeli olmalı; 8 konu dosyası üretilmeli."""
+    from src.synthesis import CLINICAL_TOPICS, generate_yearly_synthesis, select_top_10_studies
+
+    assert len(CLINICAL_TOPICS) == 8
+    sample_articles = [
+        {
+            "id": f"id-{i}",
+            "title_tr": f"Poliklinik Çalışması {i} PKOS GLP-1 Diyabet IBS Akdeniz Çocuk D Vitamini Kilo",
+            "category": [
+                "Metabolik Sağlık & Obezite",
+                "Kadın Sağlığı & Hormon",
+                "Bağırsak & Mikrobiyota",
+                "Klinik Beslenme",
+                "Sporcu Beslenmesi & Takviye",
+            ][i % 5],
+            "evidence_level": "Meta-Analiz" if i % 2 == 0 else "Klinik Kılavuz",
+            "journal": "Clinical Nutrition",
+            "published_date": f"2026-11-{(i % 28) + 1:02d}",
+            "key_finding": f"Çalışma {i} bulgusu: HbA1c %0.6 azaldı (p<0.01).",
+            "clinical_takeaway": f"Çalışma {i} klinik notu: Danışana uygulanabilir.",
+            "limitations": "Kısa takip süresi.",
+            "client_relevance_score": 9,
+            "importance_score": 9,
+            "evidence_score": 10.0,
+        }
+        for i in range(16)
+    ]
+    top10 = select_top_10_studies(sample_articles)
+    assert len(top10) == 10
+    # Tek kategoriden en fazla 3 çalışma seçilmeli
+    cats: dict[str, int] = {}
+    for item in top10:
+        cats[item["category"]] = cats.get(item["category"], 0) + 1
+    assert max(cats.values()) <= 3
+
+    offline_settings = Settings(**{**Settings.from_env().__dict__, "gemini_api_key": ""})
+    synth = generate_yearly_synthesis(sample_articles, offline_settings)
+    assert len(synth["top_10"]) == 10
+    assert len(synth["topics"]) == 8
+    assert all(t["executive_summary"] for t in synth["topics"])
+    assert all(c["decision_line"] and c["patient_script"] for c in synth["top_10"])
