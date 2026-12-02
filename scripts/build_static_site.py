@@ -413,7 +413,9 @@ def _generate_studio_audio_assets(
     active_files: set[str] = set()
     generated_count = 0
 
-    # 1. En değerli 16 çalışma için tekil MP3 (öncelik Top 10 + en yüksek puanlılar)
+    # 1. Eski/silinmiş MP3 referanslarını temizle, en değerli 16 çalışma için tekil MP3 üret
+    for art in articles:
+        art["audio_url"] = ""
     by_id = {a["id"]: a for a in articles}
     priority_ids: list[str] = [t["id"] for t in synthesis.get("top_10", []) if t.get("id") in by_id]
     for art in articles:

@@ -927,7 +927,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Dijital kilo yönetimi programları danışanların yeme davranışlarını nasıl etkiler?",
       "flashcard_a": "Bilinçli yeme kısıtlamasını artırırken, yeme kontrolsüzlüğünü (disinhibisyon), açlık hissini ve yeme bozukluğu davranışlarını azaltır.",
-      "audio_url": "./assets/audio/study_f57132416121.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -1019,7 +1019,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Bariatrik cerrahi sonrası GLP-1 reseptör agonisti kullanan ve yetersiz kilo veren danışanlarda hangi klinik riske karşı dikkatli olunmalıdır?",
       "flashcard_a": "Uzun vadeli kas atrofisi, frajilite ve sarkopeni riski nedeniyle diyet tedavisinde protein alımı ve direnç egzersizleri yakından takip edilmelidir.",
-      "audio_url": "./assets/audio/study_75401e288efb.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -2297,7 +2297,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Hashimoto hastalarında D vitamini takviyesi tiroid antikorlarını düşürmede etkili midir?",
       "flashcard_a": "Evet, meta-analiz sonuçlarına göre D vitamini takviyesi TPOAb ve TgAb düzeylerini anlamlı ölçüde azaltmaktadır.",
-      "audio_url": "./assets/audio/study_5c01e7d7bb0f.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -2966,7 +2966,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "PKOS danışanlarında metabolik riski değerlendirirken standart BMI dışında hangi vücut indeksleri dikkate alınmalıdır?",
       "flashcard_a": "Vücut yağ dağılımını daha hassas yansıtan Vücut Yuvarlaklık İndeksi (BRI) ve Vücut Şekil İndeksi (ABSI) gibi antropometrik ölçümler klinik takipte kullanılmalıdır.",
-      "audio_url": "./assets/audio/study_3e4d3c0c6bca.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -3887,7 +3887,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Kapalı salon sporcularında D vitamini yetersizliğinde 8 haftalık 5000 IU/gün D3 vitamini kullanımı seruma nasıl yansır?",
       "flashcard_a": "Serum 25(OH)D düzeylerinde anlamlı düzeyde artış sağlar (örneklemde 26.7'den ~43'e yükselmiştir).",
-      "audio_url": "./assets/audio/study_2db3762bcc20.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -4800,7 +4800,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Hipertrigliseridemik bel fenotipine sahip bireylerde kardiyak sağlığı iyileştirmek için en etkili diyet-egzersiz yaklaşımı nedir?",
       "flashcard_a": "16 haftalık Akdeniz diyeti ve egzersiz kombinasyonu, kardiyak yapı ve fonksiyonları tekli müdahalelere kıyasla daha iyi iyileştirir.",
-      "audio_url": "./assets/audio/study_c55501340752.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
