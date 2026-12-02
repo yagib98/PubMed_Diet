@@ -324,8 +324,20 @@ def test_mobile_pwa_has_no_embedded_api_keys_and_has_disclaimer_and_deeplink():
     # HTML <-> JS statik ID bütünlüğü testi (null-reference çökmesini önler)
     ids_in_html = set(re.findall(r'id="([^"]+)"', index_html))
     ids_in_js = set(re.findall(r'getElementById\("([^"]+)"\)', app_js))
-    dynamic_ids = {"backToExploreBtn", "resetEmptyBtn"}
+    dynamic_ids = {"backToExploreBtn", "resetEmptyBtn", "resetFlashcardsBtn", "revealFcBtn"}
     assert (ids_in_js - dynamic_ids) <= ids_in_html, f"Eksik HTML ID: {(ids_in_js - dynamic_ids) - ids_in_html}"
+
+    # MediSummary seviyesi özelliklerin varlığı
+    for required_symbol in (
+        "playAudioQueue",
+        "handleClinicalAsk",
+        "handleSummarizeLink",
+        "buildFlashcardQueue",
+        "openSlidesModal",
+        "exportActiveFolderReviewDoc",
+        "toggleVoiceRecording",
+    ):
+        assert required_symbol in app_js, f"Eksik özellik: {required_symbol}"
 
 
 def test_pico_v2_relevance_filter_and_copyright_safe_export():
@@ -343,14 +355,16 @@ def test_pico_v2_relevance_filter_and_copyright_safe_export():
         doi="10.1016/j.clnu.2026.01.001",
     )
 
-    # Alakasız makale reddedilmeli
+    # Alakasız veya poliklinik-dışı (client_relevance_score <= 3) makale reddedilmeli
     assert _parse_pico_curated(art, {"clinical_nutrition_relevant": False, "key_finding": "x"}) is None
+    assert _parse_pico_curated(art, {"clinical_nutrition_relevant": True, "client_relevance_score": 2, "key_finding": "YBÜ tüp beslenme"}) is None
 
-    # PICO v2.0 alanları doğru ayrıştırılmalı
+    # PICO v2.1 alanları + bilgi kartı doğru ayrıştırılmalı
     parsed = _parse_pico_curated(
         art,
         {
             "clinical_nutrition_relevant": True,
+            "client_relevance_score": 10,
             "title_tr": "Diyet Lifinin Bağırsak Mikrobiyotasına Etkisi",
             "category": "Bağırsak & Mikrobiyota",
             "evidence_level": "Meta-Analiz",
@@ -360,11 +374,15 @@ def test_pico_v2_relevance_filter_and_copyright_safe_export():
             "clinical_takeaway": "Günlük lif alımı kademeli artırılabilir.",
             "limitations": "Kısa takip süresi (8 hafta)",
             "tags": ["#Mikrobiyota", "Diyet Lifi"],
+            "flashcard_q": "Prebiyotik lif alımı hangi bakteri türünü artırır?",
+            "flashcard_a": "Bifidobacterium düzeylerini anlamlı artırır (p<0.001).",
             "importance_score": 9,
         },
     )
     assert parsed is not None
-    assert parsed.prompt_version == "v2.0"
+    assert parsed.prompt_version == "v2.1"
+    assert parsed.client_relevance_score == 10
+    assert parsed.flashcard_q.startswith("Prebiyotik")
     assert parsed.population.startswith("Sağlıklı")
     assert parsed.limitations == "Kısa takip süresi (8 hafta)"
     assert parsed.tags == ["Mikrobiyota", "Diyet Lifi"]

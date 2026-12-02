@@ -119,8 +119,11 @@ def _sanitize_public_article(art: dict[str, Any]) -> dict[str, Any]:
         "clinical_takeaway": _clean_text(art.get("clinical_takeaway") or ""),
         "limitations": _clean_text(art.get("limitations") or ""),
         "tags": _infer_tags(art),
+        "client_relevance_score": int(art.get("client_relevance_score") or art.get("importance_score") or 8),
+        "flashcard_q": _clean_text(art.get("flashcard_q") or ""),
+        "flashcard_a": _clean_text(art.get("flashcard_a") or ""),
         "importance_score": int(art.get("importance_score") or 7),
-        "prompt_version": art.get("prompt_version") or "v2.0",
+        "prompt_version": art.get("prompt_version") or "v2.1",
         "is_ai_summarized": True,
     }
 
@@ -150,6 +153,9 @@ def _curated_to_public_dict(item: CuratedArticle) -> dict[str, Any]:
             "clinical_takeaway": item.clinical_takeaway,
             "limitations": item.limitations,
             "tags": item.tags,
+            "client_relevance_score": item.client_relevance_score,
+            "flashcard_q": item.flashcard_q,
+            "flashcard_a": item.flashcard_a,
             "importance_score": item.importance_score,
             "prompt_version": item.prompt_version,
         }
@@ -279,8 +285,15 @@ def build_from_local_db(settings: Settings) -> tuple[list[dict[str, Any]], dict[
     db = ArticleStore()
     rows = db.list_articles(ai_only=True, sort_by="newest", limit=300)
     merged: dict[str, dict[str, Any]] = {}
+    # Yalnızca PICO v2.0+ (popülasyon/müdahale dolu) bulut kayıtlarını koru, üzerine güncel v2.1 DB'yi yaz
     for aid, art in _load_existing_docs_articles().items():
-        if _is_eligible_dict(art, require_abstract=False) and art.get("title_tr") and art.get("key_finding"):
+        if (
+            _is_eligible_dict(art, require_abstract=False)
+            and art.get("title_tr")
+            and art.get("key_finding")
+            and art.get("population")
+            and int(art.get("client_relevance_score") or 8) >= 4
+        ):
             merged[aid] = _sanitize_public_article(art)
     for r in rows:
         if _is_eligible_dict(r, require_abstract=True):
@@ -290,9 +303,9 @@ def build_from_local_db(settings: Settings) -> tuple[list[dict[str, Any]], dict[
     articles = list(merged.values())
     articles.sort(
         key=lambda a: (
+            int(a.get("client_relevance_score") or 7),
             a.get("published_date") or "",
             int(a.get("importance_score") or 0),
-            float(a.get("evidence_score") or 0.0),
         ),
         reverse=True,
     )

@@ -19,7 +19,7 @@ from src.models import Article, CuratedArticle
 logger = logging.getLogger(__name__)
 
 MIN_ABSTRACT_CHARS = 80
-PROMPT_VERSION = "v2.0"
+PROMPT_VERSION = "v2.1"
 
 CANONICAL_CATEGORIES: tuple[str, ...] = (
     "Klinik Beslenme",
@@ -341,11 +341,15 @@ def _clean_tags(raw_tags: object) -> list[str]:
 
 
 def _parse_pico_curated(article: Article, item: dict, default_score: int = 7) -> CuratedArticle | None:
-    """Gemini PICO v2.0 JSON çıktısını güvenli şekilde CuratedArticle nesnesine çevirir."""
+    """Gemini PICO v2.1 JSON çıktısını güvenli şekilde CuratedArticle nesnesine çevirir."""
     if item.get("clinical_nutrition_relevant") is False:
         return None
     key_finding = str(item.get("key_finding") or "").strip()
     if not key_finding:
+        return None
+    client_rel = _safe_int_score(item.get("client_relevance_score"), default_score)
+    # Yoğun bakım / parenteral / beslenme dışı cerrahi gibi poliklinik diyetisyenine ilgisiz kayıtları ele (skor <= 3)
+    if client_rel <= 3:
         return None
     return CuratedArticle(
         article=article,
@@ -361,16 +365,22 @@ def _parse_pico_curated(article: Article, item: dict, default_score: int = 7) ->
         intervention=str(item.get("intervention") or "").strip()[:180],
         limitations=str(item.get("limitations") or "").strip()[:180],
         tags=_clean_tags(item.get("tags")),
+        client_relevance_score=client_rel,
+        flashcard_q=str(item.get("flashcard_q") or "").strip()[:220],
+        flashcard_a=str(item.get("flashcard_a") or "").strip()[:280],
         prompt_version=PROMPT_VERSION,
     )
 
 
-CLINICAL_ACCURACY_RULES = """Klinik Doğruluk ve PICO Özetleme Kuralları (KESİN UYULACAK):
-1. Örneklem sayısı (n=...), çalışma süresi, dozaj ve p-değeri / %95 GA özette geçiyorsa AYNEN ve DOĞRU aktar.
-2. Hedef popülasyonu ASLA aşırı genelleme (ör. "Tip 2 diyabetli postmenopozal kadınlar" grubunu "tüm yetişkinler" diye yazma).
-3. İstatistiksel olarak anlamlı OLMAYAN sonuçları (p > 0.05) ASLA olumlu etki varmış gibi abartma; etkisiz olduğunu açıkça belirt.
-4. Kısıtlılık veya fonlama/çıkar çatışması (COI) özette geçiyorsa "limitations" alanına kısa tek satır olarak yaz; geçmiyorsa boş string ("") bırak, ASLA uydurma.
-5. Makale klinik beslenme / diyetetik ile açıkça ilgisizse (ör. beslenme dışı cerrahi/farmakoloji) "clinical_nutrition_relevant": false döndür.
+CLINICAL_ACCURACY_RULES = """Klinik Doğruluk, Poliklinik Önceliği ve PICO Kuralları (KESİN UYULACAK):
+1. Hedef kullanıcı: Bireysel ve poliklinik beslenme danışmanlığı veren klinik diyetisyen (Dyt. Aydan Bilgin).
+2. client_relevance_score (1-10):
+   - 9-10: Kilo/obezite, insülin direnci/tip 2 diyabet, GLP-1 & beslenme, PKOS, tiroid/Hashimoto, gebelik/menopoz, IBS/FODMAP/probiyotik/mikrobiyota, Akdeniz/DASH/anti-enflamatuar beslenme, sporcu beslenmesi, D vit/Omega-3/magnezyum/kreatin/demir gibi danışan görüşmesinde doğrudan işe yarayan konular.
+   - 5-8: Genel klinik beslenme, kardiyometabolik sağlık, yaşlanma, uyku/stres & beslenme, onkoloji destek beslenmesi.
+   - 1-3: Yoğun bakım tüp/parenteral beslenme, cerrahi dikiş/ameliyat tekniği, yenidoğan YBÜ mamaları, beslenme dışı ilaç/laboratuvar çalışmaları (bunları 3 ve altı puanla).
+3. Örneklem (n), süre, dozaj ve p-değeri / %95 GA özette geçiyorsa AYNEN aktar; hedef popülasyonu ASLA aşırı genelleme; p > 0.05 sonuçları ASLA olumlu etki gibi abartma.
+4. Kısıtlılık veya fonlama (COI) özette varsa "limitations" alanına tek satır yaz; yoksa boş bırak (""), uydurma.
+5. flashcard_q ve flashcard_a: Danışan pratiğinde akılda kalması gereken 1 kısa klinik soru + 1 net kanıta dayalı cevap üret.
 6. Tüm alanlar %100 akıcı Türkçe olsun."""
 
 
@@ -579,6 +589,9 @@ Yalnızca şu JSON dizisini döndür:
     "clinical_takeaway": "Klinik pratik notu (1-2 net cümle)",
     "limitations": "Özette geçiyorsa kısıtlılık/fonlama (yoksa boş string)",
     "tags": ["Etiket1", "Etiket2"],
+    "client_relevance_score": 9,
+    "flashcard_q": "Danışan pratiğine yönelik 1 kısa klinik soru",
+    "flashcard_a": "Kanıta dayalı 1-2 cümlelik net cevap",
     "importance_score": 8
   }}
 ]

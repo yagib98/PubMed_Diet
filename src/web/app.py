@@ -47,6 +47,14 @@ class TranslateBatchRequest(BaseModel):
     limit: int = Field(default=24, ge=1, le=100)
 
 
+class ClinicalAskRequest(BaseModel):
+    question: str = Field(..., min_length=3, max_length=600)
+
+
+class SummarizeLinkRequest(BaseModel):
+    identifier: str = Field(..., min_length=4, max_length=300)
+
+
 class BookmarkRequest(BaseModel):
     bookmarked: bool
 
@@ -345,6 +353,165 @@ def create_app(store: ArticleStore | None = None) -> FastAPI:
                 os.environ[key] = cleaned
 
         return get_settings()
+
+    @app.post("/api/ask")
+    def clinical_ask(req: ClinicalAskRequest) -> dict[str, Any]:
+        """Kaynakçalı klinik soru-cevap: yerel arşiv + canlı Europe PMC üzerinden kanıtlı Türkçe yanıt."""
+        import requests as req_lib
+
+        load_dotenv(ENV_FILE, override=True)
+        settings = Settings.from_env()
+        q = req.question.strip()
+
+        # 1. Yerel 1 yıllık Türkçe arşivden ilgili çalışmaları bul
+        local_matches = db.list_articles(query=q, ai_only=True, limit=6)
+        sources: list[dict[str, Any]] = []
+        seen_urls: set[str] = set()
+        for r in local_matches:
+            if r.get("url") and r["url"] not in seen_urls:
+                seen_urls.add(r["url"])
+                sources.append(
+                    {
+                        "title": r.get("title_tr") or r.get("title"),
+                        "journal": r.get("journal"),
+                        "year": (r.get("published_date") or "")[:4],
+                        "evidence_level": r.get("evidence_level"),
+                        "url": r.get("url"),
+                        "summary": r.get("key_finding") or (r.get("abstract") or "")[:500],
+                    }
+                )
+
+        # 2. Canlı Europe PMC taraması ile güncel makaleler ekle
+        try:
+            resp = req_lib.get(
+                "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+                params={
+                    "query": f'({q}) AND (SRC:MED) AND (PUB_TYPE:"Meta-Analysis" OR PUB_TYPE:"Systematic Review" OR PUB_TYPE:"Randomized Controlled Trial" OR PUB_TYPE:"Practice Guideline")',
+                    "format": "json",
+                    "resultType": "core",
+                    "pageSize": "6",
+                    "sort": "P_PDATE_D desc",
+                },
+                timeout=15,
+            )
+            if resp.ok:
+                for item in resp.json().get("resultList", {}).get("result", []):
+                    pmid = str(item.get("pmid") or "").strip()
+                    doi = str(item.get("doi") or "").strip()
+                    url = f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/" if pmid else (f"https://doi.org/{doi}" if doi else "")
+                    if not url or url in seen_urls:
+                        continue
+                    seen_urls.add(url)
+                    sources.append(
+                        {
+                            "title": (item.get("title") or "").strip(),
+                            "journal": item.get("journalTitle") or "Europe PMC",
+                            "year": str(item.get("pubYear") or ""),
+                            "evidence_level": "Hakemli Klinik Çalışma",
+                            "url": url,
+                            "summary": (item.get("abstractText") or "")[:700],
+                        }
+                    )
+        except Exception as exc:
+            logger.warning("Canlı Europe PMC soru tarama hatası: %s", exc)
+
+        sources = sources[:6]
+        if not sources:
+            return {
+                "answer": "Bu soruyla doğrudan eşleşen hakemli bir klinik beslenme çalışması bulunamadı. Farklı anahtar kelimelerle (ör. İngilizce terim ekleyerek) tekrar deneyebilirsiniz.",
+                "sources": [],
+            }
+
+        if not settings.gemini_api_key or settings.gemini_api_key == "your_gemini_api_key_here":
+            return {
+                "answer": "Aşağıdaki gerçek hakemli çalışmalar sorunuzla eşleşti. Yapay zeka sentezi için Ayarlar'dan ücretsiz Gemini anahtarınızı ekleyebilirsiniz.",
+                "sources": sources,
+            }
+
+        from src.curator import _generate_json_with_fallback
+
+        numbered = [
+            f"[{i+1}] {s['title']} ({s['journal']}, {s['year']}): {s['summary']}"
+            for i, s in enumerate(sources)
+        ]
+        prompt = f"""Sen kanıta dayalı klinik beslenme uzmanısın. Dyt. Aydan Bilgin'in aşağıdaki klinik sorusunu YALNIZCA verilen numaralı bilimsel kaynaklara dayanarak Türkçe yanıtla.
+- Her önemli iddianın sonuna ilgili kaynak numarasını [1], [2] şeklinde koy.
+- Kaynaklarda olmayan bilgi veya referans ASLA uydurma; yeterli kanıt yoksa dürüstçe belirt.
+- Dozaj, süre, popülasyon ve istatistiksel anlamlılık varsa vurgula.
+
+Yalnızca şu JSON nesnesini döndür: {{"answer": "Markdown içermeyen, net, paragraflı ve [1], [2] atıflı Türkçe klinik yanıt."}}
+
+Soru: {q}
+
+Kaynaklar:
+{chr(10).join(numbered)}
+"""
+        try:
+            import json as json_lib
+            raw = _generate_json_with_fallback(settings.gemini_api_key, settings.gemini_model, prompt)
+            parsed = json_lib.loads(raw.strip().strip("`").replace("json\n", "", 1))
+            return {"answer": parsed.get("answer") or "", "sources": sources}
+        except Exception as exc:
+            logger.warning("Klinik soru sentez hatası: %s", exc)
+            return {
+                "answer": "İlgili gerçek bilimsel kaynaklar aşağıda listelendi.",
+                "sources": sources,
+            }
+
+    @app.post("/api/summarize-link")
+    def summarize_link(req: SummarizeLinkRequest) -> dict[str, Any]:
+        """PubMed URL, PMID veya DOI vererek tek tıkla Türkçe PICO özeti üretir."""
+        import re as re_lib
+        import requests as req_lib
+
+        ident = req.identifier.strip()
+        pmid_m = re_lib.search(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", ident)
+        doi_m = re_lib.search(r"(10\.\d{4,9}/[^\s]+)", ident)
+        if pmid_m:
+            query = f"EXT_ID:{pmid_m.group(1)} AND SRC:MED"
+        elif ident.isdigit():
+            query = f"EXT_ID:{ident} AND SRC:MED"
+        elif doi_m:
+            query = f'DOI:"{doi_m.group(1).rstrip(".")}"'
+        else:
+            raise HTTPException(status_code=400, detail="Geçerli bir PubMed bağlantısı, PMID veya DOI giriniz.")
+
+        resp = req_lib.get(
+            "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+            params={"query": query, "format": "json", "resultType": "core", "pageSize": "1"},
+            timeout=15,
+        )
+        results = resp.json().get("resultList", {}).get("result", []) if resp.ok else []
+        if not results:
+            raise HTTPException(status_code=404, detail="Bu PMID/DOI ile eşleşen makale bulunamadı.")
+
+        item = results[0]
+        pmid = str(item.get("pmid") or "").strip()
+        doi = str(item.get("doi") or "").strip()
+        art = Article(
+            source="PubMed" if pmid else "Europe PMC",
+            title=(item.get("title") or "").strip().rstrip("."),
+            abstract=(item.get("abstractText") or "").strip(),
+            journal=item.get("journalTitle") or "PubMed",
+            published_date=(item.get("firstPublicationDate") or "")[:10],
+            url=f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/" if pmid else f"https://doi.org/{doi}",
+            doi=doi,
+            pmid=pmid,
+            pmcid=str(item.get("pmcid") or "").strip(),
+            authors=[a.get("fullName", "") for a in (item.get("authorList", {}).get("author") or [])[:5] if a.get("fullName")],
+            publication_types=[pt for pt in (item.get("pubTypeList", {}).get("pubType") or []) if pt],
+        )
+        art.evidence_score = compute_evidence_score(art)
+        db.upsert_articles([art])
+
+        load_dotenv(ENV_FILE, override=True)
+        settings = Settings.from_env()
+        try:
+            curated = summarize_single_article(art, settings)
+            db.save_curated_summaries([curated], mark_ai=True)
+            return {"article": db.get_article(art.canonical_id)}
+        except ValueError as exc:
+            raise HTTPException(status_code=400, detail=str(exc)) from exc
 
     return app
 

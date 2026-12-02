@@ -76,4 +76,7 @@ class CuratedArticle:
     intervention: str = ""
     limitations: str = ""
     tags: list[str] = field(default_factory=list)
-    prompt_version: str = "v2.0"
+    client_relevance_score: int = 8  # 1-10: bireysel/poliklinik danışan pratiği değeri
+    flashcard_q: str = ""
+    flashcard_a: str = ""
+    prompt_version: str = "v2.1"

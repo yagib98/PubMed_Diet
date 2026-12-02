@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Dyt. Aydan Bilgin — Kanıta Dayalı Beslenme Literatürü</title>
+  <title>Dyt. Aydan Bilgin — Klinik Beslenme Literatür Asistanı</title>
   <meta name="theme-color" content="#0f5e4d" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -11,7 +11,7 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
   <link rel="apple-touch-icon" href="./icons/icon-192.png" />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 <body>
   <!-- Üst Uygulama Barı (iOS Native Minimal) -->
@@ -25,50 +25,52 @@
         </div>
       </div>
 
+      <!-- Masaüstü Sekme Gezintisi -->
+      <nav class="desktop-nav desktop-only" aria-label="Ana sekmeler">
+        <button class="dnav-btn active" data-view="explore">Keşfet</button>
+        <button class="dnav-btn" data-view="ask">Klinik Sor</button>
+        <button class="dnav-btn" data-view="study">Çalışma</button>
+        <button class="dnav-btn" data-view="folders">
+          Klasörler <span id="desktopFavCount" class="micro-badge hidden">0</span>
+        </button>
+      </nav>
+
       <div class="header-actions">
-        <!-- Yalnızca lokal sunucu modunda görünen canlı tarama & ayarlar -->
         <button id="liveScanBtn" class="icon-pill hidden" title="Kaynakları canlı tara">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
           <span>Tara</span>
-        </button>
-        <button id="settingsBtn" class="icon-btn hidden" title="Ayarlar" aria-label="Ayarlar">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-        </button>
-
-        <!-- Masaüstü hızlı aksiyonları -->
-        <button id="desktopFoldersBtn" class="icon-pill desktop-only" title="Kayıtlı klasörlerim">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
-          <span>Klasörler</span>
-          <span id="desktopFavCount" class="micro-badge hidden">0</span>
-        </button>
-
-        <button id="desktopDigestBtn" class="icon-pill desktop-only" title="Günlük WhatsApp bülteni">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-          <span>Bülten</span>
         </button>
 
         <button id="filterSheetBtn" class="icon-pill" title="Filtrele">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 6h18M7 12h10M10 18h4"/></svg>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M7 12h10M10 18h4"/></svg>
           <span>Filtre</span>
           <span id="activeFilterDot" class="active-dot hidden"></span>
         </button>
 
-        <button id="themeToggleBtn" class="icon-btn" title="Gece / Gündüz teması" aria-label="Temayı değiştir">
-          <svg id="themeIconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-          <svg id="themeIconSun" class="hidden" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <button id="desktopDigestBtn" class="icon-btn" title="Günlük Bülten" aria-label="Günlük Bülten">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
         </button>
 
-        <button id="installAppBtn" class="icon-btn desktop-only" title="Ana ekrana uygulama olarak ekle" aria-label="Uygulamayı yükle">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <button id="themeToggleBtn" class="icon-btn" title="Gece / Gündüz teması" aria-label="Tema değiştir">
+          <svg id="themeIconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg id="themeIconSun" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+
+        <button id="settingsBtn" class="icon-btn" title="Ayarlar" aria-label="Ayarlar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+
+        <button id="installAppBtn" class="icon-btn desktop-only" title="Ana ekrana ekle" aria-label="Uygulamayı yükle">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         </button>
       </div>
     </div>
 
-    <!-- iOS Segmented Control + Yatay Uzmanlık Şeridi -->
-    <div class="shell subbar">
-      <div class="segmented" role="tablist" aria-label="Görünüm modu">
-        <button class="seg-btn active" data-segment="newest">En Yeni</button>
-        <button class="seg-btn" data-segment="featured">Öne Çıkan</button>
+    <!-- Yalnızca Keşfet / Klasörler görünümünde açılan Segmented + Kategori Şeridi -->
+    <div class="shell subbar" id="feedSubbar">
+      <div class="segmented" role="tablist" aria-label="Sıralama ve görünüm">
+        <button class="seg-btn active" data-segment="value">Danışan Öncelikli</button>
+        <button class="seg-btn" data-segment="newest">En Yeni</button>
         <button class="seg-btn" data-segment="week">Son 7 Gün</button>
       </div>
 
@@ -86,93 +88,238 @@
   <main class="shell main-content">
     <!-- Çevrimdışı Şeridi -->
     <div id="offlineBanner" class="status-strip hidden" role="status">
-      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><path d="M10.71 5.05A16 16 0 0 1 22.58 9"/><path d="M1.42 9a15.91 15.91 0 0 1 4.7-2.88"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="1" y1="1" x2="23" y2="23"/><path d="M16.72 11.06A10.94 10.94 0 0 1 19 12.55"/><path d="M5 12.55a10.94 10.94 0 0 1 5.17-2.39"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
       <span>Çevrimdışı mod — cihazda saklanan güncel özetler gösteriliyor.</span>
     </div>
 
-    <!-- Klasör Modu Şeridi (Klasörler sekmesi aktifken açılır) -->
-    <section id="folderBar" class="folder-bar hidden" aria-label="Klinik klasörler">
-      <div class="folder-bar-head">
-        <span class="folder-bar-title">Klinik Klasörlerim</span>
-        <button id="createFolderBtn" class="text-action-btn">+ Yeni Klasör</button>
+    <!-- ==================== GÖRÜNÜM 1: KEŞFET & KLASÖRLER ==================== -->
+    <section id="viewFeed">
+      <!-- Haftalık Sesli Özet & Poliklinik Seçkisi Kartı (MediSummary Audio + Weekly Digest) -->
+      <div id="briefingBanner" class="briefing-card">
+        <div class="briefing-main">
+          <div>
+            <div class="briefing-kicker">Poliklinik ve Bireysel Beslenme Seçkisi</div>
+            <h2 class="briefing-title" id="briefingHeadline">Yolda dinleyebileceğiniz 3 dakikalık haftalık özet</h2>
+            <p class="briefing-sub" id="briefingSub">En yüksek kanıtlı 5 danışan pratiği çalışması sesli özet için hazır.</p>
+          </div>
+          <button id="playBriefingBtn" class="btn-primary btn-audio">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>Dinle</span>
+          </button>
+        </div>
+        <div class="briefing-progress">
+          <span id="weeklyHabitText">Bu hafta: 0 okuma · 0 sesli özet · 0 bilgi kartı</span>
+          <button id="refreshCloudBtn" class="text-action-btn">Güncelle</button>
+        </div>
       </div>
-      <div id="folderChips" class="category-strip"></div>
+
+      <!-- Klasör Çubuğu (Klasörler sekmesi aktifken) -->
+      <section id="folderBar" class="folder-bar hidden" aria-label="Klinik klasörler">
+        <div class="folder-bar-head">
+          <span class="folder-bar-title">Klinik Klasörlerim</span>
+          <div class="folder-bar-actions">
+            <button id="exportFolderReviewBtn" class="text-action-btn">Derleme Taslağı (.doc)</button>
+            <button id="createFolderBtn" class="text-action-btn">+ Yeni Klasör</button>
+          </div>
+        </div>
+        <div id="folderChips" class="category-strip"></div>
+      </section>
+
+      <!-- Arama -->
+      <div class="search-wrap">
+        <svg class="search-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="searchInput" placeholder="Konu, etken madde, dergi veya not ara (ör. PKOS, GLP-1, probiyotik)..." autocomplete="off" />
+        <button id="clearSearchBtn" class="clear-x hidden" aria-label="Temizle">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="feed-meta-row">
+        <span id="resultsCount" class="results-count">Yükleniyor...</span>
+        <div class="active-chips" id="activeFilterChips"></div>
+      </div>
+
+      <section id="articlesContainer" class="cards-stack" aria-live="polite"></section>
+
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button id="loadMoreBtn" class="btn-outline load-more-btn">Daha Fazla Göster</button>
+      </div>
     </section>
 
-    <!-- Minimal Arama Çubuğu -->
-    <div class="search-wrap">
-      <svg class="search-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Çalışma, dergi, etken madde veya klinik not ara..."
-        autocomplete="off"
-      />
-      <button id="clearSearchBtn" class="clear-x hidden" aria-label="Aramayı temizle">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-      </button>
-    </div>
+    <!-- ==================== GÖRÜNÜM 2: KAYNAKÇALI KLİNİK SORU & LİNK ÖZETLE ==================== -->
+    <section id="viewAsk" class="panel-stack hidden">
+      <div class="tool-card">
+        <div class="tool-head">
+          <div>
+            <div class="briefing-kicker">Kaynakçalı Klinik Asistan</div>
+            <h2 class="tool-title">Klinik soru sorun, gerçek PubMed kaynaklarıyla yanıt alın</h2>
+            <p class="tool-sub">Önce 1 yıllık Türkçe arşivinizi ve canlı PubMed / Europe PMC literatürünü tarar; her iddia gerçek bir yayına bağlanır.</p>
+          </div>
+        </div>
 
-    <!-- Aktif Filtre Etiketleri + Sonuç Sayacı -->
-    <div class="feed-meta-row">
-      <span id="resultsCount" class="results-count">Yükleniyor...</span>
-      <div class="active-chips" id="activeFilterChips"></div>
-    </div>
+        <form id="askForm" class="ask-form">
+          <textarea id="askInput" class="ios-textarea" rows="2" placeholder="Örn: PKOS'ta miyo-inozitol dozu nedir? veya GLP-1 kullanırken kas kaybı nasıl önlenir?"></textarea>
+          <div class="ask-form-footer">
+            <span id="askModeHint" class="field-hint">Arşiv + canlı PubMed / Europe PMC</span>
+            <button type="submit" id="askSubmitBtn" class="btn-primary btn-compact">Yanıtla</button>
+          </div>
+        </form>
 
-    <!-- Çalışma Kartları -->
-    <section id="articlesContainer" class="cards-stack" aria-live="polite"></section>
+        <div class="prompt-suggestions" id="askSuggestions">
+          <button type="button" class="suggest-chip">PKOS'ta beslenme ve inozitol kanıtları</button>
+          <button type="button" class="suggest-chip">GLP-1 kullanırken protein ve kas koruma</button>
+          <button type="button" class="suggest-chip">Tip 2 diyabette probiyotik ve HbA1c etkisi</button>
+          <button type="button" class="suggest-chip">IBS'te Low-FODMAP ve probiyotik protokolü</button>
+        </div>
 
-    <!-- Daha Fazla Göster -->
-    <div id="loadMoreWrap" class="load-more-wrap hidden">
-      <button id="loadMoreBtn" class="btn-outline load-more-btn">Daha Fazla Göster</button>
-    </div>
+        <div id="askResultBox" class="ask-result hidden"></div>
+      </div>
 
-    <!-- Tıbbi Sorumluluk Reddi (Sade Altbilgi) -->
+      <!-- PubMed / DOI Linki Yapıştır -> PICO Özetle -->
+      <div class="tool-card">
+        <div class="briefing-kicker">Makale Özetleyici</div>
+        <h2 class="tool-title">PubMed bağlantısı, PMID veya DOI yapıştırın</h2>
+        <p class="tool-sub">Okumayı ertelediğiniz herhangi bir makaleyi saniyeler içinde PICO Türkçe özetine ve sesli özete dönüştürün.</p>
+        <form id="linkSummarizeForm" class="inline-create-row">
+          <input type="text" id="linkInput" class="ios-input" placeholder="https://pubmed.ncbi.nlm.nih.gov/... veya 10.1016/..." />
+          <button type="submit" id="linkSubmitBtn" class="btn-primary btn-compact">Özetle</button>
+        </form>
+        <div id="linkResultBox" class="hidden" style="margin-top: 12px;"></div>
+      </div>
+    </section>
+
+    <!-- ==================== GÖRÜNÜM 3: ÇALIŞMA MODU (BİLGİ KARTLARI + SESLİ NOT) ==================== -->
+    <section id="viewStudy" class="panel-stack hidden">
+      <!-- Haftalık İlerleme -->
+      <div class="tool-card">
+        <div class="briefing-kicker">Haftalık Klinik Gelişim</div>
+        <h2 class="tool-title">Bilginizi haftada 10 dakikada kalıcı hale getirin</h2>
+        <div class="habit-grid">
+          <div class="habit-item">
+            <span class="habit-label">İncelenen Makale</span>
+            <strong class="habit-num" id="habitReads">0 / 5</strong>
+          </div>
+          <div class="habit-item">
+            <span class="habit-label">Dinlenen Özet</span>
+            <strong class="habit-num" id="habitAudios">0 / 3</strong>
+          </div>
+          <div class="habit-item">
+            <span class="habit-label">Bilgi Kartı</span>
+            <strong class="habit-num" id="habitCards">0 / 10</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- SM-2 Aralıklı Tekrarlı Bilgi Kartları -->
+      <div class="tool-card">
+        <div class="tool-head-row">
+          <div>
+            <div class="briefing-kicker">Aralıklı Tekrar · Çalışma Modu</div>
+            <h2 class="tool-title">Klinik Bilgi Kartları</h2>
+          </div>
+          <span class="fc-counter" id="fcCounter">0 / 0</span>
+        </div>
+
+        <div id="flashcardStage" class="fc-stage"></div>
+      </div>
+
+      <!-- Sesli Not Asistanı (Kongre / Eğitim / Klinik Dikte) -->
+      <div class="tool-card">
+        <div class="tool-head-row">
+          <div>
+            <div class="briefing-kicker">Sesli Not Asistanı</div>
+            <h2 class="tool-title">Eğitim, kongre veya vaka notunu sesle dikte edin</h2>
+            <p class="tool-sub">Konuşmanız anında Türkçe metne dökülür; cihazınızda saklanır ve yapılandırılmış nota dönüştürülebilir.</p>
+          </div>
+        </div>
+
+        <div class="voice-controls">
+          <button id="voiceRecordBtn" class="btn-primary btn-audio">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+            <span id="voiceRecordLabel">Kayda Başla</span>
+          </button>
+          <span id="voiceStatus" class="field-hint">Mikrofona hazır</span>
+        </div>
+
+        <textarea id="voiceTranscript" class="ios-textarea" rows="4" placeholder="Dikte edilen not burada görünür veya doğrudan yazabilirsiniz..."></textarea>
+
+        <div class="voice-actions">
+          <button id="structureVoiceBtn" class="btn-outline btn-compact">Yapay Zeka ile Düzenle</button>
+          <button id="saveVoiceNoteBtn" class="btn-primary btn-compact">Notu Kaydet</button>
+        </div>
+
+        <div id="savedVoiceNotesList" class="voice-notes-list"></div>
+      </div>
+    </section>
+
+    <!-- Tıbbi Sorumluluk Reddi -->
     <footer class="medical-disclaimer" role="contentinfo">
       <strong>Tıbbi Sorumluluk Reddi:</strong> Bu uygulama yalnızca beslenme ve diyetetik profesyonellerinin PubMed, ScienceDirect ve Europe PMC üzerindeki güncel hakemli literatürü takip etmesi amacıyla bilgi destek aracı olarak hazırlanmıştır. Bireysel tıbbi tanı, reçete veya tedavi tavsiyesi yerine geçmez; klinik kararlarda orijinal hakemli yayın esas alınmalıdır.
     </footer>
   </main>
+
+  <!-- Mini Sesli Özet Oynatıcı (Yalnızca dinlerken açılır) -->
+  <div id="audioBar" class="audio-bar hidden" role="region" aria-label="Sesli özet oynatıcı">
+    <div class="audio-bar-inner">
+      <div class="audio-info">
+        <span class="audio-kicker" id="audioTrackPos">Sesli Özet</span>
+        <strong class="audio-title" id="audioTrackTitle">Hazırlanıyor...</strong>
+      </div>
+      <div class="audio-controls">
+        <button id="audioPrevBtn" class="audio-btn" aria-label="Önceki">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="19 20 9 12 19 4 19 20"/><rect x="5" y="4" width="2" height="16"/></svg>
+        </button>
+        <button id="audioPlayPauseBtn" class="audio-btn audio-btn-main" aria-label="Duraklat veya Oynat">
+          <svg id="audioIconPause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          <svg id="audioIconPlay" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+        </button>
+        <button id="audioNextBtn" class="audio-btn" aria-label="Sonraki">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 4 15 12 5 20 5 4"/><rect x="17" y="4" width="2" height="16"/></svg>
+        </button>
+        <button id="audioRateBtn" class="audio-rate-btn" title="Okuma hızı">1.0x</button>
+        <button id="audioCloseBtn" class="audio-btn" aria-label="Kapat">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- Yukarı Çık -->
   <button id="scrollTopBtn" class="scroll-top-btn hidden" aria-label="Yukarı çık">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
-  <!-- iOS Alt Uygulama Çubuğu (Mobil) -->
-  <nav class="ios-tabbar mobile-only" aria-label="Ana menü">
-    <button class="ios-tab active" id="tabExplore">
+  <!-- iOS Alt Uygulama Çubuğu (4 Sade Sekme) -->
+  <nav class="ios-tabbar mobile-only" aria-label="Mobil ana menü">
+    <button class="ios-tab active" data-view="explore" id="tabExplore">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
       <span>Keşfet</span>
     </button>
-    <button class="ios-tab" id="tabFolders">
+    <button class="ios-tab" data-view="ask" id="tabAsk">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>Klinik Sor</span>
+    </button>
+    <button class="ios-tab" data-view="study" id="tabStudy">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+      <span>Çalışma</span>
+    </button>
+    <button class="ios-tab" data-view="folders" id="tabFolders">
       <div class="tab-icon-wrap">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
         <span id="mobileFavBadge" class="tab-dot-count hidden">0</span>
       </div>
       <span>Klasörler</span>
     </button>
-    <button class="ios-tab" id="tabDigest">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
-      <span>Bülten</span>
-    </button>
-    <button class="ios-tab" id="tabRefresh">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
-      <span>Yenile</span>
-    </button>
-    <button class="ios-tab" id="tabInstall">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-      <span>Kur</span>
-    </button>
   </nav>
 
-  <!-- ==================== FİLTRE ALT SAYFASI (iOS SHEET) ==================== -->
+  <!-- ==================== FİLTRE ALT SAYFASI ==================== -->
   <div id="filterSheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="filterSheetTitle">
     <div class="sheet-backdrop" data-close="filterSheet"></div>
     <div class="sheet-panel">
       <div class="sheet-handle"></div>
       <div class="sheet-header">
         <h2 id="filterSheetTitle">Filtrele ve Daralt</h2>
-        <button class="sheet-close" data-close="filterSheet" aria-label="Kapat">Kapat</button>
+        <button class="sheet-close" data-close="filterSheet">Kapat</button>
       </div>
       <div class="sheet-body">
         <div class="field-group">
@@ -184,7 +331,6 @@
             <option value="90">Son 3 Ay</option>
           </select>
         </div>
-
         <div class="field-group">
           <label for="evidenceFilter">Kanıt Düzeyi</label>
           <select id="evidenceFilter" class="ios-select">
@@ -197,26 +343,45 @@
             <option value="Randomize">Randomize Kontrollü Çalışma</option>
           </select>
         </div>
-
         <div class="field-group">
           <label for="sourceFilter">Bilimsel Kanal</label>
           <select id="sourceFilter" class="ios-select">
-            <option value="Tümü">Tüm Kanallar (PubMed, ScienceDirect, Europe PMC)</option>
+            <option value="Tümü">Tüm Kanallar</option>
             <option value="PubMed">PubMed</option>
-            <option value="ScienceDirect">ScienceDirect (Elsevier)</option>
+            <option value="ScienceDirect">ScienceDirect</option>
             <option value="Europe PMC">Europe PMC</option>
           </select>
         </div>
-
         <div class="field-group">
           <label>Alt Uzmanlık Etiketleri</label>
           <div id="subTagPicker" class="tag-picker"></div>
         </div>
-
         <div class="sheet-actions">
           <button id="resetFiltersSheetBtn" class="btn-outline">Temizle</button>
           <button class="btn-primary" data-close="filterSheet">Uygula</button>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 4 SLAYTLIK SUNUM / DANIŞAN KARTI MODALI ==================== -->
+  <div id="slidesModal" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="slidesModalTitle">
+    <div class="sheet-backdrop" data-close="slidesModal"></div>
+    <div class="sheet-panel sheet-lg">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <h2 id="slidesModalTitle">Sunum ve Danışan Özeti</h2>
+        <button class="sheet-close" data-close="slidesModal">Kapat</button>
+      </div>
+      <div class="sheet-body">
+        <div class="digest-toolbar">
+          <span class="field-hint">4 slaytlık hazır klinik özet</span>
+          <div class="folder-bar-actions">
+            <button id="downloadSlideDocBtn" class="btn-outline btn-compact">Word (.doc) İndir</button>
+            <button id="printSlidesBtn" class="btn-primary btn-compact">PDF / Yazdır</button>
+          </div>
+        </div>
+        <div id="slidesContainer" class="slides-stack"></div>
       </div>
     </div>
   </div>
@@ -249,7 +414,7 @@
     </div>
   </div>
 
-  <!-- ==================== KLASÖR SEÇİM MODALI ==================== -->
+  <!-- ==================== KLASÖR ATAMA MODALI ==================== -->
   <div id="folderAssignModal" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="folderAssignTitle">
     <div class="sheet-backdrop" data-close="folderAssignModal"></div>
     <div class="sheet-panel">
@@ -262,7 +427,7 @@
         <p id="folderAssignArticleTitle" class="sheet-subtitle"></p>
         <div id="folderAssignList" class="folder-check-list"></div>
         <div class="inline-create-row">
-          <input type="text" id="newFolderInput" class="ios-input" placeholder="Yeni klasör adı (ör. Gebelik Diyabeti)..." maxlength="36" />
+          <input type="text" id="newFolderInput" class="ios-input" placeholder="Yeni klasör adı..." maxlength="36" />
           <button id="addFolderConfirmBtn" class="btn-primary btn-compact">Ekle</button>
         </div>
       </div>
@@ -281,9 +446,9 @@
       <div class="sheet-body">
         <div class="digest-toolbar">
           <select id="digestLimit" class="ios-select ios-select-sm" aria-label="Çalışma sayısı">
-            <option value="3">Son 3 çalışma</option>
-            <option value="5" selected>Son 5 çalışma</option>
-            <option value="7">Son 7 çalışma</option>
+            <option value="3">En değerli 3 çalışma</option>
+            <option value="5" selected>En değerli 5 çalışma</option>
+            <option value="7">En değerli 7 çalışma</option>
           </select>
           <button id="shareDigestBtn" class="btn-primary btn-compact">Paylaş / Kopyala</button>
         </div>
@@ -310,21 +475,17 @@
           <h3>Android (Chrome)</h3>
           <p>Sağ üst menüden <strong>Uygulamayı yükle</strong> veya <strong>Ana ekrana ekle</strong> seçeneğine dokunun.</p>
         </div>
-        <div class="guide-block">
-          <h3>Bilgisayar (Chrome / Edge)</h3>
-          <p>Adres çubuğunun sağındaki <strong>Yükle</strong> simgesi ile masaüstüne uygulama kısayolu ekleyin.</p>
-        </div>
       </div>
     </div>
   </div>
 
-  <!-- ==================== AYARLAR (LOKAL SUNUCU MODU) ==================== -->
+  <!-- ==================== AYARLAR (CİHAZ İÇİ GEMİNİ ANAHTARI + LOKAL) ==================== -->
   <div id="settingsModal" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
     <div class="sheet-backdrop" data-close="settingsModal"></div>
     <div class="sheet-panel">
       <div class="sheet-handle"></div>
       <div class="sheet-header">
-        <h2 id="settingsModalTitle">Uygulama Ayarları</h2>
+        <h2 id="settingsModalTitle">Uygulama ve Yapay Zeka Ayarları</h2>
         <button class="sheet-close" data-close="settingsModal">Kapat</button>
       </div>
       <form id="settingsForm" class="sheet-body">
@@ -333,29 +494,28 @@
           <input type="text" id="inputRecipient" class="ios-input" placeholder="Dyt. Aydan Bilgin" />
         </div>
         <div class="field-group">
-          <label for="inputGeminiKey">Google Gemini Anahtarı (Ücretsiz)</label>
-          <input type="password" id="inputGeminiKey" class="ios-input" placeholder="Mevcut anahtarı korumak için boş bırakın" />
-          <small id="geminiKeyHint" class="field-hint"></small>
+          <label for="inputGeminiKey">Ücretsiz Google Gemini Anahtarı (İsteğe Bağlı)</label>
+          <input type="password" id="inputGeminiKey" class="ios-input" placeholder="Telefonda canlı Klinik Sor ve Link Özetle için..." />
+          <small id="geminiKeyHint" class="field-hint">Yalnızca bu cihazın tarayıcı hafızasında tutulur; asla sunucuya gönderilmez.</small>
         </div>
         <div class="field-group">
           <label for="inputGeminiModel">Model</label>
           <select id="inputGeminiModel" class="ios-select">
+            <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash Lite (Hızlı — Önerilen)</option>
             <option value="gemini-3.5-flash">Gemini 3.5 Flash</option>
-            <option value="gemini-3.5-flash-lite">Gemini 3.5 Flash Lite (Hızlı)</option>
             <option value="gemini-3.8-flash">Gemini 3.8 Flash</option>
           </select>
         </div>
         <div class="sheet-actions">
-          <button type="button" class="btn-outline" data-close="settingsModal">İptal</button>
+          <button type="button" class="btn-outline" id="openInstallFromSettings">Ana Ekrana Kur</button>
           <button type="submit" class="btn-primary">Kaydet</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Bildirim -->
   <div id="toast" class="toast hidden" role="status"></div>
 
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>

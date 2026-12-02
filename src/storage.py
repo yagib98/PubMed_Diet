@@ -89,6 +89,9 @@ class ArticleStore:
                 ("limitations", "TEXT NOT NULL DEFAULT ''"),
                 ("tags_json", "TEXT NOT NULL DEFAULT '[]'"),
                 ("prompt_version", "TEXT NOT NULL DEFAULT 'v1.0'"),
+                ("client_relevance_score", "INTEGER NOT NULL DEFAULT 7"),
+                ("flashcard_q", "TEXT NOT NULL DEFAULT ''"),
+                ("flashcard_a", "TEXT NOT NULL DEFAULT ''"),
             ]
             for col_name, col_def in migrations:
                 if col_name not in existing_cols:
@@ -224,6 +227,9 @@ class ArticleStore:
                         limitations = ?,
                         tags_json = ?,
                         prompt_version = ?,
+                        client_relevance_score = ?,
+                        flashcard_q = ?,
+                        flashcard_a = ?,
                         updated_at = ?
                     WHERE id = ?
                     """,
@@ -240,6 +246,9 @@ class ArticleStore:
                         item.limitations,
                         json.dumps(item.tags, ensure_ascii=False),
                         item.prompt_version,
+                        item.client_relevance_score,
+                        item.flashcard_q,
+                        item.flashcard_a,
                         now,
                         cid,
                     ),
@@ -289,6 +298,9 @@ class ArticleStore:
             "limitations": row["limitations"] if "limitations" in row.keys() else "",
             "tags": json.loads(row["tags_json"] or "[]") if "tags_json" in row.keys() else [],
             "prompt_version": row["prompt_version"] if "prompt_version" in row.keys() else "v1.0",
+            "client_relevance_score": row["client_relevance_score"] if "client_relevance_score" in row.keys() else 7,
+            "flashcard_q": row["flashcard_q"] if "flashcard_q" in row.keys() else "",
+            "flashcard_a": row["flashcard_a"] if "flashcard_a" in row.keys() else "",
             "created_at": row["created_at"],
             "updated_at": row["updated_at"],
         }
