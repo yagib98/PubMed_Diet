@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-02T22:35:17.139788+00:00",
-    "total_scanned": 162,
+    "updated_at": "2026-12-03T04:50:09.174780+00:00",
+    "total_scanned": 172,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 43,
-      "PubMed": 109
+      "Europe PMC": 45,
+      "PubMed": 117
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -671,6 +671,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/hpja.70292",
+      "source": "Europe PMC",
+      "title": "First Bite: Increasing Children's Vegetable Intake in Early Childhood Education and Care Services in Areas of High Socio-Economic Disadvantage-A Process Evaluation of the Randomised Control Trial",
+      "title_tr": "First Bite Programı: Dezavantajlı Bölgelerdeki Erken Çocukluk Eğitim ve Bakım Hizmetlerinde Çocukların Sebze Tüketimini Artırma - Süreç Değerlendirmesi",
+      "journal": "Health promotion journal of Australia : official journal of Australian Association of Health Promotion Professionals",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122588/",
+      "doi": "10.1002/hpja.70292",
+      "pmid": "43122588",
+      "pmcid": "",
+      "authors": [
+        "Duncan SF",
+        "Hammersley ML",
+        "Norman J",
+        "Bestman A",
+        "Cook RJ"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "New South Wales'deki sosyoekonomik açıdan dezavantajlı topluluklarda bulunan Erken Çocukluk Eğitim ve Bakım (ECEC) hizmetlerine devam eden 3-5 yaş arası çocukla",
+      "intervention": "8 haftalık, çok bileşenli sebze tüketimini artırmaya yönelik müdahale programı",
+      "key_finding": "Uygulama sadakati hizmetler arasında farklılık göstermiş olup, hizmetlerin yalnızca yarısı hedeflenen kriterleri tam olarak karşılayabilmiştir.",
+      "clinical_takeaway": "Çocukluk çağında sebze tüketimini artırmaya yönelik çok bileşenli beslenme programlarında, uygulayıcıların (eğitmenlerin) sadakatini ve programın sürdürülebilirliğini sağlamak başarı için kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "Çocuk Beslenmesi",
+        "Sebze Tüketimi",
+        "Toplum Sağlığı"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "3-5 yaş grubu çocuklarda sebze tüketimini artırmak için uygulanan çok bileşenli beslenme programlarında en sık karşılaşılan uygulama engeli nedir?",
+      "flashcard_a": "Eğitmenler ve kurumlar arasında uygulama sadakatinin (fidelity) değişkenlik göstermesi ve tam olarak istenen düzeyde uygulanamamasıdır.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.5409/wjcp.121115",
       "source": "Europe PMC",
       "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
@@ -756,6 +799,46 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1139/apnm-2026-0335",
+      "source": "PubMed",
+      "title": "Effects of Spirulina Supplementation on Iron-Related Biomarkers in Humans: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "title_tr": "İnsanlarda Spirulina Takviyesinin Demir İlişkili Biyobelirteçler Üzerindeki Etkileri: Randomize Kontrollü Çalışmaların Sistematik Derlemesi ve Meta-Analizi",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125631/",
+      "doi": "10.1139/apnm-2026-0335",
+      "pmid": "43125631",
+      "pmcid": "",
+      "authors": [
+        "Rajabalinejad A",
+        "Rajabi R"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "population": "Demir eksikliği anemisi riski taşıyan veya farklı popülasyonlardan toplam 836 katılımcıyı içeren 12 randomize kontrollü çalışma",
+      "intervention": "Spirulina takviyesi (≥6 g/gün dozlarda ve <6 hafta süreli kullanımda belirgin etki)",
+      "key_finding": "Spirulina takviyesi hemoglobin düzeylerini istatistiksel olarak anlamlı şekilde artırmıştır (Ağırlıklı Ortalama Fark [WMD]: 0.385 g/dL, %95 Güven Aralığı [GA]: 0.08, 0.69, p<0.05).",
+      "clinical_takeaway": "Spirulina takviyesi, demir eksikliği anemisi yönetiminde destekleyici bir yaklaşım olarak hemoglobin seviyelerini artırmada etkili olabilir; ancak bireysel danışan takibinde tıbbi tedavi yerine geçmediği unutulmamalıdır.",
+      "limitations": "",
+      "tags": [
+        "Spirulina",
+        "Demir Eksikliği",
+        "Anemi",
+        "Takviye"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Spirulina takviyesi hangi demir biyobelirteçi üzerinde anlamlı bir artış sağlamıştır ve hangi doz/süre kombinasyonunda bu etki daha belirgindir?",
+      "flashcard_a": "Hemoglobin düzeylerinde anlamlı artış sağlamış (p<0.05), bu etki özellikle ≥6 g/gün dozlarda ve <6 haftalık sürelerde belirginilmiştir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1111/dom.71610",
       "source": "PubMed",
       "title": "Impact of a Family-Based Health Promoting Intervention on Cardiometabolic Risk Markers in Partners of Women With Prior Gestational Diabetes: A Secondary Analysis of the Face-It Randomised Controlled Trial",
@@ -795,6 +878,91 @@
       "flashcard_a": "Bu bireyler artmış kardiyometabolik hastalık riskine sahiptir; bu nedenle aile temelli beslenme ve yaşam tarzı girişimleri riski azaltmada etkilidir.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jnha.2026.101050",
+      "source": "PubMed",
+      "title": "Protein and alkali supplementation and bone turnover in older adults: secondary analysis of a randomized controlled trial",
+      "title_tr": "Yaşlı Yetişkinlerde Protein ve Alkali Takviyesinin Kemik Dönüşümüne Etkileri: Randomize Kontrollü Bir Çalışmanın İkincil Analizi",
+      "journal": "The journal of nutrition, health & aging",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126042/",
+      "doi": "10.1016/j.jnha.2026.101050",
+      "pmid": "43126042",
+      "pmcid": "",
+      "authors": [
+        "Konieczynski E",
+        "Dawson-Hughes B",
+        "Trinquart L",
+        "Koethe B",
+        "Danico E"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "65 yaş ve üzeri sağlıklı yaşlı yetişkinler (n=117 katılımcı)",
+      "intervention": "Peynir altı suyu proteini (WP; 1.5 g/kg/gün) ve potasyum bikarbonat (KHCO3; 81 mmol/day) takviyesi, 24 hafta",
+      "key_finding": "24 haftalık müdahale sonucunda gruplar arasında kemik dönüşüm belirteçlerinde (PINP, CTX ve UI) anlamlı bir farklılık bildirilmemiştir.",
+      "clinical_takeaway": "Sağlıklı yaşlı bireylerde protein (1.5 g/kg/gün) ve alkali (potasyum bikarbonat) takviyesinin kemik dönüşüm belirteçleri üzerinde ek bir kısa vadeli olumlu etkisi gözlenmemiştir.",
+      "limitations": "",
+      "tags": [
+        "Yaşlı Beslenmesi",
+        "Protein",
+        "Kemik Sağlığı",
+        "Peynir Altı Suyu Proteini"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Sağlıklı yaşlı yetişkinlerde yüksek protein (1.5 g/kg/gün) ve potasyum bikarbonat takviyesi kemik dönüşüm belirteçlerini 24 hafta sonunda anlamlı düzeyde değiştirmiş midir?",
+      "flashcard_a": "Hayır, 24 haftalık müdahale sonucunda kemik dönüşüm belirteçlerinde gruplar arası anlamlı bir fark saptanmamıştır (p > 0.05).",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.clnesp.2026.105271",
+      "source": "PubMed",
+      "title": "Postoperative Changes in Body Weight and Body Mass Index in Patients Undergoing Orthognathic Surgery: A Systematic Review",
+      "title_tr": "Ortognatik Cerrahi Geçiren Hastalarda Vücut Ağırlığı ve Vücut Kitle İndeksindeki Postoperatif Değişiklikler: Sistematik Derleme",
+      "journal": "Clinical nutrition ESPEN",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126361/",
+      "doi": "10.1016/j.clnesp.2026.105271",
+      "pmid": "43126361",
+      "pmcid": "",
+      "authors": [
+        "Souza Dos Santos C",
+        "Gasparello GG",
+        "Tanaka OM",
+        "Franco de Meira H",
+        "Santos Freire de Paula IC"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 8.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Ortognatik cerrahi geçiren yetişkinler ve 15-17 yaş arası adölesanlar",
+      "intervention": "Cerrahi sonrası sıvı veya yumuşak diyet kısıtlaması ve postoperatif izlem",
+      "key_finding": "Cerrahi sonrasında hastaların sıvı ve yumuşak diyet kısıtlamalarına bağlı olarak vücut ağırlığında ve vücut kitle indeksinde (VKİ) değişimler gözlenmektedir.",
+      "clinical_takeaway": "Ortognatik cerrahi geçiren bireylerde postoperatif dönemde sıvı/yumuşak diyet kısıtlamasına bağlı gelişebilecek istenmeyen kilo kayıplarını önlemek için yakın beslenme takibi ve yüksek kalorili sıvı/püre alternatifleri planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Ortognatik Cerrahi",
+        "Kilo Kaybı",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Ortognatik cerrahi sonrası sıvı veya yumuşak diyet uygulayan hastalarda klinik diyetisyenliğin temel önceliği nedir?",
+      "flashcard_a": "Postoperatif dönemde yetersiz beslenme ve istenmeyen kilo kaybını önlemek için yeterli kalori ve protein içeren sıvı/püre formunda beslenme planı oluşturmaktır.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1818,6 +1986,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.2519/jospt.2026.14400",
+      "source": "Europe PMC",
+      "title": "Female-Specific Clinical Risk Factors Associated With Hip Osteoarthritis: A Systematic Review",
+      "title_tr": "Kalça Osteoartriti ile İlişkili Kadına Özgü Klinik Risk Faktörleri: Sistematik Derleme",
+      "journal": "The Journal of orthopaedic and sports physical therapy",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114955/",
+      "doi": "10.2519/jospt.2026.14400",
+      "pmid": "43114955",
+      "pmcid": "",
+      "authors": [
+        "Wright AA",
+        "Christopher S",
+        "Burgemeister M",
+        "Sawyer K",
+        "Tillery M"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Kadın bireyler ve kalça osteoartriti riski taşıyan popülasyon",
+      "intervention": "Klinik değerlendirme ve gözlemsel tarama yöntemleriyle kadına özgü risk faktörlerinin incelenmesi",
+      "key_finding": "Çalışmalar arası tasarım, maruziyet ve sonuç tanımlarındaki heterojenlik nedeniyle meta-analiz yapılamamış, bulgular tanımlayıcı olarak sentezlenmiştir.",
+      "clinical_takeaway": "Kadın danışanlarda eklem sağlığı değerlendirilirken kadına özgü risk faktörlerinin detaylı anamnezde sorgulanması klinik farkındalığı artıracaktır.",
+      "limitations": "",
+      "tags": [
+        "Kadın Sağlığı",
+        "Osteoartrit",
+        "Klinik Risk Faktörleri"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "Kadın danışanlarda kalça osteoartriti risk değerlendirmesinde nelere dikkat edilmelidir?",
+      "flashcard_a": "Çalışma heterojenliği nedeniyle spesifik bir istatistiksel doz-etki ilişkisi sunulamamış olup, kadına özgü risk faktörlerinin klinik anamnezde taranması önerilir.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00394-026-04168-4",
       "source": "PubMed",
       "title": "Bromelain supplementation in ulcerative colitis with and without primary sclerosing cholangitis management: a randomized, placebo-controlled, clinical trial",
@@ -2303,6 +2515,93 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1080/19390211.2026.2768186",
+      "source": "PubMed",
+      "title": "Efficacy of White Kidney Bean Extract in Adults with Overweight: A Secondary Analysis of a Randomized, Double-Blind, Placebo-Controlled Trial",
+      "title_tr": "Fazla Kilolu Yetişkinlerde Beyaz Fasulye Ekstresinin Etkinliği: Randomize Kontrollü Çalışmanın İkincil Analizi",
+      "journal": "Journal of dietary supplements",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43102074/",
+      "doi": "10.1080/19390211.2026.2768186",
+      "pmid": "43102074",
+      "pmcid": "",
+      "authors": [
+        "Jäger R",
+        "Purpura M",
+        "Lubiak SM",
+        "Abou Sawan S",
+        "Grube B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Vücut kitle indeksi (VKİ) 25.0-29.9 kg/m2 arasında olan 48 fazla kilolu yetişkin",
+      "intervention": "Öğünlerden önce günde üç kez yüksek doz (1000 mg), düşük doz (700 mg) beyaz fasulye ekstresi veya plasebo alımı ve hipokalorik diyet (12 hafta)",
+      "key_finding": "Çalışma, hipokalorik diyet eşliğinde beyaz fasulye ekstresi kullanımının fazla kilolu bireylerde vücut ağırlığı, VKİ ve vücut kompozisyonu üzerindeki etkilerini incelemiştir.",
+      "clinical_takeaway": "Kilo yönetiminde hipokalorik diyetin temel unsur olduğu unutulmamalı, bitkisel ekstreler destekleyici olarak değerlendirilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Beyaz Fasulye Ekstresi",
+        "Obezite",
+        "Kilo Yönetimi",
+        "Hipokalorik Diyet"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Fazla kilolu bireylerde beyaz fasulye ekstresi nasıl kullanılmaktadır?",
+      "flashcard_a": "Hipokalorik diyet eşliğinde öğünlerden önce günde 3 kez (700 mg veya 1000 mg) dozlarda kilo yönetimine destek amacıyla çalışılmıştır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/ars2.70143",
+      "source": "PubMed",
+      "title": "Healthy Vitamin D Status in Elite Athletes Is Associated With Lower Stress Fracture Risk, Higher Bone Mineral Density, and Reduced Bone Resorption Markers",
+      "title_tr": "Elit Sporcularda Sağlıklı D Vitamini Düzeyinin Stres Kırığı Riski, Kemik Yoğunluğu ve Kemik Yıkım Belirteçleri ile İlişkisi",
+      "journal": "Arthroscopy, sports medicine, and rehabilitation",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105317/",
+      "doi": "10.1002/ars2.70143",
+      "pmid": "43105317",
+      "pmcid": "PMC13813069",
+      "authors": [
+        "Patil R",
+        "Patel SM",
+        "Hartman H",
+        "Shao Tung W",
+        "Gianakos AL"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 1.8,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Sistematik Derleme",
+      "population": "1765 elit sporcu (%85 erkek, %15 kadın, ortalama yaş 20.3 ± 2.66)",
+      "intervention": "D vitamini düzeylerinin stres kırığı riski, kemik mineral yoğunluğu (BMD) ve kemik dönüşüm belirteçleri üzerine etkisinin incelenmesi (1 randomize kontrollü, 10 kesitsel çalışma)",
+      "key_finding": "İncelenen 5 çalışmanın 4'ünde daha yüksek D vitamini düzeyleri ile stres kırığı riskinde azalış olduğu tespit edilmiştir.",
+      "clinical_takeaway": "Sporcu danışanlarda yeterli D vitamini seviyesinin sağlanması kemik sağlığı ve stres kırığı riskini azaltmak için kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "Sporcu Beslenmesi",
+        "Stres Kırığı",
+        "Kemik Yoğunluğu"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Elit sporcularda yeterli D vitamini düzeyinin kemik sağlığına etkisi nedir?",
+      "flashcard_a": "Daha yüksek D vitamini düzeyleri, 5 çalışmanın 4'ünde stres kırığı riskinde anlamlı düşüş ve kemik sağlığında iyileşme ile ilişkilendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00431-026-07672-1",
       "source": "Europe PMC",
       "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis",
@@ -2345,6 +2644,49 @@
       "flashcard_a": "Hayır, yapılan meta-analizler davranışsal skorlarda anlamlı bir iyileşme göstermemiştir (p > 0.05).",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.advnut.2026.100782",
+      "source": "PubMed",
+      "title": "Adjunctive nutraceuticals in early psychosis: an updated systematic review of efficacy and tolerability",
+      "title_tr": "Erken Psikozda Destekleyici Besin Takviyeleri: Güncellenmiş Sistematik Derleme",
+      "journal": "Advances in nutrition (Bethesda, Md.)",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103491/",
+      "doi": "10.1016/j.advnut.2026.100782",
+      "pmid": "43103491",
+      "pmcid": "",
+      "authors": [
+        "Crowley P",
+        "O'Connor D",
+        "McNamara N",
+        "O'Connor C",
+        "Harrington SM"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Erken evre psikotik bozukluğu olan hastalar",
+      "intervention": "Standart antipsikotik tedavilere ek olarak uygulanan destekleyici nutrasötik (besin takviyesi) stratejileri",
+      "key_finding": "Nutrasötik takviyelerin psikiyatrik bozukluklarda farklı fizyolojik yolları hedefleyebileceği ve umut vadettiği gösterilmiştir.",
+      "clinical_takeaway": "Psikiyatrik vakalarda destekleyici takviyeler tıbbi tedaviyle koordine şekilde ele alınmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Nutrasötikler",
+        "Psikiyatri",
+        "Destekleyici Beslenme"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Erken psikozda nutrasötik takviyelerin rolü nedir?",
+      "flashcard_a": "Nutrasötikler standart antipsikotik tedavilere ek olarak farklı fizyolojik yolları hedefleyebilen umut vadettiği belirtilen destek stratejileridir.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -3625,6 +3967,50 @@
       "client_relevance_score": 8,
       "flashcard_q": "Çocuklarda diyet enerji yoğunluğu kavramı karar verme süreçlerinde nasıl öğretilebilir?",
       "flashcard_a": "Ciddi oyun tabanlı interaktif müdahaleler, çocukların gıdaların enerji yoğunluğunu anlamasını ve besin seçimini doğru yönlendirmesini destekler.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1892656",
+      "source": "PubMed",
+      "title": "Comparative effects of different EPA/DHA supplementation regimens on nutritional and inflammatory outcomes in patients with lung cancer: an exploratory systematic review and network meta-analysis",
+      "title_tr": "Akciğer Kanseri Hastalarında Farklı EPA/DHA Takviye Rejimlerinin Beslenme ve Enflamatuar Sonuçlar Üzerine Karşılaştırmalı Etkileri",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104835/",
+      "doi": "10.3389/fnut.2026.1892656",
+      "pmid": "43104835",
+      "pmcid": "PMC13811804",
+      "authors": [
+        "Hu X",
+        "Lu C",
+        "Tian C",
+        "Zheng SQ",
+        "Wang HB"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Malnütrisyon ve sistemik enflamasyon eşlik eden akciğer kanseri hastaları",
+      "intervention": "Farklı günlük doz ve EPA/DHA kompozisyonlarına sahip omega-3 (n-3) poli doymamış yağ asidi (PUFA) takviye rejimleri",
+      "key_finding": "Akciğer kanseri hastalarında farklı doz ve oranlardaki n-3 PUFA rejimlerinin beslenme ve enflamatuar belirteçler üzerindeki karşılaştırmalı etkileri ağ meta-analizi ile incelenmiştir.",
+      "clinical_takeaway": "Kanser kaşeksisi ve enflamasyon yönetiminde omega-3 destekleri bireysel tolerans ve klinik tabloya göre planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Omega-3",
+        "EPA/DHA",
+        "Akciğer Kanseri",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Akciğer kanseri hastalarında omega-3 takviyeleri hangi amaçla kullanılır?",
+      "flashcard_a": "Malnütrisyon ve sistemik enflamasyonu yönetmek amacıyla farklı EPA/DHA kompozisyonları ve dozlarında n-3 PUFA rejimleri uygulanmaktadır.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -5028,6 +5414,50 @@
       "flashcard_a": "Hayır, mevcut meta-analiz bulgularına göre glutamin takviyesi enfeksiyon morbiditesi ve kalış süresi üzerinde istatistiksel olarak anlamlı bir düşüş sağlamamıştır.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.34172/bi.32952",
+      "source": "PubMed",
+      "title": "Effects of synbiotic supplementation on inflammatory and anti-inflammatory markers in adults: A GRADE-assessed systematic review and meta-analysis of randomized controlled trials",
+      "title_tr": "Sinbiyotik Takviyesinin Yetişkinlerde Enflamatuar ve Anti-Enflamatuar Belirteçler Üzerine Etkileri: Bir GRADE Değerlendirmeli Sistematik Derleme ve Meta-Analiz",
+      "journal": "BioImpacts : BI",
+      "published_date": "2026-10-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106776/",
+      "doi": "10.34172/bi.32952",
+      "pmid": "43106776",
+      "pmcid": "PMC13814607",
+      "authors": [
+        "Bideshki MV",
+        "Mesri Alamdari N",
+        "Bahari H",
+        "Asadi Z",
+        "Sadeghi B"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "3.725 katılımcıyı içeren 63 randomize kontrollü çalışmadaki yetişkin bireyler",
+      "intervention": "En az 3 hafta süreyle sinbiyotik takviyesi uygulaması",
+      "key_finding": "Sinbiyotik takviyesi, yetişkinlerde sistemik enflamatuar belirteçler üzerinde modüle edici etki göstermiştir (p<0.05).",
+      "clinical_takeaway": "Kronik düşük dereceli enflamasyonu olan danışanlarınızda, bağırsak mikrobiyotasını desteklemek amacıyla en az 3 haftalık sinbiyotik protokollerini değerlendirebilirsiniz.",
+      "limitations": "",
+      "tags": [
+        "Sinbiyotik",
+        "Mikrobiyota",
+        "Enflamasyon",
+        "Bağırsak Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Kronik enflamasyonu olan bir danışanda sinbiyotik takviyesi en az ne kadar süreyle planlanmalıdır?",
+      "flashcard_a": "Kanıta dayalı çalışmalara göre sinbiyotik takviyeleri en az 3 hafta süreyle uygulanmalıdır.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
