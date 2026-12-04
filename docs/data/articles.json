@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-04T05:55:13.504213+00:00",
-    "total_scanned": 182,
+    "updated_at": "2026-12-04T22:29:43.282278+00:00",
+    "total_scanned": 185,
     "by_source": {
       "ScienceDirect": 10,
       "Europe PMC": 52,
-      "PubMed": 120
+      "PubMed": 123
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1182,6 +1182,49 @@
       "client_relevance_score": 9,
       "flashcard_q": "Gestasyonel diyabet öyküsü olan kadınların eşlerinde kardiyometabolik risk yönetimi neden önemlidir?",
       "flashcard_a": "Bu bireyler artmış kardiyometabolik hastalık riskine sahiptir; bu nedenle aile temelli beslenme ve yaşam tarzı girişimleri riski azaltmada etkilidir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/hsr2.73613",
+      "source": "PubMed",
+      "title": "Adapting the DASH Diet for Kidney Health in Ghana: A Pilot Randomized Controlled Trial",
+      "title_tr": "Gana'da Böbrek Sağlığı İçin DASH Diyetinin Kültürel Uyarlanması: Pilot Randomize Kontrollü Çalışma",
+      "journal": "Health science reports",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134801/",
+      "doi": "10.1002/hsr2.73613",
+      "pmid": "43134801",
+      "pmcid": "PMC13831015",
+      "authors": [
+        "Aderoju YBG",
+        "Hayford FEA",
+        "Achempim-Ansong G",
+        "Duah E",
+        "Agordoh P"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Gana Cape Coast Eğitim Hastanesi'nde takip edilen Evre 1-2 Kronik Böbrek Hastalığı (KBH) olan 60 yetişkin danışan",
+      "intervention": "Kültürel olarak uyarlanmış DASH diyeti kılavuzu ve beslenme danışmanlığı (1:1 randomize müdahale grubu) vs. standart bakım (kontrol grubu)",
+      "key_finding": "Kültürel olarak adapte edilmiş DASH beslenme modelinin, erken evre KBH hastalarında kreatinin bazlı eGFR seviyeleri ve diyete uyum üzerindeki öncül klinik etkileri değerlendirilmiştir.",
+      "clinical_takeaway": "DASH diyetinin danışanın yerel ve kültürel beslenme alışkanlıklarına uyarlanması, erken evre KBH danışanlarında poliklinik şartlarında uygulanabilir ve böbrek fonksiyonlarını destekleyici bir stratejidir.",
+      "limitations": "",
+      "tags": [
+        "DASH Diyeti",
+        "Kronik Böbrek Hastalığı",
+        "Kültürel Adaptasyon",
+        "eGFR"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Erken evre KBH danışanlarında DASH diyetinin kültürel olarak uyarlanmasının önemi nedir?",
+      "flashcard_a": "Danışanın yerel mutfak kültürüne uygun düzenlenen DASH diyeti, beslenme uyumunu artırarak böbrek fonksiyonlarının (eGFR) korunmasını destekler.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -3438,6 +3481,48 @@
       "flashcard_a": "Dolaşımdaki endotoksin seviyeleri, antioksidan enzim aktiviteleri ve obeziteye bağlı kronik inflamasyon/biyobelirteçler.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.2004776",
+      "source": "PubMed",
+      "title": "Cross-cultural adaptation of Mediterranean-type diets and cardiometabolic outcomes in Chinese adults: a systematic review and meta-analysis of randomized controlled trials",
+      "title_tr": "Akdeniz Tipi Diyetlerin Çinli Yetişkinlerde Kültürel Adaptasyonu ve Kardiyometabolik Sonuçları: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-11-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134978/",
+      "doi": "10.3389/fnut.2026.2004776",
+      "pmid": "43134978",
+      "pmcid": "PMC13830101",
+      "authors": [
+        "Zeng Q",
+        "Jia D",
+        "Xue S"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Çinli yetişkinlerde yürütülen randomize kontrollü çalışmalara katılan bireyler (Eylül 2026'ya kadar olan veri tabanları)",
+      "intervention": "Çin beslenme kültürüne ve gıda sistemine adapte edilmiş Akdeniz tipi diyet müdahaleleri vs. kontrol diyetleri",
+      "key_finding": "Akdeniz beslenme modelinin yerel besin öğelerine uyarlanarak uygulanması, Çinli yetişkinlerde kardiyometabolik risk parametrelerinde anlamlı iyileşmeler sağlamıştır.",
+      "clinical_takeaway": "Akdeniz diyeti ilkeleri danışanın kendi yöresel gıda kültürüne adapte edildiğinde de kardiyometabolik koruyucu etkilerini korur; poliklinik pratiğinde esnek diyet modelleri güvenle tasarlanabilir.",
+      "limitations": "",
+      "tags": [
+        "Akdeniz Diyeti",
+        "Kardiyometabolik Sağlık",
+        "Kültürel Adaptasyon",
+        "Meta-Analiz"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Akdeniz diyeti farklı kültürlerin yerel besinlerine uyarlandığında kardiyometabolik faydalarını sürdürür mü?",
+      "flashcard_a": "Evet, Akdeniz beslenme ilkeleri yerel mutfaklara entegre edildiğinde de kardiyometabolik sağlığı koruyucu ve geliştirici etkilerini korumaktadır.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -6564,6 +6649,48 @@
       "client_relevance_score": 10,
       "flashcard_q": "GDM'de yüksek kompleks karbonhidrat diyeti postprandial lipitleri nasıl etkiler?",
       "flashcard_a": "Daha düşük postprandial serbest yağ asidi (FFA) seviyeleri elde edilmesini sağlar.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12876-026-05310-6",
+      "source": "PubMed",
+      "title": "Efficacy and safety of probiotics combined with P-CAB-containing dual therapy for Helicobacter pylori eradication: a meta-analysis",
+      "title_tr": "Helicobacter pylori Eradikasyonunda P-CAB İçeren İkili Tedaviye Eklenen Probiyotiklerin Etkinliği ve Güvenliği: Meta-Analiz",
+      "journal": "BMC gastroenterology",
+      "published_date": "2026-09-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133272/",
+      "doi": "10.1186/s12876-026-05310-6",
+      "pmid": "43133272",
+      "pmcid": "",
+      "authors": [
+        "Guo X",
+        "Liu Q",
+        "Zhang J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "Helicobacter pylori enfeksiyonu olan toplam 1.035 katılımcıyı içeren 6 randomize kontrollü çalışma (Mart 2026'ya kadar)",
+      "intervention": "P-CAB (potasyum yarışmalı asit blokörü) tabanlı ikili tedaviye eklenen probiyotik desteği vs. tek başına P-CAB ikili tedavisi",
+      "key_finding": "P-CAB ikili tedavisine probiyotik eklenmesi, tek başına tedaviye kıyasla H. pylori eradikasyon oranını anlamlı düzeyde artırmış ve yan etki insidansını azaltmıştır (6 RCT, n=1.035, rastgele etkiler modeli).",
+      "clinical_takeaway": "H. pylori tedavisi gören danışanlarda P-CAB ikili tedavisiyle eş zamanlı probiyotik kullanımı hem eradikasyon başarısını yükseltir hem de tedaviye bağlı gastrointestinal yan etkileri azaltır.",
+      "limitations": "",
+      "tags": [
+        "Probiyotikler",
+        "Helicobacter Pylori",
+        "P-CAB Tedavisi",
+        "Mikrobiyota"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "H. pylori tedavisinde P-CAB ikili tedavisine eklenen probiyotik takviyesinin klinik yararı nedir?",
+      "flashcard_a": "Probiyotikler hem H. pylori eradikasyon oranını artırır hem de tedaviye bağlı oluşan gastrointestinal yan etkilerin görülme sıklığını düşürür.",
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
