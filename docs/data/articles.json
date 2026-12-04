@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-03T04:50:09.174780+00:00",
-    "total_scanned": 172,
+    "updated_at": "2026-12-04T05:55:13.504213+00:00",
+    "total_scanned": 182,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 45,
-      "PubMed": 117
+      "Europe PMC": 52,
+      "PubMed": 120
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -714,6 +714,48 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1071/pu25125",
+      "source": "PubMed",
+      "title": "Vitamin D deficiency attributable to routine use of sunscreen in Australia",
+      "title_tr": "Avustralya'da Rutin Güneş Kremi Kullanımına Bağlı D Vitamini Eksikliği Yükü",
+      "journal": "Public health research & practice",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130290/",
+      "doi": "10.1071/pu25125",
+      "pmid": "43130290",
+      "pmcid": "",
+      "authors": [
+        "Tran V",
+        "Duarte Romero BL",
+        "Dawson T",
+        "Hartel G",
+        "McLeod DSA"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 1.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "Avustralya nüfusu (yaş, cinsiyet ve coğrafi bölgelere göre sınıflandırılmış)",
+      "intervention": "Rutin güneş kremi kullanımı",
+      "key_finding": "Avustralya'da 2023 yılında rutin güneş kremi kullanımının D vitamini eksikliği yüküne ve popülasyon atfedilebilir kesirlerine (PAF) etkisi ikincil veri analiziyle incelenmiştir.",
+      "clinical_takeaway": "Danışanlarda güneş kremi kullanımı sorgulanırken, D vitamini düzeyleri (25(OH)D) düzenli olarak taranmalı ve gerekirse takviye planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "Güneş Kremi",
+        "Mikro nutrient"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Rutin güneş kremi kullanan danışanlarda hangi biyokimyasal parametre mutlaka takip edilmelidir?",
+      "flashcard_a": "Güneş kremi ultraviyole emilimini etkileyebileceğinden, 25(OH) D vitamini seviyeleri düzenli olarak kontrol edilmeli ve yetersizlik durumunda beslenme ile desteklenmelidir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.5409/wjcp.121115",
       "source": "Europe PMC",
       "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
@@ -751,6 +793,225 @@
       "flashcard_a": "Mikrobiyota-bağırsak-beyin ekseni üzerinden gastrointestinal semptomları ve bağırsak mikrobiyota kompozisyonunu düzenleyerek etki gösterir.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s10787-026-02461-6",
+      "source": "PubMed",
+      "title": "Heat-killed probiotic supplementation as adjuvant therapy in the management of systemic lupus erythematosus: a randomized controlled trial",
+      "title_tr": "Sistemik Lupus Eritematozus Yönetiminde Adjuvan Tedavi Olarak Isıyla İnaktive Edilmiş Probiyotik Takviyesi: Randomize Kontrollü Çalışma",
+      "journal": "Inflammopharmacology",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130681/",
+      "doi": "10.1007/s10787-026-02461-6",
+      "pmid": "43130681",
+      "pmcid": "",
+      "authors": [
+        "Mahran H",
+        "Sabri NA",
+        "Abdel Mohsen D",
+        "Sayed R"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "IM"
+      ],
+      "evidence_score": 5.6,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "18-65 yaş arası, SLEDAI-2K skoru > 4 olan Mısırlı yetişkin SLE hastaları (n = 40)",
+      "intervention": "Standart ilaç tedavisine ek olarak 12 hafta boyunca ısıyla inaktive edilmiş Lactobacillus LB kapsülleri (n = 20) veya yalnızca standart ilaç (n = 20)",
+      "key_finding": "12 haftalık müdahale sonucunda ısıyla inaktive edilmiş probiyotik desteğinin SLE hastalarında hastalık aktivitesini güvenli bir şekilde azalttığı ve yaşam kalitesini (QoL) iyileştirdiği gösterilmiştir.",
+      "clinical_takeaway": "Otoimmün hastalıklarda (örn. SLE) standart tıbbi tedavinin yanında kullanılan inaktif probiyotikler mikrobiyota dengesini destekleyerek yaşam kalitesine katkı sağlayabilir.",
+      "limitations": "Açık etiketli (open-label) yürütülmüştür.",
+      "tags": [
+        "Probiyotik",
+        "Lupus",
+        "SLE",
+        "Otoimmünite"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Otoimmün hastalıklarda (örneğin SLE) probiyotik desteği ne sağlar?",
+      "flashcard_a": "Isıyla inaktive edilmiş probiyotikler disbiozu azaltarak hastalık aktivite skorlarını düşürebilir ve yaşam kalitesini artırabilir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1177/13872877261511217",
+      "source": "Europe PMC",
+      "title": "Relationship between brain amyloid deposition in PET imaging and body adiposity: A systematic review",
+      "title_tr": "PET Görüntülemede Beyin Amiloid Birikimi ile Vücut Yağlanması Arasındaki İlişki: Sistematik Derleme",
+      "journal": "Journal of Alzheimer's disease : JAD",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129882/",
+      "doi": "10.1177/13872877261511217",
+      "pmid": "43129882",
+      "pmcid": "",
+      "authors": [
+        "Jahanshahi A",
+        "Alikarami S",
+        "Karimi E",
+        "Fallahtafti P",
+        "Harandi H"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Obezite ve adipozite ölçümleri yapılan yetişkin bireyler",
+      "intervention": "Vücut kitle indeksi (VKİ), bel çevresi (BÇ) ve visseral yağ dokusu (VAT) ile serebral amiloid-beta birikimi",
+      "key_finding": "Adipozite ve obezitenin nöroinflamasyon, vasküler disfonksiyon ve insülin direnci yoluyla bilişsel gerileme ile ilişkisi incelenmiştir.",
+      "clinical_takeaway": "Visseral yağlanma ve obezite yönetimi, sadece kardiyometabolik sağlık için değil, aynı zamanda serebral amiloid birikimi ve Alzheimer riski açısından da kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "Obezite",
+        "Visseral Yağ",
+        "Alzheimer",
+        "Amiloid"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Visseral yağlanma beyin sağlığını nasıl etkiler?",
+      "flashcard_a": "Obezite ve artan visseral yağ dokusu; insülin direnci ve nöroinflamasyon yoluyla serebral amiloid birikimi ve bilişsel gerileme riskini artırabilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1177/03795721261512465",
+      "source": "Europe PMC",
+      "title": "Optimizing Child Nutrition Through a Caregiver-Based Nutrition Education Intervention: A Cluster Randomized Controlled Trial",
+      "title_tr": "Bakım Veren Odaklı Beslenme Eğitimi Müdahalesi ile Çocuk Beslenmesinin Optimizasyonu: Küme Randomize Kontrollü Çalışma",
+      "journal": "Food and nutrition bulletin",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129981/",
+      "doi": "10.1177/03795721261512465",
+      "pmid": "43129981",
+      "pmcid": "",
+      "authors": [
+        "Chek LP",
+        "Gan WY",
+        "Chin YS",
+        "Sulaiman N"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Kuala Lumpur'daki düşük gelirli kentsel bölgelerden 3-5 yaş arası çocukların bakım verenleri (n = 74 bakım veren, müdahale: 37, kontrol: 37)",
+      "intervention": "1 aylık 'Care-Nutri' bakım veren odaklı beslenme eğitim programı",
+      "key_finding": "Genelleştirilmiş doğrusal karma modeller kullanılarak yapılan çalışmada, bakım verenlerin bilgi, tutum ve pratiklerinin (KAP) çocukların besin alımı ve büyüme durumuna etkisi incelenmiştir.",
+      "clinical_takeaway": "Pediatrik beslenme danışmanlığında sadece çocuğu değil, bakım veren ebeveynin beslenme okuryazarlığını artırmak büyüme ve beslenme durumunu optimize eder.",
+      "limitations": "1 aylık kısa takip süresi",
+      "tags": [
+        "Çocuk Beslenmesi",
+        "Pediatri",
+        "Ebeveyn Eğitimi",
+        "Büyüme"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Çocuk beslenmesi danışmanlığında başarıyı artırmak için odak noktası ne olmalıdır?",
+      "flashcard_a": "Sadece çocuk değil, bakım veren ebeveynin beslenme bilgi, tutum ve pratikleri (KAP) eğitilerek çocuğun diyet alımı optimize edilmelidir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/1028415x.2026.2761579",
+      "source": "Europe PMC",
+      "title": "How diet affects brain connectivity, cognitive function and mood: a systematic review",
+      "title_tr": "Diyet Beyin Bağlantısallığını, Bilişsel Fonksiyonu ve Ruhu Nasıl Etkiler: Sistematik Bir Derleme",
+      "journal": "Nutritional neuroscience",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130598/",
+      "doi": "10.1080/1028415x.2026.2761579",
+      "pmid": "43130598",
+      "pmcid": "",
+      "authors": [
+        "Reisian M",
+        "Clark SR",
+        "Ciobanu LG",
+        "Eldeghaidy S",
+        "Jawahar MC"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Besin takviyeleri veya diyet modelleri alan bireyler",
+      "intervention": "Çeşitli besin takviyeleri ve diyet modelleri",
+      "key_finding": "İncelenen 21 çalışmada (8 müdahale, 2 longitudinal kohort, 11 kesitsel), beslenme etkenlerinin fMRI ile ölçülen işlevsel beyin bağlantısallığında anlamlı farklılıklarla ilişkili olduğu görülmüştür.",
+      "clinical_takeaway": "Anti-enflamatuar ve Akdeniz tarzı diyet modelleri, beyin bağlantısallığı ve bilişsel/ruhsal durum üzerinde olumlu modülasyonlar sağlayabilir.",
+      "limitations": "",
+      "tags": [
+        "Nöro-beslenme",
+        "Beyin Bağlantısallığı",
+        "Bilişsel Fonksiyon"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Diyet kalitesi beyin fonksiyonlarını fMRI ile nasıl etkiler?",
+      "flashcard_a": "Özel diyet modelleri ve besin öğeleri, büyük ölçekli beyin ağlarındaki işlevsel bağlantısallığı değiştirerek biliş ve ruh halini destekler.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s12011-026-05386-x",
+      "source": "Europe PMC",
+      "title": "Carcinogenicity and Economic Cost of Exposure to Metals, Other Than Lead From Consumption of Spices and Other Staple Food Products in Nigeria: A Systematic and Meta-analysis Review",
+      "title_tr": "Nijerya'da Baharat ve Temel Gıda Tüketiminden Kaynaklanan Kurşun Dışındaki Metallere Maruz Kalmanın Kanserojenitesi ve Ekonomik Maliyeti",
+      "journal": "Biological trace element research",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130871/",
+      "doi": "10.1007/s12011-026-05386-x",
+      "pmid": "43130871",
+      "pmcid": "",
+      "authors": [
+        "Oritsemuelebi B",
+        "Offor CC",
+        "Nwokocha G",
+        "Husaini DC",
+        "Abdulyekeen BR"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Nijerya'daki baharat ve temel gıda tüketicileri",
+      "intervention": "Baharat ve temel gıdalar yoluyla kurşun dışındaki toksik metallere diyetle maruz kalma",
+      "key_finding": "2015-2026 yılları arasındaki 30 çalışmayı inceleyen derleme, gıdalardaki toksik metal maruziyetinin kanserojen ve non-kanserojen risklerini değerlendirmiştir.",
+      "clinical_takeaway": "Gıda güvenliği ve ağır metal maruziyeti, özellikle ithal veya menşei belirsiz baharat tüketiminde klinik diyetisyenler tarafından göz önünde bulundurulmalıdır.",
+      "limitations": "PRISMA 2020 rehberine uyulmuş ve PROSPERO'ya kaydedilmiştir.",
+      "tags": [
+        "Ağır Metal",
+        "Gıda Güvenliği",
+        "Baharat"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "Gıda kaynaklı ağır metal maruziyeti danışan danışmanlığında neden önemlidir?",
+      "flashcard_a": "Baharat ve temel gıdalardaki kontaminasyonlar uzun vadede kronik toksisite ve metabolik riskler oluşturabilir.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -839,6 +1100,51 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1111/obr.70266",
+      "source": "Europe PMC",
+      "title": "Bariatric Surgery and Risk of Myocardial Infarction: A Systematic Review and Meta-Analysis",
+      "title_tr": "Bariatrik Cerrahi ve Miyokard İnfarktüsü Riski: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126496/",
+      "doi": "10.1111/obr.70266",
+      "pmid": "43126496",
+      "pmcid": "",
+      "authors": [
+        "Putri BNA",
+        "Ismail AM",
+        "Mustofa A",
+        "Manurung YH",
+        "Faizah NN"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Obezitesi bulunan 1.121.335 katılımcıyı içeren 21 kohort çalışması",
+      "intervention": "Bariatrik cerrahi uygulaması ve kardiyometabolik takip",
+      "key_finding": "Bariatrik cerrahi, miyokard infarktüsü riskinde anlamlı bir azalma ile ilişki göstermiştir (HR 0.61, %95 GA: 0.51-0.72; p < 0.00001).",
+      "clinical_takeaway": "Obezite hastalarında bariatrik cerrahi, sadece kilo kaybı sağlamakla kalmaz, aynı zamanda uzun vadeli miyokard infarktüsü riskini anlamlı düzeyde düşürür.",
+      "limitations": "",
+      "tags": [
+        "Bariatrik Cerrahi",
+        "Miyokard İnfarktüsü",
+        "Obezite",
+        "Kardiyometabolik Sağlık"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Bariatrik cerrahi geçiren obezite hastalarında miyokard infarktüsü riski nasıl etkilenir?",
+      "flashcard_a": "Bariatrik cerrahi, miyokard infarktüsü riskinde istatistiksel olarak anlamlı bir azalma sağlar (HR 0.61, p < 0.00001).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1111/dom.71610",
       "source": "PubMed",
       "title": "Impact of a Family-Based Health Promoting Intervention on Cardiometabolic Risk Markers in Partners of Women With Prior Gestational Diabetes: A Secondary Analysis of the Face-It Randomised Controlled Trial",
@@ -882,6 +1188,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1080/08164622.2026.2765428",
+      "source": "Europe PMC",
+      "title": "Diet and age-related macular degeneration: a systematic review of randomised controlled trials",
+      "title_tr": "Diyet ve Yaşa Bağlı Makula Dejenerasyonu: Randomize Kontrollü Çalışmaların Sistematik Derlemesi",
+      "journal": "Clinical & experimental optometry",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127682/",
+      "doi": "10.1080/08164622.2026.2765428",
+      "pmid": "43127682",
+      "pmcid": "",
+      "authors": [
+        "Le QA",
+        "Fitzpatrick NK",
+        "Grafenauer S",
+        "Shu DY"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Yaşa bağlı makula dejenerasyonu riski bulunan bireyler",
+      "intervention": "Randomize kontrollü çalışmalarda incelenen spesifik diyet modelleri, besinler ve takviyeler",
+      "key_finding": "25 yıllık araştırmaları kapsayan derlemede, diyet modifikasyonlarının makula sağlığını destekleyen biyobelirteçler üzerinde etkili olabileceği vurgulanmıştır.",
+      "clinical_takeaway": "Kişiselleştirilmiş beslenme danışmanlığında göz sağlığını korumaya yönelik diyet modelleri (anti-enflamatuar ve antioksidan zengin diyetler) entegre edilebilir.",
+      "limitations": "",
+      "tags": [
+        "Makula Dejenerasyonu",
+        "Göz Sağlığı",
+        "Antioksidan Diyet",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Diyet modifikasyonları yaşa bağlı makula dejenerasyonu riskini nasıl etkileyebilir?",
+      "flashcard_a": "Uygun diyet modelleri ve besin öğeleri, makula sağlığıyla ilişkili biyobelirteçleri olumlu yönde destekleyebilir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.jnha.2026.101050",
       "source": "PubMed",
       "title": "Protein and alkali supplementation and bone turnover in older adults: secondary analysis of a randomized controlled trial",
@@ -919,6 +1269,51 @@
       "client_relevance_score": 7,
       "flashcard_q": "Sağlıklı yaşlı yetişkinlerde yüksek protein (1.5 g/kg/gün) ve potasyum bikarbonat takviyesi kemik dönüşüm belirteçlerini 24 hafta sonunda anlamlı düzeyde değiştirmiş midir?",
       "flashcard_a": "Hayır, 24 haftalık müdahale sonucunda kemik dönüşüm belirteçlerinde gruplar arası anlamlı bir fark saptanmamıştır (p > 0.05).",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.14423/smj.0000000000002048",
+      "source": "Europe PMC",
+      "title": "A Pilot Randomized Controlled Trial of Lactobacillus Probiotics in Women Starting OAB Medication",
+      "title_tr": "Aşırı Aktif Mesane İlacı Başlayan Kadınlarda Lactobacillus Probiyotiklerinin Pilot Randomize Kontrollü Çalışması",
+      "journal": "Southern medical journal",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125532/",
+      "doi": "10.14423/smj.0000000000002048",
+      "pmid": "43125532",
+      "pmcid": "",
+      "authors": [
+        "Dieter AA",
+        "Lee JH",
+        "Wu JM",
+        "Patnam R",
+        "Feliciano K"
+      ],
+      "publication_types": [
+        "IM",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Aşırı aktif mesane (OAB) tanısıyla ilaç tedavisine başlayan 18 yaş ve üzeri kadınlar",
+      "intervention": "Günde bir kez Lactobacillus probiyotik tablet veya plasebo alımı (4 hafta süreyle)",
+      "key_finding": "Çalışmanın keşifsel analizleri yapılmış olup, probiyotik desteğinin OAB tedavisi ve mikrobiyota üzerindeki ek etkileri değerlendirilmiştir.",
+      "clinical_takeaway": "Üriner sistem semptomları ve ilaç tedavisi süreçlerinde probiyotik kullanımının destekleyici rolü, mikrobiyota ekseninde ele alınabilir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotikler",
+        "Lactobacillus",
+        "Aşırı Aktif Mesane",
+        "Mikrobiyota"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Aşırı aktif mesane ilacı kullanan kadınlarda Lactobacillus probiyotikleri ne süreyle uygulanmıştır?",
+      "flashcard_a": "Katılımcılara 4 hafta boyunca günde bir kez Lactobacillus probiyotik tablet veya plasebo verilmiştir.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -1639,6 +2034,51 @@
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.52082/jssm.2026.995",
+      "source": "PubMed",
+      "title": "Dose-Response Effects of High‑Intensity Interval Training on Visceral Adiposity in Young Women with Overweight or Obesity",
+      "title_tr": "Fazla Kilolu veya Obez Genç Kadınlarda Yüksek Yoğunluklu Aralıklı Antrenmanın (HIIT) Viseral Yağlanma Üzerindeki Doz-Yanıt Etkileri",
+      "journal": "Journal of sports science & medicine",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129369/",
+      "doi": "10.52082/jssm.2026.995",
+      "pmid": "43129369",
+      "pmcid": "PMC13826521",
+      "authors": [
+        "Zhang H",
+        "Zhu X",
+        "Tong TK",
+        "Liu Y",
+        "Kong Z"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "IM"
+      ],
+      "evidence_score": 5.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Fazla kilolu veya obez genç kadınlar (n=72, her grupta n=12)",
+      "intervention": "Haftada 4 gün, %90 V̇O2peak temposunda 4:3 oranında çalışma-dinlenme süreli, 8 hafta boyunca farklı iş yüklerine (seans başına 50, 100, 150, 200, 300 KJ) sahip bisiklet tabanlı HII",
+      "key_finding": "Sekiz haftalık düzenli HIIT müdahalesi, kontrol grubuna kıyasla viseral yağ dokusunda (VAT) ve genel vücut yağında anlamlı azalmalar sağlamıştır.",
+      "clinical_takeaway": "Obezite ve kilo yönetimi danışmanlığında, egzersiz reçetesi oluştururken seans bazlı iş yükü dozunun kademeli olarak artırılması viseral yağ kaybını destekler.",
+      "limitations": "",
+      "tags": [
+        "HIIT",
+        "Obezite",
+        "Viseral Yağ",
+        "Kadın Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Fazla kilolu kadınlarda viseral yağ kaybı için 8 haftalık HIIT protokolü haftada kaç seans uygulanmıştır?",
+      "flashcard_a": "Haftada 4 gün, %90 V̇O2peak yoğunluğunda 4:3 çalışma-dinlenme oranlarıyla uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
     {
