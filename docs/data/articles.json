@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-04T22:29:43.282278+00:00",
-    "total_scanned": 185,
+    "updated_at": "2026-12-05T14:12:13.197324+00:00",
+    "total_scanned": 190,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 52,
-      "PubMed": 123
+      "Europe PMC": 53,
+      "PubMed": 127
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -793,6 +793,225 @@
       "flashcard_a": "Mikrobiyota-bağırsak-beyin ekseni üzerinden gastrointestinal semptomları ve bağırsak mikrobiyota kompozisyonunu düzenleyerek etki gösterir.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s11154-026-10108-8",
+      "source": "Europe PMC",
+      "title": "Comparative effects of exercise interventions on cardiometabolic and reproductive hormonal outcomes in women with polyendocrine metabolic ovarian syndrome: a systematic review and network meta-analysis",
+      "title_tr": "Polikendokrin Metabolik Over Sendromlu Kadınlarda Egzersiz Müdahalelerinin Kardiyometabolik ve Üreme Hormonu Sonuçlarına Karşılaştırmalı Etkileri",
+      "journal": "Reviews in endocrine & metabolic disorders",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137691/",
+      "doi": "10.1007/s11154-026-10108-8",
+      "pmid": "43137691",
+      "pmcid": "",
+      "authors": [
+        "Ruiz-González D",
+        "Martínez-Rosales E",
+        "Sánchez-Sánchez JL",
+        "Saco-Ledo G",
+        "Soriano-Maldonado A"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Polikendokrin metabolik over sendromu (eski adıyla PKOS) olan 1751 kadın",
+      "intervention": "Farklı egzersiz modaliteleri ve egzersiz dışı kontroller (37 çalışma, 52 rapor)",
+      "key_finding": "Egzersiz müdahalelerinin kardiyorespiratuar, kardiyometabolik ve hormonal sonuçları incelenmiş olup, çalışmaların çoğunda bias riski bildirilmiştir.",
+      "clinical_takeaway": "PKOS/PMOS danışanlarında tıbbi beslenme tedavisinin yanı sıra kişiselleştirilmiş egzersiz reçetelendirmesi hormon regülasyonu için şarttır.",
+      "limitations": "Çalışmaların çoğunda bazı bias endişeleri mevcuttur veya bias riski yüksektir.",
+      "tags": [
+        "PKOS",
+        "Hormon",
+        "Kardiyometabolik Sağlık",
+        "Egzersiz"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "PKOS/PMOS hastalarında egzersiz tedavisinin temel hedefi nedir?",
+      "flashcard_a": "Kardiyorespiratuar, kardiyometabolik ve üreme hormonal sonuçlarını iyileştirmek ilk sıradaki hedeflerdir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jcjd.2026.11.007",
+      "source": "PubMed",
+      "title": "Avoiding Diabetes After Pregnancy Trial in Moms (ADAPT-M): A Randomized Controlled Trial of a Diabetes Prevention Program for Patients with Recent Gestational Diabetes Mellitus",
+      "title_tr": "Gebelik Sonrası Diyabeti Önleme Çalışması (ADAPT-M): Yakın Zamanda Gestasyonel Diyabet Geçirmiş Hastalar İçin Bir Diyabet Önleme Programının Randomize Kontrollü Çalışması",
+      "journal": "Canadian journal of diabetes",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139204/",
+      "doi": "10.1016/j.jcjd.2026.11.007",
+      "pmid": "43139204",
+      "pmcid": "",
+      "authors": [
+        "Lipscombe LL",
+        "Sriskandarajah A",
+        "Thorpe KE",
+        "Berger H",
+        "Reyes FD"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Yakın zamanda gestasyonel diyabet mellitus (GDM) geçirmiş hastalar (3-12 ay postpartum, n = 326 analiz)",
+      "intervention": "6 aylık postpartum fiziksel aktivite (PA) ve diyet tabanlı uzaktan koçluk (2x2 faktöriyel tasarım: sadece PA, sadece diyet, PA+diyet veya standart danışmanlık)",
+      "key_finding": "Çalışma, GDM öyküsü olan annelerde doğum sonrası yaşam tarzı müdahalelerinin kilo ve glisemik kontrol üzerindeki etkilerini değerlendirmek üzere yürütülmüştür.",
+      "clinical_takeaway": "GDM geçirmiş annelere doğum sonrasında erken dönemde verilen yapılandırılmış diyet ve fiziksel aktivite desteği tip 2 diyabet riskini azaltmada kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "Gestasyonel Diyabet",
+        "GDM",
+        "Diyabet Önleme",
+        "Postpartum Beslenme"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Gestasyonel diyabet (GDM) öyküsü olan annelerde tip 2 diyabeti önlemek için postpartum dönemde hangi strateji uygulanmalıdır?",
+      "flashcard_a": "Doğumdan sonra 3-12 ay içinde başlatılan diyet ve fiziksel aktivite odaklı yaşam tarzı/koçluk programları uygulanmalıdır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.clnesp.2026.105274",
+      "source": "PubMed",
+      "title": "Cognitive Benefits of Probiotics for Individuals with Mild Cognitive Impairment: A Systematic Review and Meta-Analysis of Clinical Trials",
+      "title_tr": "Hafif Bilişsel Bozukluğu Olan Bireylerde Probiyotiklerin Bilişsel Faydaları: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Clinical nutrition ESPEN",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139096/",
+      "doi": "10.1016/j.clnesp.2026.105274",
+      "pmid": "43139096",
+      "pmcid": "",
+      "authors": [
+        "Aldana CS",
+        "García-Cabrera E",
+        "Marín López JJ",
+        "Vilches-Arenas Á",
+        "Quintero-Flórez A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "IM"
+      ],
+      "evidence_score": 9.6,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "Hafif bilişsel bozukluğu (MCI) olan yetişkinler",
+      "intervention": "Probiyotik takviyesi",
+      "key_finding": "Mikrobiyota-bağırsak-beyin ekseni üzerinden yapılan analizlerde, probiyotik takviyesinin bilişsel fonksiyonlar üzerindeki etkileri incelenmiştir.",
+      "clinical_takeaway": "Yaşlı danışanlarda ve hafif bilişsel gerileme yaşayan bireylerde bağırsak-beyin eksenini desteklemek adına probiyotik kullanımı protokollere eklenebilir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Mikrobiyota",
+        "Bağırsak-Beyin Ekseni",
+        "Bilişsel Sağlık"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Probiyotik takviyesi hangi popülasyonda bilişsel fonksiyonları desteklemek amacıyla incelenmiştir?",
+      "flashcard_a": "Hafif bilişsel bozukluğu (MCI) olan yetişkinlerde mikrobiyota-bağırsak-beyin ekseni üzerinden değerlendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12348-025-00492-8",
+      "source": "PubMed",
+      "title": "The relation between vitamin D level and vernal keratoconjunctivitis in pediatric patients: a systematic review and meta-analysis",
+      "title_tr": "Pediatrik Hastalarda D Vitamini Düzeyi ile Vernal Keratokonjonktivit Arasındaki İlişki: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Journal of ophthalmic inflammation and infection",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139998/",
+      "doi": "10.1186/s12348-025-00492-8",
+      "pmid": "43139998",
+      "pmcid": "",
+      "authors": [
+        "Amaral DC",
+        "Fujimura AY",
+        "da Silva AMP",
+        "Cheidde L",
+        "Carneiro TA"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Vernal Keratokonjonktivit (VKC) tanısı almış pediatrik hastalar ve sağlıklı kontroller",
+      "intervention": "Serum D vitamini düzeylerinin incelenmesi (2010-2024 yayınları)",
+      "key_finding": "D vitamininin immün regülasyon ve enflamatuar süreçlerdeki rolü, VKC hastalarındaki eksiklik prevalansı üzerinden değerlendirilmiştir.",
+      "clinical_takeaway": "Pediatrik alerjik ve inflamatuar tablolarda D vitamini seviyelerinin taranması ve eksikliğin giderilmesi klinik yaklaşımın bir parçası olmalıdır.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "Pediatri",
+        "Göz Sağlığı",
+        "İmmünoloji"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "D vitamini pediatrik hastalarda görülen vernal keratokonjonktivit ile nasıl ilişkilendirilmektedir?",
+      "flashcard_a": "D vitamininin immün düzenleyici ve anti-enflamatuar rolleri nedeniyle, eksikliği bu kronik alerjik göz durumuyla ilişkilendirilmektedir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0356153",
+      "source": "PubMed",
+      "title": "Physical fitness and body composition changes in a Non-Commissioned Officer student battalion at a Royal Thai Army medical field service school: A randomized controlled trial",
+      "title_tr": "Kraliyet Tayland Ordusu Astsubay Öğrencilerinde Standart Eğitime Eklenen Direnç Antrenmanının Fiziksel Uygunluk ve Vücut Kompozisyonuna Etkisi: Randomize Kontrollü Çalışma",
+      "journal": "PloS one",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138195/",
+      "doi": "10.1371/journal.pone.0356153",
+      "pmid": "43138195",
+      "pmcid": "",
+      "authors": [
+        "Klamkam P",
+        "Somjai P",
+        "Plitaporn P",
+        "Srisawat P",
+        "Imsuwan Y"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "182 erkek astsubay öğrencisi (direnç antrenmanı n=47, kontrol n=46 analize dahil)",
+      "intervention": "Standart eğitime ek olarak direnç antrenmanı veya yalnızca standart eğitim (12 hafta)",
+      "key_finding": "İskelet kas kütlesi (SMM), vücut yağ yüzdesi (PBF) ve viseral yağ seviyesi (VFL) gibi vücut kompozisyonu parametrelerinde gruplar arası değişimler 1, 8 ve 12. haftalarda genelleştirilmiş tahmin denklemleri ile değerlendirilmiştir (p-değeri makale özetinde tam sayısal olarak verilmemiştir).",
+      "clinical_takeaway": "Askeri veya yoğun fiziksel aktivite içeren ortamlarda, standart eğitime direnç antrenmanının eklenmesi vücut kompozisyonunun (kas kütlesi ve yağ oranı) iyileştirilmesinde stratejik bir yaklaşımdır.",
+      "limitations": "",
+      "tags": [
+        "Vücut Kompozisyonu",
+        "Direnç Antrenmanı",
+        "İskelet Kas Kütlesi",
+        "Sporcu Beslenmesi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Yoğun fiziksel aktivite yapan bireylerde vücut kompozisyonunu (yağ/kas oranı) iyileştirmek için standart antrenmana ne eklenmelidir?",
+      "flashcard_a": "Standart eğitime direnç antrenmanlarının eklenmesi iskelet kas kütlesini artırmak ve vücut yağ yüzdesini düşürmek için etkilidir.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
