@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-05T22:16:47.750192+00:00",
-    "total_scanned": 190,
+    "updated_at": "2026-12-06T14:23:50.755532+00:00",
+    "total_scanned": 194,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 53,
-      "PubMed": 127
+      "Europe PMC": 55,
+      "PubMed": 129
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -791,6 +791,138 @@
       "client_relevance_score": 7,
       "flashcard_q": "Psikobiyotikler otizm spektrum bozukluğunda hangi yolla etki gösterir?",
       "flashcard_a": "Mikrobiyota-bağırsak-beyin ekseni üzerinden gastrointestinal semptomları ve bağırsak mikrobiyota kompozisyonunu düzenleyerek etki gösterir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s00198-026-08350-6",
+      "source": "Europe PMC",
+      "title": "Effects of GLP-1 receptor agonists on bone mineral density and bone turnover in adults without diabetes: a systematic review and meta-analysis",
+      "title_tr": "Diyabeti Olmayan Erişkinlerde GLP-1 Reseptör Agonistlerinin Kemik Mineral Yoğunluğu ve Kemik Dönüşüm Belirteçleri Üzerindeki Etkileri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+      "published_date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142419/",
+      "doi": "10.1007/s00198-026-08350-6",
+      "pmid": "43142419",
+      "pmcid": "",
+      "authors": [
+        "Mohamed AA",
+        "Mohamed AA",
+        "Negida M",
+        "Al-Qunbar A",
+        "Daher M"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Fazla kilolu veya obez, diyabeti olmayan erişkinler",
+      "intervention": "GLP-1 reseptör agonistleri (GLP-1RA) tedavisi",
+      "key_finding": "Diyabeti olmayan erişkinlerde GLP-1RA kullanımı, toplam kalça kemik mineral yoğunluğunda (BMD) küçük bir azalma ile ilişkilendirilmiştir; diğer iskelet bölgelerinde veya kemik dönüşüm belirteçlerinde anlamlı bir değişiklik saptanmamıştır.",
+      "clinical_takeaway": "Obezite tedavisinde GLP-1RA kullanan danışanlarda görülen kalça BMD'deki hafif azalma, kilo kaybına ikincil mekanizmalarla açıklanabilmektedir; yine de uzun vadeli kemik sağlığı yakından izlenmelidir.",
+      "limitations": "",
+      "tags": [
+        "GLP-1",
+        "Obezite",
+        "Kemik Mineral Yoğunluğu",
+        "Kilo Kaybı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Diyabeti olmayan obez bireylerde GLP-1RA kullanımı iskelet sağlığını nasıl etkiler?",
+      "flashcard_a": "Toplam kalça kemik mineral yoğunluğunda küçük bir azalma görülebilirken, diğer iskelet bölgelerinde ve kemik dönüşüm belirteçlerinde anlamlı bir değişim gözlenmemiştir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/15502783.2026.2770960",
+      "source": "PubMed",
+      "title": "Enriched eggs as a sustainable approach to enhance omega-3 status in elite athletes",
+      "title_tr": "Elit Sporcularda Omega-3 Düzeyini Artırmak İçin Sürdürülebilir Bir Yaklaşım Olarak Zenginleştirilmiş Yumurta",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "published_date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143547/",
+      "doi": "10.1080/15502783.2026.2770960",
+      "pmid": "43143547",
+      "pmcid": "",
+      "authors": [
+        "Hooks MP",
+        "Madigan SM",
+        "Thielecke F",
+        "Woodside JV",
+        "Nugent AP"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 1.8,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "17 elit sporcu",
+      "intervention": "8 hafta boyunca haftada 14 adet omega-3 zenginleştirilmiş yumurta (günde ~250 mg DHA) veya normal yumurta tüketimi",
+      "key_finding": "Omega-3 zenginleştirilmiş grupta medyan omega-3 indeksi (O3I) %4.45'ten %6.13'e anlamlı şekilde yükselmiştir (p = 0.012; r = 0.89); kontrol grubunda ise anlamlı olmayan bir düşüş görülmüştür.",
+      "clinical_takeaway": "Sporcu beslenmesinde takviye kullanamayan veya besin ilk stratejisini tercih eden danışanlar için omega-3 ile zenginleştirilmiş yumurta, O3I düzeyini artırmak adına etkili ve sürdürülebilir bir besin modelidir.",
+      "limitations": "",
+      "tags": [
+        "Omega-3",
+        "Sporcu Beslenmesi",
+        "Yumurta",
+        "Omega-3 İndeksi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Elit sporcularda günde yaklaşık 250 mg DHA sağlayan omega-3 zenginleştirilmiş yumurta tüketimi omega-3 indeksini (O3I) anlamlı düzeyde artırır mı?",
+      "flashcard_a": "Evet, 8 hafta sonunda omega-3 zenginleştirilmiş grupta O3I %4.45'ten %6.13'e istatistiksel olarak anlamlı şekilde yükselmiştir (p = 0.012).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s13300-026-01941-w",
+      "source": "Europe PMC",
+      "title": "XLRATE: eXtensive Literature Review of Asian Therapeutic Evidence for Empagliflozin in Cardio-Renal-Metabolic Care",
+      "title_tr": "Tip 2 Diyabetli Asyalı Popülasyonda Empagliflozin için Kapsamlı Literatür Derlemesi (XLRATE)",
+      "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+      "published_date": "2026-12-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142512/",
+      "doi": "10.1007/s13300-026-01941-w",
+      "pmid": "43142512",
+      "pmcid": "",
+      "authors": [
+        "Mohan V",
+        "Dharmalingam M",
+        "Shaikh A",
+        "Chaudhary K",
+        "Unnikrishnan AG"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Tip 2 diyabet (T2DM), kalp yetmezliği (HF) veya kronik böbrek hastalığı (KBH) olan erişkinler (özellikle Asyalı popülasyon)",
+      "intervention": "Empagliflozin (SGLT2 inhibitörü) tedavisi",
+      "key_finding": "Empagliflozin, glisemik kontrolün ötesinde kardiyovasküler ve renal sonuçları iyileştirmiş; temel çalışmalarda majör advers kardiyovasküler olayları (MACE) anlamlı düzeyde azaltmıştır.",
+      "clinical_takeaway": "Kardiyometabolik risk taşıyan tip 2 diyabet veya böbrek/kalp sorunu olan danışanlarda SGLT2 inhibitörlerinin organ koruyucu etkileri diyet tedavisini mükemmel bir şekilde destekler.",
+      "limitations": "",
+      "tags": [
+        "Empagliflozin",
+        "Tip 2 Diyabet",
+        "Kardiyometabolik Sağlık",
+        "SGLT2"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Empagliflozinin tip 2 diyabet yönetimindeki temel avantajı sadece kan şekerini düşürmek mi?",
+      "flashcard_a": "Hayır, glisemik kontrolün ötesinde kardiyovasküler ve renal koruma sağlayarak majör advers olayları anlamlı düzeyde azaltmaktadır.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -3484,6 +3616,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1177/11795514261512616",
+      "source": "PubMed",
+      "title": "Efficacy and Safety of Oral GLP-1 Receptor Agonists for Weight Loss in Adults Without Diabetes: An Updated Meta-Analysis",
+      "title_tr": "Diyabeti Olmayan Yetişkinlerde Kilo Kaybı İçin Oral GLP-1 Reseptör Agonistlerinin Etkinliği ve Güvenliliği: Güncellenmiş Meta-Analiz",
+      "journal": "Clinical medicine insights. Endocrinology and diabetes",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140741/",
+      "doi": "10.1177/11795514261512616",
+      "pmid": "43140741",
+      "pmcid": "PMC13834406",
+      "authors": [
+        "Patel PG",
+        "Masood M",
+        "Chughtai MA",
+        "Masood Qureshi S",
+        "Wajid H"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Diyabeti olmayan, aşırı kilolu veya obez yetişkinler",
+      "intervention": "Oral GLP-1 reseptör agonistleri (plasebo kontrollü randomize çalışmalar)",
+      "key_finding": "Oral GLP-1 RA kullanımı, diyabeti olmayan aşırı kilolu/obez bireylerde vücut ağırlığında anlamlı yüzde değişim sağlamış ve %5 ve üzeri kilo kaybına ulaşma oranını artırmıştır (p < 0.05).",
+      "clinical_takeaway": "Poliklinikte GLP-1 tedavisi alan veya almayı düşünen diyabet dışı obez danışanlarda oral formların kilo yönetimi üzerindeki etkinliği göz önünde bulundurulmalıdır; ancak gastrointestinal yan etkiler açısından yakın takip şarttır.",
+      "limitations": "",
+      "tags": [
+        "GLP-1",
+        "Obezite",
+        "Kilo Kaybı",
+        "Oral Peptitler"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Diyabeti olmayan obez danışanlarda oral GLP-1 RA kullanımı kilo kaybında etkili midir?",
+      "flashcard_a": "Evet, randomize kontrollü çalışmalara dayanan meta-analizler, oral GLP-1 RA'ların diyabetik olmayan bireylerde vücut ağırlığını azaltmada ve klinik olarak anlamlı kilo kaybı (%≥5) sağlamada plaseboya üstün ve etkili olduğunu göstermektedir.",
+      "audio_url": "./assets/audio/study_01559b540d72.mp3",
+      "importance_score": 10,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1017/s1368980026103681",
       "source": "Europe PMC",
       "title": "Spatial trends in multiple micronutrient supplementation effects on low birth weight and infant wasting in rural Bangladesh: a secondary geospatial analysis of the JiVitA-3 randomised controlled trial",
@@ -5496,7 +5671,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "GLP-1 tedavisi alan PKOS ve insülin direnci olan danışanlarda beslenme planı nasıl düzenlenmelidir?",
       "flashcard_a": "İştah baskılanması ve erken doygunluk göz önünde bulundurularak yeterli protein alımı sağlanmalı, düşük glisemik indeksli karbonhidratlar ve hidrasyon önceliklendirilmelidir.",
-      "audio_url": "./assets/audio/study_b38c5d95762e.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
