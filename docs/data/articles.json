@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-06T22:20:17.607689+00:00",
-    "total_scanned": 194,
+    "updated_at": "2026-12-07T16:51:24.205832+00:00",
+    "total_scanned": 201,
     "by_source": {
       "ScienceDirect": 10,
       "Europe PMC": 55,
-      "PubMed": 129
+      "PubMed": 136
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -797,6 +797,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1039/d6fo03637f",
+      "source": "PubMed",
+      "title": "Effects of vitamin D supplementation on metabolic and liver-related outcomes in patients with non-alcoholic fatty liver disease: an umbrella review and meta-analysis",
+      "title_tr": "Non-Alkolik Yağlı Karaciğer Hastalığı Olan Hastalarda D Vitamini Takviyesinin Metabolik ve Karaciğerle İlgili Sonuçlara Etkisi: Şemsiye Derleme ve Meta-Analiz",
+      "journal": "Food & function",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147111/",
+      "doi": "10.1039/d6fo03637f",
+      "pmid": "43147111",
+      "pmcid": "",
+      "authors": [
+        "El-Sehrawy AAMA",
+        "Ayad Abd M",
+        "Hassan Abd H",
+        "Mansurov D",
+        "Baig MR"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Non-alkolik yağlı karaciğer hastalığı (NAFLD) tanılı 6722 katılımcı (9 çalışma)",
+      "intervention": "D vitamini takviyesi",
+      "key_finding": "Dokuz çalışmanın (n = 6722) dahil edildiği meta-analizde, D vitamini takviyesi BMI (WMD: -0.32; %95 GA: -0.51 ila -0.12) ve HOMA-IR (WMD: -0.69; %95 GA: -1.23 ila -0.14) değerlerinde anlamlı düşüşlerle ilişkilendirilmiştir.",
+      "clinical_takeaway": "NAFLD ve insülin direnci olan danışanlarda D vitamini seviyelerinin optimizasyonu, glisemik kontrol ve kilo yönetimine anlamlı katkı sağlayabilir.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "NAFLD",
+        "İnsülin Direnci",
+        "Obezite"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "NAFLD (Yağlı Karaciğer) ve insülin direnci olan bir danışanda D vitamini desteğinin HOMA-IR üzerine etkisi nedir?",
+      "flashcard_a": "D vitamini takviyesi, HOMA-IR değerlerinde istatistiksel olarak anlamlı düşüşler sağlayarak insülin direncini iyileştirebilir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00198-026-08350-6",
       "source": "Europe PMC",
       "title": "Effects of GLP-1 receptor agonists on bone mineral density and bone turnover in adults without diabetes: a systematic review and meta-analysis",
@@ -1013,6 +1057,50 @@
       "flashcard_a": "Doğumdan sonra 3-12 ay içinde başlatılan diyet ve fiziksel aktivite odaklı yaşam tarzı/koçluk programları uygulanmalıdır.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/joneph/aajag024",
+      "source": "PubMed",
+      "title": "Weight loss with or without behavioral intervention and clinical outcomes in chronic kidney disease: insights from the FROM-J 10 study",
+      "title_tr": "Kronik Böbrek Hastalığında Davranışsal Müdahale ile veya Müdahalesiz Kilo Kaybı ve Klinik Sonuçlar: FROM-J 10 Çalışmasından İçgörüler",
+      "journal": "Journal of nephrology",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43137048/",
+      "doi": "10.1093/joneph/aajag024",
+      "pmid": "43137048",
+      "pmcid": "",
+      "authors": [
+        "Kitamura M",
+        "Nishino T",
+        "Torigoe K",
+        "Saito C",
+        "Kato A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Kronik böbrek hastalığı (KBH) olan 1610 katılımcı (yaş: 62.6 ± 8.3 yıl, %71.8 erkek, eGFR: 59.1 ± 22.0 mL/min/1.73m2)",
+      "intervention": "İlk altı ayda vücut ağırlığı değişimine ve davranışsal müdahalelere göre kilo kaybı takibi",
+      "key_finding": "Yüzde 1610 katılımcıyla (n = 1610) yapılan ikincil analizde, KBH hastalarında kilo kaybının prognostik etkileri değerlendirilmiş; kilo yönetiminin klinik sonuçlarla ilişkisi incelenmiştir.",
+      "clinical_takeaway": "Kronik böbrek hastalarında obezite yönetimi ve kilo kaybı planlanırken, kas kaybına (sarkopeni) ve yetersiz beslenmeye karşı dikkatli olunmalı; kilo kaybı mutlaka kontrollü davranışsal müdahalelerle desteklenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Kronik Böbrek Hastalığı",
+        "Kilo Kaybı",
+        "Sarkopeni",
+        "Obezite"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Kronik böbrek hastalığı (KBH) olan obez bireylerde kilo kaybı planlanırken en büyük risk nedir?",
+      "flashcard_a": "Kontrolsüz veya istenmeyen kilo kaybı malnütrisyon veya sarkopeniyi tetikleyerek olumsuz klinik sonuçlara yol açabilir; bu nedenle süreç mutlaka kontrollü ve davranışsal müdahale ile yürütülmelidir.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1275,6 +1363,51 @@
       "flashcard_a": "Sadece çocuk değil, bakım veren ebeveynin beslenme bilgi, tutum ve pratikleri (KAP) eğitilerek çocuğun diyet alımı optimize edilmelidir.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s00520-026-11539-4",
+      "source": "PubMed",
+      "title": "A Multinational Association of Supportive Care in Cancer Clinical Practice Statement: management of nutrition impact symptoms in advanced cancer",
+      "title_tr": "İleri Evre Kanser Hastalarında Beslenme Etkileşimli Semptomların Yönetimi: MASCC Klinik Uygulama Bildirisi",
+      "journal": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130826/",
+      "doi": "10.1007/s00520-026-11539-4",
+      "pmid": "43130826",
+      "pmcid": "PMC13833934",
+      "authors": [
+        "Amano K",
+        "Furness K",
+        "Kristensen MB",
+        "Aktas A",
+        "Kadakia KC"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Practice Guideline"
+      ],
+      "evidence_score": 6.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Klinik Kılavuz",
+      "population": "Antikanser ilaç tedavisi ve/veya palyatif bakım alan ileri evre kanser hastaları",
+      "intervention": "",
+      "key_finding": "İştah kaybı, erken doyma, bulantı, kusma, tat bozuklukları ve yorgunluk gibi semptomlar besin alımının azalması ve malnütrisyon riski ile doğrudan ilişkilidir.",
+      "clinical_takeaway": "İleri evre kanser hastalarında beslenme odaklı semptomların erken tespiti, malnütrisyon riskini azaltmak için proaktif bir yaklaşım gerektirir.",
+      "limitations": "",
+      "tags": [
+        "Kanser Beslenmesi",
+        "Palyatif Bakım",
+        "Malnütrisyon",
+        "Semptom Yönetimi"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "İleri evre kanser hastalarında besin alımını en çok düşüren semptomlar nelerdir?",
+      "flashcard_a": "İştah kaybı, erken doyma, bulantı, kusma, tat bozuklukları ve yorgunluk besin alımını ve malnütrisyon riskini doğrudan artırır.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1576,6 +1709,49 @@
       "client_relevance_score": 8,
       "flashcard_q": "Erken evre KBH danışanlarında DASH diyetinin kültürel olarak uyarlanmasının önemi nedir?",
       "flashcard_a": "Danışanın yerel mutfak kültürüne uygun düzenlenen DASH diyeti, beslenme uyumunu artırarak böbrek fonksiyonlarının (eGFR) korunmasını destekler.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.2147/dmso.s657929",
+      "source": "PubMed",
+      "title": "Diet Quality and Factors Associated with Glycemic Control Among Adults with Type 2 Diabetes in Kampala, Uganda: A Cross-Sectional Study",
+      "title_tr": "Uganda, Kampala'daki Tip 2 Diyabetli Yetişkinlerde Diyet Kalitesi ve Glisemik Kontrol ile İlişkili Faktörler: Kesitsel Bir Çalışma",
+      "journal": "Diabetes, metabolic syndrome and obesity : targets and therapy",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146153/",
+      "doi": "10.2147/dmso.s657929",
+      "pmid": "43146153",
+      "pmcid": "PMC13840737",
+      "authors": [
+        "Ndahura NB",
+        "Nambooze J",
+        "Mangusho G",
+        "Najjuuko R",
+        "Gessa N"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 1.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "Kampala, Uganda'daki polikliniklere başvuran, tıbbi olarak stabil, gebe olmayan, tip 2 diyabetli 210 yetişkin",
+      "intervention": "",
+      "key_finding": "Çalışma, diyabetli bireylerde diyet kalitesi ile glisemik kontrol (HbA1c >= 7.0% eşik değeri) arasındaki ilişkileri incelemiştir.",
+      "clinical_takeaway": "Tip 2 diyabet yönetiminde diyet kalitesinin ve çeşitliliğinin sorgulanması, glisemik kontrolün iyileştirilmesinde kritik bir adımdır.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "Diyet Kalitesi",
+        "Glisemik Kontrol",
+        "Obezite"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Tip 2 diyabetli danışanlarda zayıf glisemik kontrol (HbA1c >= %7.0) takibinde diyet kalitesi neden önemlidir?",
+      "flashcard_a": "Diyet kalitesi ve çeşitliliği, glisemik kontrolü doğrudan etkileyen değiştirilebilir risk faktörleri arasındadır.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -5635,6 +5811,92 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.foodres.2026.121089",
+      "source": "PubMed",
+      "title": "Cistanche deserticola supplementation combined with aerobic exercise improves body composition, insulin resistance, inflammation and gut microbiota-SCFA profiles in men with central obesity: a randomized placebo-controlled trial",
+      "title_tr": "Cistanche deserticola Takviyesi ile Aerobik Egzersizin Merkezî Obeziteye Sahip Erkeklerde Vücut Kompozisyonu, İnsülin Direnci, Enflamasyon ve Bağırsak Mikrobiyota-SCFA Profillerine Etkisi",
+      "journal": "Food research international (Ottawa, Ont.)",
+      "published_date": "2026-10-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143331/",
+      "doi": "10.1016/j.foodres.2026.121089",
+      "pmid": "43143331",
+      "pmcid": "",
+      "authors": [
+        "Tao B",
+        "Liu S",
+        "Liu S",
+        "Yao Y",
+        "Min R"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Merkezî obeziteye sahip 125 yetişkin erkek",
+      "intervention": "",
+      "key_finding": "Kombine müdahale (CDET), kontrol grubuna kıyasla vücut ağırlığı, BMI, bel çevresi ve vücut yağ yüzdesinde anlamlı düşüşler sağlamıştır (tümü p < 0.001); açlık insülini, HOMA-IR, hsCRP ve TNF düzeylerinde ise tekli müdahalelere göre daha büyük düşüşler görülmüştür (p < 0.05).",
+      "clinical_takeaway": "Merkezî obezite ve insülin direncinde egzersiz ile spesifik bitkisel takviyelerin (Cistanche deserticola) kombinasyonu, metabolik belirteçleri ve bağırsak mikrobiyota profillerini tek başına egzersizden daha etkin iyileştirebilir.",
+      "limitations": "Çalışma yalnızca merkezî obeziteye sahip erkek katılımcılarla sınırlıdır.",
+      "tags": [
+        "Merkezî Obezite",
+        "İnsülin Direnci",
+        "HOMA-IR",
+        "Bağırsak Mikrobiyota"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Merkezî obezite ve insülin direncinde aerobik egzersiz ile bitkisel takviye kombinasyonu HOMA-IR'yi nasıl etkiler?",
+      "flashcard_a": "Kombine yaklaşım, açlık insülinini ve HOMA-IR skorlarını tek başına egzersiz veya takviye kullanımına kıyasla istatistiksel olarak anlamlı ölçüde (p < 0.05) daha fazla azaltır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.4103/jfmpc.jfmpc_78_26",
+      "source": "PubMed",
+      "title": "Effectiveness of nutritional counselling on nutritional status and treatment outcomes among tuberculosis patients registered under NTEP in Eastern India - A cluster-randomised controlled trial",
+      "title_tr": "Doğu Hindistan'da NTEP Kapsamında Kayıtlı Tüberküloz Hastalarında Beslenme Danışmanlığının Beslenme Durumu ve Tedavi Sonuçları Üzerindeki Etkinliği",
+      "journal": "Journal of family medicine and primary care",
+      "published_date": "2026-10-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142095/",
+      "doi": "10.4103/jfmpc.jfmpc_78_26",
+      "pmid": "43142095",
+      "pmcid": "PMC13838354",
+      "authors": [
+        "Jena BK",
+        "Behera BK",
+        "Singh AK",
+        "Patro BK"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "Hindistan'ın Odisha eyaletinde tüberküloz tanısı almış, 18 yaş ve üzeri 156 hasta",
+      "intervention": "",
+      "key_finding": "Yetersiz beslenmenin tüberküloz prognozunu kötüleştirdiği bilinmekte olup, yapılandırılmış beslenme danışmanlığının klinik etkileri değerlendirilmiştir.",
+      "clinical_takeaway": "Kronik enfeksiyon hastalıklarında (örn. tüberküloz) tıbbi tedavinin yanında bireyselleştirilmiş beslenme danışmanlığı verilmesi tedavi uyumunu ve durumunu destekler.",
+      "limitations": "MDR/XDR TB, extrapulmoner TB ve terminal vakalar dışlanmıştır.",
+      "tags": [
+        "Tüberküloz",
+        "Beslenme Danışmanlığı",
+        "Malnütrisyon",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Tüberküloz hastalarında beslenme danışmanlığı tedavi sonuçlarını nasıl etkiler?",
+      "flashcard_a": "Yetersiz beslenmenin neden olduğu kilo kaybı ve eksiklikleri önleyerek hastalık prognozunu ve tedavi uyumunu olumlu yönde destekler.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/09513590.2026.2757301",
       "source": "Europe PMC",
       "title": "Metabolic, hormonal, and reproductive effects of GLP-1 receptor agonizts in hyperandrogenic insulin-resistant women: a systematic review",
@@ -7045,6 +7307,49 @@
       "flashcard_a": "Daha düşük postprandial serbest yağ asidi (FFA) seviyeleri elde edilmesini sağlar.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12889-026-29436-0",
+      "source": "PubMed",
+      "title": "The impact of a randomized controlled trial of a lifestyle intervention on postpartum physical activity among predominantly Puerto Rican women with overweight and obesity: Proyecto Mamá",
+      "title_tr": "Proyecto Mamá: Aşırı Kilolu ve Obez Porto Rikolu Kadınlarda Gebelik Sonrası Yaşam Tarzı Müdahalesinin Fiziksel Aktiviteye Etkisi",
+      "journal": "BMC public health",
+      "published_date": "2026-09-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145345/",
+      "doi": "10.1186/s12889-026-29436-0",
+      "pmid": "43145345",
+      "pmcid": "",
+      "authors": [
+        "Wagner KA",
+        "Marcotte SP",
+        "Marcus BH",
+        "Pekow P",
+        "Rosal MC"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.6,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Ön gebelik BMI'ına göre aşırı kilolu veya obez, ağırlıklı olarak Porto Rikolu kadınlar (n = 123)",
+      "intervention": "Kültürel olarak uyarlanmış, motivasyon odaklı ve bireyselleştirilmiş yaşam tarzı / fiziksel aktivite müdahalesi",
+      "key_finding": "Çalışma, yüksek risk altındaki bu grupta gebelik sonrası fiziksel aktiviteyi ve öz-yeterliliği artırmayı hedefleyen müdahalenin etkilerini değerlendirmiştir.",
+      "clinical_takeaway": "Gebelik sonrası dönemde aşırı kilo retention (kilo tutulumu) riski taşıyan dezavantajlı kadın gruplarında kültürel uyumlu yaşam tarzı yaklaşımları planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Gebelik Sonrası",
+        "Obezite",
+        "Kadın Sağlığı",
+        "Yaşam Tarzı Müdahalesi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Aşırı kilolu ve obez gebelik sonrası kadınlarda tip 2 diyabet ve kilo tutulumunu önlemede hangi stratejiler etkilidir?",
+      "flashcard_a": "Kültürel olarak uyarlanmış, bireyselleştirilmiş ve motivasyon odaklı yaşam tarzı ile fiziksel aktivite müdahaleleri.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
