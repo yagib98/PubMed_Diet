@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-07T16:51:24.205832+00:00",
-    "total_scanned": 201,
+    "updated_at": "2026-12-08T16:33:39.674572+00:00",
+    "total_scanned": 206,
     "by_source": {
       "ScienceDirect": 10,
       "Europe PMC": 55,
-      "PubMed": 136
+      "PubMed": 141
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -837,6 +837,135 @@
       "flashcard_a": "D vitamini takviyesi, HOMA-IR değerlerinde istatistiksel olarak anlamlı düşüşler sağlayarak insülin direncini iyileştirebilir.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.cct.2026.108553",
+      "source": "PubMed",
+      "title": "A randomized controlled dietary intervention trial to reduce pain in people with endometriosis: Study design and baseline characteristics",
+      "title_tr": "Endometriozisli Bireylerde Ağrıyı Azaltmaya Yönelik Randomize Kontrollü Diyet Müdahale Çalışması: Tasarım",
+      "journal": "Contemporary clinical trials",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148823/",
+      "doi": "10.1016/j.cct.2026.108553",
+      "pmid": "43148823",
+      "pmcid": "",
+      "authors": [
+        "Fest S",
+        "Garzia NA",
+        "Wang CY",
+        "Duggan C",
+        "McTiernan A"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.9,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Klinik olarak doğrulanmış endometriozis tanısı alan, VAS pelvik ağrı skoru 6+ ve AHEI skoru <75 olan bireyler",
+      "intervention": "Alternative Healthy Eating Index-2010 (AHEI) kılavuzlarına dayalı 12 haftalık sanal diyet müdahalesi vs. olağan diyet kontrol grubu",
+      "key_finding": "Çalışma tasarımı, sağlıklı beslenme indeksine dayalı diyet değişikliklerinin pelvik ağrı ve yaşam kalitesi üzerindeki etkilerini test etmek üzere kurgulanmıştır.",
+      "clinical_takeaway": "Endometriozis yönetimi ve kronik pelvik ağrının hafifletilmesinde anti-enflamatuar beslenme kalıplarının (AHEI) klinik potansiyeli yüksektir.",
+      "limitations": "",
+      "tags": [
+        "Endometriozis",
+        "Pelvik Ağrı",
+        "Anti-enflamatuar Diyet",
+        "AHEI"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Endometriozis hastalarında diyet müdahalesi hangi kılavuza göre planlanmıştır?",
+      "flashcard_a": "Alternative Healthy Eating Index-2010 (AHEI) rehberine göre 12 haftalık diyet değişimi uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.2196/98779",
+      "source": "PubMed",
+      "title": "Effects of the Mobile-Based Mediterranean-DASH Intervention for Neurodegenerative Delay Diet Intervention on Cognitive Function and Related Outcomes in Older Adults With Mild Cognitive Impairment: Randomized Controlled Trial",
+      "title_tr": "Hafif Bilişsel Bozukluğu Olan Yaşlılarda Mobil Tabanlı MIND Diyet Müdahalesinin Bilişsel Fonksiyona Etkileri",
+      "journal": "JMIR mHealth and uHealth",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148973/",
+      "doi": "10.2196/98779",
+      "pmid": "43148973",
+      "pmcid": "",
+      "authors": [
+        "Wang L",
+        "Zhang P",
+        "Chen H",
+        "Cui H",
+        "Zhao Y"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Hafif bilişsel bozukluğu (MCI) olan yaşlı bireyler",
+      "intervention": "Mobil sağlık (mHealth) platformları üzerinden yürütülen modifiye MIND (Mediterranean-DASH Intervention for Neurodegenerative Delay) diyeti müdahalesi",
+      "key_finding": "MIND diyetinin mHealth platformları ile uygulanmasının bilişsel fonksiyonlar, duygusal durum ve işlevsellik üzerindeki etkinliği değerlendirilmektedir.",
+      "clinical_takeaway": "Nörodejeneratif süreçlerin geciktirilmesinde MIND diyeti (Akdeniz-DASH kombinasyonu) güçlü bir klinik beslenme aracıdır.",
+      "limitations": "",
+      "tags": [
+        "MIND Diyeti",
+        "Akdeniz Diyeti",
+        "Bilişsel Fonksiyon",
+        "mHealth"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "MIND diyeti hangi diyetlerin kombinasyonundan oluşur ve temel amacı nedir?",
+      "flashcard_a": "Akdeniz ve DASH diyetlerinin birleşiminden oluşur; nörodejenerasyonu geciktirmek ve beyin sağlığını desteklemek amacıyla tasarlanmıştır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0363966",
+      "source": "PubMed",
+      "title": "Gestational Weight Gain and maternal under and over-nutrition in India: A systematic review and quantitative synthesis protocol",
+      "title_tr": "Hindistan'da Gebelikte Kilo Alımı ve Maternal Malnütrisyon: Sistematik Derleme ve Kantitatif Sentez Protokolü",
+      "journal": "PloS one",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147877/",
+      "doi": "10.1371/journal.pone.0363966",
+      "pmid": "43147877",
+      "pmcid": "",
+      "authors": [
+        "Manna S",
+        "Lyngdoh T",
+        "Chowdhury R",
+        "Gupta Y",
+        "Thiruvengandam R"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.1,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Hindistan'daki gebeler (anne adayları)",
+      "intervention": "Gebelikte kilo alımı (GWG) kalıplarının, zayıflık ve obezite prevalansının incelenmesi",
+      "key_finding": "Protokol aşamasındaki bu derleme, yetersiz ve aşırı gebelik kilo alımının maternal-neonatal sonuçlar üzerindeki etkilerini haritalandırmayı amaçlamaktadır.",
+      "clinical_takeaway": "Gebelik beslenmesinde pre-konsepsiyonel BMI ve ideal gestasyonel kilo alımı takibinin maternal sağlık için kritik önemini hatırlatır.",
+      "limitations": "",
+      "tags": [
+        "Gebelik Beslenmesi",
+        "Gestasyonel Kilo Alımı",
+        "Maternal Sağlık"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Gebelik sürecinde maternal besin durumunu değerlendirirken hangi BMI aralıkları baz alınır?",
+      "flashcard_a": "Zayıf (<18.5), Normal (18.5-24.9), Aşırı Kilolu (25.0-29.9) ve Obez (≥30.0 kg/m²) kategorileri kullanılır.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -2907,6 +3036,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/alz71965_002488",
+      "source": "PubMed",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis",
+      "title_tr": "Alzheimer Hastalığında Temel Bilim ve Patogenez: Cinsiyet ve Hormon Geçişlerinin Rolü",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136935/",
+      "doi": "10.1002/alz71965_002488",
+      "pmid": "43136935",
+      "pmcid": "PMC13837105",
+      "authors": [
+        "Futhey C",
+        "Marshall J",
+        "Allen C",
+        "Cembrowski M",
+        "Hirsch-Reinshagen V"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Otopsi ile doğrulanmış Alzheimer hastası insanlar (kadın ve erkek)",
+      "intervention": "1994-2025 yılları arasında yayınlanan, cinsiyet ve hormon geçişlerini bildiren otopsi çalışmaları",
+      "key_finding": "Kadınların erkeklere kıyasla daha hızlı bilişsel düşüş yaşadığı ve menopozla ilişkili hormonal geçişlerin nörolojik, vasküler ve immün etkiler yarattığı, otopsi verileriyle incelenmiştir.",
+      "clinical_takeaway": "Menopoz dönemindeki kadınlarda hormonal geçişlerin nörodejeneratif süreçlerle ilişkisi göz önüne alınarak, kadın sağlığı ve yaşlanma takibinde bütüncül beslenme planlaması yapılmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Alzheimer",
+        "Menopoz",
+        "Kadın Sağlığı",
+        "Nöroloji"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Menopoz dönemi kadın danışanlarda bilişsel sağlık neden beslenme planında dikkate alınmalıdır?",
+      "flashcard_a": "Menopozla gelen hormonal geçişler nörolojik ve vasküler süreçleri etkileyerek bilişsel düşüş riskini artırabilmektedir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1111/jhn.70381",
       "source": "Europe PMC",
       "title": "Nutri-Score Labelling on Food Delivery Platforms: An Online Randomised Controlled Trial to Assess Potential Effectiveness",
@@ -3964,6 +4137,48 @@
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fneur.2026.1961939",
+      "source": "PubMed",
+      "title": "Prognostic nutritional index and the functional outcome of patients with acute ischemic stroke: a meta-analysis",
+      "title_tr": "Akut İskemik İnme Hastalarında Prognoz Nütrisyon İndeksi ve Fonksiyonel Sonuç: Meta-Analiz",
+      "journal": "Frontiers in neurology",
+      "published_date": "2026-11-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151138/",
+      "doi": "10.3389/fneur.2026.1961939",
+      "pmid": "43151138",
+      "pmcid": "PMC13841509",
+      "authors": [
+        "Wu X",
+        "Xu D",
+        "Yang F"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Akut iskemik inme geçiren toplam 16.454 hastayı içeren 12 kohort çalışması",
+      "intervention": "Başlangıçtaki Prognostik Nütrisyon İndeksi (PNI) ile zayıf fonksiyonel sonuç (mRS 3-6) arasındaki ilişkinin değerlendirilmesi",
+      "key_finding": "Düşük başlangıç PNI değerinin, akut iskemik inme sonrası zayıf fonksiyonel sonuç (mRS 3-6) riskinde artış ile anlamlı düzeyde ilişkili olduğu saptanmıştır.",
+      "clinical_takeaway": "Klinik beslenme değerlendirmesinde nutrisyonel indekslerin (PNI gibi) takibi, iskemik inme hastalarının prognozu ve klinik iyot takibi açısından kritik önem taşır.",
+      "limitations": "",
+      "tags": [
+        "Prognostik Nütrisyon İndeksi",
+        "İnme",
+        "Klinik Beslenme",
+        "Meta-Analiz"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Akut iskemik inme hastalarında düşük PNI (Prognostik Nütrisyon İndeksi) neyi gösterir?",
+      "flashcard_a": "Zayıf fonksiyonel iyileşme ve artmış olumsuz klinik sonuç riskini işaret eder.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
     {
