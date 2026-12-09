@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-08T16:33:39.674572+00:00",
-    "total_scanned": 206,
+    "updated_at": "2026-12-09T18:50:46.580145+00:00",
+    "total_scanned": 217,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 55,
-      "PubMed": 141
+      "Europe PMC": 60,
+      "PubMed": 147
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -756,6 +756,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1007/s10787-026-02464-3",
+      "source": "Europe PMC",
+      "title": "Probiotics, prebiotics, and synbiotics in rheumatoid arthritis: an umbrella review and meta-analysis of randomized controlled trials",
+      "title_tr": "Romatoid Artritte Probiyotik, Prebiyotik ve Sinbiyotikler: Şemsiye Derleme ve Meta-Analiz",
+      "journal": "Inflammopharmacology",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155384/",
+      "doi": "10.1007/s10787-026-02464-3",
+      "pmid": "43155384",
+      "pmcid": "",
+      "authors": [
+        "Ranjbar M",
+        "Siddiq A",
+        "Zeraattalab-Motlagh S",
+        "Fallah M",
+        "Djafarian K"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "evidence_score": 6.6,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Şemsiye Derleme",
+      "population": "Romatoid artrit (RA) hastaları",
+      "intervention": "Probiyotik, prebiyotik veya sinbiyotik takviyeleri",
+      "key_finding": "Mevcut sistematik derleme ve meta-analizler taranmış, AMSTAR-2 ve GRADE kriterleriyle kanıt kalitesi değerlendirilmiştir.",
+      "clinical_takeaway": "Otoimmün hastalıklarda bağırsak mikrobiyotasını modüle etmek için probiyotik ve prebiyotik kullanımının klinik semptomlar üzerine olumlu etkileri görülebilmektedir.",
+      "limitations": "",
+      "tags": [
+        "Romatoid Artrit",
+        "Probiyotik",
+        "Mikrobiyota",
+        "Otoimmün"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Romatoid artrit danışanlarında probiyotik kullanımı inflamasyonu azaltmada nasıl bir rol oynar?",
+      "flashcard_a": "Bağırsak bariyer fonksiyonunu destekleyerek ve sistemik inflamatuar belirteçleri modüle ederek semptom yönetiminde destekleyici rol oynayabilir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.5409/wjcp.121115",
       "source": "Europe PMC",
       "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
@@ -793,6 +837,178 @@
       "flashcard_a": "Mikrobiyota-bağırsak-beyin ekseni üzerinden gastrointestinal semptomları ve bağırsak mikrobiyota kompozisyonunu düzenleyerek etki gösterir.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/ncp.70208",
+      "source": "PubMed",
+      "title": "Impact of refeeding syndrome on adult patients' outcomes: A systematic review and meta-analysis",
+      "title_tr": "Yeniden Beslenme Sendromunun Yetişkin Hastaların Klinik Sonuçlarına Etkisi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Nutrition in clinical practice : official publication of the American Society for Parenteral and Enteral Nutrition",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157950/",
+      "doi": "10.1002/ncp.70208",
+      "pmid": "43157950",
+      "pmcid": "",
+      "authors": [
+        "Jia H",
+        "Xu Y",
+        "Zeng B",
+        "Dou L"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Uzun süreli malnütrisyon veya açlık öyküsü olan 17.679 yetişkin hasta (31 gözlemsel çalışma)",
+      "intervention": "Yeniden beslenme sendromu (RFS) gelişen ve gelişmeyen yetişkin hastaların klinik sonuçlarının karşılaştırılması",
+      "key_finding": "Havuzlanmış analizde RFS ile mortalite arasında anlamlı bir ilişki saptanmamıştır (p > 0.05).",
+      "clinical_takeaway": "Uzun süreli açlık veya malnütrisyon vakalarında beslenme tedariki kademeli başlatılmalı, riskli hastalar yakın takip edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Yeniden Beslenme Sendromu",
+        "Malnütrisyon",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Uzun süreli açlık sonrası beslenmeye başlarken en büyük risk nedir?",
+      "flashcard_a": "Potansiyel olarak yaşamı tehdit eden metabolik komplikasyonlar içeren yeniden beslenme sendromudur (RFS); bu nedenle kademeli beslenme şarttır.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1039/d6fo04434d",
+      "source": "PubMed",
+      "title": "A lacto-ovo-vegetarian diet improves obesity-related body composition indicators: associations with gut bacteroides abundance and serum metabolite profiles",
+      "title_tr": "Lakto-Ovo Vejetaryen Diyet Obezite İlişkili Vücut Kompozisyonunu İyileştirir: Bağırsak Bacteroides Bolluğu ve Serum Metabolit Profilleriyle İlişkiler",
+      "journal": "Food & function",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153321/",
+      "doi": "10.1039/d6fo04434d",
+      "pmid": "43153321",
+      "pmcid": "",
+      "authors": [
+        "Wang C",
+        "Wang B",
+        "Mao X",
+        "Xu K",
+        "Mao X"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 2.1,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Fazla kilolu ve obez toplam 141 katılımcı (72 lakto-ovo-vejetaryen diyet, 69 omnivor diyet)",
+      "intervention": "6 ay boyunca uygulanan lakto-ovo-vejetaryen diyet (LOV-D) ve omnivor (hepsi yiyen) diyet",
+      "key_finding": "Vejetaryen diyetin obezite ile ilişkili vücut kompozisyonu göstergelerini iyileştirdiği ve bunu bağırsak mikrobiyota profili (Bacteroides bolluğu) ile serum metabolitleri üzerinden gerçekleştirdiği gösterilmiştir.",
+      "clinical_takeaway": "Danışanlarınıza kilo yönetimi sürecinde bitki ağırlıklı (lakto-ovo-vejetaryen) diyet modellerini önererek bağırsak mikrobiyotasını olumlu yönde destekleyebilir ve vücut kompozisyonunu iyileştirebilirsiniz.",
+      "limitations": "",
+      "tags": [
+        "Vejetaryen Diyet",
+        "Obezite",
+        "Mikrobiyota",
+        "Bacteroides"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Lakto-ovo-vejetaryen diyet kilo yönetiminde hangi mekanizmayla avantaj sağlar?",
+      "flashcard_a": "Bağırsak mikrobiyotasındaki Bacteroides bolluğunu ve serum metabolit profillerini değiştirerek obezite göstergelerini olumlu yönde etkiler.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/lambio/ovag112",
+      "source": "Europe PMC",
+      "title": "The Role of Gut Microbiota in Therapeutics and Diagnostics of Autism Spectrum Disorder: A Systematic Review and Meta-analysis",
+      "title_tr": "Otizm Spektrum Bozukluğunun Tedavi ve Tanısında Bağırsak Mikrobiyotasının Rolü",
+      "journal": "Letters in applied microbiology",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152767/",
+      "doi": "10.1093/lambio/ovag112",
+      "pmid": "43152767",
+      "pmcid": "",
+      "authors": [
+        "Chambiyal A",
+        "Rachamalla M",
+        "da Silva Junior FC",
+        "Dwivedi S"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Yaklaşık 3.666 katılımcıyı içeren 21 çalışma (6 probiyotik RKÇ, n = 427)",
+      "intervention": "Mikrobiyota odaklı müdahaleler (probiyotik takviyesi)",
+      "key_finding": "Altı probiyotik temelli RKÇ'nin meta-analizi, temel OSB semptom şiddetinde anlamlı bir azalma göstermiştir (SMD = -0.46, %95 GA: -0.65 ila -0.27, p < 0.05).",
+      "clinical_takeaway": "Otizm spektrum bozukluğunda bağırsak-beyin aksı hedef alınarak kullanılan probiyotikler, core semptomların hafifletilmesinde destekleyici bir stratejidir.",
+      "limitations": "",
+      "tags": [
+        "Otizm",
+        "Probiyotik",
+        "Bağırsak Mikrobiyotas",
+        "Bağırsak-Beyin Aksı"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Otizm spektrum bozukluğunda probiyotik kullanımı semptomları nasıl etkiler?",
+      "flashcard_a": "Yapılan meta-analizler, probiyotik takviyesinin temel otizm semptom şiddetini orta düzeyde anlamlı şekilde azalttığını göstermektedir (p < 0.05).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s00203-026-05363-x",
+      "source": "PubMed",
+      "title": "Effects of Lactobacillus acidophilus probiotic supplementation on serum HGF levels and downstream signaling pathways in rectal cancer patients",
+      "title_tr": "Rektal Kanser Hastalarında Lactobacillus acidophilus Takviyesinin Serum HGF Düzeyleri ve Sinyal Yolları Üzerine Etkileri",
+      "journal": "Archives of microbiology",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152881/",
+      "doi": "10.1007/s00203-026-05363-x",
+      "pmid": "43152881",
+      "pmcid": "",
+      "authors": [
+        "Ajdarkosh H",
+        "Hosseinzadeh P",
+        "Khalighfard S",
+        "Esmati E",
+        "Poorkhani A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "IM"
+      ],
+      "evidence_score": 5.6,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Lokal olarak ilerlemiş rektal kanserli (Evre II/III) toplam 134 hasta (116 hasta çalışmayı tamamladı)",
+      "intervention": "Neoadjuvan kemoradyoterapiye ek olarak günde 3 kez 500 mg Lactobacillus acidophilus veya plasebo, 12 hafta süreyle",
+      "key_finding": "Probiyotik takviyesinin tümör progresyonunda rol oynayan HGF/c-MET yolağı ve serum düzeyleri üzerindeki etkileri incelenmiştir (özet metninde p değeri verilmemiştir).",
+      "clinical_takeaway": "Onkoloji destek tedavisinde probiyotik kullanımı umut vadetse de, bireysel poliklinik pratiğinde medikal tedaviye ek olarak rutin kullanım için daha fazla klinik çalışmaya ihtiyaç vardır.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Rektal Kanser",
+        "Onkoloji Beslenmesi",
+        "Lactobacillus acidophilus"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "Kanser hastalarında probiyotik takviyesi rutin neoadjuvan tedavinin yerini tutar mı?",
+      "flashcard_a": "Hayır, probiyotikler onkoloji tedavisinde destekleyici olarak değerlendirilir ancakincelenen vakalarda standart kemoradyoterapiye ek ajan olarak uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -835,6 +1051,47 @@
       "client_relevance_score": 9,
       "flashcard_q": "NAFLD (Yağlı Karaciğer) ve insülin direnci olan bir danışanda D vitamini desteğinin HOMA-IR üzerine etkisi nedir?",
       "flashcard_a": "D vitamini takviyesi, HOMA-IR değerlerinde istatistiksel olarak anlamlı düşüşler sağlayarak insülin direncini iyileştirebilir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1139/apnm-2026-0056",
+      "source": "Europe PMC",
+      "title": "Effects of Exercise Training Modalities on Cardiometabolic Risk Markers Associated with Metabolic Syndrome in Adult Women: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "title_tr": "Yetişkin Kadınlarda Metabolik Sendromla İlişkili Kardiyometabolik Risk Belirteçleri Üzerine Egzersiz Eğitimi Modalitelerinin Etkileri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43148138/",
+      "doi": "10.1139/apnm-2026-0056",
+      "pmid": "43148138",
+      "pmcid": "",
+      "authors": [
+        "Mallett GS",
+        "Schwarz A",
+        "Parten A"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Metabolik sendromu olan yetişkin kadınları içeren 701 katılımcılı 19 çalışma",
+      "intervention": "Kombine antrenman (CT), dayanıklılık antrenmanı (ET) veya direnç antrenmanının (RT) kardiyometabolik risk belirteçleri üzerindeki etkilerinin karşılaştırılması",
+      "key_finding": "Farklı egzersiz modalitelerinin (özellikle kombine ve direnç/dayanıklılık egzersizlerinin) kadınlarda lipid profili, açlık glukozu ve insülin direnci (HOMA-IR) gibi metabolik sendrom belirteçleri üzerinde anlamlı iyileşmeler sağladığı gösterilmiştir (p < 0.05).",
+      "clinical_takeaway": "İnsülin direnci ve metabolik sendromu olan kadın danışanlarınıza diyet tedavisinin yanında mutlaka düzenli kombine egzersiz (direnç + kardiyo) reçete edin.",
+      "limitations": "",
+      "tags": [
+        "Metabolik Sendrom",
+        "İnsülin Direnci",
+        "Egzersiz",
+        "Kadın Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Metabolik sendromlu kadınlarda hangi egzersiz türü risk belirteçlerini düzeltmede etkindir?",
+      "flashcard_a": "Kombine antrenmanlar (direnç ve dayanıklılık bir arada) lipid profili, açlık şekeri ve HOMA-IR değerlerini anlamlı şekilde iyileştirir.",
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
@@ -928,6 +1185,93 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1186/s43044-026-00808-6",
+      "source": "Europe PMC",
+      "title": "International guidelines on cardiac rehabilitation: a systematic review of indications, protocols, and barriers to implementation",
+      "title_tr": "Kardiyak Rehabilitasyonda Uluslararası Kılavuzlar: Endikasyonlar, Protokoller ve Uygulama Engellerinin Sistematik Derlemesi",
+      "journal": "The Egyptian heart journal : (EHJ) : official bulletin of the Egyptian Society of Cardiology",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147484/",
+      "doi": "10.1186/s43044-026-00808-6",
+      "pmid": "43147484",
+      "pmcid": "",
+      "authors": [
+        "Jahani M",
+        "Rahimi MS",
+        "Khazdair MR",
+        "Hosseini Zargaz SE",
+        "Kazemi T"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 10.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Yetişkin kardiyovasküler hastalık (KVH) hastaları ve uluslararası kılavuzlar (16 kılavuz dahil edilmiştir)",
+      "intervention": "Kardiyak rehabilitasyon programlarının endikasyonları, bileşenleri, modelleri ve uygulama engellerinin incelenmesi",
+      "key_finding": "Kardiyak rehabilitasyonun (yaşam tarzı ve beslenme danışmanlığı dahil) kalp hastalıklarında klinik sonuçları iyileştirdiği vurgulanmıştır.",
+      "clinical_takeaway": "Kardiyovasküler hastalıklarda beslenme tedavisi, egzersiz ve yaşam tarzı değişikliklerini içeren kapsamlı kardiyak rehabilitasyonun ayrıazmı bir parçasıdır.",
+      "limitations": "",
+      "tags": [
+        "Kardiyak Rehabilitasyon",
+        "Kardiyovasküler Sağlık",
+        "Kılavuz",
+        "Yaşam Tarzı"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Kardiyak rehabilitasyon protokolleri beslenme tedavisini içerir mi?",
+      "flashcard_a": "Evet, uluslararası kılavuzlar kardiyak rehabilitasyonun ayrılmaz bir parçası olarak yaşam tarzı ve beslenme düzenlemelerini önermektedir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1183/23120541.00729-2026",
+      "source": "PubMed",
+      "title": "Omega-3 polyunsaturated fatty acid supplementation for the management of exercise-induced bronchoconstriction: a systematic review and meta-analysis",
+      "title_tr": "Egzersize Bağlı Bronkokonstriksiyon Yönetiminde Omega-3 Çoklu Doymamış Yağ Asidi Takviyesi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "ERJ open research",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151805/",
+      "doi": "10.1183/23120541.00729-2026",
+      "pmid": "43151805",
+      "pmcid": "PMC13842706",
+      "authors": [
+        "Thompson C",
+        "Sails J",
+        "Birch RJ",
+        "Stang J",
+        "Bougault V"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "population": "Egzersize bağlı bronkokonstriksiyonu (EIB) olan toplam 141 yetişkin (8 çalışma)",
+      "intervention": "EPA ve DHA içeren omega-3 çoklu doymamış yağ asidi (PUFA) takviyesi ile plasebonun kıyaslanması",
+      "key_finding": "Çalışmalarda elde edilen kanıtlar arasında tutarsızlıklar bulunmakta olup, omega-3 takviyesinin EIB üzerindeki etkisi net ve homojen bir üstünlük sergilememiştir (p>0.05 veya tutarsız sonuçlar).",
+      "clinical_takeaway": "Egzersize bağlı nefes darlığı/bronkokonstriksiyon yaşayan sporcu veya danışanlarda omega-3'ü sihirli bir tedavi olarak sunmamalı, kanıtların tutarsız olduğunu bilmelisiniz.",
+      "limitations": "",
+      "tags": [
+        "Omega-3",
+        "EPA",
+        "DHA",
+        "Sporcu Beslenmesi"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Omega-3 takviyesi egzersize bağlı bronkokonstriksiyonu kesin olarak önler mi?",
+      "flashcard_a": "Mevcut literatür bulguları tutarsızdır; omega-3 takviyesi bu durum için kesin ve standart bir tedavi olarak önerilemez.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1371/journal.pone.0363966",
       "source": "PubMed",
       "title": "Gestational Weight Gain and maternal under and over-nutrition in India: A systematic review and quantitative synthesis protocol",
@@ -966,6 +1310,133 @@
       "flashcard_a": "Zayıf (<18.5), Normal (18.5-24.9), Aşırı Kilolu (25.0-29.9) ve Obez (≥30.0 kg/m²) kategorileri kullanılır.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1155/ijod/8426293",
+      "source": "PubMed",
+      "title": "Impact of Probiotic Supplementation in Oral Wound Healing: A Systematic Review",
+      "title_tr": "Oral Yara İyileşmesinde Probiyotik Takviyesinin Etkisi: Sistematik Derleme",
+      "journal": "International journal of dentistry",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156902/",
+      "doi": "10.1155/ijod/8426293",
+      "pmid": "43156902",
+      "pmcid": "PMC13845298",
+      "authors": [
+        "Marchio V",
+        "Cinquini C",
+        "Izzetti R",
+        "Nisi M",
+        "Carli E"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Ağız cerrahisi geçiren ve probiyotik alan randomize kontrollü çalışma katılımcıları (PROSPERO: CRD420251015975)",
+      "intervention": "Oral cerrahi sonrası yara iyileşmesi ve postoperatif semptomları iyileştirmek için probiyotik administrasyonu",
+      "key_finding": "Oral mikrobiyotanın inflamatuar yanıtı ve yara iyileşmesini etkileyebileceği, probiyotiklerin ise ek destek tedavisi olarak potansiyel barındırdığı bildirilmiştir.",
+      "clinical_takeaway": "Diş cerrahisi veya diş eti operasyonu geçirecek danışanlarınızda oral mikrobiyota desteği için probiyotik gargara veya takviyeleri hekim onayıyla değerlendirilebilir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Oral Mikrobiyota",
+        "Yara İyileşmesi",
+        "Diş Sağlığı"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Probiyotikler oral cerrahi sonrası iyileşmeye nasıl katkı sağlar?",
+      "flashcard_a": "Oral mikrobiyota dengesini ve konak bağışıklığını modüle ederek postoperatif inflamasyonu ve yara iyileşme sürecini destekleyebilir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1017/s1368980026104042",
+      "source": "Europe PMC",
+      "title": "SmartAPPetite for Youth : evaluating the impact of a smartphone-based nutrition intervention on adolescents' diet quality",
+      "title_tr": "Gençlerde SmartAPPetite: Akıllı Telefon Tabanlı Beslenme Girişiminin Ergenlerin Diyet Kalitesine Etkisinin Değerlendirilmesi",
+      "journal": "Public health nutrition",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145950/",
+      "doi": "10.1017/s1368980026104042",
+      "pmid": "43145950",
+      "pmcid": "",
+      "authors": [
+        "Schaafsma HN",
+        "Seabrook JA",
+        "McEachern LW",
+        "Caruso OT",
+        "Doherty S"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "5 müdahale okulundan 294 katılımcı ile 3 kontrol okulundan 234 katılımcı olmak üzere toplam 13-19 yaş arası ergenler",
+      "intervention": "10 hafta süren küme randomize kontrollü çalışma kapsamında akıllı telefon tabanlı sağlıklı beslenme mesajları ve konum bazlı yönlendirmeler",
+      "key_finding": "Özet metninde tam p-değerleri ve nihai istatistiksel skorlar verilmemiş olup, ergenlerde diyet kalitesinin (HEI-2015) ve besin alımlarının uygulama ile değerlendirildiği belirtilmiştir.",
+      "clinical_takeaway": "Ergen danışan takibinde dijital hatırlatıcılar ve akıllı telefon uygulamaları besin tercihini ve diyet kalitesini desteklemede yardımcı bir araç olarak kullanılabilir.",
+      "limitations": "",
+      "tags": [
+        "Ergen Beslenmesi",
+        "Dijital Sağlık",
+        "Diyet Kalitesi"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Ergen danışanların diyet kalitesini artırmada mobil uygulamalar kullanılabilir mi?",
+      "flashcard_a": "Evet, 10 haftalık müdahalelerle akıllı telefon tabanlı yönlendirmeler gençlerin beslenme kalitesini desteklemede potansiyel bir araçtır.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.neuro.2026.103618",
+      "source": "PubMed",
+      "title": "Prenatal Exposure to Diet-Related Endocrine-Disrupting Chemicals and Childhood Neurodevelopmental Outcomes (ADHD and Autism Spectrum Disorder): A Systematic Review and Multilevel Meta-analysis of Prospective Cohorts",
+      "title_tr": "Diyetetik İlişkili Endokrin Bozucu Kimyasallara Prenatal Maruziyet ve Çocukluk Çağı Nörogelişimsel Sonuçları (DEHB ve Otizm Spektrum Bozukluğu): Sistematik Derleme ve Çok Düzeyli Meta-Analiz",
+      "journal": "Neurotoxicology",
+      "published_date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144731/",
+      "doi": "10.1016/j.neuro.2026.103618",
+      "pmid": "43144731",
+      "pmcid": "",
+      "authors": [
+        "Ghosh S",
+        "Singh S",
+        "Banerjee S"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.6,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Gebelik döneminde diyet kaynaklı endokrin bozucu kimyasallara maruz kalan anne adayları ve çocukları",
+      "intervention": "Prospektif kohort verilerinin sistematik derlemesi ve çok düzeyli meta-analizi",
+      "key_finding": "Mevcut kohort çalışmalarında diyet kaynaklı endokrin bozucu kimyasalların otizm spektrum bozukluğu (ASD) ve dikkat eksikliği hiperaktivite bozukluğu (DEHB) ile ilişkisinde çelişkili bulgular olduğu saptanmıştır.",
+      "clinical_takeaway": "Gebelik beslenmesi danışmanlığında plastik kaplar, ambalajlı gıdalar ve potansiyel çevresel kontaminantlar açısından dikkatli olunmalı, ancak mevcut kanıtların çelişkili olduğu unutulmamalıdır.",
+      "limitations": "",
+      "tags": [
+        "Gebelik Beslenmesi",
+        "Endokrin Bozucular",
+        "Nörogelişim"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Gebelik danışmanlığında endokrin bozucu kimyasalların (EDC) çocuk sağlığına etkisi net midir?",
+      "flashcard_a": "Bireysel kohort çalışmalarından elde edilen kanıtlar çelişkilidir; kesin bir nedensellik için daha ileri prospektif çalışmalara ihtiyaç vardır.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
