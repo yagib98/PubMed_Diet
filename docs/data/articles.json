@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-09T18:50:46.580145+00:00",
-    "total_scanned": 217,
+    "updated_at": "2026-12-10T20:47:17.129117+00:00",
+    "total_scanned": 229,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 60,
-      "PubMed": 147
+      "Europe PMC": 65,
+      "PubMed": 154
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -714,6 +714,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1093/eschf/xvag308",
+      "source": "PubMed",
+      "title": "Efficacy of a low-energy diet for improving functional status in obesity-related HFpEF: a randomised controlled trial",
+      "title_tr": "Obezite İlişkili Korunmuş Ejeksiyon Fraksiyonlu Kalp Yetersizliğinde Düşük Enerjili Diyetin Fonksiyonel Duruma Etkisi",
+      "journal": "ESC heart failure",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164278/",
+      "doi": "10.1093/eschf/xvag308",
+      "pmid": "43164278",
+      "pmcid": "",
+      "authors": [
+        "Ayton SL",
+        "Bilak J",
+        "Asad M",
+        "Soltani F",
+        "Pan J"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Obezitesi ve klinik olarak stabil korunmuş ejeksiyon fraksiyonlu kalp yetersizliği (HFpEF) olan 62 katılımcı",
+      "intervention": "12 hafta boyunca günde yaklaşık 810 kcal içeren düşük enerjili öğün değişim planı (MRP) veya standart bakım",
+      "key_finding": "Katılımcıların dahil edildiği çalışmada kilo kaybı odaklı düşük enerjili diyetlerin kardiyometabolik ve fonksiyonel parametreler üzerindeki etkileri 12 haftalık takipte değerlendirilmiştir.",
+      "clinical_takeaway": "Obeziteye bağlı kalp yetersizliğinde kalori kısıtlı diyet planları ve öğün değişimleri, kilo yönetimi ve klinik semptomların iyileştirilmesinde diyetisyenin aktif rol alabileceği etkili bir yaklaşımdır.",
+      "limitations": "",
+      "tags": [
+        "Obezite",
+        "Kalp Yetersizliği",
+        "Düşük Enerjili Diyet",
+        "Öğün Değişimi"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Obezite ile ilişkili HFpEF vakalarında düşük enerjili öğün değişim planları hangi süreyle uygulanmıştır?",
+      "flashcard_a": "Çalışmada 12 hafta boyunca günlük yaklaşık 810 kcal içeren öğün değişim planı (MRP) uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1071/pu25125",
       "source": "PubMed",
       "title": "Vitamin D deficiency attributable to routine use of sunscreen in Australia",
@@ -750,6 +793,182 @@
       "client_relevance_score": 9,
       "flashcard_q": "Rutin güneş kremi kullanan danışanlarda hangi biyokimyasal parametre mutlaka takip edilmelidir?",
       "flashcard_a": "Güneş kremi ultraviyole emilimini etkileyebileceğinden, 25(OH) D vitamini seviyeleri düzenli olarak kontrol edilmeli ve yetersizlik durumunda beslenme ile desteklenmelidir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1017/s0007114526109659",
+      "source": "PubMed",
+      "title": "Effects of Nitric Oxide Precursor Supplementation on Vascular Function in Postmenopausal Women: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "title_tr": "Menopoz Sonrası Kadınlarda Nitrik Oksit Öncü Takviyesinin Vasküler Fonksiyona Etkisi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "The British journal of nutrition",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162158/",
+      "doi": "10.1017/s0007114526109659",
+      "pmid": "43162158",
+      "pmcid": "",
+      "authors": [
+        "Lemos MJ",
+        "Ayesha A",
+        "Lopes de Mattos IL",
+        "Díaz-Hermosilla C",
+        "Bhaskar Y"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "IM"
+      ],
+      "evidence_score": 6.6,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz",
+      "population": "Menopoz sonrası dönemdeki kadınlar (meta-analiz için 13 çalışma, toplam 246 kadın)",
+      "intervention": "L-sitrülin veya diyet nitratı takviyesi ile plasebo karşılaştırması",
+      "key_finding": "Akış aracılı dilatasyon (FMD) üzerinde anlamlı bir etki gözlenmemiştir (MD 0.99, p > 0.05).",
+      "clinical_takeaway": "Menopoz sonrası dönemde vasküler sağlığı iyileştirmek amacıyla L-sitrülin veya diyet nitrat takviyesinin akış aracılı dilatasyon üzerine belirgin bir üstünlüğü gösterilememiştir.",
+      "limitations": "",
+      "tags": [
+        "Menopoz",
+        "Nitrik Oksit",
+        "L-Sitrülin",
+        "Vasküler Sağlık"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Menopoz sonrası kadınlarda nitrik oksit öncüleri (L-sitrülin vb.) vasküler fonksiyonu anlamlı düzeyde artırır mı?",
+      "flashcard_a": "Mevcut meta-analiz bulgularına göre akış aracılı dilatasyon (FMD) üzerinde anlamlı bir iyileşme saptanmamıştır (p > 0.05).",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.cgh.2026.11.008",
+      "source": "PubMed",
+      "title": "Dietary Interventions for the Treatment of Inflammatory Bowel Diseases: A 2026 Updated Systematic Review and Meta-analysis",
+      "title_tr": "İnflamatuar Bağırsak Hastalıklarının Tedavisinde Diyet Müdahaleleri: 2026 Güncel Sistematik Derleme ve Meta-Analiz",
+      "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160507/",
+      "doi": "10.1016/j.cgh.2026.11.008",
+      "pmid": "43160507",
+      "pmcid": "",
+      "authors": [
+        "Limketkai BN",
+        "Figlin N",
+        "Shah ND",
+        "Hai JH",
+        "Park S"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "IM"
+      ],
+      "evidence_score": 6.9,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "İnflamatuar bağırsak hastalığı (Crohn ve Ülseratif Kolit) tanısı alan ve prospektif kontrollü diyet çalışmalarına katılan bireyler (95 çalışma, 66 meta-analiz)",
+      "intervention": "Remisyonun indüklenmesi ve idamesi için katı gıda bazlı diyet müdahaleleri (Örn. Crohn hastalığı için CDED gibi)",
+      "key_finding": "Crohn hastalığı gibi durumlarda belirli diyet yaklaşımlarının (örn. Crohn Hastalığı Diyeti - Medite) klinik remisyon ve inflamasyon belirteçleri üzerine etkileri 95 çalışmanın incelenmesiyle ortaya konmuştur.",
+      "clinical_takeaway": "İnflamatuar bağırsak hastalıklarında, enteral beslenme dışındaki katı gıda diyetleri (örn. özel dışlama diyetleri) remisyon sürecini desteklemede önemli bir medikal beslenme tedavisidir.",
+      "limitations": "",
+      "tags": [
+        "İBH",
+        "Crohn",
+        "Ülseratif Kolit",
+        "Diyet Tedavisi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "İnflamatuar bağırsak hastalıklarında diyet tedavisinde enteral beslenme tek alternatif midir?",
+      "flashcard_a": "Hayır, güncel kanıtlar katı gıda içeren özel diyet müdahalelerinin de (örn. Crohn hastalığı diyetleri) remisyon ve idamede kullanılabildiğini göstermektedir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.20945/2359-4292-2026-0143",
+      "source": "Europe PMC",
+      "title": "Methodological quality of systematic reviews on glucagon-like peptide-1 receptor agonists for overweight or obesity management in non-diabetic adults: overview of systematic reviews",
+      "title_tr": "Diyabetik Olmayan Yetişkinlerde Aşırı Kilolu veya Obezite Yönetimi İçin GLP-1 Reseptör Agonistleri Üzerine Sistematik Derlemelerin Metodolojik Kalitesi",
+      "journal": "Archives of endocrinology and metabolism",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158394/",
+      "doi": "10.20945/2359-4292-2026-0143",
+      "pmid": "43158394",
+      "pmcid": "PMC13847507",
+      "authors": [
+        "Albertini LN",
+        "Aguiar BDP",
+        "Rossi G",
+        "Lopes GCM",
+        "Onuki MEO"
+      ],
+      "publication_types": [
+        "research-article",
+        "Systematic Review",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Şemsiye Derleme",
+      "population": "Diyabetik olmayan aşırı kilolu veya obez yetişkinler",
+      "intervention": "GLP-1 reseptör agonistleri (GLP-1 RA) kullanımı",
+      "key_finding": "İncelenen sistematik derlemelerin %78.6'sı kritik düzeyde düşük kaliteli bulunmuş olmakla birlikte, genel olarak vücut ağırlığı, BMI ve bel çevresinde tutarlı azalma ile kardiyometabolik iyileşmeler rapor edilmiştir.",
+      "clinical_takeaway": "GLP-1RA kullanan danışanlarda obezite yönetiminde kilo kaybı sağlanırken, yetersiz besin alımı ve kas kaybını önlemek için yüksek proteinli klinik beslenme planı şarttır.",
+      "limitations": "Dahil edilen 14 sistematik derlemenin büyük kısmının metodolojik kalitesi düşüktür.",
+      "tags": [
+        "GLP-1",
+        "Obezite",
+        "Kilo Yönetimi",
+        "Metabolik Sağlık"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "GLP-1 reseptör agonisti kullanan obezite danışanlarında beslenme planında en kritik odak noktası nedir?",
+      "flashcard_a": "İştah baskılanmasına bağlı yetersiz kalori alımında yeterli protein tüketimi sağlanarak yağsız vücut kütlesinin (kas) korunmasıdır.",
+      "audio_url": "./assets/audio/study_c0739c417d66.mp3",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1136/dtb.2026.000025",
+      "source": "PubMed",
+      "title": "Upadacitinib in paediatric inflammatory bowel disease: evidence base, safety and clinical position",
+      "title_tr": "Pediatrik İnflamatuar Bağırsak Hastalığında Upadacitinib: Kanıt Tabanı, Güvenilirlik ve Klinik Konum",
+      "journal": "Drug and therapeutics bulletin",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160801/",
+      "doi": "10.1136/dtb.2026.000025",
+      "pmid": "43160801",
+      "pmcid": "",
+      "authors": [
+        "Green Z",
+        "Beattie RM"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 1.8,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Pediatrik inflamatuar bağırsak hastalığı (pİBH) olan çocuklar ve gençler",
+      "intervention": "Upadacitinib (oral selektif JAK1 inhibitörü) kullanımı",
+      "key_finding": "Yetişkinlerde onaylı olan upadacitinibin, dirençli pİBH vakalarında çocuklarda giderek daha fazla endikasyon dışı kullanıldığı ve retrospektif veriler sunduğu görülmüştür.",
+      "clinical_takeaway": "Pediatrik IBD vakalarında medikal tedavilerin yanı sıra gastrointestinal toleransa uygun, remisyon dönemini destekleyen tıbbi beslenme tedavisi komplikasyonları azaltır.",
+      "limitations": "Çocuklardaki kanıtlar çoğunlukla retrospektif gerçek dünya kohortlarına dayanmaktadır.",
+      "tags": [
+        "İnflamatuar Bağırsak Hastalı",
+        "Pediatrik Beslenme",
+        "JAK İnhibitörü",
+        "İBS/İBH"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Pediatrik IBD hastalarında dirençli vakalarda kullanılan yenilikçi medikal ajanlar beslenme yönetimini nasıl etkiler?",
+      "flashcard_a": "Medikal tedavi immün yanıtı baskılarken, diyetisyen remisyonun sürdürülmesi ve büyüme geriliğinin önlenmesi için bireyselleştirilmiş enteral/oral beslenme protokolü uygulamalıdır.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -800,6 +1019,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.jjcc.2026.12.001",
+      "source": "PubMed",
+      "title": "Intravenous Iron initiated during hospitalization for acute heart failure: A systematic review and Meta-analysis of randomized evidence",
+      "title_tr": "Akut Kalp Yetersizliği Hastaneye Yatışı Sırasında Başlatılan İntravenöz Demir Tedavisi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Journal of cardiology",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160377/",
+      "doi": "10.1016/j.jjcc.2026.12.001",
+      "pmid": "43160377",
+      "pmcid": "",
+      "authors": [
+        "Sekii R",
+        "Al Asadi H",
+        "Hiruma Y",
+        "Mahajan P",
+        "Wiley J"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Akut kalp yetersizliği nedeniyle hastaneye yatırılan ve analiz edilen toplam 1420 katılımcı",
+      "intervention": "Akut kalp yetersizliği hastane yatışı sırasında intravenöz demir tedavisi başlatılması",
+      "key_finding": "Akut kalp yetersizliği yatışı sırasında intravenöz demir tedavisinin başlatıldığı 4 randomize çalışma ve 1 alt grup analizi (n = 1420) incelenmiştir.",
+      "clinical_takeaway": "Kalp yetersizliği hastalarında demir eksikliğinin akut dönemde (hastaneye yatışta) intravenöz yolla yönetilmesi, klinik sonuçların iyileştirilmesinde kritik bir müdahale penceresidir.",
+      "limitations": "PROSPERO kaydı mevcuttur.",
+      "tags": [
+        "Demir Eksikliği",
+        "İntravenöz Demir",
+        "Kalp Yetersizliği",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Akut kalp yetersizliği hastalarında intravenöz demir tedavisi hangi aşamada optimize edilebilir?",
+      "flashcard_a": "Hastaneye yatış süreci, intravenöz demir tedavisinin başlatılması ve klinik optimizasyon için kritik bir pencere sunar.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.5409/wjcp.121115",
       "source": "Europe PMC",
       "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
@@ -841,6 +1103,48 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.puhe.2026.106587",
+      "source": "PubMed",
+      "title": "Urbanisation and nutrition transition in low- and middle-income countries: A systematic review",
+      "title_tr": "Düşük ve Orta Gelirli Ülkelerde Kentleşme ve Beslenme Geçişi: Sistematik Derleme",
+      "journal": "Public health",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160060/",
+      "doi": "10.1016/j.puhe.2026.106587",
+      "pmid": "43160060",
+      "pmcid": "",
+      "authors": [
+        "Joshi S",
+        "Beyera GK"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "IM"
+      ],
+      "evidence_score": 6.4,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Düşük ve orta gelirli ülkelerdeki kentsel nüfus grupları (388 taranan kayıt)",
+      "intervention": "Kentleşmenin diyet çeşitliliği, ultra işlenmiş gıda tüketimi ve beslenme geçişi üzerindeki etkileri",
+      "key_finding": "Kentleşme, artan diyet çeşitliliği ile birlikte ultra işlenmiş gıda tüketiminde artışa yol açarak obezite ve bulaşıcı olmayan hastalık riskini artırmaktadır.",
+      "clinical_takeaway": "Toplum sağlığı ve poliklinik beslenmesinde, ultra işlenmiş gıda alımının azaltılması ve işlenmemiş gıdalara yönelimin teşvik edilmesi metabolik riskleri yönetmede hayati önem taşır.",
+      "limitations": "",
+      "tags": [
+        "Kentleşme",
+        "Beslenme Geçişi",
+        "Ultra İşlenmiş Gıda",
+        "Obezite"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Düşük ve orta gelirli ülkelerde kentleşme süreci beslenme alışkanlıklarını nasıl etkiler?",
+      "flashcard_a": "Diyet çeşitliliğini artırmakla birlikte ultra işlenmiş gıda tüketimini artırarak obezite ve kronik hastalık riskini yükseltir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1002/ncp.70208",
       "source": "PubMed",
       "title": "Impact of refeeding syndrome on adult patients' outcomes: A systematic review and meta-analysis",
@@ -877,6 +1181,48 @@
       "client_relevance_score": 6,
       "flashcard_q": "Uzun süreli açlık sonrası beslenmeye başlarken en büyük risk nedir?",
       "flashcard_a": "Potansiyel olarak yaşamı tehdit eden metabolik komplikasyonlar içeren yeniden beslenme sendromudur (RFS); bu nedenle kademeli beslenme şarttır.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/17437199.2026.2774780",
+      "source": "Europe PMC",
+      "title": "Men eat meat, women eat sweet? A systematic review on eating- and food-related gender associations",
+      "title_tr": "Erkekler Et Yer, Kadınlar Tatlı Yer mi? Yeme ve Gıda ile İlgili Cinsiyet Algıları Üzerine Sistematik Derleme",
+      "journal": "Health psychology review",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156960/",
+      "doi": "10.1080/17437199.2026.2774780",
+      "pmid": "43156960",
+      "pmcid": "",
+      "authors": [
+        "Effert A",
+        "Stoll M",
+        "Sproesser G"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Yeme ve gıda ile ilgili cinsiyet algısı çalışmalarına katılan bireyler",
+      "intervention": "Gıda ve beslenme ile ilgili cinsiyet/toplumsal cinsiyet derlemelerinin nitel sentezi",
+      "key_finding": "146 makale ve 192 çalışmanın incelendiği derlemede; et, sağlıksız beslenme ve beslenmeye ilgisizlik maskülen olarak algılanırken; vejetaryenlik, sağlıklı beslenme ve diyet yapma feminen olarak ilişkilendirilmiştir.",
+      "clinical_takeaway": "Danışanların beslenme alışkanlıklarını yönlendirirken kültürel ve toplumsal cinsiyet temelli gıda algılarının danışmanlık sürecinde göz önünde bulundurulması uyumu artırabilir.",
+      "limitations": "Çalışmaların metodolojik çeşitliliği nedeniyle anlatısal (nitel) sentez yapılmıştır.",
+      "tags": [
+        "Cinsiyet Algısı",
+        "Beslenme Davranışı",
+        "Et Tüketimi",
+        "Sağlıklı Beslenme"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Danışanların gıda tercihleri cinsiyet rollerinden etkilenir mi?",
+      "flashcard_a": "Evet, literatür et tüketimi ve sağlıksız beslenmenin daha maskülen, sağlıklı gıda ve diyet yapmanın ise feminen algılandığını göstermektedir.",
       "audio_url": "",
       "importance_score": 6,
       "prompt_version": "v2.1",
@@ -964,6 +1310,179 @@
       "flashcard_a": "Yapılan meta-analizler, probiyotik takviyesinin temel otizm semptom şiddetini orta düzeyde anlamlı şekilde azalttığını göstermektedir (p < 0.05).",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12944-026-03144-5",
+      "source": "Europe PMC",
+      "title": "Influence of nutritionally relevant carbohydrates on ketogenic effect induced by caprylic acid (C8:0) in humans: a randomized controlled double-blind single-center study in healthy adults (C8arbo II)",
+      "title_tr": "Beslenme Açısından Önemli Karbonhidratların Kaprilik Asit (C8:0) ile İndüklenen Ketojenik Etki Üzerindeki Etkisi",
+      "journal": "Lipids in health and disease",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161878/",
+      "doi": "10.1186/s12944-026-03144-5",
+      "pmid": "43161878",
+      "pmcid": "",
+      "authors": [
+        "Frenser M",
+        "Fobker M",
+        "Feuerborn RA",
+        "Marquardt T",
+        "Fischer T"
+      ],
+      "publication_types": [
+        "IM",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "12 sağlıklı genç katılımcı (yaş ortalaması 22.3 ± 2.7 yıl)",
+      "intervention": "Gece açlığı sonrası su bazlı içecekle birlikte 0.3 g/kg vücut ağırlığı C8-MCT ve tek bir karbonhidrat türü (glikoz, fruktoz, galaktoz, sükroz veya mısır nişastası) alımı",
+      "key_finding": "Karbonhidrat alımının MCT kaynaklı ketogenezi baskıladığı bilinmektedir; farklı karbonhidrat türlerinin C8-MCT kaynaklı plazma beta-hidroksibütirat (βHB) ve insülin yanıtları üzerine etkileri incelenmiştir.",
+      "clinical_takeaway": "Ketojenik diyet veya keton takviyesi uygulayan danışanlarda eşlik eden karbonhidrat kaynağının türü, ketozis düzeyini doğrudan etkileyebilir.",
+      "limitations": "Çalışmanın küçük bir örneklemle (n=12) ve yalnızca sağlıklı genç bireylerde yapılmış olması genellenebilirliği kısıtlamaktadır.",
+      "tags": [
+        "MCT",
+        "Ketojenik Diyet",
+        "Karbonhidrat",
+        "Beta-hidroksibütirat"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "MCT (Orta Zincirli Trigliserit) takviyeleri ile birlikte karbonhidrat tüketimi ketozisi nasıl etkiler?",
+      "flashcard_a": "Karbonhidrat alımı, MCT'lerin uyardığı keton vücut (beta-hidroksibütirat) üretimini güçlü bir şekilde baskılar.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/14651858.cd016395",
+      "source": "Europe PMC",
+      "title": "Interventions to treat obesity or insulin resistance during progestin therapy for the primary management of atypical hyperplasia and endometrial cancer",
+      "title_tr": "Atipik Hiperplazi ve Endometrial Kanser İçin Progestin Tedavisi Sırasında Obezite veya İnsülin Direncinin Tedavisine Yönelik Girişimler",
+      "journal": "The Cochrane database of systematic reviews",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152425/",
+      "doi": "10.1002/14651858.cd016395",
+      "pmid": "43152425",
+      "pmcid": "PMC13845957",
+      "authors": [
+        "Baker-Rand H",
+        "Clarke H",
+        "Sivalingam V",
+        "Kitson S",
+        "Davidson EJ"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "systematic-review",
+        "Journal Article"
+      ],
+      "evidence_score": 10.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Cochrane Derlemesi",
+      "population": "Atipik endometrial hiperplazi ve erken evre endometrial kanser tanısı alıp progestin tedavisi gören bireyler",
+      "intervention": "Kilo kaybını sağlamaya veya insülin direncini iyileştirmeye yönelik beslenme ve yaşam tarzı girişimleri",
+      "key_finding": "Bu çalışma bir Cochrane derleme protokolü olup, progestin tedavisi alan hastalarda obezite ve insülin direncini azaltmaya yönelik müdahalelerin etkinliği ve güvenliğini değerlendirmeyi amaçlamaktadır; henüz sonuç verisi bulunmamaktadır.",
+      "clinical_takeaway": "Progestin tedavisi alan jinekolojik kanser hastalarında kilo yönetimi ve insülin direncinin takibi klinik diyetisyenlik görüşmelerinde önem taşımaktadır, ancak güncel protokolün sonuçları beklenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Endometrial Kanser",
+        "İnsülin Direnci",
+        "Progestin",
+        "Obezite"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Progestin tedavisi gören endometrial hiperplazi hastalarında beslenme yaklaşımı neden önemlidir?",
+      "flashcard_a": "Obezite ve insülin direnci bu hasta grubunda tedavi başarısını etkileyebileceğinden, kilo yönetimi ve insülin duyarlılığını artırıcı tıbbi beslenme tedavisi büyük önem taşır.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/nutrit/nuag173",
+      "source": "PubMed",
+      "title": "Excreted Energy Losses in Healthy Adults: A Systematic Review and Meta-Analysis",
+      "title_tr": "Sağlıklı Yetişkinlerde Atık Enerji Kayıpları: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Nutrition reviews",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153204/",
+      "doi": "10.1093/nutrit/nuag173",
+      "pmid": "43153204",
+      "pmcid": "",
+      "authors": [
+        "Chapman CE",
+        "Irwin C",
+        "Cox AJ",
+        "Desbrow B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 9.6,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Sağlıklı yetişkin bireyler",
+      "intervention": "Oksijen bombası kalorimetrisi ile dışkı (FE), idrar (UE) ve toplam atık enerji (TE) kayıplarının ölçülmesi ve değerlendirilmesi",
+      "key_finding": "Metabolize edilebilir enerji (ME) hesaplamalarının temelini oluşturan atık enerji kayıplarının (dışkı, idrar) literatürde değişkenlik gösterdiği saptanmıştır.",
+      "clinical_takeaway": "Danışanların enerji dengesi ve bazal metabolizma hesaplamalarında atık enerji kayıplarındaki bireysel biyolojik ve diyetsel değişkenlikler göz önünde bulundurulmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Enerji Dengesi",
+        "Metabolizma",
+        "Kalorimetri",
+        "Besin Ögeleri"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "Metabolize edilebilir enerji hesaplanırken hangi enerji kayıpları hesaba katılır?",
+      "flashcard_a": "Brüt enerji alımından dışkı, idrar ve diğer minör yollarla kaybedilen atık enerjiler çıkarılarak metabolize edilebilir enerji elde edilir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s13304-026-03018-6",
+      "source": "Europe PMC",
+      "title": "Postoperative pain and analgesic outcomes after early feeding or nutrition-containing enhanced recovery pathways in emergency abdominal surgery: a systematic review",
+      "title_tr": "Acil Batın Cerrahisinde Erken Beslenme veya ERAS Protokollerinin Postoperatif Ağrı ve Analjezik Sonuçlarına Etkisi",
+      "journal": "Updates in surgery",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153073/",
+      "doi": "10.1007/s13304-026-03018-6",
+      "pmid": "43153073",
+      "pmcid": "",
+      "authors": [
+        "Raj K J",
+        "Manzoor M"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Acil batın cerrahisi geçiren yetişkin hastalar",
+      "intervention": "Erken oral/enteral beslenme ve erken beslenme içeren ERAS (Cerrahi Sonrası İyileşme) protokolleri ile gecikmiş beslenme veya konvansiyonel bakımın karşılaştırılması",
+      "key_finding": "Acil batın cerrahisinde erken beslenme ve ERAS protokollerinin uygulanmasının postoperatif sonuçlar üzerindeki karşılaştırmalı kanıtları derlenmiştir; ancak erken beslenmenin ağrı üzerindeki izole katkısı diğer opioid tasarruflu uygulamalar nedeniyle belirsizliğini korumaktadır.",
+      "clinical_takeaway": "Cerrahi sonrası erken beslenme bağırsak fonksiyonlarının geri dönüşünü hızlandırmak için standart bir klinik uygulama olsa da, analjezik sonuçlar üzerindeki doğrudan etkisi diğer bakım bileşenleriyle birlikte değerlendirilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Cerrahi Beslenme",
+        "ERAS",
+        "Enteral Beslenme",
+        "Postoperatif Bakım"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Acil batın cerrahisi sonrasında erken enteral beslenmenin temel amacı nedir?",
+      "flashcard_a": "Bağırsak hareketliliğini erken dönemde desteklemek, gastrointestinal fonksiyonların iyileşmesini hızlandırmak ve hastanın klinik iyileşme sürecine katkıda bulunmaktır.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -7857,7 +8376,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Direnç antrenmanı ile birlikte kullanılan kreatin takviyesi vücut kompozisyonunu nasıl etkiler?",
       "flashcard_a": "Kreatin takviyesi, direnç antrenmanı ile birleştirildiğinde üst ve alt vücut kas kuvvetini artırır ve yağsız vücut kütlesinin (kas kütlesi) gelişimini optimize eder.",
-      "audio_url": "./assets/audio/study_5a583955a266.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
