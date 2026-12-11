@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-10T20:47:17.129117+00:00",
-    "total_scanned": 229,
+    "updated_at": "2026-12-11T21:52:43.821378+00:00",
+    "total_scanned": 240,
     "by_source": {
       "ScienceDirect": 10,
-      "Europe PMC": 65,
-      "PubMed": 154
+      "Europe PMC": 69,
+      "PubMed": 161
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -714,6 +714,134 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/14651858.cd016378",
+      "source": "PubMed",
+      "title": "Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population",
+      "title_tr": "Genel Popülasyonda Obeziteyi ve İlişkili Metabolik Sonuçları Önlemek İçin Ultra İşlenmiş Gıda Vergilendirmesi (Cochrane Protokolü)",
+      "journal": "The Cochrane database of systematic reviews",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170466/",
+      "doi": "10.1002/14651858.cd016378",
+      "pmid": "43170466",
+      "pmcid": "",
+      "authors": [
+        "Centeno-Tablante E",
+        "Balaciano G",
+        "Sanguine V",
+        "Mena A",
+        "Muniz N"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Cochrane Derlemesi",
+      "population": "Genel popülasyon",
+      "intervention": "Ultra işlenmiş gıdalara (UİG) yönelik vergilendirme politikaları ve tüketim/obezite üzerindeki etkileri",
+      "key_finding": "Bu makale bir Cochrane derleme protokolüdür; henüz nihai müdahale verisi veya p-değeri içermemektedir.",
+      "clinical_takeaway": "Ultra işlenmiş gıdaların vergilendirilmesinin tüketimi azaltma ve obeziteyi önleme potansiyeli gelecekteki Cochrane raporlarıyla netleşecektir.",
+      "limitations": "",
+      "tags": [
+        "Ultra İşlenmiş Gıda",
+        "Obezite",
+        "Halk Sağlığı",
+        "Vergilendirme"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Ultra işlenmiş gıda vergilerinin temel halk sağlığı hedefi nedir?",
+      "flashcard_a": "Tüketimi azaltmak, obeziteyi ve ilişkili metabolik sonuçları önlemektir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.diabres.2026.113725",
+      "source": "Europe PMC",
+      "title": "Dose-dependent effects of mindfulness-based mind-body interventions on NF-κB-mediated insulin resistance and inflammation in type 2 diabetes: a systematic review and bayesian network meta-analysis",
+      "title_tr": "Tip 2 Diyabette Farkındalık Temelli Zihin-Beden Girişimlerinin NF-κB Aracılı İnsülin Direnci ve Enflamasyon Üzerindeki Doza Bağımlı Etkileri: Ağ Meta-Analizi",
+      "journal": "Diabetes research and clinical practice",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166683/",
+      "doi": "10.1016/j.diabres.2026.113725",
+      "pmid": "43166683",
+      "pmcid": "",
+      "authors": [
+        "Zhu SQ",
+        "Wang H"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Tip 2 diyabet hastaları (63 çalışma)",
+      "intervention": "Yoga, tai chi ve qigong gibi farkındalık temelli zihin-beden girişimleri",
+      "key_finding": "Standart bakıma kıyasla yoganın açlık insülinini düşürmede en büyük etkiye sahip olduğu (MD = -4.2, %95 CrI = -8.2 ila -0.32), qigong'un ise insülin direnci için en belirgin iyileşmeyi sağladığı (MD = -2.8, %95 CrI = -4.2 ila -1.4) gösterilmiştir.",
+      "clinical_takeaway": "Tip 2 diyabet danışanlarında tıbbi beslenme tedavisinin yanında yoga ve qigong gibi zihin-beden pratiklerinin eklenmesi insülin direnci yönetimini destekleyebilir.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "İnsülin Direnci",
+        "Yoga",
+        "Enflamasyon"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Tip 2 diyabette açlık insülinini düşürmede hangi zihin-beden müdahalesi en yüksek etkiyi göstermiştir?",
+      "flashcard_a": "Standart bakıma kıyasla yoga, açlık insülin düzeylerini düşürmede en büyük etkiyi göstermiştir (MD = -4.2).",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1097/sle.0000000000001530",
+      "source": "Europe PMC",
+      "title": "Lightening the Load: Glucagon-like Peptide-1 Therapy and Outcomes After Hernia Repair: A Systematic Review",
+      "title_tr": "Glukagon Benzeri Peptid-1 Tedavisi ve Fıtık Onarımı Sonrası Sonuçlar: Sistematik Derleme",
+      "journal": "Surgical laparoscopy, endoscopy & percutaneous techniques",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164603/",
+      "doi": "10.1097/sle.0000000000001530",
+      "pmid": "43164603",
+      "pmcid": "",
+      "authors": [
+        "Collaco BG",
+        "Morais MC",
+        "Eguchi M",
+        "Nogueira R",
+        "Malcher F"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Preoperatif GLP-1 RA kullanan erişkin karın veya kasık fıtığı onarımı hastaları (192 hasta, 3 çalışma)",
+      "intervention": "Preoperatif GLP-1 reseptör agonisti (GLP-1 RA) tedavisi (%72 semaglutid, tedavi süresi 6.3 - 8.2 ay)",
+      "key_finding": "GLP-1 tedavisi, klinik olarak anlamlı preoperatif BKI düşüşü ile ilişki bulunmuştur.",
+      "clinical_takeaway": "Bariatrik ve genel cerrahi öncesi GLP-1 RA kullanan danışanlarda preoperatif kilo kaybı cerrahi optimizasyona anlamlı katkı sağlar.",
+      "limitations": "",
+      "tags": [
+        "GLP-1",
+        "Semaglutid",
+        "Preoperatif Kilo Kaybı",
+        "Cerrahi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Cerrahi öncesi GLP-1 RA kullanımı fıtık onarımı hastalarında ne tür bir etki sağlamıştır?",
+      "flashcard_a": "Klinik olarak anlamlı preoperatif BKI (vücut kitle indeksi) düşüşü ile ilişkilendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/eschf/xvag308",
       "source": "PubMed",
       "title": "Efficacy of a low-energy diet for improving functional status in obesity-related HFpEF: a randomised controlled trial",
@@ -1062,6 +1190,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.gassur.2026.102702",
+      "source": "Europe PMC",
+      "title": "Is Hiatal Hernia Repair During Laparoscopic Sleeve Gastrectomy Superior to Sleeve Gastrectomy Alone? A Systematic Review and Meta-Analysis of Randomized controlled Trials with Short Term Results",
+      "title_tr": "Laparoskopik Sleeve Gastrektomi Sırasında Hiatal Herni Onarımı, Sadece Sleeve Gastrektomiye Üstün mü? Kısa Dönem Sonuçlu RKÇ'lerin Sistematik Derleme ve Meta-Analizi",
+      "journal": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract",
+      "published_date": "2026-12-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160374/",
+      "doi": "10.1016/j.gassur.2026.102702",
+      "pmid": "43160374",
+      "pmcid": "",
+      "authors": [
+        "Mohamed MS",
+        "Youssef MG",
+        "El-Gendy MMA",
+        "Roshdy R",
+        "Alkarghali AF"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Laparoskopik sleeve gastrektomi (tüp mide) uygulanan hastalar (3 RKÇ)",
+      "intervention": "Eş zamanlı hiatal herni onarımı (HHR) + tüp mide vs. sadece tüp mide",
+      "key_finding": "Çalışma, tüp mide ameliyatına eklenen hiatal herni onarımının postoperatif reflü (GERD) semptomları ve perioperatif sonuçlar üzerindeki etkilerini karşılaştırmıştır.",
+      "clinical_takeaway": "Bariatrik cerrahi (tüp mide) geçiren ve eşlik eden reflü/hiatal herni riski taşıyan danışanların cerrahi planlamasında multidisipliner yaklaşım önem taşır.",
+      "limitations": "",
+      "tags": [
+        "Tüp Mide",
+        "Bariatrik Cerrahi",
+        "Hiatal Herni",
+        "GERD"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Tüp mide cerrahisinde eş zamanlı hiatal herni onarımı hangi postoperatif riski azaltmak için önerilmektedir?",
+      "flashcard_a": "Gastroözofageal reflü hastalığı (GERD) semptomlarını ve riskini ortadan kaldırmak için önerilmektedir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.5409/wjcp.121115",
       "source": "Europe PMC",
       "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
@@ -1308,6 +1480,50 @@
       "client_relevance_score": 8,
       "flashcard_q": "Otizm spektrum bozukluğunda probiyotik kullanımı semptomları nasıl etkiler?",
       "flashcard_a": "Yapılan meta-analizler, probiyotik takviyesinin temel otizm semptom şiddetini orta düzeyde anlamlı şekilde azalttığını göstermektedir (p < 0.05).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/fsn3.72595",
+      "source": "Europe PMC",
+      "title": "The Efficacy of Dietary Supplements in Treating Rheumatoid Arthritis: A Systematic Review and Network Meta-Analysis",
+      "title_tr": "Romatoid Artrit Tedavisinde Diyet Takviyelerinin Etkinliği: Sistematik Derleme ve Ağ Meta-Analizi",
+      "journal": "Food science & nutrition",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43163050/",
+      "doi": "10.1002/fsn3.72595",
+      "pmid": "43163050",
+      "pmcid": "",
+      "authors": [
+        "Yan S",
+        "Feng J",
+        "Li C",
+        "Zhang H",
+        "Jia W"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Romatoid artrit tanısı almış toplam 1894 hasta",
+      "intervention": "Konvansiyonel tedaviye ek olarak verilen çeşitli diyet takviyeleri ve bitki ekstraktları",
+      "key_finding": "Bitki ekstraktları, konvansiyonel tedaviye kıyasla C-reaktif protein (CRP) düzeylerinde anlamlı düşüş (MD = -4.65 mg/L, %95 GA [-6.71, -2.59]) ve eritrosit sedimantasyon hızında (ESR) azalma (MD = -26.62 mm/h, %95 GA [-51.58, -1.66]) sağlamıştır.",
+      "clinical_takeaway": "Romatoid artritli danışanlarda inflamasyonu baskılamak için kanıta dayalı bitkisel takviyeler konvansiyonel tedaviye destek olarak düşünülebilir.",
+      "limitations": "",
+      "tags": [
+        "Romatoid Artrit",
+        "Anti-Enflamatuar Beslenme",
+        "Diyet Takviyeleri",
+        "CRP"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Romatoid artrit hastalarında bitkisel ekstrakt takviyeleri inflamatuar belirteçleri nasıl etkiler?",
+      "flashcard_a": "Bitki ekstraktları konvansiyonel tedaviye kıyasla CRP ve ESR değerlerinde istatistiksel olarak anlamlı düşüşler sağlayarak inflamasyonu azaltmaya yardımcı olur.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -2619,6 +2835,47 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1159/000552625",
+      "source": "PubMed",
+      "title": "The Role of Dietary Supplements in the Management of Endometriosis-Related Symptoms: Current Evidence Based on a Systematic Review of Randomized Controlled Trials",
+      "title_tr": "Endometriozis İlişkili Semptomların Yönetiminde Diyet Takviyelerinin Rolü: Sistematik Derleme",
+      "journal": "Gynecologic and obstetric investigation",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159771/",
+      "doi": "10.1159/000552625",
+      "pmid": "43159771",
+      "pmcid": "",
+      "authors": [
+        "Kırcalı-Haznedar N",
+        "Yıldız-Kopuz TN"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Endometriozis tanısı konmuş ve randomize kontrollü çalışmalara katılmış bireyler",
+      "intervention": "Endometriozis semptomlarına yönelik beslenme destekleri ve diyet takviyeleri",
+      "key_finding": "Derleme, beslenme bazlı destekleyici stratejilerin endometriozise bağlı pelvik ağrı ve dismenore semptomlarının hafifletilmesinde potansiyel rolünü 11 randomize kontrollü çalışma üzerinden incelemiştir.",
+      "clinical_takeaway": "Endometriozis ve şiddetli adet sancısı yaşayan kadın danışanlarda anti-enflamatuar diyet yaklaşımları ve hedefe yönelik takviyeler yaşam kalitesini artırmak için kullanılabilir.",
+      "limitations": "",
+      "tags": [
+        "Endometriozis",
+        "Kadın Sağlığı",
+        "Dismenore",
+        "Anti-Enflamatuar"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Endometriozis semptomları olan danışanlarda diyet takviyeleri neden tercih edilmektedir?",
+      "flashcard_a": "Mevcut tıbbi ve cerrahi tedavilerin yan etkileri ve kısıtlılıkları nedeniyle, beslenme temelli takviyeler pelvik ağrı ve enflamasyonu yönetmede destekleyici bir strateji sunar.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00210-026-06091-1",
       "source": "Europe PMC",
       "title": "Effects of dapagliflozin versus metformin on fibroscan-derived steatosis, liver stiffness, and metabolic parameters in MASLD: A single-centre open-label randomized controlled trial",
@@ -3504,6 +3761,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1001/jamanetworkopen.2026.47723",
+      "source": "PubMed",
+      "title": "Early Childhood Vitamin D Supplementation and Long-Term Growth and Bone Development: A Randomized Clinical Trial",
+      "title_tr": "Erken Çocukluk Döneminde D Vitamini Takviyesi ve Uzun Vadeli Büyüme ve Kemik Gelişimi: Randomize Klinik Çalışma",
+      "journal": "JAMA network open",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153224/",
+      "doi": "10.1001/jamanetworkopen.2026.47723",
+      "pmid": "43153224",
+      "pmcid": "PMC13849394",
+      "authors": [
+        "Hauta-Alus HH",
+        "Valkama SM",
+        "Rosendahl J",
+        "Enlund-Cerullo M",
+        "Mäkitie O"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 8.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "6 ila 8 yaş aralığındaki sağlıklı çocuklar (ilk 2 yılda D vitamini alan bebeklerin takibi)",
+      "intervention": "Yaşamın ilk 2 yılında standart dozdan yüksek D3 vitamini takviyesi",
+      "key_finding": "Çalışma, erken çocukluk dönemindeki yüksek doz D vitamini takviyesinin 6-8 yaşlarındaki çocukların büyüme ve kemik parametreleri üzerindeki uzun vadeli etkilerini incelemiştir.",
+      "clinical_takeaway": "Çocukluk döneminde yeterli D vitamini alımı kemik sağlığı ve büyüme optimizasyonu için temel teşkil eder; anne ve çocuk beslenmesi danışmanlığında D vitamini takibine dikkat edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "Kemik Sağlığı",
+        "Pediatrik Beslenme",
+        "Büyüme"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Bebeklik ve erken çocukluk döneminde yüksek doz D vitamini takviyesinin odak noktası nedir?",
+      "flashcard_a": "Çocukların uzun vadeli büyüme parametrelerini ve optimal kemik sağlığını desteklemektir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/15502783.2026.2769222",
       "source": "PubMed",
       "title": "Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty",
@@ -3767,6 +4068,95 @@
       "flashcard_a": "Haftada 4 gün, %90 V̇O2peak yoğunluğunda 4:3 çalışma-dinlenme oranlarıyla uygulanmıştır.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.6133/apjcn.202612_35(6).0007",
+      "source": "PubMed",
+      "title": "Moderate- vs. high-carbohydrate diets on glucose metabolism and insulin sensitivity during weight maintenance in overweight Indian adults: A pilot randomized parallel group trial",
+      "title_tr": "Kilo Koruma Döneminde Orta ve Yüksek Karbonhidratlı Diyetlerin Glikoz Metabolizması ve İnsülin Duyarlılığına Etkileri: Pilot Randomize Paralel Grup Çalışması",
+      "journal": "Asia Pacific journal of clinical nutrition",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162017/",
+      "doi": "10.6133/apjcn.202612_35(6).0007",
+      "pmid": "43162017",
+      "pmcid": "",
+      "authors": [
+        "Sharieff S",
+        "Paul G",
+        "Ghosh S",
+        "Bantwal G",
+        "Ayyar V"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "BMI 25-32 kg/m² olan, %85'i kadın 40 aşırı kilolu yetişkin",
+      "intervention": "12 haftalık enerji kısıtlı kilo kaybı fazı ardından 12 hafta boyunca %40 orta karbonhidrat (MC) veya %60 yüksek karbonhidrat (HC) içeren kilo koruma diyetleri",
+      "key_finding": "Çalışmayı tamamlayan 19 katılımcı ile yürütülen bu pilot çalışmada, gruplar arası glikoz metabolizması ve insülin duyarlılığı bulgularının istatistiksel sonuçları kısıtlı örneklem nedeniyle tam raporda detaylandırılmıştır.",
+      "clinical_takeaway": "Poliklinik danışanlarınızda kilo koruma sürecinde karbonhidrat oranını bireyselleştirirken, küçük örneklemli pilot çalışmaların genellenemeyeceğini unutmayın.",
+      "limitations": "Çalışmanın küçük örneklem boyutu (19 tamamlama) ve pilot tasarım olması nedeniyle bulgular sınırlıdır.",
+      "tags": [
+        "Karbonhidrat",
+        "İnsülin Direnci",
+        "Kilo Koruma",
+        "Obezite"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Aşırı kilolu bireylerde kilo koruma döneminde karbonhidrat miktarı glikoz metabolizmasını nasıl etkiler?",
+      "flashcard_a": "Orta (%40) ve yüksek (%60) karbonhidratlı diyetlerin karşılaştırıldığı pilot çalışmalarda, bireyselleştirilmiş kalori ve makro dağılımı metabolik yanıtta belirleyicidir ancak daha büyük ölçekli verilere ihtiyaç vardır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1001/jamanetworkopen.2026.47517",
+      "source": "PubMed",
+      "title": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial",
+      "title_tr": "Meme Kanseri Stersinden Sonra Yaşam Tarzı Müdahalesinin Vücut Kompozisyonuna Etkisi: PREDICOP Çalışmasının Post Hoc Analizi",
+      "journal": "JAMA network open",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153225/",
+      "doi": "10.1001/jamanetworkopen.2026.47517",
+      "pmid": "43153225",
+      "pmcid": "PMC13849393",
+      "authors": [
+        "Bonet C",
+        "Nadal-Zaragoza N",
+        "Castro-Espin C",
+        "Pernas S",
+        "Cirauqui B"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study"
+      ],
+      "evidence_score": 8.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Standart tedavilerini tamamlamış non-metastatik meme kanseri tanılı kadınlar",
+      "intervention": "12 aylık yapılandırılmış diyet ve fizik aktivite yaşam tarzı müdahalesi",
+      "key_finding": "Çalışma, meme kanseri sonrasında kilo kontrolü ve vücut kompozisyonu değişikliklerini değerlendirmek üzere 7 hastanede yürütülmüştür (istatistiksel detaylar özet metninde yer almamaktadır).",
+      "clinical_takeaway": "Meme kanseri öyküsü olan danışanlarda kilo artışını önlemek ve vücut yağ oranını yönetmek için 12 aylık sürdürülebilir diyet ve yaşam tarzı müdahalesi kritik önem taşır.",
+      "limitations": "",
+      "tags": [
+        "Meme Kanseri",
+        "Kilo Kontrolü",
+        "Vücut Kompozisyonu",
+        "Onkoloji Beslenmesi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Meme kanseri survivorship (iyileşme) sürecindeki kadınlarda 12 aylık diyet müdahalesi neyi hedefler?",
+      "flashcard_a": "Tedavi sonrası sık görülen kilo alımını önlemeyi, vücut kompozisyonunu iyileştirmeyi ve olumsuz sağlık sonuçlarını azaltmayı hedefler.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -4333,6 +4723,49 @@
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jesf.2026.200552",
+      "source": "PubMed",
+      "title": "Effects of time-restricted eating and concurrent training on body composition and dietary intake in young adults with obesity: A four-arm randomized controlled trial",
+      "title_tr": "Obezitesi Olan Genç Yetişkinlerde Süre Kısıtlı Beslenme ve Kombine Antrenmanın Vücut Kompozisyonu ve Diyet Alımına Etkileri: Dört Kollu Randomize Kontrollü Çalışma",
+      "journal": "Journal of exercise science and fitness",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157181/",
+      "doi": "10.1016/j.jesf.2026.200552",
+      "pmid": "43157181",
+      "pmcid": "PMC13845884",
+      "authors": [
+        "Li N",
+        "Wu M",
+        "Yao Y",
+        "Huang Z",
+        "An T"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.6,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "18-25 yaş aralığında obezitesi olan 68 hareketsiz öğrenci",
+      "intervention": "Kontrol, günde 8 saat süre kısıtlı beslenme (TRE), haftada 3 gün denetimli kombine direnç ve aerobik egzersiz (CT) veya TRE + CT kombinasyonu olmak üzere 8 hafta süreyle uygulanan",
+      "key_finding": "Kontrol grubuyla karşılaştırıldığında, CT ve TRE + CT gruplarında yağ kütlesinde ve bel-kalça oranında anlamlı düzeyde daha büyük azalma görülmüştür (p < 0.05); yalnız başına TRE tek başına anlamlı fark yaratmamıştır.",
+      "clinical_takeaway": "Obezite danışmanlığında süre kısıtlı beslenmeyi (intermittent fasting) kombine egzersiz (direnç + aerobik) ile desteklemek, yağ kaybı başarısını anlamlı ölçüde artırır.",
+      "limitations": "Çalışma süresinin 8 hafta ile sınırlı olması ve genç popülasyonda yapılması uzun vadeli genellemeyi kısıtlar.",
+      "tags": [
+        "Süre Kısıtlı Beslenme",
+        "Obezite",
+        "Egzersiz",
+        "Vücut Kompozisyonu"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Obez danışanlarda süre kısıtlı beslenme tek başına yağ kaybında yeterli midir?",
+      "flashcard_a": "Hayır, 8 haftalık çalışmada yalnız başına TRE anlamlı yağ kaybı sağlamazken, direnç ve aerobik egzersizle (CT) birleştirildiğinde yağ kütlesinde anlamlı düşüşler görülmüştür.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
     {
@@ -4994,6 +5427,50 @@
       "flashcard_a": "Evet, randomize kontrollü çalışmalara dayanan meta-analizler, oral GLP-1 RA'ların diyabetik olmayan bireylerde vücut ağırlığını azaltmada ve klinik olarak anlamlı kilo kaybı (%≥5) sağlamada plaseboya üstün ve etkili olduğunu göstermektedir.",
       "audio_url": "./assets/audio/study_01559b540d72.mp3",
       "importance_score": 10,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.2023240",
+      "source": "PubMed",
+      "title": "Effects of dietary polyphenol supplementation on metabolic syndrome: a systematic review and meta-analysis",
+      "title_tr": "Diyet Polifenol Takviyesinin Metabolik Sendrom Üzerine Etkileri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162606/",
+      "doi": "10.3389/fnut.2026.2023240",
+      "pmid": "43162606",
+      "pmcid": "PMC13847837",
+      "authors": [
+        "Huang T",
+        "Abolimiti G",
+        "Yang T",
+        "Deng Y",
+        "Zhu J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Metabolik sendrom tanısı almış yetişkinler",
+      "intervention": "Farklı bileşiklere göre ayrılmış diyet polifenol takviyesi müdahaleleri",
+      "key_finding": "20 randomize çalışmayı (23 rapor) kapsayan bu meta-analizde, polifenol takviyelerinin metabolik sendrom parametreleri üzerindeki etkileri bileşik bazında GRADE yöntemiyle incelenmiştir.",
+      "clinical_takeaway": "Metabolik sendromlu danışanlarda anti-enflamatuar ve polifenol açısından zengin beslenme modelleri (Akdeniz diyeti vb.) destekleyici olarak kullanılabilir.",
+      "limitations": "Çalışmalar arası heterojenlik ve farklı polifenol dozajları bulgularda tutarsızlıklara yol açabilmektedir.",
+      "tags": [
+        "Polifenol",
+        "Metabolik Sendrom",
+        "Anti-enflamatuar",
+        "Meta-Analiz"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Metabolik sendrom yönetiminde diyet polifenollerinin yeri nedir?",
+      "flashcard_a": "Polifenol takviyeleri ve anti-enflamatuar besin bileşenleri, metabolik sendrom bileşenlerinin iyileştirilmesinde umut vadeden adjuvan yaklaşımlardır.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
