@@ -1,18 +1,62 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-12T20:35:41.628730+00:00",
-    "total_scanned": 252,
+    "updated_at": "2026-12-13T19:55:33.948999+00:00",
+    "total_scanned": 263,
     "by_source": {
-      "ScienceDirect": 10,
+      "ScienceDirect": 11,
       "Europe PMC": 75,
-      "PubMed": 167
+      "PubMed": 177
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
     "tts_voice": "tr-TR-EmelNeural"
   },
   "articles": [
+    {
+      "id": "doi:10.1016/j.appet.2026.108834",
+      "source": "ScienceDirect",
+      "title": "Appetite regulating and metabolic effects of bitter melon (Momordica charantia), gurmar (Gymnema sylvestre), hops (Humulus lupulus) and Caralluma (Caralluma fimbriata): A systematic review",
+      "title_tr": "Acı Kavun, Gurmar, Şerbetçiotu ve Caralluma Bitki Ekstrelerinin İştah Düzenleme ve Metabolik Etkileri: Bir Sistematik Derleme",
+      "journal": "Appetite",
+      "published_date": "2027-04-01",
+      "url": "https://doi.org/10.1016/j.appet.2026.108834",
+      "doi": "10.1016/j.appet.2026.108834",
+      "pmid": "43067361",
+      "pmcid": "",
+      "authors": [
+        "Chai W",
+        "Barber E",
+        "Genders A",
+        "Nguo K",
+        "Williamson G"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Metabolik disfonksiyonu olan veya sağlıklı yetişkin bireyler",
+      "intervention": "Acı kavun (Momordica charantia), gurmar (Gymnema sylvestre), şerbetçiotu (Humulus lupulus) ve Caralluma (Caralluma fimbriata) bitki ekstrelerinin ve izole biyoaktif bileşiklerinin",
+      "key_finding": "M. charantia'nın kronik alımı, metabolik disfonksiyonu olan bireylerde glisemik belirteçleri iyileştirebilirken; G. sylvestre'nin akut alımı tat algısını (tatlı algısını) tutarlı bir şekilde değiştirmiştir.",
+      "clinical_takeaway": "Bitkisel ekstrelerin diyabet tedavisinde destekleyici olarak kullanımı umut vadedebilir, ancak danışan görüşmelerinde doz ve bireysel yanıtlar dikkatle değerlendirilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Acı Kavun",
+        "Gurmar",
+        "İştah Regülasyonu",
+        "Glisemik Kontrol"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Momordica charantia (acı kavun) kronik kullanımının metabolik profili üzerindeki temel etkisi nedir?",
+      "flashcard_a": "Metabolik disfonksiyonu olan bireylerde glisemik belirteçleri iyileştirebileceği ve destekleyici antidiabetik etki gösterebileceği görülmüştür.",
+      "audio_url": "./assets/audio/study_0e767c2f270e.mp3",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
     {
       "id": "doi:10.1016/j.nut.2026.113451",
       "source": "ScienceDirect",
@@ -271,7 +315,7 @@
       "client_relevance_score": 7,
       "flashcard_q": "",
       "flashcard_a": "",
-      "audio_url": "./assets/audio/study_a39b7fd8e94f.mp3",
+      "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.0",
       "is_ai_summarized": true
@@ -800,6 +844,48 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1007/s00394-026-04176-4",
+      "source": "PubMed",
+      "title": "Effect of increasing lean red meat intake on iron status in physically-active females with suboptimal iron status or iron deficiency non-anaemia",
+      "title_tr": "Fiziksel Olarak Aktif ve Demir Eksikliği Olan Kadınlarda Yağsız Kırmızı Et Tüketiminin Demir Durumuna Etkisi",
+      "journal": "European journal of nutrition",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170824/",
+      "doi": "10.1007/s00394-026-04176-4",
+      "pmid": "43170824",
+      "pmcid": "",
+      "authors": [
+        "McManus L",
+        "Veras K",
+        "Egan B"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 8.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Haftada ≥4 kez antrenman yapan, serum ferritin konsantrasyonu >12 µg/L ve <50 µg/L olan suboptimal demir statüsüne sahip kadınlar (Yaş: 25.0 ± 5.8 yıl; n=7 CON,",
+      "intervention": "12 hafta boyunca alternatif günlerde 120 gram pişmemiş porsiyon yağsız kırmızı et tüketimi (MEAT) veya oral demir takviyesi (SUPP) veya alışılagelmiş diyet (CON)",
+      "key_finding": "Hem MEAT (yağsız kırmızı et) hem de SUPP (oral demir takviyesi) gruplarında serum ferritin konsantrasyonlarında artış görülmüştür.",
+      "clinical_takeaway": "Demir eksikliği anemisi olmayan aktif kadınlarda, düzenli yağsız kırmızı et artışı oral takviyeye benzer şekilde demir depolarını (ferritin) desteklemede etkilidir.",
+      "limitations": "",
+      "tags": [
+        "Demir Eksikliği",
+        "Kırmızı Et",
+        "Ferritin",
+        "Sporcu Beslenmesi"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Suboptimal demir düzeyi olan aktif kadınlarda yağsız kırmızı et tüketimi demir depolarını artırır mı?",
+      "flashcard_a": "Evet, 12 hafta boyunca alternatif günlerde 120 gram yağsız kırmızı et tüketimi serum ferritin düzeylerini artırmıştır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00592-026-02813-2",
       "source": "Europe PMC",
       "title": "Impact of endocrine comorbidities on the clinical response to semaglutide and tirzepatide: a systematic review",
@@ -926,6 +1012,50 @@
       "client_relevance_score": 9,
       "flashcard_q": "Romatoid artrit hastalarında MIND diyetinin inflamasyon belirteçlerine etkisi nasıldır?",
       "flashcard_a": "12 haftalık MIND diyeti ve polifenol destekleri, RA'da patolojik yolları tetikleyen CD40 ve STAT4 gen ekspresyonlarını modüle etmede potansiyel gösterir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s00394-026-04182-6",
+      "source": "PubMed",
+      "title": "Effects of probiotic supplementation on respiratory symptoms, emotional well-being, and gut microbiome profiles in children with mild-to-moderate upper respiratory tract infection",
+      "title_tr": "Hafif-Orta Şiddette Üst Solunum Yolu Enfeksiyonu Geçiren Çocuklarda Probiyotik Takviyesinin Solunum Semptomları, Duygusal İyi Oluş ve Bağırsak Mikrobiyotasına Etkileri",
+      "journal": "European journal of nutrition",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171024/",
+      "doi": "10.1007/s00394-026-04182-6",
+      "pmid": "43171024",
+      "pmcid": "",
+      "authors": [
+        "Bian X",
+        "Zhang J",
+        "Wang D",
+        "Yang M",
+        "Li X"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 8.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Pediyatrist onaylı hafif-orta şiddette üst solunum yolu enfeksiyonu olan 3 ay - 6 yaş arası 114 çocuk (n=55 probiyotik grubu)",
+      "intervention": "Lacticaseibacillus rhamnosus CRL1505 ve Bifidobacterium breve M-16 V içeren probiyotik preparat desteği veya plasebo",
+      "key_finding": "Çalışmanın tam metin istatistiksel sonuç verileri özet alanında yer almamakla birlikte, probiyotik desteğinin semptomlar ve mikrobiyota üzerindeki rolleri incelenmiştir.",
+      "clinical_takeaway": "Çocuklarda üst solunum yolu enfeksiyonu süreçlerinde mikrobiyota desteği olarak probiyotik kombinasyonları klinik pratikte değerlendirilebilir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Mikrobiyota",
+        "ÜSYE",
+        "Pediatrik Beslenme"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Üst solunum yolu enfeksiyonu geçiren çocuklarda hangi probiyotik suşları incelenmiştir?",
+      "flashcard_a": "Lacticaseibacillus rhamnosus CRL1505 ve Bifidobacterium breve M-16 V suşları çalışmada değerlendirilmiştir.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -1147,6 +1277,51 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.jacc.2026.08.038",
+      "source": "PubMed",
+      "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+      "title_tr": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Kardiyovasküler Hastalıkların Primer Önlenmesi Kılavuzu",
+      "journal": "Journal of the American College of Cardiology",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170459/",
+      "doi": "10.1016/j.jacc.2026.08.038",
+      "pmid": "43170459",
+      "pmcid": "",
+      "authors": [
+        "Khera A",
+        "Johnson HM",
+        "Shaw LJ",
+        "Menon V",
+        "Sharma G"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "Review"
+      ],
+      "evidence_score": 6.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Klinik Kılavuz",
+      "population": "Çocukluktan yaşlılığa kadar tüm yaşam boyu optimal kardiyovasküler sağlık hedefleyen bireyler",
+      "intervention": "Aterosklerotik kardiyovasküler hastalık gelişimini önlemeye yönelik yaşam tarzı, beslenme ve klinik kılavuz önerileri",
+      "key_finding": "Kılavuz, tüm yaşam evrelerinde optimal kardiyovasküler sağlığın korunması ve aterosklerotik kalp hastalıklarının önlenmesi için güncellenmiş kanıta dayalı stratejiler sunmaktadır.",
+      "clinical_takeaway": "Kardiyovasküler hastalıklardan korunmada Akdeniz/DASH tarzı beslenme ve yaşam tarzı değişiklikleri poliklinik diyetisyenliğinin merkezinde yer almalıdır.",
+      "limitations": "",
+      "tags": [
+        "Kardiyovasküler Sağlık",
+        "Primer Önlenme",
+        "Kılavuz",
+        "Yaşam Tarzı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "2026 güncel kardiyovasküler primer koruma kılavuzunun temel hedef kitlesi ve amacı nedir?",
+      "flashcard_a": "Çocuklardan yetişkinlere tüm popülasyonda optimal kalp sağlığını sağlamak ve aterosklerotik kalp hastalıklarını önlemektir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.diabres.2026.113725",
       "source": "Europe PMC",
       "title": "Dose-dependent effects of mindfulness-based mind-body interventions on NF-κB-mediated insulin resistance and inflammation in type 2 diabetes: a systematic review and bayesian network meta-analysis",
@@ -1269,6 +1444,49 @@
       "client_relevance_score": 8,
       "flashcard_q": "Obezite ile ilişkili HFpEF vakalarında düşük enerjili öğün değişim planları hangi süreyle uygulanmıştır?",
       "flashcard_a": "Çalışmada 12 hafta boyunca günlük yaklaşık 810 kcal içeren öğün değişim planı (MRP) uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1155/jnme/6271016",
+      "source": "PubMed",
+      "title": "Dietary Fiber Supplementation Selectively Reduces Daytime Systolic Blood Pressure and Modulates Renin in Hypertensive Patients: A Randomized Controlled Trial",
+      "title_tr": "Diyet Lifi Takviyesi Hipertansif Hastalarda Gündüz Sistolik Kan Basıncını Seçici Olarak Düşürür ve Renini Modüle Eder: Randomize Kontrollü Bir Çalışma",
+      "journal": "Journal of nutrition and metabolism",
+      "published_date": "2026-12-10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178705/",
+      "doi": "10.1155/jnme/6271016",
+      "pmid": "43178705",
+      "pmcid": "PMC13856561",
+      "authors": [
+        "Liu Y",
+        "Ding L",
+        "Du X",
+        "Tian Q",
+        "Ju Y"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Hipertansiyon tanılı 70 katılımcı (Difi grubu n=35, Kontrol grubu n=35)",
+      "intervention": "Tüm katılımcılara DASH eğitimi verilmiş; diyet lifi grubuna yulaf kepeği takviyesi eklenmiştir.",
+      "key_finding": "Diyet lifi takviyesi, 24 saatlik dinamik kan basıncı takibine göre hipertansif hastalarda özellikle gündüz sistolik kan basıncını seçici olarak düşürmüş ve renin aktivitesini modüle etmiştir.",
+      "clinical_takeaway": "Poliklinik danışanlarınızda DASH diyetiyle birlikte yulaf kepeği gibi lif kaynaklarına yer vermek, özellikle gündüz kan basıncı kontrolüne destek olabilir.",
+      "limitations": "",
+      "tags": [
+        "Diyet Lifi",
+        "Hipertansiyon",
+        "DASH Diyeti",
+        "Yulaf Kepeği"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Hipertansiyon danışanlarında lif takviyesi hangi kan basıncı parametresini ve nasıl etkiler?",
+      "flashcard_a": "Diyet lifi takviyesi, DASH eğitimi ile birlikte uygulandığında özellikle gündüz sistolik kan basıncını seçici olarak düşürür ve renin aktivitesini modüle eder.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -2661,6 +2879,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/nu18234098",
+      "source": "PubMed",
+      "title": "Synthesising Evidence on the Relationship Between Genetics, Diet and Blood Pressure: A Systematic Review of Observational and Intervention Studies",
+      "title_tr": "Genetik, Diyet ve Kan Basıncı Arasındaki İlişkiye Dair Kanıtların Sentezlenmesi: Gözlemsel ve Müdahale Çalışmalarının Sistematik Derlemesi",
+      "journal": "Nutrients",
+      "published_date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175065/",
+      "doi": "10.3390/nu18234098",
+      "pmid": "43175065",
+      "pmcid": "PMC13861346",
+      "authors": [
+        "Loh X",
+        "Stanford J",
+        "Gómez-Martín M",
+        "Donnelly HR",
+        "Collins CE"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 8.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "18 yaş üstü yetişkinler (34 çalışma, n=10 sodyum alımı, n=11 poligenik risk skoru)",
+      "intervention": "Diyet faktörleri (özellikle sodyum alımı) ile genetik varyantlar ve poligenik risk skorlarının kan basıncı üzerine etkilerinin incelenmesi",
+      "key_finding": "İncelenen 34 çalışmada sodyum alımı ve ağırlıklı poligenik risk skorlarının kan basıncı ile ilişkisi en yaygın değerlendirilen değişkenler olmuştur.",
+      "clinical_takeaway": "Hipertansiyon yönetiminde bireysel genetik yatkınlıkların yanı sıra sodyum alımı gibi diyet bileşenlerinin rolü büyüktür; ancak çalışmaların çoğunluğu aynı kohortlara dayandığı için bulgular dikkatle yorumlanmalıdır.",
+      "limitations": "Çalışmaların %62'si aynı iki kohort verisini kullanmıştır.",
+      "tags": [
+        "Genetik",
+        "Diyet",
+        "Kan Basıncı",
+        "Sodyum"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Genetik ve diyet çalışmalarında kan basıncı ile ilişkisi en sık incelenen diyet faktörü hangisidir?",
+      "flashcard_a": "Sodyum (Na) alımı ve poligenik risk skorları en sık incelenen değişkenlerdir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.neuro.2026.103618",
       "source": "PubMed",
       "title": "Prenatal Exposure to Diet-Related Endocrine-Disrupting Chemicals and Childhood Neurodevelopmental Outcomes (ADHD and Autism Spectrum Disorder): A Systematic Review and Multilevel Meta-analysis of Prospective Cohorts",
@@ -2921,6 +3183,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/nu18234066",
+      "source": "PubMed",
+      "title": "Cardiometabolic Responses to Home-Based Interval Training with or Without Mediterranean-Style Dietary Advice in Postmenopausal Women: A Secondary Analysis of a Randomised Controlled Trial",
+      "title_tr": "Menopoz Sonrası Dönemdeki Kadınlarda Akdeniz Tipi Diyet Önerisiyle Birlikte veya Bu Öneri Olmaksızın Ev Tipi Aralıkcı Antrenmanın Kardiyometabolik Yanıtları",
+      "journal": "Nutrients",
+      "published_date": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175032/",
+      "doi": "10.3390/nu18234066",
+      "pmid": "43175032",
+      "pmcid": "PMC13861532",
+      "authors": [
+        "Churm R",
+        "Tan A",
+        "Dunseath G",
+        "Campbell MD",
+        "Thomas RL"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 8.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Fazla kilolu ve fiziksel olarak inaktif menopoz sonrası dönemdeki 35 kadın (analize katılan n=30, grup başı n=10)",
+      "intervention": "8 hafta boyunca haftada 3 kez 20 dakikalık ekipmansız aralıklı antrenman (SHE-FIT), Akdeniz tipi diyet önerisi ile birlikte veya tek başına uygulanmıştır.",
+      "key_finding": "8 haftalık ev tipi aralıklı antrenman ve Akdeniz diyeti kombinasyonu, menopoz sonrası dönemdeki fazla kilolu kadınlarda kardiyometabolik risk belirteçlerini incelemek amacıyla değerlendirilmiştir.",
+      "clinical_takeaway": "Menopoz dönemindeki danışanlarınızda evde uygulanabilecek aralıklı egzersizleri Akdeniz diyeti ile kombinlemek, kilo yönetimi ve kardiyometabolik sağlığı desteklemede etkili bir stratejidir.",
+      "limitations": "Küçük örneklem grubu (her grupta n=10) ile yürütülen keşifsel ikincil bir analizdir.",
+      "tags": [
+        "Menopoz",
+        "Akdeniz Diyeti",
+        "Aralıklı Antrenman",
+        "Kardiyometabolik Sağlık"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Menopoz sonrası fazla kilolu kadınlarda egzersiz yanına hangi diyet yaklaşımı eklendiğinde kardiyometabolik yanıtlar desteklenir?",
+      "flashcard_a": "Akdeniz tipi diyet önerisi, ev tipi aralıklı antrenman programı ile birlikte kardiyometabolik sağlığı olumlu yönde destekler.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/joneph/aajag024",
       "source": "PubMed",
       "title": "Weight loss with or without behavioral intervention and clinical outcomes in chronic kidney disease: insights from the FROM-J 10 study",
@@ -3135,6 +3440,50 @@
       "flashcard_a": "Isıyla inaktive edilmiş probiyotikler disbiozu azaltarak hastalık aktivite skorlarını düşürebilir ve yaşam kalitesini artırabilir.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18234058",
+      "source": "PubMed",
+      "title": "The Effects of Time-Restricted Eating for Metabolic Syndrome: A Systematic Review",
+      "title_tr": "Metabolik Sendrom İçin Zaman Kısıtlı Beslenmenin Etkileri: Sistematik Bir Derleme",
+      "journal": "Nutrients",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175024/",
+      "doi": "10.3390/nu18234058",
+      "pmid": "43175024",
+      "pmcid": "PMC13861529",
+      "authors": [
+        "Wang S",
+        "Yang C",
+        "Peng T",
+        "Wang Q",
+        "Zeng L"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 8.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Metabolik sendrom tanısı olan bireyler",
+      "intervention": "Metabolik sendrom tedavisinde krononütrüsyon stratejisi olarak uygulanan zaman kısıtlı beslenme (TRE) protokolleri",
+      "key_finding": "Zaman kısıtlı beslenmenin (TRE) glisemik regülasyon, vücut kompozisyonu, lipid profili ve kan basıncı sonuçları üzerindeki kardiyometabolik etkileri incelenmiştir.",
+      "clinical_takeaway": "Metabolik sendromlu danışanlarda öğün saatlerini sınırlandırmak (zaman kısıtlı beslenme), kilo kaybı ve metabolik parametrelerin iyileştirilmesinde alternatif bir krononütrüsyon yaklaşımı olarak kullanılabilir.",
+      "limitations": "",
+      "tags": [
+        "Zaman Kısıtlı Beslenme",
+        "Metabolik Sendrom",
+        "Krononütrüsyon",
+        "Glisemik Kontrol"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Metabolik sendromda glisemik kontrol ve vücut kompozisyonu için hangi krononütrüsyon yaklaşımı öne çıkmaktadır?",
+      "flashcard_a": "Zaman kısıtlı beslenme (TRE), metabolik sendrom hastalarında glisemik regülasyon ve lipid profili üzerinde olumlu etkilere sahip potansiyel bir stratejidir.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -5162,6 +5511,47 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/nu18234044",
+      "source": "PubMed",
+      "title": "Time-Restricted Eating With or Without Energy Restriction in Dyslipidemic Females with Overweight or Obesity: An Eight-Week Three-Arm Randomized Controlled Trial",
+      "title_tr": "Fazlalık Kilolu veya Obez Dislipidemik Kadınlarda Enerji Kısıtlı veya Kısıtsız Zaman Kısıtlı Beslenme: 8 Haftalık Üç Kollu Randomize Kontrollü Çalışma",
+      "journal": "Nutrients",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175009/",
+      "doi": "10.3390/nu18234044",
+      "pmid": "43175009",
+      "pmcid": "PMC13861483",
+      "authors": [
+        "Özkan İ",
+        "Arıtıcı Çolak G",
+        "Baş M"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 8.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "85 sedanter, 19-65 yaş arası fazla kilolu veya obez, tedavi edilmemiş dislipidemisi olan kadın (56 katılımcı çalışmayı tamamladı: TRE: 20, ER: 18, TRE+ER: 18)",
+      "intervention": "8 hafta boyunca Zaman Kısıtlı Beslenme (TRE; 16:8 serbest alım 12:00-20:00), Enerji Kısıtlaması (ER; harcamadan ~500 kcal/gün düşük) veya TRE + ER kombinasyonu",
+      "key_finding": "Tüm gruplarda vücut ağırlığı, BKI, bel ve kalça çevresi ile yağ kütlesi istatistiksel olarak anlamlı düzeyde azalmıştır (p < 0.05).",
+      "clinical_takeaway": "Dislipidemik ve obez kadınlarda 16:8 aralıklı oruç (TRE) ile standart kalori kısıtlaması (ER), kilo ve yağ kaybında benzer düzeyde etkilidir.",
+      "limitations": "Benjamini-Hochberg düzeltmesi kullanılmıştır; küçük örneklem ve yüksek bırakma oranı (85'ten 56'ya) mevcuttur.",
+      "tags": [
+        "Zaman Kısıtlı Beslenme",
+        "Aralıklı Oruç",
+        "Obezite",
+        "Dislipidemi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Obez ve dislipidemik kadınlarda 16:8 TRE uygulaması kalori kısıtlamasına kıyasla kilo kaybında fark yaratır mı?",
+      "flashcard_a": "Her iki yaklaşım da vücut ağırlığı ve yağ kütlesinde benzer oranda anlamlı düşüş sağlamıştır (p < 0.05).",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.advnut.2026.100783",
       "source": "PubMed",
       "title": "Does Neutropenic Diet Increase Gastrointestinal Complications in Haematopoietic Stem Cell Transplant Recipients? A Systematic Review and Meta-analysis",
@@ -5729,6 +6119,92 @@
       "flashcard_a": "Daha yüksek D vitamini düzeyleri, 5 çalışmanın 4'ünde stres kırığı riskinde anlamlı düşüş ve kemik sağlığında iyileşme ile ilişkilendirilmiştir.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18233986",
+      "source": "PubMed",
+      "title": "Exercise, Physical Activity, and Dietary Protein in Relation to Gestational Diabetes and Preeclampsia: A Literature Review and Meta-Analysis",
+      "title_tr": "Gestasyonel Diyabet ve Preeklampsi ile İlişkili Olarak Egzersiz, Fiziksel Aktivite ve Diyet Proteini: Literatür İncelemesi ve Meta-Analiz",
+      "journal": "Nutrients",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174956/",
+      "doi": "10.3390/nu18233986",
+      "pmid": "43174956",
+      "pmcid": "PMC13861320",
+      "authors": [
+        "Szili K",
+        "Dézsi C",
+        "Paschali E",
+        "Gálóczi I",
+        "Gál A"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 9.6,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz",
+      "population": "106 çalışmayı (85 klinik çalışma, 21 kohort) içeren gebelik popülasyonu",
+      "intervention": "Prenatal egzersiz, fiziksel aktivite ve diyet proteininin gestasyonel diyabet (GDM) ve preeklampsi üzerindeki etkilerinin havuzlanması",
+      "key_finding": "Egzersizin GDM (41 çalışma; RR 0.77, %95 GA 0.66-0.90) ve preeklampsi üzerindeki etkisine dair kanıtlar oldukça belirsizdir.",
+      "clinical_takeaway": "Gebelik danışmanlığında egzersiz ve diyet planlaması yapılırken mevcut kanıtların heterojenliği ve belirsizliği göz önünde bulundurulmalıdır.",
+      "limitations": "Yapay zeka taraması kullanılmıştır ve kanıt kesinliği düşüktür.",
+      "tags": [
+        "Gestasyonel Diyabet",
+        "Preeklampsi",
+        "Gebelik Beslenmesi",
+        "Prenatal Egzersiz"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Prenatal egzersizin gestasyonel diyabet (GDM) riski üzerindeki etkisi meta-analizlere göre nasıl değerlendirilmiştir?",
+      "flashcard_a": "Mevcut veriler ışığında egzersizin GDM riski üzerindeki net etkisi oldukça belirsizdir (RR 0.77, %95 GA 0.66-0.90).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1959965",
+      "source": "PubMed",
+      "title": "The efficacy of non-pharmacological interventions on non-alcoholic fatty liver disease in adults: an umbrella meta-analysis",
+      "title_tr": "Yetişkinlerde Alkol Dışı Yağlı Karaciğer Hastalığında Farmakolojik Olmayan Girişimlerin Etkinliği: Şemsiye Meta-Analiz",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178233/",
+      "doi": "10.3389/fnut.2026.1959965",
+      "pmid": "43178233",
+      "pmcid": "PMC13855742",
+      "authors": [
+        "He J",
+        "Ai L",
+        "Liu G",
+        "Yang L"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Şemsiye Derleme",
+      "population": "Alkol dışı yağlı karaciğer hastalığı (NAFLD) tanısı almış yetişkin bireyler (34 meta-analiz, 23 farklı girişim)",
+      "intervention": "NAFLD tedavisinde uygulanan farmakolojik olmayan diyet, egzersiz ve yaşam tarzı müdahalelerinin değerlendirilmesi",
+      "key_finding": "Farmakolojik olmayan yaşam tarzı ve beslenme girişimleri NAFLD yönetiminde temel ve etkilidir, ancak kanıt kesinlikleri çalışmalara göre değişiklik göstermektedir.",
+      "clinical_takeaway": "NAFLD tanılı danışanlarda tıbbi beslenme tedavisi ve bireyselleştirilmiş yaşam tarzı değişiklikleri tedavinin merkezinde yer almalıdır.",
+      "limitations": "AMSTAR-2 ve GRADE metodolojisi ile değerlendirilmiştir; dahil edilen meta-analizlerin kalite düzeyleri çeşitlilik göstermektedir.",
+      "tags": [
+        "NAFLD",
+        "Yağlı Karaciğer",
+        "Yaşam Tarzı Değişikliği",
+        "Klinik Beslenme"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Alkol dışı yağlı karaciğer hastalığında (NAFLD) ilk basamak klinik yaklaşım nedir?",
+      "flashcard_a": "Farmakolojik olmayan diyet ve yaşam tarzı müdahaleleri yönetimin temelini oluşturur.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
