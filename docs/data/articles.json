@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-13T19:55:33.948999+00:00",
-    "total_scanned": 263,
+    "updated_at": "2026-12-14T22:16:31.772154+00:00",
+    "total_scanned": 274,
     "by_source": {
       "ScienceDirect": 11,
-      "Europe PMC": 75,
-      "PubMed": 177
+      "Europe PMC": 78,
+      "PubMed": 185
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -802,6 +802,137 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1111/andr.70460",
+      "source": "Europe PMC",
+      "title": "Dysregulated Free Fatty Acid Metabolism in Men With Klinefelter Syndrome",
+      "title_tr": "Klinefelter Sendromlu Erkeklerde Serbest Yağ Asidi Metabolizmasındaki Bozulmalar ve Testosteron Tedavisinin Etkisi",
+      "journal": "Andrology",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168276/",
+      "doi": "10.1111/andr.70460",
+      "pmid": "43168276",
+      "pmcid": "",
+      "authors": [
+        "Valsted LB",
+        "Chang S",
+        "Nielsen S",
+        "Gravholt CH"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "13 Klinefelter sendromlu erkek ve yaş/VKİ eşleştirilmiş 13 sağlıklı kontrol",
+      "intervention": "6 ay boyunca günde 160 mg oral testosteron undesikoat veya plasebo (çapraz tasarım)",
+      "key_finding": "Klinefelter sendromunda yağ dokusu lipolizi ve serbest yağ asidi kinetiği bozulmuştur; testosteron tedavisinin etkileri incelenmiştir (p-değeri özette yer almamaktadır).",
+      "clinical_takeaway": "Endokrin bozukluklar ve genetik sendromlardaki lipid metabolizması değişimleri tıbbi beslenme tedavisinde multidisipliner yaklaşım gerektirir.",
+      "limitations": "",
+      "tags": [
+        "Klinefelter Sendromu",
+        "Lipid Metabolizması",
+        "Testosteron",
+        "İnsülin Direnci"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Klinefelter sendromunda görülen metabolik bozukluklar beslenme planını nasıl etkiler?",
+      "flashcard_a": "İnsülin direnci ve dislipidemi riski nedeniyle bu bireylerde kardiyometabolik risk faktörlerine odaklanan beslenme planları önemlidir.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/arj.70737",
+      "source": "PubMed",
+      "title": "High Return to Sport in High-Level and Elite Athletes After Hip Arthroscopy: A Systematic Review",
+      "title_tr": "Kalça Artroskopisi Sonrası Yüksek Düzeyli ve Elit Sporcularda Spora Yüksek Oranda Geri Dönüş: Sistematik Derleme",
+      "journal": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183157/",
+      "doi": "10.1002/arj.70737",
+      "pmid": "43183157",
+      "pmcid": "",
+      "authors": [
+        "Maldonado-Rosales A",
+        "Maldonado DR",
+        "King IAM",
+        "Uhlig ZC",
+        "Quesada-Jiménez R"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Femoroasetabular sıkışma sendromu nedeniyle kalça artroskopisi geçiren elit ve profesyonel sporcular",
+      "intervention": "Kalça artroskopisi cerrahisi ve sonrasındaki rehabilitasyon süreçleri",
+      "key_finding": "Elit sporcuların cerrahi sonrasında yüksek oranlarda spora geri dönebildiği gösterilmiştir.",
+      "clinical_takeaway": "Sporcu sağlığında cerrahi sonrası rehabilitasyon ve beslenme desteği süreci bir bütündür.",
+      "limitations": "",
+      "tags": [
+        "Sporcu Beslenmesi",
+        "Kalça Artroskopisi",
+        "Spora Dönüş"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "Kalça artroskopisi geçiren sporcuların beslenme planında hangi öğelere öncelik verilmelidir?",
+      "flashcard_a": "Cerrahi sonrası doku iyileşmesini ve kas kütlesinin korunmasını desteklemek için yeterli protein alımı ve anti-enflamatuar beslenme stratejileri uygulanmalıdır.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1038/s41366-026-02306-w",
+      "source": "Europe PMC",
+      "title": "Effect of GLP-1-based therapies on resting metabolic rate and its relationship with body composition changes: a systematic review and meta-analysis",
+      "title_tr": "GLP-1 Bazlı Tedavilerin İstirahat Metabolizma Hızına Etkisi ve Vücut Kompozisyonu Değişimleriyle İlişkisi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "International journal of obesity (2005)",
+      "published_date": "2026-12-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181530/",
+      "doi": "10.1038/s41366-026-02306-w",
+      "pmid": "43181530",
+      "pmcid": "",
+      "authors": [
+        "Moradell A",
+        "Ara-Gimeno S",
+        "Gogna A",
+        "Lopes M",
+        "Pinheiro M"
+      ],
+      "publication_types": [
+        "IM",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Fazla kilolu, obez veya ilişkili metabolik bozuklukları olan yetişkinler",
+      "intervention": "GLP-1 reseptör agonistleri (GLP-1 RA) tedavileri",
+      "key_finding": "GLP-1 bazlı tedaviler belirgin kilo kaybı sağlarken, istirahat metabolizma hızı (RMR) ve vücut kompozisyonu arasındaki ilişki kapsamlı şekilde incelenmiştir.",
+      "clinical_takeaway": "GLP-1 kullanan danışanlarda hızlı kilo kaybı sürecinde kas kaybını önlemek için yeterli protein alımı ve direnç egzersizi şarttır.",
+      "limitations": "",
+      "tags": [
+        "GLP-1",
+        "Obezite",
+        "İstirahat Metabolizma Hızı",
+        "Kilo Kaybı"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "GLP-1 tedavisi alan danışanlarda bazal metabolizma hızının düşmesi ve kas kaybı riski nasıl yönetilmelidir?",
+      "flashcard_a": "Yeterli protein tüketimi (1.2-1.5 g/kg) ve direnç egzersizleri ile kas kütlesi korunarak metabolik hızın düşmesi engellenmelidir.",
+      "audio_url": "./assets/audio/study_13aa98860ad8.mp3",
+      "importance_score": 10,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00394-026-04185-3",
       "source": "PubMed",
       "title": "Efficacy and safety of probiotic supplementation on serum testosterone levels, inflammatory biomarkers and oxidative stress in women with polycystic ovarian syndrome: a randomized double-blind placebo-controlled trial",
@@ -1056,6 +1187,51 @@
       "client_relevance_score": 9,
       "flashcard_q": "Üst solunum yolu enfeksiyonu geçiren çocuklarda hangi probiyotik suşları incelenmiştir?",
       "flashcard_a": "Lacticaseibacillus rhamnosus CRL1505 ve Bifidobacterium breve M-16 V suşları çalışmada değerlendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s00394-026-04172-8",
+      "source": "Europe PMC",
+      "title": "Tomato consumption improves quality of life and may reduce depressive symptoms: a randomized crossover trial in healthy adults",
+      "title_tr": "Domates Tüketimi Yaşam Kalitesini Artırır ve Depresif Belirtileri Azaltabilir: Sağlıklı Yetişkinlerde Randomize Çapraz Çalışma",
+      "journal": "European journal of nutrition",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170831/",
+      "doi": "10.1007/s00394-026-04172-8",
+      "pmid": "43170831",
+      "pmcid": "PMC13862641",
+      "authors": [
+        "López-Solís R",
+        "Berrueta-Navas EA",
+        "Donat-Vargas C",
+        "Casas R",
+        "Estruch R"
+      ],
+      "publication_types": [
+        "research-article",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 8.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Sağlıklı yetişkinler (Ana analizde n = 42)",
+      "intervention": "3'er aylık iki diyet müdahalesi (1 ay arınma süresi ile): Günlük 0.5 g/kg/idare domates salçası vs düşük likopenli kontrol diyeti",
+      "key_finding": "Domates salçası alımı, genel algılanan yaşam kalitesi dahil olmak üzere birçok WHOQOL-BREF parametresini anlamlı düzeyde iyileştirmiştir (p < 0.05).",
+      "clinical_takeaway": "Antioksidan açısından zengin gıdaların (likopen) düzenli tüketimi ruh hali ve yaşam kalitesi üzerinde destekleyici rol oynayabilir.",
+      "limitations": "MITOS çalışmasının ikincil analizi olup çalışma popülasyonu sağlıklı bireylerle sınırlıdır.",
+      "tags": [
+        "Domates",
+        "Likopen",
+        "Yaşam Kalitesi",
+        "Depresyon"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Likopen açısından zengin domates tüketimi ruh hali ve yaşam kalitesini nasıl destekler?",
+      "flashcard_a": "Düzenli domates salçası tüketimi, antioksidan etkileri sayesinde yaşam kalitesi skorlarını ve depresif belirtileri olumlu yönde destekleyebilir.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -3709,6 +3885,46 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/ijms272310964",
+      "source": "PubMed",
+      "title": "Genetically Proxied Lipid-Lowering Drug Targets, Circulating Polyunsaturated Fatty Acids, and Neuropsychiatric Disorders: A Systematic Review and Meta-Analysis of Mendelian Randomization Studies",
+      "title_tr": "Genetik Olarak Öngörülen Lipit Düşürücü İlaç Hedefleri, Dolaşımdaki Çoklu Doymamış Yağ Asitleri ve Nöropsikiyatrik Bozukluklar",
+      "journal": "International journal of molecular sciences",
+      "published_date": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176402/",
+      "doi": "10.3390/ijms272310964",
+      "pmid": "43176402",
+      "pmcid": "PMC13859964",
+      "authors": [
+        "Jasińska-Stroschein M"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Kardiyovasküler risk ve nöropsikiyatrik bozuklukları bulunan popülasyonlar",
+      "intervention": "Lipid düşürücü ilaç hedefleri ve dolaşımdaki çoklu doymamış yağ asitlerinin (PUFA) genetik analizi",
+      "key_finding": "Çalışma, genetik olarak öngörülen lipit düşürücü hedefler ile nöropsikiyatrik bozukluklar arasındaki nedensel ilişkileri ve PUFA düzeylerini incelemiştir.",
+      "clinical_takeaway": "Omega-3 (PUFA) ve lipid profili yönetimi kardiyometabolik danışmanlıkta yol göstericidir ancak genetik Mendelyen randomizasyon sonuçları doğrudan reçetelendirilemez.",
+      "limitations": "",
+      "tags": [
+        "PUFA",
+        "Omega-3",
+        "Lipid Metabolizması",
+        "Mendelyen Randomizasyon"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Çoklu doymamış yağ asitleri (PUFA) ile kardiyometabolik risk yönetimi poliklinikte neden önemlidir?",
+      "flashcard_a": "PUFA düzeyleri, lipid profili ve enflamasyon süreçleri üzerinde doğrudan beslenme müdahale alanına girer.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1159/000552625",
       "source": "PubMed",
       "title": "The Role of Dietary Supplements in the Management of Endometriosis-Related Symptoms: Current Evidence Based on a Systematic Review of Randomized Controlled Trials",
@@ -4990,6 +5206,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/alz71966_000406",
+      "source": "PubMed",
+      "title": "Abstract Supplement: Biomarkers",
+      "title_tr": "Demans Hastalığı Sürecinde Diyet Müdahalelerinin Bilişsel Fonksiyona Etkisi: Randomize Kontrollü Çalışmaların Derlemesi",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183485/",
+      "doi": "10.1002/alz71966_000406",
+      "pmid": "43183485",
+      "pmcid": "",
+      "authors": [
+        "Chang MK",
+        "Canfell O",
+        "Pirbaglou M",
+        "Chowdhury F",
+        "Smith M"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 2.1,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Sağlıklı, risk altındaki, hafif kognitif bozukluğu olan veya klinik demans tanılı 18 yaş üstü yetişkinler",
+      "intervention": "En az 2 hafta süreli multidomain (diyet + egzersiz), tam diyet modeli (örn. Akdeniz diyeti) veya tek besin (örn. yaban mersini) müdahaleleri",
+      "key_finding": "Diyet müdahalelerinin demans spektrumundaki kognitif gerilemeyi geciktirmedeki rolü taranmış olup, Akdeniz diyeti gibi bütüncül modeller koruyucu etki göstermektedir.",
+      "clinical_takeaway": "Yaşlı danışanlarda ve bilişsel koruma programlarında Akdeniz diyeti temelli beslenme planları kanıta dayalı olarak önerilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Akdeniz Diyeti",
+        "Demans",
+        "Bilişsel Sağlık",
+        "Yaşlılık Beslenmesi"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Kognitif gerilemeyi önlemede poliklinikte en çok hangi diyet modeli önerilmelidir?",
+      "flashcard_a": "Akdeniz diyeti gibi bütüncül beslenme modelleri bilişsel sağlığı korumada güçlü kanıta sahiptir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1001/jamanetworkopen.2026.47517",
       "source": "PubMed",
       "title": "Changes in Body Composition in Breast Cancer Survivors After a Lifestyle Intervention: A Post Hoc Analysis of the PREDICOP Randomized Clinical Trial",
@@ -5904,6 +6163,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/nu18234031",
+      "source": "PubMed",
+      "title": "Nutritional Status and Food Waste in Long-Term Care Facilities: A Systematic Review of Food Service Performance in Institutionalized Older Adults",
+      "title_tr": "Uzun Süreli Bakım Evlerinde Beslenme Durumu ve Gıda İsrafı: Kurumsal Yaşlılarda Gıda Hizmeti Performansının Sistematik Derlemesi",
+      "journal": "Nutrients",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174997/",
+      "doi": "10.3390/nu18234031",
+      "pmid": "43174997",
+      "pmcid": "PMC13861797",
+      "authors": [
+        "Souza GS",
+        "Teixeira-Lemos E",
+        "da Graça Silveira M",
+        "Barros AN",
+        "Figueiredo ACMG"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 8.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Uzun süreli bakım evlerinde (LTCF) kalan kurumsal yaşlı bireyler",
+      "intervention": "Beslenme durumu, malnütrisyon risk faktörleri ve gıda israfının değerlendirilmesi",
+      "key_finding": "Kurumsal yaşlılarda malnütrisyonun yüksek morbidite ve mortalite ile ilişkili olduğu, gıda israfının ise önemli bir bakım kalitesi göstergesi olduğu saptanmıştır.",
+      "clinical_takeaway": "Geriatrik beslenme takibinde ve toplu beslenme sistemlerinde malnütrisyon taraması rutine alınmalı, besin alımı yakından izlenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Geriatri",
+        "Malnütrisyon",
+        "Gıda İsrafı",
+        "Yaşlı Sağlığı"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Bakım evlerinde kalan yaşlı bireylerde malnütrisyon takibi neden kritik bir göstergedir?",
+      "flashcard_a": "Malnütrisyon morbidite ve mortalite oranlarını artırdığı için erken tarama ve porsiyon takibi hayati önem taşır.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1039/d6fo02770a",
       "source": "PubMed",
       "title": "Early oral anti-inflammatory diet for nutritional management in patients with mild acute pancreatitis: a randomized controlled trial",
@@ -6030,6 +6333,47 @@
       "client_relevance_score": 10,
       "flashcard_q": "Hashimoto hastalarında D vitamini takviyesi tiroid antikorlarını düşürmede etkili midir?",
       "flashcard_a": "Evet, meta-analiz sonuçlarına göre D vitamini takviyesi TPOAb ve TgAb düzeylerini anlamlı ölçüde azaltmaktadır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.2006489",
+      "source": "PubMed",
+      "title": "Intermittent fasting combined with exercise for weight loss and body composition in adults: a systematic review",
+      "title_tr": "Yetişkinlerde Kilo Kaybı ve Vücut Kompozisyonu İçin Aralıklı Oruç ve Egzersiz Kombinasyonu: Sistematik Derleme",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178432/",
+      "doi": "10.3389/fnut.2026.2006489",
+      "pmid": "43178432",
+      "pmcid": "PMC13856122",
+      "authors": [
+        "Tang Y",
+        "Lu Y"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Yetişkin bireyler (49 bağımsız kohort, toplam 52 rapor)",
+      "intervention": "Tekrarlayan aralıklı oruç (IF) takvimi ve yapılandırılmış/izlenmiş egzersiz kombinasyonu",
+      "key_finding": "Aralıklı orucun egzersizle kombinasyonunun kilo kaybı ve vücut kompozisyonu üzerindeki olumlu etkilerinin, büyük ölçüde sağlanan enerji açığı ve antrenman uyaranından kaynaklandığı görülmüştür.",
+      "clinical_takeaway": "Poliklinik danışanlarınızda aralıklı oruç ve egzersiz kombinasyonunu planlarken temel belirleyicinin yaratılan kalori açığı ve düzenli egzersiz uyumu olduğunu unutmayın.",
+      "limitations": "",
+      "tags": [
+        "Aralıklı Oruç",
+        "Kilo Kaybı",
+        "Vücut Kompozisyonu",
+        "Egzersiz"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Danışanım aralıklı oruç ile egzersizi birleştirdiğinde kilo kaybı nasıl sağlanır?",
+      "flashcard_a": "Etki, temel olarak oluşturulan enerji açığı ve antrenman uyaranının birleşiminden kaynaklanır.",
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
@@ -6209,6 +6553,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fphar.2026.1917710",
+      "source": "PubMed",
+      "title": "Effects of probiotic supplementation on inflammation and gut-brain axis-related neurological, cognitive, and mental health outcomes: a systematic review of randomized controlled trials",
+      "title_tr": "Probiyotik Takviyesinin Enflamasyon ve Bağırsak-Beyin Ekseni İlişkili Nörolojik, Bilişsel ve Ruh Sağlığı Sonuçlarına Etkileri: Randomize Kontrollü Çalışmaların Sistematik Derlemesi",
+      "journal": "Frontiers in pharmacology",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178247/",
+      "doi": "10.3389/fphar.2026.1917710",
+      "pmid": "43178247",
+      "pmcid": "PMC13856300",
+      "authors": [
+        "Shilbayeh SAR",
+        "Khedr NF",
+        "Shama MA",
+        "Alrasheed HA",
+        "Alsharif AA"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Enflamasyon ve bağırsak-beyin ekseni parametreleri incelenen yetişkin popülasyon (27 makale)",
+      "intervention": "Probiyotik takviyesi",
+      "key_finding": "Probiyotiklerin bağışıklık sistemi, vagus siniri ve nöroendokrin yollar aracılığıyla inflamasyon belirteçleri ve bağırsak-beyin ekseni üzerinde olumlu düzenleyici etkilere sahip olduğu özetlenmiştir.",
+      "clinical_takeaway": "Anksiyete, depresif ruh hali veya sistemik düşük dereceli enflamasyonu olan danışanlarınızda probiyotik takviyelerini bütüncül beslenme planına entegre edebilirsiniz.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Bağırsak-Beyin Ekseni",
+        "Enflamasyon",
+        "Mikrobiyota"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Probiyotikler bağırsak-beyin eksenini hangi yollarla etkiler?",
+      "flashcard_a": "Bağışıklık sistemi, vagus siniri, enterik sinir sistemi ve nöroendokrin yollar aracılığıyla etki gösterir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s00431-026-07672-1",
       "source": "Europe PMC",
       "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis",
@@ -6294,6 +6682,49 @@
       "flashcard_a": "Nutrasötikler standart antipsikotik tedavilere ek olarak farklı fizyolojik yolları hedefleyebilen umut vadettiği belirtilen destek stratejileridir.",
       "audio_url": "",
       "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18233958",
+      "source": "PubMed",
+      "title": "Effect of Probiotic Supplementation on Postoperative Constipation Following Sleeve Gastrectomy: A Triple-Blind Randomized Controlled Trial",
+      "title_tr": "Tüp Mide Ameliyatı Sonrası Postoperatif Kabızlık Üzerine Probiyotik Takviyesinin Etkisi: Üçlü Kör, Randomize Kontrollü Çalışma",
+      "journal": "Nutrients",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174923/",
+      "doi": "10.3390/nu18233958",
+      "pmid": "43174923",
+      "pmcid": "PMC13861318",
+      "authors": [
+        "Dowgiałło-Gornowicz N",
+        "Mysiorska D",
+        "Sokal J",
+        "Sosnowska-Turek E",
+        "Wityk M"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 8.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Primer tüp mide (sleeve gastrektomi) operasyonu geçiren 102 hasta (per-protokol analizi)",
+      "intervention": "Lactobacillus plantarum AMT14, Bifidobacterium animalis AMT30 ve Bifidobacterium breve AMT32 içeren probiyotik formülasyonu veya plasebo, postoperatif 3 ay boyunca",
+      "key_finding": "Çalışma, bariatrik cerrahi sonrasında sık görülen erken dönem kabızlığın önlenmesinde probiyotik desteğinin rolünü değerlendirmek üzere yürütülmüştür.",
+      "clinical_takeaway": "Tüp mide cerrahisi geçiren danışanlarınızda erken dönemde gelişen kabızlık şikayetlerini yönetmek için spesifik probiyotik suşlarını (L. plantarum ve Bifidobacterium türleri) protokole ekleyebilirsiniz.",
+      "limitations": "",
+      "tags": [
+        "Bariatrik Cerrahi",
+        "Tüp Mide",
+        "Kabızlık",
+        "Probiyotik"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Bariatrik cerrahi sonrası erken dönem kabızlıkta hangi suşlar kullanılabilir?",
+      "flashcard_a": "Lactobacillus plantarum ve Bifidobacterium türleri içeren probiyotik destekleri tercih edilebilir.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -6428,6 +6859,50 @@
       "flashcard_a": "Evet, randomize kontrollü çalışmalara dayanan meta-analizler, oral GLP-1 RA'ların diyabetik olmayan bireylerde vücut ağırlığını azaltmada ve klinik olarak anlamlı kilo kaybı (%≥5) sağlamada plaseboya üstün ve etkili olduğunu göstermektedir.",
       "audio_url": "./assets/audio/study_01559b540d72.mp3",
       "importance_score": 10,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18233938",
+      "source": "PubMed",
+      "title": "Omega-3 Polyunsaturated Fatty Acid Interventions for Migraine Prevention: A Systematic Review and Meta-Analysis",
+      "title_tr": "Migren Önlemede Omega-3 Çoklu Doymamış Yağ Asidi Girişimleri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Nutrients",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174904/",
+      "doi": "10.3390/nu18233938",
+      "pmid": "43174904",
+      "pmcid": "PMC13861681",
+      "authors": [
+        "Bain J",
+        "Sangalli L",
+        "Trau SP",
+        "Danze S",
+        "Doan NYA"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 9.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Migren tanısı konmuş, 3 yaş ve üzeri bireyler",
+      "intervention": "Oral omega-3 çoklu doymamış yağ asidi (PUFA) takviyesi, plasebo veya standart bakım ile karşılaştırmalı",
+      "key_finding": "Omega-3 yağ asitlerinin trigeminovasküler nosiseptif yolları modüle ederek migren ataklarının önlenmesinde mekanistik bir temele sahip olduğu gösterilmiştir.",
+      "clinical_takeaway": "Kronik baş ağrısı ve migren şikayeti bildiren danışanlarınızın diyetine omega-3 kaynaklarını ekleyebilir veya gerektiğinde takviye düşünebilirsiniz.",
+      "limitations": "",
+      "tags": [
+        "Omega-3",
+        "Migren",
+        "PUFA",
+        "Baş Ağrısı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Omega-3 yağ asitleri migren önlemede hangi mekanizma ile etki gösterir?",
+      "flashcard_a": "Trigeminovasküler nosiseptif yolları modüle ederek migren önlemede rol oynar.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -9585,7 +10060,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Çift GLP-1/GCGR agonistleri hangi hasta grubunda sınıf bazında incelenmiştir?",
       "flashcard_a": "Fazla kilolu ve obezitesi olan yetişkinlerde incelenmiştir.",
-      "audio_url": "./assets/audio/study_86357960ce26.mp3",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
