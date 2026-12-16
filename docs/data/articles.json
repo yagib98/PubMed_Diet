@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-14T22:16:31.772154+00:00",
-    "total_scanned": 274,
+    "updated_at": "2026-12-16T01:01:29.068163+00:00",
+    "total_scanned": 284,
     "by_source": {
       "ScienceDirect": 11,
-      "Europe PMC": 78,
-      "PubMed": 185
+      "Europe PMC": 81,
+      "PubMed": 192
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -714,6 +714,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1093/nutrit/nuaf288",
+      "source": "Europe PMC",
+      "title": "Baby-Led Weaning vs Traditional Spoon-Feeding: A Systematic Review of Infant Growth, Choking Risk, and Iron Status Among Infants Aged 6-12 Months",
+      "title_tr": "Bebek Liderliğinde Sütten Kesilme ve Geleneksel Kaşıkla Besleme: 6-12 Aylık Bebeklerde Büyüme, Boğulma Riski ve Demir Durumu Üzerine Sistematik Derleme",
+      "journal": "Nutrition reviews",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41528760/",
+      "doi": "10.1093/nutrit/nuaf288",
+      "pmid": "41528760",
+      "pmcid": "PMC13865520",
+      "authors": [
+        "Márquez-Díaz RR",
+        "Ruíz-Fernández MD",
+        "Arcas-Rueda M",
+        "López-Rodríguez MDM",
+        "Ventura-Miranda MI"
+      ],
+      "publication_types": [
+        "review-article",
+        "Journal Article"
+      ],
+      "evidence_score": 8.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "6-12 aylık bebekler",
+      "intervention": "Bebek liderliğinde sütten kesilme (BLW) ile geleneksel kaşıkla beslemenin (TSF) karşılaştırılması",
+      "key_finding": "Mevcut çalışmaların sınırlı olması nedeniyle meta-analiz yapılamamış, büyüme, boğulma riski ve demir durumu açısından iki yöntem karşılaştırılmıştır.",
+      "clinical_takeaway": "Ek gıdaya geçiş sürecinde BLW özerkliği desteklerken, demir yetersizliği riski ve boğulma güvenliği açısından ebeveynler dikkatle bilgilendirilmelidir.",
+      "limitations": "Çalışma sayısının kısıtlı olması nedeniyle meta-analiz yapılamamıştır.",
+      "tags": [
+        "Bebek Beslenmesi",
+        "Ek Gıda",
+        "Demir Durumu",
+        "BLW"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Ek gıdaya geçişte bebek liderliğinde sütten kesilme (BLW) uygularken en çok hangi besin öğesi eksikliğine dikkat edilmelidir?",
+      "flashcard_a": "Demir yönünden zengin gıdaların yeterli alımı yakından takip edilmelidir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1097/fch.0000000000000478",
       "source": "Europe PMC",
       "title": "Home Food Environment and Dietary Quality by Food Security Status Among United Way 2-1-1 Clients",
@@ -755,6 +799,47 @@
       "flashcard_a": "Evdeki meyve-sebze stoku ve sağlığa zararlı içecek varlığı, bireyin gıda güvencesi durumuyla doğrudan ilişkilidir ve Sağlıklı Beslenme İndeksi'ni etkiler.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/nutrit/nuaf285",
+      "source": "Europe PMC",
+      "title": "Impact of Zinc Supplementation in Adults With Chronic Kidney Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "title_tr": "Kronik Böbrek Hastalığı Olan Yetişkinlerde Çinko Takviyesinin Etkisi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Nutrition reviews",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41651464/",
+      "doi": "10.1093/nutrit/nuaf285",
+      "pmid": "41651464",
+      "pmcid": "",
+      "authors": [
+        "Tan NLX",
+        "Young M",
+        "Lambert K",
+        "Dawson J"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 9.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Kronik böbrek hastalığı (KBH) olan ve böbrek replasman tedavileri alan yetişkin bireyler",
+      "intervention": "Çinko takviyesi",
+      "key_finding": "Çinko takviyesinin KBH hastalarında çeşitli biyokimyasal ve klinik sonuçlar üzerindeki etkileri incelenmiştir (özette tam p değeri belirtilmemiştir).",
+      "clinical_takeaway": "Kronik böbrek hastalarında sık görülen çinko eksikliğinin yönetimi, mineral takviyesi planlanırken dikkatle izlenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Çinko",
+        "Kronik Böbrek Hastalığı",
+        "Mineral Takviyesi"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Kronik böbrek hastalarında çinko takviyesi neden önemlidir?",
+      "flashcard_a": "Bu popülasyonda çinko eksikliği yaygındır ve klinik sonuçlar üzerinde belirgin etkilere sahiptir.",
+      "audio_url": "",
+      "importance_score": 5,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -841,6 +926,135 @@
       "flashcard_a": "İnsülin direnci ve dislipidemi riski nedeniyle bu bireylerde kardiyometabolik risk faktörlerine odaklanan beslenme planları önemlidir.",
       "audio_url": "",
       "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1039/d6fo02556k",
+      "source": "PubMed",
+      "title": "Fish oil, olive oil, linseed oil, and 1,3-diacylglycerol oil for glycemic and lipid management in type 2 diabetes: a Bayesian network meta-analysis of randomized controlled trials",
+      "title_tr": "Tip 2 Diyabette Glisemik ve Lipid Yönetimi İçin Balık Yağı, Zeytinyağı, Keten Tohumu Yağı ve 1,3-Diasilgliserol Yağı: Bayesian Ağ Meta-Analizi",
+      "journal": "Food & function",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191293/",
+      "doi": "10.1039/d6fo02556k",
+      "pmid": "43191293",
+      "pmcid": "",
+      "authors": [
+        "Shen W",
+        "Fu S",
+        "Zhou Y",
+        "Gu J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Tip 2 Diyabetes Mellitus (T2DM) tanısı almış bireyler",
+      "intervention": "Balık yağı, zeytinyağı, keten tohumu yağı ve 1,3-DAG yağı ile konvansiyonel yağların karşılaştırılması",
+      "key_finding": "Bayesian ağ meta-analizi ile farklı diyet yağlarının glisemik ve lipid parametreleri üzerindeki göreceli etkinlikleri taranmıştır (özette net p değeri verilmemiştir).",
+      "clinical_takeaway": "Tip 2 diyabetli danışanların tıbbi beslenme tedavisinde zeytinyağı ve omega-3 kaynaklı yağ asitlerinin entegrasyonu metabolik yönetim için kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "Zeytinyağı",
+        "Balık Yağı",
+        "Lipid Yönetimi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Tip 2 diyabetli bireylerde diyet yağı seçimi hangi parametreleri doğrudan etkiler?",
+      "flashcard_a": "Glisemik kontrol ve lipid profili üzerinde belirgin düzenleyici etkilere sahiptir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/eschf/xvag307",
+      "source": "PubMed",
+      "title": "Bayesian meta-analysis of intravenous iron for the treatment of heart failure with iron deficiency",
+      "title_tr": "Demir Eksikliği Olan Kalp Yetersizliği Tedavisinde İntravenöz Demirin Bayesian Meta-Analizi",
+      "journal": "ESC heart failure",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188727/",
+      "doi": "10.1093/eschf/xvag307",
+      "pmid": "43188727",
+      "pmcid": "",
+      "authors": [
+        "Henderson AD",
+        "Docherty KF",
+        "Thune JJ",
+        "Petrie MC",
+        "McMurray JJV"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Demir eksikliği olan kalp yetersizliği hastaları",
+      "intervention": "İntravenöz (IV) demir tedavisi",
+      "key_finding": "IV demir tedavisinin toplam kalp yetersizliği hastaneye yatış oranlarını ve kardiyovasküler mortaliteyi azaltmadaki etkinliği Bayesian yöntemlerle analiz edilmiştir.",
+      "clinical_takeaway": "Kalp yetersizliğinde eşlik eden demir eksikliği yorgunluğu artırır ve prognozu kötüleştirir; bu olgularda demir replasmanı klinik kılavuzlarda yakından izlenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Demir Eksikliği",
+        "Kalp Yetersizliği",
+        "IV Demir"
+      ],
+      "client_relevance_score": 5,
+      "flashcard_q": "Kalp yetersizliği hastalarında demir eksikliği varlığı klinik tabloyu nasıl etkiler?",
+      "flashcard_a": "Yorgunluk semptomlarını artırır ve hastane yatışları ile olumsuz klinik sonuç riskini yükseltir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1039/d5fo05211d",
+      "source": "Europe PMC",
+      "title": "The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis",
+      "title_tr": "Kolorektal Kanser Tedavisi Sırasında Çeşitli Probiyotiklerin Rolü: Sistematik İnceleme ve Ağ Meta-Analizi",
+      "journal": "Food & function",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42986227/",
+      "doi": "10.1039/d5fo05211d",
+      "pmid": "42986227",
+      "pmcid": "",
+      "authors": [
+        "Wu Y",
+        "Song S",
+        "Li W",
+        "Xu Y",
+        "Li M"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Kolorektal kanser tanısı ile tedavi gören hastalar (12 Haziran 2025'e kadar taranan randomize kontrollü çalışmalar)",
+      "intervention": "Farklı probiyotik türlerinin veya kombinasyonlarının cerrahi kesi enfeksiyonu, ishal, abdominal distansiyon ve hastane kalış süresi gibi sonuçlar üzerindeki etkilerinin karşılaştır",
+      "key_finding": "Çalışma, kolorektal kanser tedavisinde üstün probiyotik veya kombinasyonları belirlemek amacıyla 10 veritabanını taramıştır; ancak özette sayısal etki büyüklüğü veya p-değeri yer almamaktadır.",
+      "clinical_takeaway": "Kolorektal kanser cerrahisi ve tedavisi gören bireylerde probiyotik desteğinin klinik komplikasyonları azaltmadaki rolünü anlamak için bağırsağın mikrobiyota yönetimi açısından rehber niteliğindedir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Kolorektal Kanser",
+        "Mikrobiyota",
+        "Ağ Meta-Analizi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Kolorektal kanser hastalarında probiyotik kullanımı hangi klinik sonuçları iyileştirmek için incelenmiştir?",
+      "flashcard_a": "Cerrahi kesi enfeksiyonu, ishal, abdominal distansiyon ve hastane kalış süresi gibi gastrointestinal ve postoperatif komplikasyonları azaltmak amacıyla incelenmiştir.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -2275,6 +2489,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1097/hjh.0000000000004519",
+      "source": "PubMed",
+      "title": "Effects of tomato paste on blood pressure: a randomized crossover trial",
+      "title_tr": "Domates Salçasının Kan Basıncına Etkileri: Randomize Çapraz Çalışma",
+      "journal": "Journal of hypertension",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186030/",
+      "doi": "10.1097/hjh.0000000000004519",
+      "pmid": "43186030",
+      "pmcid": "",
+      "authors": [
+        "López-Solís R",
+        "Ramírez-Carrasco P",
+        "Gutierrez-Alcalde E",
+        "Donat-Vargas C",
+        "Casas R"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "40-55 yaş aralığında 42 yetişkin birey",
+      "intervention": "1 ay arınma dönemi ile ayrılmış, 3'er aylık iki müdahale: Domates salçası (0.5 g/kg/gün; ~38 mg/gün likopen) ve düşük likopenli kontrol diyet",
+      "key_finding": "Niyet-tedavi (ITT) analizinde domates salçası sistolik kan basıncını 3.5 mmHg azaltmıştır (p-değeri özette tam olarak verilmemiştir ancak klinik olarak anlamlı bulunmuştur).",
+      "clinical_takeaway": "Hipertansiyon veya yüksek normal kan basıncına sahip danışanların beslenme planına likopen açısından zengin domates salçası eklenmesi kan basıncını düşürmede destekleyici bir stratejidir.",
+      "limitations": "",
+      "tags": [
+        "Domates Salçası",
+        "Likopen",
+        "Kan Basıncı",
+        "Hipertansiyon"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Günlük diyete likopen kaynağı olarak eklenen domates salçası kan basıncını nasıl etkilemiştir?",
+      "flashcard_a": "3 aylık tüketim sonucunda sistolik kan basıncında 3.5 mmHg düşüş sağlamıştır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1039/d6fo04434d",
       "source": "PubMed",
       "title": "A lacto-ovo-vegetarian diet improves obesity-related body composition indicators: associations with gut bacteroides abundance and serum metabolite profiles",
@@ -2877,6 +3134,49 @@
       "client_relevance_score": 7,
       "flashcard_q": "Kardiyak rehabilitasyon protokolleri beslenme tedavisini içerir mi?",
       "flashcard_a": "Evet, uluslararası kılavuzlar kardiyak rehabilitasyonun ayrılmaz bir parçası olarak yaşam tarzı ve beslenme düzenlemelerini önermektedir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18234116",
+      "source": "PubMed",
+      "title": "The Role of Omega-3 Fatty Acids in Depression: From Biological Mechanisms to Clinical Targets and Evidence in Randomized Controlled Studies",
+      "title_tr": "Depresyonda Omega-3 Yağ Asitlerinin Rolü: Biyolojik Mekanizmalardan Klinik Hedeflere ve Randomize Çalışmalardaki Kanıtlar",
+      "journal": "Nutrients",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43175081/",
+      "doi": "10.3390/nu18234116",
+      "pmid": "43175081",
+      "pmcid": "PMC13861241",
+      "authors": [
+        "Schüle C",
+        "Sobieraj A",
+        "Plett C"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review",
+        "Meta-Analysis"
+      ],
+      "evidence_score": 9.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Meta-Analiz",
+      "population": "Depresyon riski taşıyan veya depresyon tanısı almış yetişkin bireyler",
+      "intervention": "Düşük performans yanlılığı riskine sahip 8 plasebo kontrollü yetişkin çalışması ve uygun maskeleme önlemleri içeren 1 yeni çalışmanın incelendiği keşifsel rastgele etkiler meta-ana",
+      "key_finding": "Omega-3 yağ asitlerinin nöronal membran fonksiyonunu, inflamatuar sinyalleşmeyi ve nöroplastisiteyi modüle ettiği belirtilmiş; ancak önleyici ve terapötik etkinliklerinin belirsizliğini koruduğu vurgulanmıştır.",
+      "clinical_takeaway": "Depresyon ve anksiyete semptomları gösteren danışanlarda omega-3 takviyesi anti-enflamatuar ve nöroprotektif destek olarak kullanılabilir ancak tek başına tedavi edici olarak kesinleştirilmemelidir.",
+      "limitations": "Çalışmaların körleme yeterliliği ve yanlılık riski eleştirel olarak değerlendirilmiştir.",
+      "tags": [
+        "Omega-3 Yağ Asitleri",
+        "Depresyon",
+        "İnflamasyon",
+        "Nöroplastisite"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Omega-3 yağ asitleri depresyon yönetiminde hangi biyolojik mekanizmalar üzerinden etki gösterir?",
+      "flashcard_a": "Nöronal membran fonksiyonunu düzenleyerek, inflamatuar sinyalleşmeyi baskılayarak ve nöroplastisiteyi destekleyerek etki gösterir.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -5463,6 +5763,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/alz71966_004172",
+      "source": "PubMed",
+      "title": "Abstract Supplement: Biomarkers",
+      "title_tr": "U.S. POINTER-Mikrobiyom Çalışması: Yaşam Tarzı Girişimlerinin Yaşlılarda Bağırsak Mikrobiyomu ve Bilişsel Sağlık Üzerine Etkileri",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43184582/",
+      "doi": "10.1002/alz71966_004172",
+      "pmid": "43184582",
+      "pmcid": "PMC13868632",
+      "authors": [
+        "Patel L",
+        "Khatib L",
+        "Mahmoudiandehkordi S",
+        "Brydges C",
+        "Schimmel L"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 2.1,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Demans riski taşıyan 60-79 yaş aralığındaki 2.111 yaşlı yetişkin",
+      "intervention": "Fiziksel aktivite, diyet, bilişsel katılım ve kardiyometabolik risk yönetimini hedefleyen yapılandırılmış veya kendi kendine rehberli çoklu alan yaşam tarzı müdahaleleri (2 yıl)",
+      "key_finding": "Çalışmanın bu özet kısmında temel klinik bulgu veya p-değeri bildirilmemiş olup, araştırma başlangıç bağırsak mikrobiyomu kompozisyonu ile bilişsel sonuçlar arasındaki ilişkileri incelemektedir.",
+      "clinical_takeaway": "Çoklu alan yaşam tarzı ve beslenme düzenlemelerinin bağırsak mikrobiyomu üzerinden bilişsel sağlığı koruma potansiyeli klinik pratikte umut vadeden bir yaklaşımdır.",
+      "limitations": "",
+      "tags": [
+        "Bağırsak Mikrobiyota",
+        "Yaşam Tarzı",
+        "Bilişsel Sağlık",
+        "Yaşlı Beslenmesi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Çoklu alan yaşam tarzı müdahalelerinin yaşlılarda bilişsel sağlık ile bağırsak mikrobiyomu üzerindeki ilişkisini inceleyen büyük ölçekli RKÇ hangisidir?",
+      "flashcard_a": "Demans risk altındaki 60-79 yaş grubunda yürütülen U.S. POINTER (ve POINTER-Mikrobiyom alt çalışması) çalışmasıdır.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.amjms.2026.11.020",
       "source": "PubMed",
       "title": "NUTRITION AND DIETARY INTERVENTIONS IN SICKLE CELL DISEASE MANAGEMENT: A SYSTEMATIC REVIEW",
@@ -6729,6 +7072,51 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/nu18233970",
+      "source": "PubMed",
+      "title": "Mediterranean Diet vs. Mediterranean Diet Combined with Intermittent Fasting in MASLD: Vitamin D Status as a Probable Predictor of Visceral Adipose Tissue Reduction: A Randomized Controlled Pilot Trial",
+      "title_tr": "MASLD'de Akdeniz Diyeti ve Aralıkcı Oruç Kombinasyonu: Viseral Yağ Dokusu Azalmasında D Vitamini Durumunun Rolü",
+      "journal": "Nutrients",
+      "published_date": "2026-11-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174936/",
+      "doi": "10.3390/nu18233970",
+      "pmid": "43174936",
+      "pmcid": "PMC13861643",
+      "authors": [
+        "Rotolo O",
+        "Bonfiglio C",
+        "Reddavide R",
+        "Cisternino AM",
+        "Ferro I"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "evidence_score": 8.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Metabolik disfonksiyon ilişkili steatotik karaciğer hastalığı (MASLD) olan bireyler",
+      "intervention": "Düşük glisemik indeksli Akdeniz diyeti (MD) ile aynı diyetin 14/10 aralıklı oruç ile kombine edildiği diyet (MDIF) (4 ay)",
+      "key_finding": "Çalışmanın bu özeti tam istatistiksel p-değerlerini içermemekle birlikte, 4 aylık müdahale sonucunda viseral yağ dokusu (VAT) azalmasında serum 25-hidroksivitamin D düzeylerinin olası bir belirleyici olup olmadığını değerlendirmektedir.",
+      "clinical_takeaway": "MASLD tanılı danışanlarda Akdeniz diyetine aralıklı oruç penceresi eklenmesinin viseral yağ kaybına etkileri değerlendirilirken D vitamini düzeyleri göz önünde bulundurulmalıdır.",
+      "limitations": "",
+      "tags": [
+        "MASLD",
+        "Akdeniz Diyeti",
+        "Aralıklı Oruç",
+        "D Vitamini"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "MASLD hastalarında Akdeniz diyeti ile hangi beslenme protokolünün viseral yağ dokusu azalması üzerindeki etkileri 4 ay boyunca karşılaştırılmıştır?",
+      "flashcard_a": "Düşük glisemik indeksli Akdeniz diyeti ile 14/10 aralıklı oruç kombinasyonu (MDIF) karşılaştırılmıştır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.2196/91224",
       "source": "PubMed",
       "title": "Application of Intelligent Digital Monitoring for Colorectal Cancer Nutrition: Systematic Review and Meta-Analysis",
@@ -6901,6 +7289,51 @@
       "client_relevance_score": 9,
       "flashcard_q": "Omega-3 yağ asitleri migren önlemede hangi mekanizma ile etki gösterir?",
       "flashcard_a": "Trigeminovasküler nosiseptif yolları modüle ederek migren önlemede rol oynar.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18233940",
+      "source": "PubMed",
+      "title": "Cultural Beliefs and Values Related to Diet, Physical Activity and Type 2 Diabetes Screening After Gestational Diabetes Mellitus: A Systematic Review of Qualitative Studies on European, South Asian, and Chinese Postpartum Women",
+      "title_tr": "Gestasyonel Diyabet Sonrasında Diyet, Fiziksel Aktivite ve T2DM Taramasına İlişkin Kültürel İnanç ve Değerler: Niteliksel Çalışmaların Sistematik Derlemesi",
+      "journal": "Nutrients",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174905/",
+      "doi": "10.3390/nu18233940",
+      "pmid": "43174905",
+      "pmcid": "PMC13861220",
+      "authors": [
+        "Dou Y",
+        "Boyle JA",
+        "Holmes-Truscott E",
+        "Watkin C",
+        "Hewamanne B"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "evidence_score": 8.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Avrupalı, Güney Asyalı ve Çinli güncel veya geçmiş gestasyonel diyabet (GDM) öyküsü olan 963 kadın (48 çalışma)",
+      "intervention": "GDM sonrası diyet, fiziksel aktivite ve tip 2 diyabet taramasına yönelik bireysel inanç ve değerlerin niteliksel sentezi",
+      "key_finding": "Kırk sekiz niteliksel çalışmanın incelendiği bu derlemede, GDM sonrası yaşam tarzı değişikliklerine ve T2DM taramalarına katılımın düşük olduğu ve bireysel/kültürel inançlardan etkilendiği gösterilmiştir.",
+      "clinical_takeaway": "GDM öyküsü olan danışanlarda beslenme ve yaşam tarzı uyumunu artırırken kültürel inançlar ve bireysel değerler mutlaka dikkate alınmalıdır.",
+      "limitations": "PROSPERO kaydı mevcuttur; çalışma kalitesi JBI kontrol listesi ve GRADE-CERQual ile değerlendirilmiştir.",
+      "tags": [
+        "Gestasyonel Diyabet",
+        "Tip 2 Diyabet",
+        "Kültürel İnançlar",
+        "Beslenme Danışmanlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Gestasyonel diyabet (GDM) öyküsü olan kadınlarda tip 2 diyabet riskini azaltmak için yapılan yaşam tarzı müdahalelerinde katılımı ne tür faktörler şekillendirmektedir?",
+      "flashcard_a": "Bireysel inançlar, kültürel değerler ve geçmiş deneyimler diyet, fiziksel aktivite ve glikoz tarama katılımlarında belirleyici rol oynamaktadır.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
