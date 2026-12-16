@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-16T01:01:29.068163+00:00",
-    "total_scanned": 284,
+    "updated_at": "2026-12-16T16:06:14.810641+00:00",
+    "total_scanned": 289,
     "by_source": {
-      "ScienceDirect": 11,
+      "ScienceDirect": 12,
       "Europe PMC": 81,
-      "PubMed": 192
+      "PubMed": 196
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -359,6 +359,50 @@
       "client_relevance_score": 6,
       "flashcard_q": "Özofagus kanseri cerrahisi öncesi hedeflenen günlük protein miktarı nedir?",
       "flashcard_a": "Bireyselleştirilmiş preoperatif protokollerde hedef protein alımı 1.2 - 1.5 g/kg/gün olarak belirlenmelidir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.clnesp.2026.105294",
+      "source": "ScienceDirect",
+      "title": "Effects of supplementation with non-viscous dietary fibres on bile acid biosynthesis in healthy participants: A secondary analysis of a randomised controlled trial",
+      "title_tr": "Sağlıklı Katılımcılarda Viskoz Olmayan Diyet Lifleri Takviyesinin Safra Asidi Biyosentezine Etkileri: Randomize Kontrollü Bir Çalışmanın İkincil Analizi",
+      "journal": "Clinical Nutrition ESPEN",
+      "published_date": "2027-02-01",
+      "url": "https://doi.org/10.1016/j.clnesp.2026.105294",
+      "doi": "10.1016/j.clnesp.2026.105294",
+      "pmid": "43172510",
+      "pmcid": "",
+      "authors": [
+        "Fan J",
+        "Lietz G",
+        "Astley D",
+        "Le Gall G",
+        "Malcomson F"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 8.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Sağlıklı katılımcılar",
+      "intervention": "Dirençli nişasta (RS) ve/veya polidekstroz (PD) takviyesi (günde yaklaşık 12 g/gün), 50 gün süreyle",
+      "key_finding": "Viskoz olmayan diyet liflerinin (dirençli nişasta ve polidekstroz) safra asidi biyosentezi üzerindeki etkileri incelenmiş olup, metabolik ve bağırsak sağlığı açısından diyet lifi çeşitliliğinin önemi vurgulanmıştır.",
+      "clinical_takeaway": "Danışanlara lif çeşitliliğini artırmak amacıyla dirençli nişasta içeren gıdaların (soğutulmuş patates/pirinç vb.) diyetle alımını artırmaları önerilebilir.",
+      "limitations": "",
+      "tags": [
+        "Diyet Lifi",
+        "Safra Asidi",
+        "Bağırsak Sağlığı",
+        "Dirençli Nişasta"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Viskoz olmayan diyet lifleri (dirençli nişasta ve polidekstroz) hangi sürede ve dozda test edilmiştir?",
+      "flashcard_a": "Günde yaklaşık 12 g/gün dozda, 50 gün süreyle sağlıklı katılımcılarda test edilmiştir.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -926,6 +970,49 @@
       "flashcard_a": "İnsülin direnci ve dislipidemi riski nedeniyle bu bireylerde kardiyometabolik risk faktörlerine odaklanan beslenme planları önemlidir.",
       "audio_url": "",
       "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s11357-026-02701-1",
+      "source": "PubMed",
+      "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial",
+      "title_tr": "İçsel Kapasite ve Biyolojik Yaşlanma: DO-HEALTH Çalışmasının Omega-3 Takviyesi Odaklı İkincil Analizi",
+      "journal": "GeroScience",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193796/",
+      "doi": "10.1007/s11357-026-02701-1",
+      "pmid": "43193796",
+      "pmcid": "",
+      "authors": [
+        "Wieczorek M",
+        "Ryan J",
+        "Orav EJ",
+        "Willett WC",
+        "Dawson-Hughes B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "70 yaş ve üzeri, genellikle sağlıklı 2115 Avrupalı yetişkin (DNAm alt örneklemi n=777)",
+      "intervention": "Omega-3 takviyesi ve çok merkezli faktöriyel tasarım müdahaleleri",
+      "key_finding": "Daha yüksek bazal içsel kapasite, daha genç DNA metilasyon yaşlanma belirteçleri (GrimAge2: beta -0.19, %95 GA -0.37 ila -0.01) ile ilişkili bulunmuştur.",
+      "clinical_takeaway": "Yaşlı bireylerde mobilite, zindelik ve biliş gibi içsel kapasite bileşenlerinin korunmasında omega-3 takviyeleri ve sağlıklı yaşam tarzı stratejileri destekleyici rol oynayabilir.",
+      "limitations": "",
+      "tags": [
+        "Omega-3",
+        "Yaşlanma",
+        "İçsel Kapasite",
+        "DNA Metilasyonu"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Yüksek bazal içsel kapasite hangi biyolojik yaşlanma belirteçleri ile ilişkilidir?",
+      "flashcard_a": "Daha genç GrimAge2 DNA metilasyon yaşlanma belirteçleri ile ilişkilidir (beta -0.19, %95 GA -0.37 ila -0.01).",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -6853,6 +6940,52 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/nu18233984",
+      "source": "PubMed",
+      "title": "Effects of Dietary Supplements on High-Sensitivity C-Reactive Protein Levels in Healthy Individuals: A Systematic Review and Network Meta-Analysis",
+      "title_tr": "Sağlıklı Bireylerde Diyet Takviyelerinin Yüksek Hassasiyetli C-Reaktif Protein (hs-CRP) Düzeylerine Etkisi",
+      "journal": "Nutrients",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174950/",
+      "doi": "10.3390/nu18233984",
+      "pmid": "43174950",
+      "pmcid": "PMC13861431",
+      "authors": [
+        "Hu W",
+        "Li X",
+        "Yong SM",
+        "Yau CC",
+        "Phua LC"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis",
+        "Review"
+      ],
+      "evidence_score": 9.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "En az 8 hafta müdahale içeren çalışmalardaki sağlıklı yetişkin bireyler",
+      "intervention": "Çeşitli diyet takviyeleri ile plasebo veya standart bakımın karşılaştırılması (en az 8 haftalık müdahale süresi)",
+      "key_finding": "Diyet takviyelerinin sağlıklı popülasyonda sistemik inflamasyon belirteçleri ve hs-CRP üzerindeki karşılaştırmalı etkileri incelenmiştir.",
+      "clinical_takeaway": "Kronik düşük dereceli inflamasyonu yönetmek ve hs-CRP düzeylerini düşürmek amacıyla kullanılan desteklerin etkinliği poliklinik danışmanlığında yol göstericidir.",
+      "limitations": "",
+      "tags": [
+        "Diyet Takviyeleri",
+        "İnflamasyon",
+        "hs-CRP",
+        "Kardiyometabolik Sağlık"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Sağlıklı bireylerde diyet takviyelerinin inflamasyon belirteçleri üzerindeki etkisi değerlendirilirken en az kaç haftalık müdahale süresi baz alınmıştır?",
+      "flashcard_a": "Çalışmalarda en az 8 haftalık müdahale süresi şartı aranmıştır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.3389/fnut.2026.1959965",
       "source": "PubMed",
       "title": "The efficacy of non-pharmacological interventions on non-alcoholic fatty liver disease in adults: an umbrella meta-analysis",
@@ -7554,6 +7687,48 @@
       "flashcard_a": "Zayıf fonksiyonel iyileşme ve artmış olumsuz klinik sonuç riskini işaret eder.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/nu18233904",
+      "source": "PubMed",
+      "title": "Does Lighter Mean Faster? Dietary Restriction and Fasting in Athletics: A Systematic Review",
+      "title_tr": "Daha Hafif Olmak Daha Hızlı Olmak Anlamına mı Geliyor? Atletlerde Diyet Kısıtlaması ve Oruç: Sistematik Derleme",
+      "journal": "Nutrients",
+      "published_date": "2026-11-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43174871/",
+      "doi": "10.3390/nu18233904",
+      "pmid": "43174871",
+      "pmcid": "PMC13861368",
+      "authors": [
+        "Bedrač L",
+        "Iskra S"
+      ],
+      "publication_types": [
+        "Systematic Review",
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 8.8,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Antrenmanlarına devam eden sporcu (athlete) popülasyonları",
+      "intervention": "Reçete edilen enerji kısıtlaması, kontrollü düşük enerji mevcudiyeti, zamana dayalı beslenme (time-restricted eating) ve Ramazan orucu",
+      "key_finding": "Kilo hassasiyeti olan branşlarda diyet kısıtlamasının performans, vücut kompozisyonu ve fizyolojik yanıtlar üzerindeki etkilerinin belirsizliğini koruduğu gösterilmiştir.",
+      "clinical_takeaway": "Sporcu danışanlarda performans kaybı yaratmadan yapılan ağırlık yönetimi süreçlerinde enerji kısıtlamasına dikkatle yaklaşılmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Sporcu Beslenmesi",
+        "Enerji Kısıtlaması",
+        "Vücut Kompozisyonu",
+        "Oruç"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Sporcularda kilo vermek amacıyla uygulanan diyet kısıtlamaları performansı her zaman artırır mı?",
+      "flashcard_a": "Hayır, mevcut kanıtlar diyet kısıtlamasının performans üzerindeki iyileştirici etkisinin belirsiz olduğunu göstermektedir.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -10586,6 +10761,49 @@
       "flashcard_a": "Farmakolojik olmayan erişilebilir stratejiler olarak vasomotor, psikolojik ve bilişsel semptomlar üzerinde destekleyici rol oynarlar.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12978-026-02462-2",
+      "source": "PubMed",
+      "title": "Effect of couple-based acceptance and commitment therapy on lifestyle in infertile women with polycystic ovary syndrome: a randomized controlled trial",
+      "title_tr": "Polikistik Over Sendromu Olan İnfertil Kadınlarda Çift Tabanlı Kabul ve Kararlılık Terapisinin Yaşam Tarzı Üzerine Etkisi: Randomize Kontrollü Bir Çalışma",
+      "journal": "Reproductive health",
+      "published_date": "2026-09-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188271/",
+      "doi": "10.1186/s12978-026-02462-2",
+      "pmid": "43188271",
+      "pmcid": "PMC13871615",
+      "authors": [
+        "Asgari Z",
+        "Iravani M",
+        "Moramezi F",
+        "Haghighizadeh MH",
+        "Peymannia B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "PKOS tanısı almış 68 infertil kadın ve eşleri (n=68, her grupta 34 katılımcı)",
+      "intervention": "8 hafta boyunca haftada 1 seans çift tabanlı Kabul ve Kararlılık Terapisi (ACT), kontrol grubuna ise rutin bakım uygulanmıştır.",
+      "key_finding": "Çift tabanlı ACT müdahalesi, PKOS'lu kadınlarda sağlık geliştirici yaşam tarzı skorlarını anlamlı düzeyde artırmıştır (p < 0.05).",
+      "clinical_takeaway": "PKOS yönetiminde yaşam tarzı değişiklikleri birinci basamak tedaviyken, psikolojik ve partner destekli yaklaşımlar (ACT gibi) danışanların tedavi uyumunu ve sağlıklı yaşam alışkanlıklarını sürdürmesinde güçlü bir tamamlayıcıdır.",
+      "limitations": "",
+      "tags": [
+        "PKOS",
+        "İnfertilite",
+        "Yaşam Tarzı",
+        "Kabul ve Kararlılık Terapisi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "PKOS ve infertilite tanısı olan bir danışanda beslenme ve yaşam tarzı uyumunu artırmak için psikososyal destek (örn. çift tabanlı ACT) sürece nasıl katkı sağlar?",
+      "flashcard_a": "Haftalık seanslar şeklinde uygulanan çift tabanlı Kabul ve Kararlılık Terapisi (ACT), bireylerin sağlık geliştirici yaşam tarzı skorlarını ve tedavi uyumunu istatistiksel olarak anlamlı düzeyde artırmaktadır (p < 0.05).",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
