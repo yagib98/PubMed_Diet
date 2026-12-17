@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-16T16:06:14.810641+00:00",
-    "total_scanned": 289,
+    "updated_at": "2026-12-17T11:34:52.833537+00:00",
+    "total_scanned": 292,
     "by_source": {
       "ScienceDirect": 12,
       "Europe PMC": 81,
-      "PubMed": 196
+      "PubMed": 199
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -8700,6 +8700,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1021/acsptsci.6c00086",
+      "source": "PubMed",
+      "title": "Incretin Receptor Agonists and Exercise in Obesity, a Systematic Review with Exploratory Meta-analysis of Comparative and Combined Evidence",
+      "title_tr": "Obezitede İnkretin Reseptör Agonistleri ve Egzersiz: Karşılaştırmalı ve Kombine Kanıtların Sistematik Derlemesi ve Keşifsel Meta-Analizi",
+      "journal": "ACS pharmacology & translational science",
+      "published_date": "2026-11-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195629/",
+      "doi": "10.1021/acsptsci.6c00086",
+      "pmid": "43195629",
+      "pmcid": "PMC13871404",
+      "authors": [
+        "Brito LA",
+        "Oliveira AC",
+        "Oliveira AC",
+        "Santos JC",
+        "Milhomem LP"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Obezite, aşırı kilolu veya tip 2 diyabetli yaklaşık 10.044 yetişkin katılımcı",
+      "intervention": "GLP-1 reseptör agonistleri, ikili GLP-1/GIP reseptör agonistleri, yapılandırılmış egzersiz ve kombine stratejiler",
+      "key_finding": "İnkretin bazlı tedaviler vücut ağırlığı ve glisemik sonuçlar açısından plasebo veya olağan bakıma kıyasla tutarlı bir şekilde üstün bulunmuştur.",
+      "clinical_takeaway": "GLP-1 kullanan danışanlarda yapılandırılmış egzersizin kombinasyonu kilo kaybı ve vücut kompozisyonunun korunmasında kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "GLP-1",
+        "Obezite",
+        "İnkretin Agonistleri",
+        "Egzersiz"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "GLP-1 reseptör agonistleri kullanan obezite danışanlarında egzersiz neden eklenmelidir?",
+      "flashcard_a": "İnkretin tedavileri tek başına kilo kaybı sağlarken, yapılandırılmış egzersiz kardiyorespiratuar kondisyonu, metabolik sağlığı ve vücut kompozisyonunu korumak için kritik sinerjik fayda sağlar.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.3390/nu18223776",
       "source": "PubMed",
       "title": "Creatine Supplementation Across Health and Performance Outcomes: An Umbrella Review of Systematic Reviews and Meta-Analyses",
@@ -10721,6 +10765,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1186/s12902-026-02582-7",
+      "source": "PubMed",
+      "title": "Effects of the modified MIND diet on oxidative stress, inflammation, and quality of life in women with type 2 diabetes and insomnia symptoms: a randomized controlled trial",
+      "title_tr": "Tip 2 Diyabetli ve İnsomnia Semptomları Olan Kadınlarda Modifiye MIND Diyetinin Oksidatif Stres, Enflamasyon ve Yaşam Kalitesine Etkileri: Randomize Kontrollü Çalışma",
+      "journal": "BMC endocrine disorders",
+      "published_date": "2026-09-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199923/",
+      "doi": "10.1186/s12902-026-02582-7",
+      "pmid": "43199923",
+      "pmcid": "",
+      "authors": [
+        "Golmohammadi M",
+        "Ebrahimzadeh Attari V",
+        "Salimi Y",
+        "Saed L",
+        "Nachvak SM"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Tip 2 diyabet, insomnia semptomları ve aşırı kilolu/obezite olan 44 kadın katılımcı (Modifiye MIND düşük kalorili diyet n=22, Düşük kalorili diyet n=22)",
+      "intervention": "3 ay boyunca uygulanan Modifiye MIND Düşük Kalorili Diyet (MMLCD) ile standart Düşük Kalorili Diyet (LCD) karşılaştırması",
+      "key_finding": "Modifiye MIND diyeti grubu, standart düşük kalorili diyet grubuna kıyasla oksidatif stres, enflamatuar biyobelirteçler ve yaşam kalitesi (SF-36) parametrelerinde anlamlı iyileşmeler göstermiştir.",
+      "clinical_takeaway": "Tip 2 diyabet ve uyku bozukluğu/obezite triadına sahip kadın danışanlarda standart düşük kalorili diyet yerine anti-enflamatuar özellikli modifiye MIND diyet modeli tercih edilebilir.",
+      "limitations": "",
+      "tags": [
+        "MIND Diyeti",
+        "Tip 2 Diyabet",
+        "İnsomnia",
+        "Oksidatif Stres"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Tip 2 diyabetli ve uyku problemi yaşayan kadınlarda modifiye MIND diyeti standart diyete göre ne gibi avantaj sağlar?",
+      "flashcard_a": "Oksidatif stresi ve sistemik enflamasyonu azaltarak yaşam kalitesini (SF-36) standart düşük kalorili diyete kıyasla daha belirgin şekilde artırır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.ajcnut.2026.101539",
       "source": "PubMed",
       "title": "Dietary interventions for menopausal symptoms: a systematic review",
@@ -12299,6 +12386,49 @@
       "flashcard_a": "Probiyotik ve sinbiyotik takviyeleri, yoğun antrenman dönemindeki sporcularda uyku parametrelerini iyileştirmek için potansiyel bir mikrobiyota tabanlı destek sunar.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.4162/nrp.2026.20.6.977",
+      "source": "PubMed",
+      "title": "Non-face-to-face intervention of sugar restriction management improved body composition and cardiovascular fitness in overweight and obese men engaging in brisk walking: a randomized controlled trial",
+      "title_tr": "Yüz yüze olmayan şeker kısıtlaması yönetimi ve tempolu yürüyüşün aşırı kilolu ve obez erkeklerde vücut kompozisyonu ile kardiyovasküler kondisyona etkisi: Randomize kontrollü bir çalışma",
+      "journal": "Nutrition research and practice",
+      "published_date": "2026-05-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196101/",
+      "doi": "10.4162/nrp.2026.20.6.977",
+      "pmid": "43196101",
+      "pmcid": "PMC13873486",
+      "authors": [
+        "Ko S",
+        "Lee Y",
+        "Kim N",
+        "Kim HS",
+        "Kim J"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Aşırı kilolu ve obez genç erkekler (n=35 katılımcı)",
+      "intervention": "8 hafta boyunca haftada 5 seans, %65-80 maksimum kalp hızında tempolu yürüyüş (tüm gruplar); müdahale grubuna (EXN) ek olarak şekerli içeceklerden kaçınma ve sağlıklı atıştırmalık",
+      "key_finding": "Yürüyüşe ek olarak uygulanan şeker kısıtlaması yönetimi, katılımcıların vücut kompozisyonunda ve kardiyovasküler kondisyonunda anlamlı gelişmeler sağladı (özette kesin p-değeri verilmemiştir).",
+      "clinical_takeaway": "Poliklinik pratiğinde, yoğun yüz yüze seanslara ek olarak uzaktan/dijital destekle verilen şekerli atıştırmalık ve içecek kısıtlaması eğitimi, egzersiz programlarının obezite yönetimindeki etkinliğini artırabilir.",
+      "limitations": "",
+      "tags": [
+        "Şeker Kısıtlaması",
+        "Obezite",
+        "Tempolu Yürüyüş",
+        "Vücut Kompozisyonu"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Obezite danışmanlığında egzersize eklenen şeker kısıtlaması yaklaşımı hangi alanlarda klinik iyileşme sağlar?",
+      "flashcard_a": "8 haftalık tempolu yürüyüş programına eklenen yüz yüze olmayan şeker kısıtlaması yönetimi, vücut kompozisyonu ve kardiyovasküler kondisyonda anlamlı iyileşmeler sağlamaktadır.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
