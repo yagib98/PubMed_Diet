@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-17T11:34:52.833537+00:00",
-    "total_scanned": 292,
+    "updated_at": "2026-12-17T19:42:18.683273+00:00",
+    "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 12,
-      "Europe PMC": 81,
-      "PubMed": 199
+      "Europe PMC": 84,
+      "PubMed": 204
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -974,6 +974,219 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1096/fj.202603822r",
+      "source": "PubMed",
+      "title": "A Meta-Analysis of Impact of Probiotics/Synbiotics on Glucose and Lipid Metabolism in Women With Gestational Diabetes Mellitus",
+      "title_tr": "Gestasyonel Diyabetli Kadınlarda Probiyotik ve Sinbiyotiklerin Glikoz ve Lipid Metabolizmasına Etkisi: Meta-Analiz",
+      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203128/",
+      "doi": "10.1096/fj.202603822r",
+      "pmid": "43203128",
+      "pmcid": "",
+      "authors": [
+        "Ye Y",
+        "Li X"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.6,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz",
+      "population": "Gestasyonel diyabet tanısı almış toplam 732 kadın (10 RCT)",
+      "intervention": "Probiyotik ve/veq sinbiyotik takviyesi",
+      "key_finding": "Probiyotik/sinbiyotik kullanımı açlık kan glikozunda anlamlı düşüş (MD, -2.51; %95 GA, -4.13 ila -0.88, p = 0.002), açlık serum insülininde azalma (MD, -2.60; %95 GA, -4.11 ila -1.08, p < 0.001) ve HOMA-IR değerlerinde iyileşme sağlamıştır.",
+      "clinical_takeaway": "GDM tanılı gebelerde probiyotik ve sinbiyotik takviyesi glisemik kontrolü ve insülin direncini olumlu yönde desteklemektedir.",
+      "limitations": "",
+      "tags": [
+        "Gestasyonel Diyabet",
+        "Probiyotikler",
+        "İnsülin Direnci",
+        "Gebelik Beslenmesi"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "GDM (Gestasyonel Diyabet) hastalarında probiyotik takviyesi glisemik belirteçleri nasıl etkiler?",
+      "flashcard_a": "Açlık kan glikozunu (p = 0.002), açlık insülinini ve HOMA-IR skorunu istatistiksel olarak anlamlı düzeyde düşürür.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.tjnut.2026.101988",
+      "source": "PubMed",
+      "title": "REPLACING ANIMAL WITH PLANT PROTEIN REDUCES BLOOD PRESSURE IN PREHYPERTENSION AND HYPERTENSION: A SYSTEMATIC REVIEW AND META-ANALYSIS OF RANDOMIZED TRIALS",
+      "title_tr": "Hayvansal Proteinin Bitkisel Proteinle Değiştirilmesi Prehipertansiyon ve Hipertansiyonda Kan Basıncını Düşürür: Sistematik Derleme ve Meta-Analiz",
+      "journal": "The Journal of nutrition",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198790/",
+      "doi": "10.1016/j.tjnut.2026.101988",
+      "pmid": "43198790",
+      "pmcid": "",
+      "authors": [
+        "Houshialsadat Z",
+        "Silva C",
+        "Ghidanac D",
+        "Ayoub-Charette S",
+        "Sievenpiper KI"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "IM"
+      ],
+      "evidence_score": 9.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Prehipertansif veya hipertansif bireyler",
+      "intervention": "Hayvansal proteinlerin eşdeğer miktarda bitkisel protein ile en az 3 hafta süreyle değiştirilmesi",
+      "key_finding": "Hayvansal proteinlerin bitkisel proteinlerle ikame edilmesi, sistolik ve diyastolik kan basıncı (SBP ve DBP) üzerinde iyileştirici etkiler göstermiştir.",
+      "clinical_takeaway": "Hipertansiyon ve prehipertansiyon yönetiminde diyet planı yapılırken hayvansal protein kaynaklarının bitkisel kaynaklarla desteklenmesi kan basıncını düşürmede etkilidir.",
+      "limitations": "",
+      "tags": [
+        "Hipertansiyon",
+        "Bitkisel Protein",
+        "Kardiyometabolik Sağlık",
+        "Akdeniz Diyeti"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Hipertansiyon danışanlarında hayvansal proteini bitkisel proteine dönüştürmek tansiyona nasıl yansır?",
+      "flashcard_a": "En az 3 hafta süren çalışmalarda sistolik ve diyastolik kan basıncını düşürmede olumlu etki sağlar.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s40798-026-01184-w",
+      "source": "PubMed",
+      "title": "Which Ergogenic Supplements Improve Exercise Performance in Hypoxia? A Systematic Review and Network Meta-analysis",
+      "title_tr": "Hangi Ergojenik Takviyeler Hipoksi Koşullarında Egzersiz Performansını Artırır? Sistematik Derleme ve Ağ Meta-Analizi",
+      "journal": "Sports medicine - open",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197313/",
+      "doi": "10.1186/s40798-026-01184-w",
+      "pmid": "43197313",
+      "pmcid": "",
+      "authors": [
+        "Ramos-Campo DJ",
+        "Santamaría-Moral D",
+        "Wang D"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Akut hipoksik / yüksek rakım koşullarında egzersiz yapan katılımcılar",
+      "intervention": "Farklı ergojenik besin takviyeleri ve beslenme stratejileri",
+      "key_finding": "Çeşitli ergojenik takviyelerin hipoksi altındaki performans düşüşlerini mitige etme (azaltma) üzerindeki göreceli etkinlikleri Bayesyen ağ meta-analizi ile derecelendirilmiştir.",
+      "clinical_takeaway": "Yüksek rakım veya hipoksik antrenman yapan sporcularda, performans kayıplarını önlemek için kanıt düzeyi yüksek ergojenik destekler stratejik olarak kullanılabilir.",
+      "limitations": "",
+      "tags": [
+        "Sporcu Beslenmesi",
+        "Ergojenik Destekler",
+        "Hipoksi",
+        "Egzersiz Performansı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Hipoksik veya yüksek rakımlı egzersizlerde ergojenik takviyeler ne amaçla kullanılır?",
+      "flashcard_a": "Hipoksiye bağlı akut performans düşüşlerini hafifletmek ve egzersiz kapasitesini korumak için tercih edilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.gassur.2026.102709",
+      "source": "Europe PMC",
+      "title": "Postoperative Weight Loss and Cholelithiasis After Metabolic and Bariatric Surgery: A Systematic Review and Meta-analysis",
+      "title_tr": "Metabolik ve Bariatrik Cerrahi Sonrası Postoperatif Kilo Kaybı ve Kolisitiazis (Safra Kesesi Taşı): Sistematik Derleme ve Meta-Analiz",
+      "journal": "Journal of gastrointestinal surgery : official journal of the Society for Surgery of the Alimentary Tract",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198849/",
+      "doi": "10.1016/j.gassur.2026.102709",
+      "pmid": "43198849",
+      "pmcid": "",
+      "authors": [
+        "Chacón CP",
+        "Gordejuela AGR",
+        "López OG",
+        "Arroyo N",
+        "Hugué A"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Metabolik ve bariatrik cerrahi geçiren 51 çalışmadaki toplam 4,137'den fazla katılımcı",
+      "intervention": "Bariatrik cerrahi sonrası kilo kaybı hızı ve miktarı ile görüntüleme ile tespit edilen kolisitiazis ilişkisi",
+      "key_finding": "51 çalışmanın incelendiği analizde, görüntüleme ile saptanan kolisitiazisi olan katılımlarda daha büyük oranda kilo kaybı gözlenmiştir (15 çalışma; 4137 katılımcı; g=0...).",
+      "clinical_takeaway": "Bariatrik cerrahi sonrası hızlı ve yüksek miktarda kilo kaybı safra kesesi taşı (kolisitiazis) riskini artırabilir; bu nedenle diyet takibinde hidrasyon ve sağlıklı yağ alımı ihmal edilmemelidir.",
+      "limitations": "PROSPERO CRD42022304786 (no funding)",
+      "tags": [
+        "Bariatrik Cerrahi",
+        "Kilo Kaybı",
+        "Safra Kesesi Taşı",
+        "Obezite"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Bariatrik cerrahi sonrası hızlı kilo kaybı hangi sindirim sistemi komplikasyonunun riskini artırır?",
+      "flashcard_a": "Görüntüleme ile tespit edilen kolisitiazis (safra kesesi taşı) riskini artırabilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1136/bmjopen-2026-123683",
+      "source": "PubMed",
+      "title": "Challenges to implementing modifiable behavioural risk factor interventions for diabetes in sub-Saharan Africa: a systematic review and evidence synthesis protocol",
+      "title_tr": "Sahra Altı Afrika'da Tip 2 Diyabet İçin Değiştirilebilir Davranışsal Risk Faktörü Müdahalelerinin Uygulanmasındaki Zorluklar: Sistematik Derleme ve Kanıt Sentezi Protokolü",
+      "journal": "BMJ open",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199096/",
+      "doi": "10.1136/bmjopen-2026-123683",
+      "pmid": "43199096",
+      "pmcid": "",
+      "authors": [
+        "Djonor SK",
+        "Essé-Diby C",
+        "Nuvey FS",
+        "Asiamah M",
+        "Bonfoh B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Sahra Altı Afrika bölgesinde tip 2 diyabet tanısı alan bireyler (PLWD)",
+      "intervention": "Sağlıklı beslenme, fiziksel aktivite, alkol ve tütün kullanımının bırakılması gibi davranışsal risk faktörlerine yönelik müdahaleler",
+      "key_finding": "Bölgede tanı almamış diyabet oranı %54 olup, 60 yaş altı mortalite en yüksek seviyededir; sağlıklı yaşam tarzı alışkanlıklarının sürdürülmesinde ciddi zorluklar yaşanmaktadır.",
+      "clinical_takeaway": "Diyabet yönetiminde hastaların yaşam tarzı değişikliklerine uyumunu zorlaştıran coğrafi, ekonomik ve kültürel engeller bireysel danışmanlıkta mutlaka göz önünde bulundurulmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "Yaşam Tarzı Değişikliği",
+        "Sahra Altı Afrika"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Tip 2 diyabet danışanlarında yaşam tarzı uyumunu zorlaştıran temel engeller nelerdir?",
+      "flashcard_a": "Teşhis oranlarının düşüklüğü, tedaviye erişim zorlukları ve sağlıklı beslenme ile fiziksel aktivite alışkanlıklarının sürdürülebilmesindeki çevresel/kültürel engeller.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1007/s11357-026-02701-1",
       "source": "PubMed",
       "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial",
@@ -1102,6 +1315,92 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.oftale.2026.502735",
+      "source": "PubMed",
+      "title": "Nutrigenetics and glaucoma. A systematic review",
+      "title_tr": "Nütrigenetik ve Glokom: Sistematik Bir Derleme",
+      "journal": "Archivos de la Sociedad Espanola de Oftalmologia",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192658/",
+      "doi": "10.1016/j.oftale.2026.502735",
+      "pmid": "43192658",
+      "pmcid": "",
+      "authors": [
+        "Pascual-Ferrándiz J",
+        "Mora-Sáez S",
+        "Bendala-Tufanisco E",
+        "Peris-Martínez C",
+        "Benítez-Del-Castillo J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.1,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Primer açık açılı glokom (POAG) riski taşıyan bireyler",
+      "intervention": "Epidemiyolojik, genetik ve beslenmeyle ilgili faktörlerin glokom riski üzerine etkilerinin incelenmesi",
+      "key_finding": "Artmış göz içi basıncı (IOP) temel değiştirilebilir risk faktörü olmakla birlikte, genetik yatkınlık ve beslenmeyle ilişkili metabolik yollar hastalık gelişiminde rol oynamaktadır.",
+      "clinical_takeaway": "Glokom patogenezinde oksidatif stres ve beslenme ilişkili metabolik faktörler rol oynasa da, bu verilerin günlük klinik beslenme pratiğine entegrasyonu için daha fazla kanıta ihtiyaç vardır.",
+      "limitations": "",
+      "tags": [
+        "Nütrigenetik",
+        "Glokom",
+        "Oksidatif Stres"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Primer açık açılı glokom (POAG) ile beslenme arasında nasıl bir ilişki bulunmaktadır?",
+      "flashcard_a": "Genetik yatkınlık ve beslenme ile ilişkili oksidatif stres yolları glokomun gelişim ve ilerleme süreçlerine katkıda bulunmaktadır.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.maturitas.2026.109216",
+      "source": "Europe PMC",
+      "title": "The effects of lifestyle interventions on cognitive function and sleep in older adults at different stages of cognitive impairment: A Bayesian network meta-analysis",
+      "title_tr": "Farklı Bilişsel Bozukluk Evrelerindeki Yaşlı Yetişkinlerde Yaşam Tarzı Müdahalelerinin Bilişsel İşlev ve Uyku Üzerine Etkileri: Bayes Ağ Meta-Analizi",
+      "journal": "Maturitas",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198242/",
+      "doi": "10.1016/j.maturitas.2026.109216",
+      "pmid": "43198242",
+      "pmcid": "",
+      "authors": [
+        "Zhang H",
+        "Jiang R",
+        "Bian S"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Bilişsel bozukluğu olan ve bilişsel gerileme riski taşıyan yaşlı yetişkinler",
+      "intervention": "Egzersiz, beslenme, uyku ile ilgili davranışsal, iki bileşenli kombine ve multimodal yaşam tarzı müdahaleleri",
+      "key_finding": "Bilişsel bozukluğu olan grupta, egzersiz (0.494 [0.047 - 0.939]) ve iki bileşenli kombine müdahalelerin bilişsel işlevleri kontrole kıyasla anlamlı düzeyde iyileştirdiği saptanmıştır.",
+      "clinical_takeaway": "Yaşlı bireylerde bilişsel gerilemeyi yavaşlatmak için egzersiz ve beslenmeyi içeren kombine yaşam tarzı müdahaleleri klinik olarak önceliklendirilmelidir.",
+      "limitations": "Çalışmada güven aralıkları geniştir ve farklı müdahale türlerinin heterojenliği mevcuttur.",
+      "tags": [
+        "Yaşlı Sağlığı",
+        "Bilişsel İşlev",
+        "Yaşam Tarzı Müdahalesi",
+        "Egzersiz"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Bilişsel bozukluğu olan yaşlılarda hangi yaşam tarzı müdahaleleri bilişsel işlevi iyileştirir?",
+      "flashcard_a": "Egzersiz ve iki bileşenli kombine müdahaleler (örn. beslenme ve egzersiz) kontrol grubuna kıyasla bilişsel işlevleri anlamlı düzeyde artırmaktadır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1039/d5fo05211d",
       "source": "Europe PMC",
       "title": "The role of various probiotics during colorectal cancer treatment: a systematic review and network meta-analysis",
@@ -1140,6 +1439,49 @@
       "client_relevance_score": 7,
       "flashcard_q": "Kolorektal kanser hastalarında probiyotik kullanımı hangi klinik sonuçları iyileştirmek için incelenmiştir?",
       "flashcard_a": "Cerrahi kesi enfeksiyonu, ishal, abdominal distansiyon ve hastane kalış süresi gibi gastrointestinal ve postoperatif komplikasyonları azaltmak amacıyla incelenmiştir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jpsychires.2026.12.037",
+      "source": "Europe PMC",
+      "title": "Impact of nutritional factors on the pharmacokinetics of antidepressants - A systematic review",
+      "title_tr": "Antidepresanların Farmakokinetiği Üzerine Beslenme Faktörlerinin Etkisi - Sistematik Derleme",
+      "journal": "Journal of psychiatric research",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192445/",
+      "doi": "10.1016/j.jpsychires.2026.12.037",
+      "pmid": "43192445",
+      "pmcid": "",
+      "authors": [
+        "Schepp M",
+        "Engel M",
+        "Hirschbeck A",
+        "Müller-Stierlin A",
+        "Hasan A"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Ağız yoluyla antidepresan alan insan popülasyonu",
+      "intervention": "Tok/aç karnına uygulama veya tanımlanmış beslenme maruziyetleri",
+      "key_finding": "Beslenme faktörleri ve gıda alımının antidepresanların farmakokinetiğini (emilim ve plazma düzeylerini) etkileyebileceği, ancak bileşikler arasında sistematik değerlendirme yapıldığı belirtilmiştir.",
+      "clinical_takeaway": "Danışanların ilaç kullanım saatleri ile öğün içerikleri (özellikle aç/tok durumu) ilaç etkinliği açısından taranmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Antidepresan",
+        "Farmakokinetik",
+        "Beslenme-İlaç Etkileşimi"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Antidepresan ilaçların emilimi ve etkinliği beslenme durumundan etkilenir mi?",
+      "flashcard_a": "Evet, aç veya tok karnına alım ya da belirli besin öğeleri antidepresanların farmakokinetiğini değiştirebilir.",
       "audio_url": "",
       "importance_score": 6,
       "prompt_version": "v2.1",
@@ -1230,6 +1572,50 @@
       "flashcard_a": "Yeterli protein tüketimi (1.2-1.5 g/kg) ve direnç egzersizleri ile kas kütlesi korunarak metabolik hızın düşmesi engellenmelidir.",
       "audio_url": "./assets/audio/study_13aa98860ad8.mp3",
       "importance_score": 10,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.7717/peerj.22001",
+      "source": "PubMed",
+      "title": "Exercise and metabolic outcomes in type 2 diabetes and prediabetes: a meta-analysis stratified by study-level baseline homeostasis model assessment of insulin resistance",
+      "title_tr": "Tip 2 Diyabet ve Prediyabette Egzersiz ve Metabolik Sonuçlar: HOMA-IR Düzeylerine Göre Stratifiye Edilmiş Meta-Analiz",
+      "journal": "PeerJ",
+      "published_date": "2026-12-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195836/",
+      "doi": "10.7717/peerj.22001",
+      "pmid": "43195836",
+      "pmcid": "PMC13872366",
+      "authors": [
+        "Zhao Y",
+        "Sun X",
+        "Li X",
+        "Sun Z",
+        "Zhao C"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "research-article"
+      ],
+      "evidence_score": 6.9,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Tip 2 diyabet veya prediyabet tanısı almış bireyler",
+      "intervention": "4 haftadan uzun süren, standart bakıma kıyasla yapılandırılmış egzersiz müdahaleleri",
+      "key_finding": "Düzenli egzersiz müdahaleleri, prediyabet ve tip 2 diyabet hastalarında glisemik, lipid ve antropometrik sonuçlar üzerinde iyileşmeler sağlamıştır.",
+      "clinical_takeaway": "İnsülin direnci ve tip 2 diyabet danışanlarında beslenme planı en az 4 haftalık yapılandırılmış egzersiz rutini ile mutlaka desteklenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "Prediyabet",
+        "HOMA-IR",
+        "Egzersiz"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "İnsülin direnci yüksek danışanlarda egzersiz süresi en az ne kadar olmalıdır?",
+      "flashcard_a": "Çalışmalarda 4 haftadan uzun süren yapılandırılmış egzersiz protokolleri incelenmiş ve metabolik parametrelerde iyileşme görülmüştür.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -2883,6 +3269,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.lanepe.2026.101951",
+      "source": "PubMed",
+      "title": "Effect of Nutri-Score menu labelling on perceived labelling effectiveness and nutritional quality of food choices in UK restaurants: a cluster randomised controlled trial",
+      "title_tr": "İngiltere Restoranlarında Nutri-Score Menü Etiketlemesinin Gıda Tercihlerinin Beslenme Kalitesi Üzerine Etkisi",
+      "journal": "The Lancet regional health. Europe",
+      "published_date": "2026-12-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202084/",
+      "doi": "10.1016/j.lanepe.2026.101951",
+      "pmid": "43202084",
+      "pmcid": "PMC13876384",
+      "authors": [
+        "Finlay A",
+        "Jones A",
+        "Evans R",
+        "Colombet Z",
+        "Garbutt J"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Yaş ortalaması 47 (±18) olan, %63'ü (n=424) kadın, %80'i (n=541) Beyaz ırktan oluşan 672 yetişkin katılımcı",
+      "intervention": "Ev dışı yeme (OOH) ortamlarında kalori etiketlemesine ek olarak Nutri-Score menü etiketlemesi uygulanması",
+      "key_finding": "Çalışma, ev dışı yeme ortamlarında Nutri-Score etiketlemesinin bireylerin gıda tercihleri ve algılanan etiketleme etkinliği üzerindeki etkilerini gerçek dünya koşullarında test etmiştir.",
+      "clinical_takeaway": "Dışarıda yemek yiyen danışanların besin kalitesini artırmak için menülerdeki yönlendirici etiket sistemleri farkındalık sağlayabilir.",
+      "limitations": "",
+      "tags": [
+        "Nutri-Score",
+        "Besin Etiketlemesi",
+        "Toplum Sağlığı",
+        "Gıda Tercihi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Restoran menülerindeki Nutri-Score gibi etiketleme sistemleri danışan seçimlerini nasıl etkiler?",
+      "flashcard_a": "A'dan E'ye kadar besin kalitesini özetleyen bu etiketler, dışarıda yemek yiyen bireylerin daha sağlıklı gıda tercihleri yapmasına yardımcı olabilir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/nutrit/nuag173",
       "source": "PubMed",
       "title": "Excreted Energy Losses in Healthy Adults: A Systematic Review and Meta-Analysis",
@@ -4308,6 +4737,50 @@
       "flashcard_a": "PUFA düzeyleri, lipid profili ve enflamasyon süreçleri üzerinde doğrudan beslenme müdahale alanına girer.",
       "audio_url": "",
       "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fmed.2026.2003516",
+      "source": "PubMed",
+      "title": "Comparative effects of intermittent fasting-related dietary strategies on hepatic and metabolic outcomes in adults with MASLD: a systematic review and network meta-analysis",
+      "title_tr": "MASLD Hastalarında Aralıklı Oruç İlişkili Diyet Stratejilerinin Karşılaştırmalı Etkileri: Sistematik Derleme ve Ağ Meta-Analizi",
+      "journal": "Frontiers in medicine",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201136/",
+      "doi": "10.3389/fmed.2026.2003516",
+      "pmid": "43201136",
+      "pmcid": "PMC13873816",
+      "authors": [
+        "Wang W",
+        "Zhu W",
+        "Wang Y",
+        "Tian C",
+        "Wu X"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "MASLD (Metabolik disfonksiyon ile ilişkili steatotik karaciğer hastalığı) veya eski tanımlara sahip yetişkin hastalar",
+      "intervention": "Aralıklı oruç ile ilişkili diyet stratejileri",
+      "key_finding": "20 çalışmada toplam 1.828 katılımcı değerlendirilmiş olup; CAP, LFC/IHTG, LSM ve ALT ağları sırasıyla 9, 5, 12 ve 14 (özette 13) çalışmayı içermiştir.",
+      "clinical_takeaway": "MASLD hastalarında aralıklı oruç temelli diyet yaklaşımları karaciğer yağlanması ve metabolik belirteçler üzerinde alternatif bir tıbbi beslenme tedavisi seçeneği sunabilir.",
+      "limitations": "",
+      "tags": [
+        "MASLD",
+        "Karaciğer Yağlanması",
+        "Aralıklı Oruç",
+        "Ağ Meta-Analizi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "MASLD (karaciğer yağlanması) hastalarında aralıklı oruç diyetleri uygulanabilir mi?",
+      "flashcard_a": "Evet, 1.828 katılımcıyı içeren derlemelere göre aralıklı oruç stratejileri karaciğer ve metabolik sonuçlar üzerinde değerlendirilmektedir.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -12649,141 +13122,6 @@
       "flashcard_a": "Hayır; çinko, bakır ve magnezyum gibi diğer eser elementlerin düzeyleri de hematopoez ve anemi yönetiminde dikkate alınmalıdır.",
       "audio_url": "",
       "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2026.2638903",
-      "source": "PubMed",
-      "title": "Revisiting the evidence on caffeine mouth rinse: effects on exercise and cognitive performance: a meta-analytic review",
-      "title_tr": "Kafeinli Ağız Çalkalamanın Egzersiz ve Bilişsel Performans Üzerine Etkileri: Meta-Analitik Bir İnceleme",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2026-03-03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41774525/",
-      "doi": "10.1080/15502783.2026.2638903",
-      "pmid": "41774525",
-      "pmcid": "",
-      "authors": [
-        "Deng H",
-        "Fan X",
-        "Song T",
-        "Bin Mohd Nasiruddin NJ",
-        "Ahmad Fuaad AA"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Meta-Analiz",
-      "population": "Egzersiz yapan ve bilişsel testlere katılan bireyler (31 çalışma, k = ?)",
-      "intervention": "Kafein solüsyonu ile ağız çalkalama (Caffeine mouth rinse - Caff-MR)",
-      "key_finding": "Kafeinli ağız çalkalamanın sistemik emilime gerek kalmadan orofarengeal reseptörleri aktive ederek motivasyon ve dikkat gibi merkezi ağları uyarabileceği, ancak çalışmalardaki heterojenliğin dikkatle değerlendirilmesi gerektiği bildirilmiştir.",
-      "clinical_takeaway": "Yüksek doz kafein toleransı olmayan veya sindirim sistemi hassasiyeti nedeniyle kafein alamayan sporcularda kafeinli ağız çalkalama stratejisi kısa süreli performans desteği için alternatif bir yöntem olarak akılda tutulabilir.",
-      "limitations": "",
-      "tags": [
-        "Kafein",
-        "Sporcu Beslenmesi",
-        "Ergojenik Destek",
-        "Performans"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Kafeinli ağız çalkalama yöntemi (Caff-MR) sporcunun performansını nasıl etkiler?",
-      "flashcard_a": "Sistemik emilim olmaksızın orofarengeal reseptörleri uyararak motivasyon ve dikkat ağlarını hızlıca devreye sokabilir.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/07853890.2025.2611203",
-      "source": "PubMed",
-      "title": "The gut microbiota-obesity axis in the pathogenesis and prognosis of breast cancer",
-      "title_tr": "Meme Kanserinin Patogenezi ve Prognozunda Bağırsak Mikrobiyotası-Obezite Ekseni",
-      "journal": "Annals of medicine",
-      "published_date": "2026-01-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41503829/",
-      "doi": "10.1080/07853890.2025.2611203",
-      "pmid": "41503829",
-      "pmcid": "",
-      "authors": [
-        "Zhang H",
-        "Wang Y",
-        "Ning B",
-        "Wang Y",
-        "Sun T"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "evidence_score": 5.8,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Meme kanseri tanısı almış ve obezite ilişkili metabolik disfonksiyonu bulunan hastalar",
-      "intervention": "Bağırsak mikrobiyota disbiyozu, obezite ve meme kanseri arasındaki mekanik bağların ve mikrobiyota odaklı müdahalelerin incelenmesi",
-      "key_finding": "Bağırsak mikrobiyotası disbiyozu ile obeziteye bağlı metabolik bozuklukların meme kanseri progresyonunda kritik bir rol oynadığı ve mikrobiyota odaklı yaklaşımların önem taşıdığı gösterilmiştir.",
-      "clinical_takeaway": "Obezite ve meme kanseri birlikteliğinde bağırsak mikrobiyotasını dengelemeye yönelik beslenme stratejileri (lif alımı, prebiyotik/probiyotik desteği) onkolojik beslenme tedavisinin ayrılmaz bir parçası olmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Meme Kanseri",
-        "Mikrobiyota",
-        "Obezite",
-        "Onkoloji Beslenmesi"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Obezite ve meme kanseri ilişkisinde bağırsak mikrobiyotası nasıl bir rol oynamaktadır?",
-      "flashcard_a": "Disbiyozis ve obeziteye bağlı metabolik disfonksiyon, kanser progresyonunu tetikleyen mekanik bir etkileşim sunar.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2025.2605338",
-      "source": "PubMed",
-      "title": "The effectiveness of protein supplements on athletic performance and post-exercise recovery - a Bayesian multilevel meta-analysis of randomized controlled trials",
-      "title_tr": "Atletik Performans ve Egzersiz Sonrası Toparlanmada Protein Takviyelerinin Etkinliği: Bayesçi Çok Düzeyli Meta-Analiz",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2025-12-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41433039/",
-      "doi": "10.1080/15502783.2025.2605338",
-      "pmid": "41433039",
-      "pmcid": "",
-      "authors": [
-        "Zhao S",
-        "Zhang X",
-        "Liang T",
-        "Ng S",
-        "Liu Y"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Meta-Analysis",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Meta-Analiz",
-      "population": "1.206 sporcuyu içeren 75 randomize kontrollü çalışma",
-      "intervention": "Farklı protein kaynakları, dozları ve zamanlamaları ile yapılan protein takviyesi",
-      "key_finding": "Protein takviyelerinin atletik performans ve egzersiz sonrası toparlanma üzerinde olumlu etkileri olduğu Bayesçi hiyerarşik model analizleriyle doğrulanmıştır.",
-      "clinical_takeaway": "Sporcu danışanların günlük toplam protein alımı optimize edilirken, antrenman sonrası toparlanmayı hızlandırmak için protein takviyelerinden ve uygun zamanlamadan faydalanılabilir.",
-      "limitations": "",
-      "tags": [
-        "Protein Takviyesi",
-        "Sporcu Beslenmesi",
-        "Toparlanma",
-        "Performans"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Protein takviyeleri sporcu danışanlarda en çok hangi alanda destek sağlar?",
-      "flashcard_a": "Atletik performansın artırılması ve egzersiz sonrası toparlanma süreçlerinin hızlandırılmasında etkilidir.",
-      "audio_url": "",
-      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }

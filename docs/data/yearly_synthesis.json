@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T11:33:11.585626+00:00",
-  "total_studies_analyzed": 292,
+  "updated_at": "2026-12-17T19:39:34.318387+00:00",
+  "total_studies_analyzed": 300,
   "top_10": [
     {
       "id": "doi:10.1093/nutrit/nuaf263",
@@ -9,8 +9,8 @@
       "evidence_level": "Klinik Kılavuz",
       "journal": "Nutrition reviews",
       "published_date": "2026-12-01",
-      "decision_line": "Kronik hastalıkların önlenmesinde Akdeniz diyeti modeli temel beslenme stratejisi olarak güvenle önerilmelidir.",
-      "patient_script": "Sağlığınızı korumak ve enerjik hissetmek için sebze, zeytinyağı ve tam tahıllara ağırlık verdiğimiz Akdeniz diyeti modelini hayatımızın merkezine alıyoruz.",
+      "decision_line": "Kronik hastalıklardan korunma ve tedavisinde Akdeniz diyeti modeli, çok disiplinli kılavuzlarca temel beslenme stratejisi olarak güvenle önerilmelidir.",
+      "patient_script": "Sağlığınızı korumak ve enerjik hissetmek için sebze, zeytinyağı ve balık ağırlıklı Akdeniz tipi beslenmeyi hayatımızın merkezine alalım.",
       "audio_url": "./assets/audio/study_9b3154c26aa7.mp3"
     },
     {
@@ -21,7 +21,7 @@
       "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
       "published_date": "2026-11-18",
       "decision_line": "Menopoz dönemindeki danışanlarda vazomotor semptomlar ve yaşam kalitesi için tıbbi beslenme tedavisi ve non-hormonal yaşam tarzı modifikasyonları önceliklendirilmelidir.",
-      "patient_script": "Menopoz dönemindeki sıcak basmaları ve uyku sorunlarını hafifletmek için beslenmenizde özel anti-inflamatuar değişiklikler yaparak yaşam kalitenizi artıracağız.",
+      "patient_script": "Menopoz dönemindeki sıcak basmaları ve uyku sorunlarını hafifletmek için beslenmenizde şeker ve kafeini azaltıp, bitkisel içerikleri artırarak rahatlayabiliriz.",
       "audio_url": "./assets/audio/study_aa1e782223e4.mp3"
     },
     {
@@ -31,8 +31,8 @@
       "evidence_level": "Şemsiye Derleme",
       "journal": "Archives of endocrinology and metabolism",
       "published_date": "2026-12-09",
-      "decision_line": "GLP-1RA kullanan danışanlarda obezite yönetiminde kilo kaybı sağlanırken, yetersiz besin alımı ve kas kaybını önlemek için yüksek proteinli klinik beslenme planı şarttır.",
-      "patient_script": "İştah azaltıcı iğne tedavisi görürken kas kütlenizi korumak ve kilo verme sürecini sağlıklı sürdürmek için mutlaka yeterli protein tüketmeliyiz.",
+      "decision_line": "GLP-1 RA kullanan danışanlarda obezite yönetiminde kilo kaybı sağlanırken, yetersiz besin alımı ve kas kaybını önlemek için yüksek proteinli klinik beslenme planı şarttır.",
+      "patient_script": "İştah azaltıcı iğne tedavisi görürken kas kaybetmemek ve hızlıca sıkılaşmak için öğünlerinizde protein miktarını mutlaka artırmalıyız.",
       "audio_url": "./assets/audio/study_c0739c417d66.mp3"
     },
     {
@@ -42,8 +42,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "International journal of obesity (2005)",
       "published_date": "2026-12-13",
-      "decision_line": "GLP-1 kullanan danışanlarda hızlı kilo kaybı sürecinde kas kaybını önlemek için yeterli protein alımı ve direnç egzersizi şarttır.",
-      "patient_script": "Bu süreçte sadece tartıdaki sayının düşmesi değil, yağdan verip kası korumanız önemli; bu yüzden protein tüketimini artırıp hafif egzersizler ekleyeceğiz.",
+      "decision_line": "GLP-1 kullanan danışanlarda hızlı kilo kaybı sürecinde kas kaybını önlemek ve metabolizma hızını korumak için yeterli protein alımı ile direnç egzersizi şarttır.",
+      "patient_script": "Zayıflama iğneleriyle kilo verirken yağdan kaybetmek ve sarkmamak için günlük protein tüketiminize çok dikkat etmeniz gerekiyor.",
       "audio_url": "./assets/audio/study_13aa98860ad8.mp3"
     },
     {
@@ -53,8 +53,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Clinical medicine insights. Endocrinology and diabetes",
       "published_date": "2026-11-25",
-      "decision_line": "Poliklinikte GLP-1 tedavisi alan veya almayı düşünen diyabet dışı obez danışanlarda oral formların kilo yönetimi üzerindeki etkinliği göz önünde bulundurulmalıdır; ancak gastrointestinal yan etkiler açısından yakın takip şarttır.",
-      "patient_script": "Kilo vermek için hap formundaki iştah düzenleyici ilaçları düşünüyorsanız, mide bulantısı yaşamamak için beslenmenizi küçük porsiyonlara bölerek planlayacağız.",
+      "decision_line": "Poliklinikte GLP-1 tedavisi alan veya almayı düşünen diyabet dışı obez danışanlarda oral formların kilo yönetimi etkinliği göz önünde bulundurulmalı, ancak gastrointestinal yan etkiler yakından takip edilmelidir.",
+      "patient_script": "Hap formundaki iştah ilaçlarını kullanırken mide bulantısı yaşamamak ve en iyi sonucu almak için yemek porsiyonlarınızı küçültüp yağlı gıdalardan kaçınmalıyız.",
       "audio_url": "./assets/audio/study_01559b540d72.mp3"
     },
     {
@@ -64,8 +64,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Nutrients",
       "published_date": "2026-11-13",
-      "decision_line": "Ergen obezitesinde GLP-1 tedavileri kilo kaybı ve insülin direnci üzerinde etkilidir, ancak pediatrik farmakoterapinin antropometrik faydası Cochrane derlemelerinde düşük kanıt kalitesine sahip olarak değerlendirilmiştir.",
-      "patient_script": "Genç yaşta metabolik dengeyi sağlamak için önceliğimiz her zaman sağlıklı beslenme alışkanlığı kazanmak, ilaç tedavisini ise doktorunuzla birlikte çok dikkatli değerlendiriyoruz.",
+      "decision_line": "Ergen obezitesinde GLP-1 tedavileri kilo kaybı ve insülin direnci üzerinde etkilidir, ancak pediatrik farmakoterapinin uzun vadeli antropometrik faydaları yakından izlenmelidir.",
+      "patient_script": "Bu dönemde hem kilo vermenize yardımcı olmak hem de şeker metabolizmanızı düzeltmek için ilaç tedavisine uygun dengeli bir beslenme planı oluşturalım.",
       "audio_url": "./assets/audio/study_84db12def383.mp3"
     },
     {
@@ -75,8 +75,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "The American journal of clinical nutrition",
       "published_date": "2026-11-12",
-      "decision_line": "Kilo verme sürecindeki danışanlarda kas kaybını önlemek için yüksek proteinli diyet planlaması etkindir.",
-      "patient_script": "Diyet yaparken kaslarınızdan değil sadece yağdan kaybetmeniz için her öğününüzde yeterli miktarda kaliteli protein bulunduracağız.",
+      "decision_line": "Kilo verme sürecindeki danışanlarda, enerji kısıtlı diyetler uygulanırken yağsız vücut kütlesini korumak için yüksek protein alımı etkindir (p < 0.05).",
+      "patient_script": "Diyette zayıflarken kas kütlenizi korumak ve sadece yağdan vermek için her öğününüzde yeterli miktarda protein bulunduracağız.",
       "audio_url": "./assets/audio/study_4b2ce292ac00.mp3"
     },
     {
@@ -87,7 +87,7 @@
       "journal": "Nutrients",
       "published_date": "2026-10-08",
       "decision_line": "Gebelik danışmanlığında erken dönemden itibaren verilen kanıta dayalı beslenme eğitimi, gestasyonel diyabet riskini düşürmede temel bir koruyucu stratejidir.",
-      "patient_script": "Bebeğinizin ve sizin sağlığınız için gebeliğin başından itibaren şeker dengesini koruyacak en doğru beslenme planını birlikte oluşturacağız.",
+      "patient_script": "Gebeliğiniz boyunca şeker sorunu yaşamamak ve bebeğinizi korumak için ilk haftalardan itibaren doğru beslenme alışkanlıklarını birlikte kazanacağız.",
       "audio_url": "./assets/audio/study_50c91fbc668e.mp3"
     },
     {
@@ -98,7 +98,7 @@
       "journal": "Journal of the Academy of Nutrition and Dietetics",
       "published_date": "2026-07-09",
       "decision_line": "Obezite yönetiminde karbonhidrat kısıtlaması etkili bir araç olabilir; ancak kısıtlama derecesi danışanın kan lipidleri ve yaşam tarzına göre bireyselleştirilmelidir.",
-      "patient_script": "Kilo vermenizi hızlandırmak için karbonhidratları azaltacağız ama bunu tamamen kan tahlillerinize ve günlük yaşantınıza göre ayarlayacağız.",
+      "patient_script": "Kilo vermenizi hızlandırmak için karbonhidratları azaltacağız, ancak bunu kan yağlarınıza ve günlük rutininize göre en sağlıklı şekilde ayarlayacağız.",
       "audio_url": "./assets/audio/study_a789f838a430.mp3"
     },
     {
@@ -108,8 +108,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Journal of human nutrition and dietetics : the official journal of the British Dietetic Association",
       "published_date": "2026-12-01",
-      "decision_line": "Tip 2 diyabet ve insülin direnci olan danışanlarınızda, tıbbi beslenme tedavisine eklenen probiyotik desteği iç organ yağlanmasını ve bel çevresini azaltmada destekleyici bir araç olarak kullanılabilir.",
-      "patient_script": "Şeker metabolizmanızı düzeltmek ve göbek bölgesindeki yağlanmayı azaltmak için beslenmenize özel probiyotik takviyeleri ekleyeceğiz.",
+      "decision_line": "Tip 2 diyabet ve insülin direnci olan danışanlarda, tıbbi beslenme tedavisine eklenen probiyotik desteği iç organ yağlanmasını ve bel çevresini azaltmada destekleyici bir araç olarak kullanılmalıdır.",
+      "patient_script": "Şeker metabolizmanızı düzeltmek ve bel çevrenizdeki yağlanmayı azaltmak için diyetinize uygun bir probiyotik takviyesi ekleyebiliriz.",
       "audio_url": "./assets/audio/study_999f115a71a6.mp3"
     }
   ],
@@ -119,11 +119,11 @@
       "title": "Kilo Yönetimi, İştah ve Sürdürülebilir Diyet",
       "short_title": "Kilo ve İştah",
       "study_count": 10,
-      "executive_summary": "Son 1 yılda yayımlanan klinik çalışmalar, obezite yönetiminde yalnızca diyetin makro besin içeriğinin değil, danışanın poliklinik takip seanslarına düzenli katılımının ve diyete uyum düzeyinin kilo ve viseral yağ kaybını belirleyen temel faktörler olduğunu göstermiştir. 8 haftalık 16:8 aralıklı oruç (TRE) protokolleri, standart kalori kısıtlamasıyla benzer düzeyde kilo ve yağ kaybı sağlarken, dijital ve davranışçı araçlar yeme kısıtlamasını artırıp açlık kontrolünü kolaylaştırmaktadır.",
-      "what_changed": "Klinik yaklaşımlarda zaman kısıtlı beslenmenin tek başına sihirli bir yöntem olmadığı, temel mekanizmanın kalori açığı ve viseral yağ azaltımı olduğu netleşmiştir.",
-      "practical_protocol": "Poliklinikte 16:8 aralıklı oruç (12:00-20:00 saatleri arası) uygulanacaksa günlük harcamadan ~500 kcal açık oluşturulmalı ve danışanlar en az 6 ay boyunca düzenli haftalık/aylık takip seanslarına çağrılmalıdır.",
-      "patient_explanation": "Kilo verme sürecinde hangi saatler arasında beslendiğinizden ziyade kalori açığı oluşturmanız ve seansları aksatmadan düzenli takip katılmanız başarının anahtarıdır.",
-      "watchouts": "Çalışmalardaki yüksek bırakma oranları ve küçük örneklemler göz önüne alındığında, aralıklı oruç protokolleri her danışanın yaşam tarzına körü körüne uyarlanmamalıdır.",
+      "executive_summary": "Son 1 yılda yayımlanan klinik çalışmalar, obezite tedavisinde diyetin makro besin içeriğinden ziyade danışanın poliklinik takip seanslarına düzenli katılımının ve diyet uyumunun kilo kaybı ile viseral yağ azalmasında belirleyici olduğunu göstermiştir. 8 haftalık çalışmalar 16:8 zaman kısıtlı beslenme (TRE) ile standart kalori kısıtlamasının kilo kaybında benzer etki gösterdiğini, dijital programların ise yeme kısıtlamasını artırıp açlığı azalttığını ortaya koymuştur.",
+      "what_changed": "Klinik yaklaşımda sadece kalori hesabı içeren diyet listeleri vermek yerine, danışanın yeme davranışlarını (disinhibisyon) ve seans uyumunu dijital/davranışçı araçlarla desteklemek standart hale gelmiştir.",
+      "practical_protocol": "Poliklinikte 6 ay boyunca düzenli takip seansları planlanmalı; aralıklı oruç uygulanacaksa 16:8 protokolü (12:00-20:00 arası beslenme) kalori açığı gözetilerek kurgulanmalıdır.",
+      "patient_explanation": "Kilo vermede en önemli kural, size özel hazırlanan beslenme planına sadık kalmanız ve düzenli poliklinik kontrollerini aksatmamanızdır. Zaman kısıtlı beslenme veya dijital takip yöntemleri, açlık krizlerini yönetmenize ve kalori kontrolünü sürdürmenize yardımcı olur.",
+      "watchouts": "Çalışmalardaki yüksek bırakma oranları ve katılımcı heterojenliği, uzun vadeli sürdürülebilirlikte bireysel uyum zorluklarına işaret etmektedir.",
       "article_ids": [
         "doi:10.1016/j.nut.2026.113451",
         "doi:10.1016/j.clnesp.2026.105290",
@@ -141,20 +141,20 @@
       "title": "İnsülin Direnci, Prediyabet ve Tip 2 Diyabet",
       "short_title": "İnsülin ve Diyabet",
       "study_count": 10,
-      "executive_summary": "Tip 2 diyabet ve prediyabet yönetiminde son 1 yıldaki kanıtlar, standart ilk seans diyet listelerinin yetersiz kaldığını ve haftalık düzenli takip seanslarının glisemik kontrolü, enflamatuar belirteçleri ve bağırsak geçirgenliğini (zonulin) belirgin şekilde iyileştirdiğini ortaya koymuştur. Ayrıca farkındalık temelli zihin-beden pratikleri (yoga ve qigong) açlık insülinini düşürmede güçlü adjuvan etkiler sunmaktadır.",
-      "what_changed": "Tip 2 diyabet tedavisinde tek seferlik diyet listesinden, haftalık biyobelirteç ve bağırsak bariyeri takipli multidisipliner yaklaşıma geçilmiştir.",
-      "practical_protocol": "Tip 2 diyabet tanılı danışanlara ilk 12 hafta boyunca haftalık düzenli beslenme takipleri planlanmalı, tıbbi beslenme tedavisine yoga gibi zihin-beden egzersizleri entegre edilmelidir.",
-      "patient_explanation": "Kan şekerini kalıcı olarak dengelemek sadece ne yediğinizle değil, bu süreci haftalık düzenli kontrollerle ve stres yönetimiyle desteklemenizle mümkündür.",
-      "watchouts": "GDM'li gebelerde kortikosteroid uygulaması sonrası ilk 9-16 saat içinde gelişebilecek akut hiperglisemi riski unutulmamalı, bu süreçte yakın glikoz takibi yapılmalıdır.",
+      "executive_summary": "Son 1 yıldaki kanıtlar, tip 2 diyabet ve prediyabet yönetiminde haftalık bireyselleştirilmiş tıbbi beslenme tedavisinin glisemik kontrol, enflamasyon ve bağırsak geçirgenliği (zonulin) üzerinde belirgin iyileşmeler sağladığını kanıtlamıştır. Ayrıca en az 4 haftalık yapılandırılmış egzersizler ve zihin-beden pratikleri (yoga/qigong) insülin direncini kırmada güçlü adjuvan tedaviler olarak öne çıkmıştır.",
+      "what_changed": "Tek seferlik başlangıç diyeti verme yaklaşımı terk edilmiş, bunun yerine haftalık takip ve egzersiz/zihin-beden entegrasyonunu içeren bütüncül protokoller standardizasyon kazanmıştır.",
+      "practical_protocol": "Tip 2 diyabet hastalarıyla ilk 12 hafta boyunca haftalık düzenli takipler yapılmalı ve beslenme planı en az 4 haftalık yapılandırılmış egzersiz rutiniyle desteklenmelidir.",
+      "patient_explanation": "Tip 2 diyabet yönetiminde başarı, sadece ilk başta aldığınız diyet listesiyle değil, haftalık düzenli takipler ve hayatınıza ekleyeceğiniz düzenli egzersizlerle mümkündür. Bu yaklaşım kan şekerinizi dengeler ve bağırsak sağlığınızı korur.",
+      "watchouts": "Oral antidiyabetik kullanan bireylerde diyet ve egzersiz kombinasyonu hipoglisemi riskine karşı yakından izlenmelidir.",
       "article_ids": [
+        "doi:10.7717/peerj.22001",
         "doi:10.2147/dmso.s657929",
         "doi:10.1016/j.nut.2026.113404",
         "doi:10.1039/d6fo02556k",
         "doi:10.1016/j.diabres.2026.113725",
         "doi:10.2337/dc26-0739",
         "doi:10.1111/dom.71311",
-        "doi:10.1177/27683605261510801",
-        "doi:10.1016/j.jcjd.2026.11.007"
+        "doi:10.1177/27683605261510801"
       ],
       "audio_url": "./assets/audio/topic_insulin-diyabet.mp3"
     },
@@ -163,20 +163,20 @@
       "title": "PKOS, Gebelik, Emzirme ve Menopoz",
       "short_title": "PKOS ve Kadın",
       "study_count": 10,
-      "executive_summary": "PKOS ve kadın sağlığı alanındaki güncel literatür, standart BMI ölçümlerinin ötesine geçerek vücut yağ dağılımını gösteren BRI ve ABSI gibi antropometrik indekslerin metabolik riskin belirlenmesinde daha hassas olduğunu kanıtlamıştır. Çoklu suşlu probiyotikler ve çift tabanlı Kabul ve Kararlılık Terapisi (ACT) gibi psikolojik yaklaşımlar, enflamatuar belirteçleri ve androjen yükünü azaltmada güçlü tamamlayıcılardır.",
-      "what_changed": "PKOS yönetiminde sadece kilo (BMI) takibinden vazgeçilerek vücut şekil ve yuvarlaklık indeksleri ile partner destekli psikoterapi modelleri klinik rutinlere dahil edilmiştir.",
-      "practical_protocol": "PKOS danışanlarında poliklinik değerlendirmesine BMI ile birlikte BRI ve ABSI hesaplamaları eklenmeli, tedaviye 3 ay boyunca günde 1 kez çoklu suşlu probiyotik takviyesi eklenmelidir.",
-      "patient_explanation": "Polikistik over sendromunda sadece kilonuz değil, yağınızın vücuttaki dağılımı ve stres yönetimi de hormonlarınızın dengelenmesinde kritik rol oynar.",
-      "watchouts": "Çalışmalardaki heterojenlik ve tek merkezli veriler nedeniyle, probiyotik ve diyet protokolleri danışanın semptom şiddetine göre bireyselleştirilmelidir.",
+      "executive_summary": "Güncel literatür, PKOS ve gestasyonel diyabet (GDM) yönetiminde bağırsak-over aksının önemini netleştirmiş; probiyotik/sinbiyotik takviyelerinin açlık glikozunu ve insülin direncini (HOMA-IR) anlamlı düzeyde düşürdüğünü göstermiştir. Ayrıca çift tabanlı kabul ve kararlılık terapisi (ACT) gibi psikolojik yaklaşımların yaşam tarzı uyumunu artırdığı kanıtlanmıştır.",
+      "what_changed": "Tedavide sadece kilo (BMI) takibinin ötesine geçilerek, vücut yağ dağılımını gösteren BRI ve ABSI gibi alternatif antropometrik indekslerin kullanımı önem kazanmıştır.",
+      "practical_protocol": "PKOS ve GDM tanılı danışanlarda standart tıbbi beslenme tedavisine ek olarak 3 ay boyunca günde 1 kez çoklu suşlu probiyotik desteği eklenmeli ve vücut kompozisyonu alternatif indekslerle taranmalıdır.",
+      "patient_explanation": "Polikistik over sendromu veya gebelik şekerinde tedavi sadece ne yediğinizle sınırlı değildir; bağırsak sağlığınızı destekleyen probiyotikler ve partner destekli psikolojik yaklaşımlar hormonlarınızı dengelemenize yardımcı olur.",
+      "watchouts": "Çalışmaların çoğunluğunun tek merkezli olması, bulguların geniş popülasyonlara genellenmesinde dikkatli olunmasını gerektirir.",
       "article_ids": [
         "doi:10.1016/j.ejogrb.2026.115499",
         "doi:10.1007/s40618-026-02924-1",
+        "doi:10.1096/fj.202603822r",
         "doi:10.1007/s00394-026-04185-3",
         "doi:10.1080/09513590.2026.2762404",
         "doi:10.1186/s12978-026-02462-2",
         "doi:10.1007/s11154-026-10108-8",
-        "doi:10.1016/j.jcjd.2026.11.007",
-        "doi:10.1080/09513590.2026.2751783"
+        "doi:10.1016/j.jcjd.2026.11.007"
       ],
       "audio_url": "./assets/audio/topic_kadin-sagligi.mp3"
     },
@@ -185,11 +185,11 @@
       "title": "GLP-1 Agonistleri ve Kas Kütlesi Koruma",
       "short_title": "GLP-1 ve Kas",
       "study_count": 10,
-      "executive_summary": "GLP-1 reseptör agonisti (GLP-1RA) kullanan veya bariatric cerrahi sonrasında yetersiz kilo kaybı yaşayan bireylerde en büyük klinik risk yağsız vücut kütlesi kaybı ve sarkopenidir. Son 1 yılın meta-analizleri, enerji kısıtlı diyetler sırasında yüksek protein alımının ve direnç antrenmanlarının kas kütlesini korumada istatistiksel olarak anlamlı ve zorunlu bir etki gösterdiğini doğrulamıştır.",
-      "what_changed": "GLP-1 çağında obezite tedavisinde sadece kilo kaybı hedeflenmemiş, kas atrofisini önlemek birincil klinik öncelik haline gelmiştir.",
-      "practical_protocol": "GLP-1 tedavisi alan danışanlara günlük yüksek proteinli klinik beslenme planı ve en az haftada 2-3 kez direnç egzersizi protokolü eşzamanlı olarak reçete edilmelidir.",
-      "patient_explanation": "İğne tedavileriyle hızlı kilo verirken kas erimesi yaşamamak için protein tüketiminizi artırmalı ve mutlaka direnç egzersizleri yapmalısınız.",
-      "watchouts": "Pediatrik popülasyonda (ergenlerde) GLP-1 farmakoterapisinin antropometrik faydalarına dair kanıt kalitesi düşük olduğundan, büyüme ve gelişme yakından izlenmelidir.",
+      "executive_summary": "Son 1 yılda yayımlanan çalışmalar, GLP-1 reseptör agonisti (GLP-1RA) tedavileri veya enerji kısıtlı diyetler eşliğinde yaşanan kilo kaybı sürecinde en kritik riskin yağsız vücut kütlesi (kas) kaybı olduğunu doğrulamıştır. Meta-analizler, yüksek protein alımının ve direnç egzersizlerinin kas kaybını önlemede istatistiksel olarak anlamlı koruma sağladığını kanıtlamıştır.",
+      "what_changed": "Kilo verme süreçlerinde toplam ağırlık kaybından ziyade 'vücut kompozisyonunun korunması'incelenen ana odak haline gelmiştir.",
+      "practical_protocol": "GLP-1RA kullanan veya kalori kısıtlı diyet yapan danışanlara yeterli yüksek kaliteli protein (veya uygun bitkisel protein/whey kombinasyonları) reçete edilmeli ve direnç antrenmanları koordine edilmelidir.",
+      "patient_explanation": "Zayıflama sürecinde hedefimiz sadece tartıdaki rakamı düşürmek değil, kas kütlenizi korumaktır. Bu nedenle yüksek proteinli beslenme planı ve direnç egzersizleri tedavi programımızın vazgeçilmez bir parçasıdır.",
+      "watchouts": "Bariatrik cerrahi sonrası GLP-1RA kullanan veya sarkopeni riski taşıyan bireylerde protein alımı yetersiz kalırsa kalıcı kas atrofisi gelişebilir.",
       "article_ids": [
         "doi:10.1002/jcsm.70428",
         "doi:10.3390/nu18223772",
@@ -207,11 +207,11 @@
       "title": "Bağırsak Sağlığı, IBS ve Probiyotikler",
       "short_title": "Bağırsak ve IBS",
       "study_count": 10,
-      "executive_summary": "Bağırsak sağlığı ve mikrobiyota alanında son 1 yılda yayımlanan çalışmalar, diyet lifi çeşitlerinin (fermente akasya zamkı ve dirençli nişasta) bağırsak bariyer fonksiyonunu ve tokluğu iyileştirdiğini, ancak kardiyometabolik belirteçler üzerindeki etkilerinin fermantasyondan bağımsız bireysel farklılıklar gösterebileceğini ortaya koymuştur. Ayrıca kronik ozmotik laksatif kullanımının, diyet lifi tüketiminden bağımsız olarak mikrobiyom kompozisyonunu güçlü bir şekilde bozduğu saptanmıştır.",
-      "what_changed": "Lif takviyelerinin etkilerinin bireysel mikrobiyota yanıtlarına bağlı olduğu netleşmiş ve laksatif kullanımının mikrobiyom analizlerindeki bozucu etkisi kanıtlanmıştır.",
-      "practical_protocol": "Danışanlara farklı lif kaynakları (prebiyotikler ve polifenolden zengin gıdalar) çeşitlendirilerek veril gestionarilmeli, kronik laksatif kullananların mikrobiyota analizleri bu bağlamda değerlendirilmelidir.",
-      "patient_explanation": "Bağırsak sağlığınızı korumak için tek tip lif kaynağı yerine çeşitli prebiyotik besinler tüketmeli ve laksatifleri doktor kontrolü olmadan sürekli kullanmamalısınız.",
-      "watchouts": "Laksatiflerin mikrobiyomu doğrudan bozabileceği unutulmamalı; kabızlık tedavisinde öncelik diyet ve hidrasyon olmalıdır.",
+      "executive_summary": "Güncel çalışmalar, mikrobiyota modülasyonunun tip 2 diyabet, obezite ve düşük dereceli enflamasyon yönetimindeki rolünü teyit etmiştir. Bununla birlikte, ozmotik laksatif kullanımının diyet lifi alımından bağımsız olarak mikrobiyom kompozisyonunu güçlü bir şekilde bozduğu (varyansın %16.3'ü) gösterilmiştir.",
+      "what_changed": "Diyet lifi fermantasyonunun bireysel yanıtlara sahip olduğu anlaşılmış ve kronik laksatif kullanımının mikrobiyota analizlerindeki yanıltıcı etkisi klinik değerlendirmeye dahil edilmiştir.",
+      "practical_protocol": "Poliklinikte mikrobiyota odaklı diyet planı yapılırken danışanın laksatif kullanım öyküsü mutlaka sorgulanmalı, polifenol ve prebiyotik kaynakları bireyselleştirilerek eklenmelidir.",
+      "patient_explanation": "Bağırsak sağlığınız kilo kontrolünüz ve bağışıklık sisteminiz için hayati önem taşır. Ancak bilinçsiz laksatif kullanımı veya tek tip lif takviyesi yerine, size özel polifenol ve prebiyotik kaynaklarıyla bağırsak floranızı beslemeliyiz.",
+      "watchouts": "Lif takviyelerinin kardiyometabolik belirteçler üzerindeki etkilerinin kişiden kişiye değişebileceği (bireysel yanıtlar) unutulmamalıdır.",
       "article_ids": [
         "doi:10.1007/s12010-026-05860-1",
         "doi:10.1016/j.chom.2026.11.007",
@@ -229,11 +229,11 @@
       "title": "Akdeniz Diyeti, Enflamasyon ve Tiroid",
       "short_title": "Akdeniz ve Tiroid",
       "study_count": 10,
-      "executive_summary": "Akdeniz diyeti ve bitkisel bazlı beslenme modellerinin kardiyometabolik sağlık üzerindeki koruyucu etkileri son 1 yılda plazma metabolomik imzaları ile doğrulanmıştır. Hashimoto tiroiditi hastalarında yapılan meta-analizler, D vitamini replasmanının tiroid otoantikorları (TPOAb ve TgAb) düzeylerinde istatistiksel olarak anlamlı düşüşler sağladığını göstermiştir.",
-      "what_changed": "Akdeniz diyetinin faydaları sadece gözlemsel olmaktan çıkıp metabolomik biyobelirteç düzeyinde kanıtlanmış; Hashimoto tedavisinde D vitamininin antikor düşürücü rolü netleşmiştir.",
-      "practical_protocol": "Hashimoto ve D vitamini eksikliği olan danışanlarda kan düzeyleri optimize edilmeli, Akdeniz diyeti ilkeleri danışanın yöresel gıda kültürüne adapte edilerek uygulanmalıdır.",
-      "patient_explanation": "Akdeniz tipi beslenme sadece kilo vermenizi değil, hücresel düzeyde uzun ömürlü ve sağlıklı olmanızı sağlar; Hashimoto hastalarında ise D vitamini bağışıklık sistemini yatıştırır.",
-      "watchouts": "Bitkisel bazlı diyetlerin CRP gibi enflamatuar belirteçler üzerindeki etkileri bireysel farklılıklar gösterebileceğinden tek tip bir anti-enflamatuar etki garanti edilmemelidir.",
+      "executive_summary": "Son 1 yıldaki kanıtlar, Hashimoto tiroiditi olan ve D vitamini eksikliği bulunan bireylerde D vitamini replasmanının tiroid otoantikorlarını (TPOAb ve TgAb) istatistiksel olarak anlamlı düzeyde düşürdüğünü meta-analitik olarak kanıtlamıştır. Ayrıca Akdeniz diyetinin plazma metabolomik imzasının uzun vadeli mortaliteyi öngördüğü ve yöresel gıda kültürlerine uyarlanarak da kardiyometabolik koruma sağladığı gösterilmiştir.",
+      "what_changed": "Akdeniz diyetinin katı kurallarla değil, danışanın yerel mutfak kültürüne esnek bir şekilde adapte edilerek uygulanmasının klinik etkinliği netleşmiştir.",
+      "practical_protocol": "Hashimoto tanılı ve D vitamini düşük danışanlarda eksiklik protokolü uygulanmalı; beslenme programı danışanın kültürel alışkanlıklarına uyarlanmış Akdeniz modeli ile kurgulanmalıdır.",
+      "patient_explanation": "Tiroid otoimmünitenizi yönetmek ve kalp sağlığınızı korumak için Akdeniz tipi beslenmeyi kendi mutfak kültürünüze uyarlayabiliriz. Ayrıca kan değerlerinize göre planlanan D vitamini desteği, bağışıklık sisteminizi dengelemeye yardımcı olur.",
+      "watchouts": "Bitkisel ağırlıklı diyetlerde CRP gibi enflamatuar belirteçlerin düşüşünde bireysel yanıtların değişkenlik gösterebileceği akılda tutulmalıdır.",
       "article_ids": [
         "doi:10.3390/nu18223722",
         "doi:10.1016/j.jsbmb.2026.107154",
@@ -251,11 +251,11 @@
       "title": "Çocuk ve Ergen Beslenmesi",
       "short_title": "Çocuk ve Ergen",
       "study_count": 10,
-      "executive_summary": "Çocuk ve ergen beslenmesinde son 1 yıldaki kanıtlar, demir eksikliği anemisi olan pediatrik bireylerde çinko, bakır ve magnezyum gibi diğer eser element dengesizliklerinin de hematopoezi etkilediğini göstermiştir. Otizm spektrum bozukluğunda (OSB) probiyotik takviyelerinin genel davranışsal skorları anlamlı düzeyde değiştirmediği, beklentilerin gastrointestinal semptomlarla sınırlandırılması gerektiği meta-analizlerle bildirilmiştir.",
-      "what_changed": "Pediatrik anemilerde sadece demir takviyesine odaklanma dönemi kapanmış, çoklu eser element dengesinin önemi anlaşılmıştır.",
-      "practical_protocol": "Anemisi olan çocuk ve ergenlerde demir ile birlikte çinko, bakır ve magnezyum düzeyleri taranmalı; ergen takip süreçlerinde akıllı telefon tabanlı dijital hatırlatıcılar destek aracı olarak kullanılmalıdır.",
-      "patient_explanation": "Çocuklarda kansızlık tedavisinde sadece demir yetmez; diğer minerallerin de dengede olması ve işlenmiş gıdalardan uzak durulması büyüme için şarttır.",
-      "watchouts": "OSB hastalarında probiyotiklerin davranışları doğrudan iyileştireceğine dair yanlış beklentiler yaratılmamalı, odak gastrointestinal konfor olmalıdır.",
+      "executive_summary": "Pediyatrik popülasyonda yapılan güncel derlemeler, Batı tipi işlenmiş gıda diyet kalıplarının hem metabolik hem de bilişsel gelişimi olumsuz etkilediğini vurgulamıştır. Demir eksikliği anemisi olan çocuklarda demir dışı eser element (çinko, magnezyum, bakır) dengesizliklerinin de hematopoezi etkilediği, otizm spektrum bozukluğunda ise probiyotiklerin genel davranışsal skorları anlamlı düzeyde değiştirmediği saptanmıştır.",
+      "what_changed": "Çocuk ve ergen beslenmesinde takviye beklentileri netleştirilmiş; probiyotiklerin rutin davranış tedavisinden ziyade gastrointestinal semptomlar için kullanılması gerektiği vurgulanmıştır.",
+      "practical_protocol": "Ergen danışmanlığında akıllı telefon tabanlı dijital hatırlatıcılar takibe entegre edilmeli; demir eksikliği anemisi vakalarında ise diğer eser elementler klinik değerlendirmeye dahil edilmelidir.",
+      "patient_explanation": "Çocuk ve ergenlerde paketli ve işlenmiş gıdalardan uzak durmak, hem okul başarısını hem de fiziksel büyümeyi doğrudan destekler. Gerekli durumlarda akıllı telefon uygulamaları gibi modern araçlarla beslenme alışkanlıklarınızı takip edebiliriz.",
+      "watchouts": "Mevcut çalışmaların bir kısmının aynı kohort verilerini paylaşması, genelleme yapılırken metodolojik temkinliliği zorunlu kılmaktadır.",
       "article_ids": [
         "doi:10.1080/16078454.2026.2650058",
         "doi:10.1007/s13668-026-00805-w",
@@ -273,11 +273,11 @@
       "title": "Kanıta Dayalı Takviyeler (İnozitol, D Vit, Omega-3, Magnezyum, Kreatin)",
       "short_title": "Kanıtlı Takviyeler",
       "study_count": 10,
-      "executive_summary": "Kanıta dayalı takviyeler alanında son 1 yıld yayımlanan meta-analizler; kreatin monohidratın direnç antrenmanıyla kombinasyonunda kas kuvveti ve yağsız kütle artışındaki en güçlü ergojenik destek olduğunu teyit etmiştir. Ayrıca NAFLD ve insülin direnci olan bireylerde D vitamini replasmanının BMI ve HOMA-IR değerlerini düşürdüğü, ≥6 g/gün dozlardaki Spirulina takviyesinin ise hemoglobin düzeylerini anlamlı düzeyde artırdığı kanıtlanmıştır.",
-      "what_changed": "Kreatinin sporcular dışında insülin direnci ve postmenopozal kas-kemik sağlığındaki klinik yeri güçlenmiş, Spirulina anemide alternatif destek olarak literatüre girmiştir.",
-      "practical_protocol": "Aktif veya sporcu danışanlarda kreatin monohidrat güvenle önerilmeli; D vitamini eksikliği olan NAFLD/insülin direnci vakalarında replasman protokolleri devreye sokulmalıdır.",
-      "patient_explanation": "Doğru dozda kullanılan kreatin ve D vitamini gibi kanıtlı takviyeler, antrenman performansınızı artırırken metabolik sağlığınızı ve şeker dengenizi korumanıza yardımcı olur.",
-      "watchouts": "Spirulina ve yüksek doz D vitamini (örn. 5000 IU/gün) gibi takviyeler tıbbi tedavinin yerini almaz; bireysel kan bulguları ve olası kontrendikasyonlar mutlaka takip edilmelidir.",
+      "executive_summary": "Son 1 yılın kanıtları, kreatin monohidratın direnç antrenmanı ile kombinasyonunda kas kuvveti ve yağsız kütle artışı için en yüksek kanıt düzeyine sahip ergojenik destek olduğunu doğrulamıştır. Benzer şekilde, günde 5000 IU D vitamini takviyesinin kapalı alan sporcularında güvenli ve etkili olduğu, spirulina takviyesinin (≥6 g/gün) ise hemoglobin düzeylerini anlamlı artırdığı gösterilmiştir.",
+      "what_changed": "Takviye yönetiminde ampirik yaklaşımlardan uzaklaşılarak, doz ve süre bilgileri netleşmiş (örn. 5000 IU D vit, ≥6 g spirulina) kanıta dayalı protokoller benimsenmiştir.",
+      "practical_protocol": "Aktif danışanlarda kas kütlesi için kreatin monohidrat, kış sezonu veya kapalı alan sporcularında ise günlük 5000 IU D3 vitamini eksiklik durumuna göre klinik protokollere eklenmelidir.",
+      "patient_explanation": "Performansınızı artırmak, kas kütlenizi korumak veya bağışıklığınızı desteklemek istediğinizde kreatin ve D vitamini gibi bilimsel kanıtı güçlü takviyeleri güvenle kullanabiliriz. Her takviyenin dozu sizin kan bulgularınıza ve hedeflerinize göre belirlenir.",
+      "watchouts": "Yüksek doz takviyelerde (örn. 5000 IU D vitamini veya yüksek doz spirulina) bireysel kan profilleri ve küçük örneklem kısıtlılıkları göz önünde bulundurulmalıdır.",
       "article_ids": [
         "doi:10.1016/j.jsbmb.2026.107154",
         "doi:10.3390/nu18223743",
