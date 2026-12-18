@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-18T11:12:16.648062+00:00",
+    "updated_at": "2026-12-18T19:40:40.337029+00:00",
     "total_scanned": 300,
     "by_source": {
-      "ScienceDirect": 12,
+      "ScienceDirect": 14,
       "Europe PMC": 85,
-      "PubMed": 203
+      "PubMed": 201
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -623,6 +623,93 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.numecd.2026.105107",
+      "source": "ScienceDirect",
+      "title": "Lipoprotein(a) in clinical practice: an expert consensus and practical algorithm for testing and management",
+      "title_tr": "Klinik Pratikte Lipoprotein(a): Test Etme ve Yönetim İçin Uzman Uzlaşısı ve Pratik Algoritma",
+      "journal": "Nutrition, Metabolism and Cardiovascular Diseases",
+      "published_date": "2027-02-01",
+      "url": "https://doi.org/10.1016/j.numecd.2026.105107",
+      "doi": "10.1016/j.numecd.2026.105107",
+      "pmid": "43205269",
+      "pmcid": "",
+      "authors": [
+        "Sabouret P",
+        "Sibon I",
+        "Bonnefont-Rousselot D",
+        "Mahe G",
+        "Végat S"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 1.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Klinik Kılavuz",
+      "population": "Aterosklerotik kardiyovasküler hastalık (ASKV) riski taşıyan veya tanısı olan yetişkinler",
+      "intervention": "Tüm yetişkinler için yaşam boyu en az bir kez Lipoprotein(a) [Lp(a)] ölçümü ve kademeli risk yönetimi",
+      "key_finding": "Lp(a) seviyelerinde 30-50 mg/dL arası gri bölge olarak değerlendirilirken, ≥50 mg/dL düzeyleri kardiyovasküler riski klinik olarak belirgin şekilde artırmaktadır.",
+      "clinical_takeaway": "Kardiyometabolik riski yüksek danışanlarda lipid profili değerlendirilirken Lp(a) seviyeleri dikkate alınmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Lipoprotein(a)",
+        "Kardiyovasküler Sağlık",
+        "Risk Yönetimi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Kardiyovasküler risk değerlendirmesinde Lipoprotein(a) [Lp(a)] testi yaşam boyunca kaç kez önerilir?",
+      "flashcard_a": "Standart bir test olmamakla birlikte, kardiyovasküler risk değerlendirmesinin bir parçası olarak yetişkinlerde yaşam boyu en az bir kez ölçülmesi önerilir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.clnesp.2026.105292",
+      "source": "ScienceDirect",
+      "title": "Effects of whey protein supplementation added to pulmonary rehabilitation in patients with chronic obstructive pulmonary disease: A pilot randomized clinical trial",
+      "title_tr": "Kronik Obstrüktif Akciğer Hastalığı (KOAH) Hastalarında Pulmoner Rehabilitasyona Eklenen Peynir Altı Suyu Proteini Takviyesinin Etkileri: Pilot Randomize Klinik Çalışma",
+      "journal": "Clinical Nutrition ESPEN",
+      "published_date": "2027-02-01",
+      "url": "https://doi.org/10.1016/j.clnesp.2026.105292",
+      "doi": "10.1016/j.clnesp.2026.105292",
+      "pmid": "43172515",
+      "pmcid": "",
+      "authors": [
+        "Berti Zanella P",
+        "Ribeiro Nolasco T",
+        "Nascimento Mello J",
+        "Knorst M",
+        "Guerini de Souza C"
+      ],
+      "publication_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 8.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "KOAH tanılı 32 hasta",
+      "intervention": "8 hafta boyunca peynir altı suyu proteini takviyesi + pulmoner rehabilitasyon (WP), maltodekstrin + pulmoner rehabilitasyon (MD) veya kontrol (CT)",
+      "key_finding": "Katılımcıların %71.9'unun sürece dahil olduğu çalışmada, protein takviyesinin fiziksel kapasite ve beslenme durumuna etkileri incelenmiştir (p-değeri özette verilmemiştir).",
+      "clinical_takeaway": "Kronik solunum yolu hastalıklarında bireyselleştirilmiş protein takviyesi ve rehabilitasyon kombinasyonu klinik destek olarak değerlendirilebilir.",
+      "limitations": "",
+      "tags": [
+        "KOAH",
+        "Peynir Altı Suyu Proteini",
+        "Pulmoner Rehabilitasyon"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "KOAH hastalarında pulmoner rehabilitasyona protein eklenmesi neyi hedefler?",
+      "flashcard_a": "Fiziksel kapasiteyi ve kas kütlesini optimize etmeyi hedefler.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1002/edm2.70400",
       "source": "PubMed",
       "title": "Interventions Targeting Accelerometry-Measured Physical Activity and Sedentary Behavior in Working-Age Individuals With Metabolic Syndrome: A Systematic Review",
@@ -1054,6 +1141,49 @@
       "flashcard_a": "Çoklu mikrobesin takviyesi, gebelikte anne ve bebek sağlığı açısından ek klinik faydalar sağlamaktadır.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1039/d6fo04238d",
+      "source": "PubMed",
+      "title": "Effects of higher protein intake from different dietary sources on sleep quality and gut microbiota in older adults in Singapore: a randomized controlled trial",
+      "title_tr": "Singapur'daki Yaşlı Yetişkinlerde Farklı Diyet Kaynaklarından Alınan Yüksek Protein Alımının Uyku Kalitesi ve Bağırsak Mikrobiyotasına Etkileri: Randomize Kontrollü Çalışma",
+      "journal": "Food & function",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209085/",
+      "doi": "10.1039/d6fo04238d",
+      "pmid": "43209085",
+      "pmcid": "",
+      "authors": [
+        "Yu L",
+        "Sutanto CN",
+        "Mak IEK",
+        "Yao Y",
+        "Khoo CM"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.9,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "60-80 yaş aralığında 55 Singapurlu yaşlı yetişkin",
+      "intervention": "16 hafta boyunca sağlıklı diyet modeli (kontrol, n=19) veya bu diyete ek olarak günlük 20 g kazein proteini (n=18) ya da soya proteini (n=18) takviyesi",
+      "key_finding": "Katılımlı 16 haftalık müdahalede, uyku kalitesi Pittsburgh Uyku Kalitesi İndeksi ile değerlendirilmiş olup, biyolojik örnekler toplanmıştır (p-değeri özette belirtilmemiştir).",
+      "clinical_takeaway": "Yaşlı bireylerde protein kaynağının (kazein veya soya) uyku kalitesi ve bağırsak mikrobiyotası üzerine etkilerini inceleyen bir model sunmaktadır.",
+      "limitations": "",
+      "tags": [
+        "Yaşlı Beslenmesi",
+        "Protein",
+        "Uyku Kalitesi",
+        "Mikrobiyota"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Yaşlı bireylerde protein takviyesinin uyku kalitesi ve mikrobiyota üzerine etkileri hangi ölçekle takip edilmiştir?",
+      "flashcard_a": "Pittsburgh Uyku Kalitesi İndeksi (PSQI) kullanılarak 8 haftada bir değerlendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1570,6 +1700,51 @@
       "flashcard_a": "Genetik yatkınlık ve beslenme ile ilişkili oksidatif stres yolları glokomun gelişim ve ilerleme süreçlerine katkıda bulunmaktadır.",
       "audio_url": "",
       "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12916-026-05488-2",
+      "source": "Europe PMC",
+      "title": "Weight-loss maintenance after treatment of obesity with mobile health behaviour change support system: 18-month results of a randomised trial",
+      "title_tr": "Mobil Sağlık Davranış Değişikliği Destek Sistemi ile Obezite Tedavisi Sonrası Kilo Koruma: 18 Aylık Randomize Çalışma Sonuçları",
+      "journal": "BMC medicine",
+      "published_date": "2026-12-14",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206929/",
+      "doi": "10.1186/s12916-026-05488-2",
+      "pmid": "43206929",
+      "pmcid": "",
+      "authors": [
+        "Markkanen JO",
+        "Oikarinen N",
+        "Savolainen MJ",
+        "Merikallio H",
+        "Jokelainen J"
+      ],
+      "publication_types": [
+        "IM",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "18-65 yaş arası, VKİ 30-40 kg/m² olan yetişkin bireyler",
+      "intervention": "12 ay süreli (6 ay aktif faz dahil) mobil sağlık davranış değişikliği destek sistemi (mHBCSS) müdahalesi, 18 aya kadar takip",
+      "key_finding": "Mobil tabanlı davranış değişikliği destek sistemlerinin obezite tedavisinde ve elde edilen kilo kaybının uzun vadeli (18 ay) korunmasında etkili bir araç olduğu gösterilmiştir.",
+      "clinical_takeaway": "Poliklinik danışanlarında kilo kaybı sonrası koruma evresinde mobil sağlık uygulamaları ve dijital takip sistemleri destekleyici bir araç olarak kullanılabilir.",
+      "limitations": "",
+      "tags": [
+        "Obezite",
+        "Kilo Koruma",
+        "Mobil Sağlık",
+        "Dijital Diyetisyenlik"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Obez danışanlarda kilo kaybı sağlandıktan sonra kazanımların uzun vadeli korunmasında mobil sağlık destek sistemleri etkili midir?",
+      "flashcard_a": "Evet, 18 aylık takip sonuçları mobil tabanlı davranış değişikliği sistemlerinin kilo koruma sürecini desteklemede başarılı olduğunu göstermektedir.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -4174,6 +4349,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1186/s41043-026-01525-1",
+      "source": "PubMed",
+      "title": "Effect of prenatal nutrition education on iron-folic acid supplementation and gestational age in Southeast Ethiopia: application of complex analyses",
+      "title_tr": "Güneydoğu Etiyopya'da Prenatal Beslenme Eğitiminin Demir-Folik Asit Takviyesi ve Gestasyonel Yaş Üzerine Etkisi",
+      "journal": "Journal of health, population, and nutrition",
+      "published_date": "2026-12-06",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194243/",
+      "doi": "10.1186/s41043-026-01525-1",
+      "pmid": "43194243",
+      "pmcid": "PMC13871694",
+      "authors": [
+        "Beressa G",
+        "Whiting SJ",
+        "Beressa K",
+        "Belachew T"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Güneydoğu Etiyopya'daki kentsel alanlarda prenatal bakım alan gebe kadınlar (n=447: 224 müdahale, 223 kontrol)",
+      "intervention": "Toplam 6 seans prenatal beslenme eğitimi ve demir-folik asit takviyesi teşviki",
+      "key_finding": "Prenatal dönemde verilen beslenme eğitiminin demir-folik asit takviyesi kullanımını, hemoglobin düzeylerini ve gebelik sürelerini olumlu yönde etkileyerek preterm doğum riskini azalttığı saptanmıştır.",
+      "clinical_takeaway": "Gebe beslenmesi danışmanlığında, demir ve folik asit takviyesine uyumu artırmak için düzenli beslenme eğitimi vermek gebelik sağlığı ve preterm riskinin azaltılması açısından kritik önem taşır.",
+      "limitations": "",
+      "tags": [
+        "Gebelik Beslenmesi",
+        "Demir-Folik Asit",
+        "Preterm Doğum",
+        "Beslenme Eğitimi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Gebelik sürecinde verilen düzenli beslenme eğitimi demir-folik asit kullanımını ve gebelik süresini nasıl etkiler?",
+      "flashcard_a": "Düzenli beslenme eğitimi takviye uyumunu artırarak hemoglobin seviyelerini yükseltir, gebelik süresini uzatır ve preterm doğum riskini düşürür.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.3390/nu18234098",
       "source": "PubMed",
       "title": "Synthesising Evidence on the Relationship Between Genetics, Diet and Blood Pressure: A Systematic Review of Observational and Intervention Studies",
@@ -6715,6 +6933,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1111/pai.70607",
+      "source": "PubMed",
+      "title": "Oral microbiome diversity in early childhood and its associations with perinatal and postnatal factors within a randomized, placebo-controlled trial",
+      "title_tr": "Erken Çocukluk Döneminde Oral Mikrobiyota Çeşitliliği ve Perinatal-Postnatal Faktörlerle İlişkileri: Randomize, Plasebo Kontrollü Çalışma",
+      "journal": "Pediatric allergy and immunology : official publication of the European Society of Pediatric Allergy and Immunology",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206361/",
+      "doi": "10.1111/pai.70607",
+      "pmid": "43206361",
+      "pmcid": "",
+      "authors": [
+        "Stensson M",
+        "Mira A",
+        "Al-Kaabawi A",
+        "Duchén K",
+        "Carda-Diéguez M"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.6,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "12 aylık n=108 çocuk ve anneleri",
+      "intervention": "Prenatal ve postnatal dönemde omega-3, Limosilactobacillus reuteri DSM 17938 veya plasebo takviyesi",
+      "key_finding": "Erken çocukluk dönemindeki oral mikrobiyota kompozisyonu ve çeşitliliği ile perinatal ve postnatal beslenme faktörleri arasındaki ilişkiler incelenmiştir.",
+      "clinical_takeaway": "Anne ve bebek beslenmesinde probiyotik ve omega-3 takviyelerinin mikrobiyota üzerindeki etkilerini anlamak için erken dönem takviye stratejileri takip edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Mikrobiyota",
+        "Probiyotik",
+        "Omega-3",
+        "Pediyatrik Beslenme"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Erken yaşamda probiyotik ve omega-3 kullanımı mikrobiyotayı nasıl etkiler?",
+      "flashcard_a": "Prenatal ve postnatal dönemde verilen destekler oral ve bağırsak mikrobiyota çeşitliliğini modüle edebilir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.36721/pjps.2026.39.12.357.1",
       "source": "Europe PMC",
       "title": "Effect of Chinese medicine compound on intestinal bifidobacteria recovery and CD4+ T-Cell activation in postoperative chemotherapy patients with breast cancer",
@@ -7190,6 +7452,52 @@
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.0",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/bjs/znag124",
+      "source": "PubMed",
+      "title": "Metabolic bariatric surgery in patients with obesity and metabolic dysfunction-associated steatotic liver disease (MASLD): GRADE-based International Federation for the Surgery and Other Therapies for Obesity (IFSO) position statement",
+      "title_tr": "Obezite ve MASLD Hastalarında Metabolik Bariatrik Cerrahi: GRADE Tabanlı IFSO Pozisyon Bildirisi",
+      "journal": "The British journal of surgery",
+      "published_date": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182126/",
+      "doi": "10.1093/bjs/znag124",
+      "pmid": "43182126",
+      "pmcid": "",
+      "authors": [
+        "De Luca M",
+        "Pattou F",
+        "Cohen RV",
+        "Aminian A",
+        "Laique S"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Consensus Statement"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Obezitesi ve metabolik disfonsiyona bağlı steatotik karaciğer hastalığı (MASLD) olan bireyler",
+      "intervention": "Metabolik bariatrik cerrahi (MBS - Roux-en-Y gastrik bypass ve laparoskopik sleeve gastrektomi) ile konvansiyonel yaşam tarzı müdahalelerinin (LSI) karşılaştırılması",
+      "key_finding": "MBS, yaşam tarzı müdahalelerine kıyasla MASH (metabolik disfonksiyona bağlı steatohepatit) çözünürlüğünü ITT analizinde MH-OR 7.10 (%95 GA 3.81 - 13.19; P < 0.001) ve PP analizinde MH-OR 10.05 oranında anlamlı düzeyde artırmıştır.",
+      "clinical_takeaway": "Obeziteyle ilişkili karaciğer yağlanması (MASLD/MASH) vakalarında bariatrik cerrahi, geleneksel yaşam tarzı müdahalelerine kıyasla patolojinin gerilemesinde üstün ve kanıtlanmış bir etkiye sahiptir.",
+      "limitations": "Çalışmada GRADE metodolojisi kullanılmış olup dahil edilen çalışmaların kısıtlılıkları metinde değerlendirilmiştir.",
+      "tags": [
+        "Bariatrik Cerrahi",
+        "MASLD",
+        "Obezite",
+        "Meta-Analiz"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "MASLD ve obezitesi olan hastalarda bariatrik cerrahinin yaşam tarzı müdahalesine göre MASH çözünürlüğüne etkisi nedir?",
+      "flashcard_a": "Bariatrik cerrahi, MASH çözünürlüğünü istatistiksel olarak anlamlı şekilde (P < 0.001, OR: 7.10) artırmaktadır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
     {
@@ -11974,7 +12282,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Direnç antrenmanı ile birlikte kullanılan kreatin takviyesi vücut kompozisyonunu nasıl etkiler?",
       "flashcard_a": "Kreatin takviyesi, direnç antrenmanı ile birleştirildiğinde üst ve alt vücut kas kuvvetini artırır ve yağsız vücut kütlesinin (kas kütlesi) gelişimini optimize eder.",
-      "audio_url": "",
+      "audio_url": "./assets/audio/study_5a583955a266.mp3",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -12809,312 +13117,6 @@
       "flashcard_a": "Diyet değişiklikleri, probiyotikler ve prebiyotikler gibi mikrobiyota modülasyonları glisemik ve metabolik sonuçları olumlu yönde destekler.",
       "audio_url": "",
       "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1007/s10865-026-00702-1",
-      "source": "PubMed",
-      "title": "Features of smoking cessation, alcohol reduction, and diet and physical activity interventions associated with changing behaviours during pregnancy: a systematic review of reviews",
-      "title_tr": "Gebelikte Sigara Bırakma, Alkol Azaltma, Diyet ve Fiziksel Aktivite Davranış Değişikliği Müdahalelerinin Özellikleri: Sistematik Derleme Derlemesi",
-      "journal": "Journal of behavioral medicine",
-      "published_date": "2026-08-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42560612/",
-      "doi": "10.1007/s10865-026-00702-1",
-      "pmid": "42560612",
-      "pmcid": "",
-      "authors": [
-        "Newham JJ",
-        "Aquino MRJ",
-        "Jones D",
-        "Kingston L",
-        "Azevedo L"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Gebelik dönemindeki kadınlar",
-      "intervention": "Diyet, fiziksel aktivite, sigara ve alkol davranış değişikliği müdahaleleri (2013-2025 arası yayınlanan derlemeler)",
-      "key_finding": "Gebelikte diyet ve yaşam tarzı müdahalelerinin etkinliğini artıran ortak davranış değişikliği teknikleri (BCT) ve içerik özellikleri belirlenmiştir.",
-      "clinical_takeaway": "Gebe beslenmesi danışmanlığında başarı için sadece diyet listesi vermek yetmez; davranış değişikliği teknikleri (öz-izlem, hedef belirleme vb.) aktif olarak kullanılmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Gebe Beslenmesi",
-        "Davranış Değişikliği",
-        "Sistematik Derleme"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Gebelik beslenmesi danışmanlığında davranış değişikliği müdahaleleri neden önemlidir?",
-      "flashcard_a": "Ortak davranış değişikliği teknikleri, gebelikte diyet ve yaşam tarzı uyumunu ve müdahale etkinliğini doğrudan artırır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/0886022x.2026.2685372",
-      "source": "PubMed",
-      "title": "Adherence to the Mediterranean diet and its effects on the onset and progression of diabetic nephropathy: a systematic review",
-      "title_tr": "Akdeniz Diyetine Uyumun Diyabetik Nefropatinin Başlangıcı ve Seyri Üzerine Etkileri: Sistematik Derleme",
-      "journal": "Renal failure",
-      "published_date": "2026-07-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42508971/",
-      "doi": "10.1080/0886022X.2026.2685372",
-      "pmid": "42508971",
-      "pmcid": "",
-      "authors": [
-        "Sykaras I",
-        "Kantilafti M",
-        "Chrysostomou S"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.1,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Hiperglisemi, diabetes mellitus veya diyabetik nefropatisi (DN) olan yetişkin bireyler",
-      "intervention": "Akdeniz diyetine uyumun değerlendirilmesi ve renal sonuçlar üzerindeki etkileri",
-      "key_finding": "Akdeniz diyetinin kardiyometabolik faydaları ve potansiyel renal koruyucu etkileri olduğu, diyabetik nefropatinin önlenmesi ve yönetiminde önemli rol oynayabileceği görülmüştür.",
-      "clinical_takeaway": "Diyabetik nefropati riski taşıyan veya erken evre diyabetik böbrek hastalarında Akdeniz diyeti modeli güvenle önerilebilir.",
-      "limitations": "",
-      "tags": [
-        "Akdeniz Diyabeti",
-        "Diyabetik Nefropati",
-        "Kronik Böbrek Hastalığı",
-        "Tıbbi Beslenme Tedavisi"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Akdeniz diyetinin diyabetik nefropati üzerindeki klinik etkisi nedir?",
-      "flashcard_a": "Kardiyometabolik faydalar sağlayan Akdeniz diyeti, diyabetik nefropatinin başlangıcı ve seyrine karşı potansiyel renal koruyucu etki gösterir.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.ijnurstu.2026.105650",
-      "source": "PubMed",
-      "title": "Cognitive behavioural therapy-based interventions on stress outcomes in pregnant women: A systematic review and meta-analysis",
-      "title_tr": "Gebelikte Stres Belirtileri Üzerine Bilişsel Davranışçı Terapi Temelli Girişimler: Sistematik Derleme ve Meta-Analiz",
-      "journal": "International journal of nursing studies",
-      "published_date": "2026-07-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42551309/",
-      "doi": "10.1016/j.ijnurstu.2026.105650",
-      "pmid": "42551309",
-      "pmcid": "",
-      "authors": [
-        "Shi Y",
-        "Lau Y",
-        "Chan SL",
-        "Zhou L",
-        "Au MYJ"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "evidence_score": 6.3,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Meta-Analiz",
-      "population": "Gebeliğinde stres semptomları yaşayan yetişkin gebeler",
-      "intervention": "Bilişsel davranışçı terapi (BDT) temelli psikolojik ve davranışsal girişimler",
-      "key_finding": "BDT temelli girişimlerin gebelikteki stres belirtilerini azaltmada etkili olduğu saptanmış olup, detaylı sayısal etki büyüklükleri ve p değerleri makale özet metninde tam olarak raporlanmamıştır.",
-      "clinical_takeaway": "Gebelik sürecinde beslenme danışmanlığı verirken, danışanların yaşadığı yüksek stresin glisemik kontrol ve yeme davranışları üzerindeki olumsuz etkisini göz önünde bulundurarak gerekirse psikolojik desteğe yönlendirme yapılmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Gebelik",
-        "Stres",
-        "Bilişsel Davranışçı Terapi",
-        "Meta-Analiz"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "Gebelerde stres yönetimi neden klinik beslenme takibinde önemlidir?",
-      "flashcard_a": "Kronik stres, kortizol salınımını artırarak insülin direncini tetikler ve gebelik diyabeti riskini yükseltir.",
-      "audio_url": "",
-      "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1177/02601060261467643",
-      "source": "PubMed",
-      "title": "Impact of time-restricted eating on reproductive hormones and androgen markers in adult females: A systematic review",
-      "title_tr": "Yetişkin Kadınlarda Zaman Kısıtlı Beslenmenin Üreme Hormonları ve Androjen Belirteçleri Üzerine Etkisi: Sistematik Derleme",
-      "journal": "Nutrition and health",
-      "published_date": "2026-07-10",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42429418/",
-      "doi": "10.1177/02601060261467643",
-      "pmid": "42429418",
-      "pmcid": "",
-      "authors": [
-        "Jirapak A",
-        "Adams E",
-        "Black GM",
-        "Devlin BL"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Yetişkin kadınlar",
-      "intervention": "Zaman kısıtlı beslenme (Time-restricted eating - TRE) protokolleri",
-      "key_finding": "İncelenen 6 çalışma sonucunda, zaman kısıtlı beslenmenin yetişkin kadınlarda üreme hormonları ve androjen belirteçleri üzerindeki etkilerinin net olmadığı ve daha fazla randomize kontrollü çalışmaya ihtiyaç duyulduğu görülmüştür.",
-      "clinical_takeaway": "Özellikle PKOS veya hormonal dengesizlik yaşayan kadın danışanlara aralıklı oruç veya zaman kısıtlı beslenme önerirken hormonal dalgalanma riskine karşı dikkatli olunmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Zaman Kısıtlı Beslenme",
-        "PKOS",
-        "Androjen",
-        "Kadın Sağlığı"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "PKOS tanısı olan kadınlara zaman kısıtlı beslenme (TRE) rutin olarak önerilmeli midir?",
-      "flashcard_a": "Mevcut kanıtlar hormonal belirteçler üzerindeki etkisinin net olmadığını gösterdiğinden, kişiye özel hormonal durum gözetilerek temkinli yaklaşılmalıdır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.jand.2026.156410",
-      "source": "PubMed",
-      "title": "Effect of Carbohydrate-Restricted Dietary Patterns Based on Prescribed and Self-Reported Intake in Adults with Overweight and Obesity: A Systematic Review and Meta-Analysis",
-      "title_tr": "Fazla Kilolu ve Obez Yetişkinlerde Reçete Edilen ve Beyana Dayalı Karbonhidrat Kısıtlı Diyet Modellerinin Etkisi: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Journal of the Academy of Nutrition and Dietetics",
-      "published_date": "2026-07-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42425454/",
-      "doi": "10.1016/j.jand.2026.156410",
-      "pmid": "42425454",
-      "pmcid": "",
-      "authors": [
-        "Landry M",
-        "Rozga MR",
-        "Piemonte T",
-        "Goss AM",
-        "Knippen KL"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "evidence_score": 9.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Ek bir kurulu hastalığı olmayan fazla kilolu ve obez yetişkinler",
-      "intervention": "Karbonhidrat kısıtlı diyet modelleri vs. yüksek karbonhidratlı diyet yaklaşımları (2010-2025 arası yayınlanan RKÇ'ler)",
-      "key_finding": "Karbonhidrat kısıtlamasının kilo yönetimi ve kardiyometabolik sağlık üzerindeki etki mekanizmaları ve dereceleri incelenmiş olup, özet metninde spesifik p değerleri yer almamaktadır.",
-      "clinical_takeaway": "Obezite yönetiminde karbonhidrat kısıtlaması etkili bir araç olabilir; ancak kısıtlama derecesi danışanın kan lipidleri ve yaşam tarzına göre bireyselleştirilmelidir.",
-      "limitations": "",
-      "tags": [
-        "Karbonhidrat Kısıtlaması",
-        "Obezite",
-        "Kilo Yönetimi",
-        "Kardiyometabolik Sağlık"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "Obezite danışanlarında karbonhidrat kısıtlı diyetler hangi parametreleri iyileştirmek için kullanılır?",
-      "flashcard_a": "Vücut ağırlığı, bel çevresi, açlık kan glikozu ve HbA1c düzeylerini optimize etmek amacıyla tercih edilir.",
-      "audio_url": "./assets/audio/study_a789f838a430.mp3",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1111/andr.70305",
-      "source": "Europe PMC",
-      "title": "The Bidirectional Association Between MASLD and Male Hypogonadism: An Updated Meta-Analysis",
-      "title_tr": "MASLD ve Erkek Hipogonadizmi Arasındaki Çift Yönlü İlişki: Güncel Bir Meta-Analiz",
-      "journal": "Andrology",
-      "published_date": "2026-07-09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42426979/",
-      "doi": "10.1111/andr.70305",
-      "pmid": "42426979",
-      "pmcid": "",
-      "authors": [
-        "Spaggiari G",
-        "Valentina LD",
-        "Felicani C",
-        "Gabrielli F",
-        "Lugari S"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "research-article",
-        "Systematic Review",
-        "Journal Article"
-      ],
-      "evidence_score": 6.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "population": "Yetişkin erkek bireyler (MASLD olanlar ve hipogonadotropik/ögonadal gruplar)",
-      "intervention": "Dolaşımdaki testosteron seviyeleri ile metabolik disfonksiyona bağlı steatotik karaciğer hastalığı (MASLD) arasındaki çift yönlü ilişkinin incelenmesi",
-      "key_finding": "28 çalışmanın dahil edildiği meta-analizde, testosteron eksikliğinin karaciğer yağlanması, insülin direnci ve viseral obeziteyi tetiklediği, MASLD'nin ise hipotalamik-hipofizer-gonadal aksı olumsuz etkileyebileceği gösterilmiştir.",
-      "clinical_takeaway": "İnsülin direnci ve karaciğer yağlanması (MASLD) bulunan erkek danışanlarda düşük testosteron potansiyel bir risk faktörüdür; tıbbi beslenme tedavisinde kilo kaybı ve viseral yağ azaltımı bu aksı olumlu destekler.",
-      "limitations": "",
-      "tags": [
-        "MASLD",
-        "Karaciğer Yağlanması",
-        "Testosteron",
-        "Erkek Sağlığı"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Erkeklerde karaciğer yağlanması (MASLD) ile düşük testosteron seviyesi nasıl ilişkilidir?",
-      "flashcard_a": "İlişki çift yönlüdür; düşük testosteron insülin direncini ve karaciğer yağlanmasını artırırken, MASLD de hormonal aksı bozarak testosteron düşüşüne yol açabilir.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2026.2695133",
-      "source": "PubMed",
-      "title": "Effects of combined versus single supplementation of creatine and beta-alanine on aerobic and anerobic performance: a systematic review and network meta-analysis",
-      "title_tr": "Kreatin ve Beta-Alanin Kombine ve Tekli Takviyesinin Aerobik ve Anaerobik Performansa Etkileri: Ağ Meta-Analizi",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2026-07-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42384726/",
-      "doi": "10.1080/15502783.2026.2695133",
-      "pmid": "42384726",
-      "pmcid": "",
-      "authors": [
-        "Bai X",
-        "Xu T"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Network Meta-Analysis"
-      ],
-      "evidence_score": 6.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Sağlıklı yetişkinler / sporcular",
-      "intervention": "En az 2 hafta süreyle uygulanan kreatin (Cr), beta-alanin (BA) veya Cr + BA kombinasyonu takviyeleri",
-      "key_finding": "Kreatin fosfokreatin resentezini hızlandırırken, beta-alanin kas karnosini artırarak asit-baz tamponlaması sağlar; her iki bileşik de yüksek şiddetli performansı bağımsız desteklerken kombine kullanımına dair net ergojenik üstünlük belirsizliğini korumaktadır.",
-      "clinical_takeaway": "Sporcu danışanlarda yüksek şiddetli ve kısa süreli anaerobik performans için kreatin (günlük 3-5 g) öncelikli tercih edilebilir; beta-alanin ise tampon kapasitesi gerektiren durumlarda eklenebilir.",
-      "limitations": "",
-      "tags": [
-        "Kreatin",
-        "Beta-Alanin",
-        "Sporcu Beslenmesi",
-        "Ergojenik Destek"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Kreatin ve beta-alanin vücutta hangi farklı fizyolojik yollarla etki gösterir?",
-      "flashcard_a": "Kreatin hızlı ATP dönüşümü ve fosfokreatin resentezini desteklerken, beta-alanin kas içi karnosini yükselterek asit-baz tamponlaması yapar.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
