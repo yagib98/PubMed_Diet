@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:41:11.200734+00:00",
+  "updated_at": "2026-12-19T19:08:30.219866+00:00",
   "total_studies_analyzed": 300,
   "top_10": [
     {
@@ -9,8 +9,8 @@
       "evidence_level": "Klinik Kılavuz",
       "journal": "Zeitschrift fur Gastroenterologie",
       "published_date": "2026-12-15",
-      "decision_line": "İrritabl bağırsak sendromu ve benzeri fonksiyonel bağırsak bozukluklarında semptom odaklı eliminasyon veya düşük FODMAP diyetleri ilk basamak klinik tedavi yaklaşımıdır.",
-      "patient_script": "Bağırsak şikayetlerinizi hafifletmek için size özel düzenleyeceğimiz eliminasyon diyetiyle tetikleyici besinleri tespit edip rahatlamanızı sağlayacağız.",
+      "decision_line": "İrritabl bağırsak sendromu ve benzeri fonksiyonel bağırsak bozukluklarında semptom odaklı eliminasyon veya düşük FODMAP diyetleri, klinik iyileşme sağlamak için ilk tercih edilen tedavi adımıdır.",
+      "patient_script": "Bağırsak şikayetlerinizi hafifletmek için size özel düzenleyeceğimiz eliminasyon ve düşük FODMAP diyetiyle, gaz ve şişkinlik gibi sorunları büyük ölçüde kontrol altına alabiliriz.",
       "audio_url": "./assets/audio/study_0f1fa5e79bba.mp3"
     },
     {
@@ -20,8 +20,8 @@
       "evidence_level": "Klinik Kılavuz",
       "journal": "Nutrition reviews",
       "published_date": "2026-12-01",
-      "decision_line": "Kronik bulaşıcı olmayan hastalıkların hem önlenmesinde hem de tedavisinde Akdeniz diyeti modeli temel ve en güçlü kanıta dayanan beslenme stratejisidir.",
-      "patient_script": "Genel sağlığınızı korumak ve enerjinizi yüksek tutmak için zeytinyağı, sebze ve tam tahıl ağırlıklı Akdeniz diyeti modelini günlük hayatımıza adapte edeceğiz.",
+      "decision_line": "Kronik hastalıkların önlenmesinde ve tedavisinde Akdeniz diyeti modeli, çok disiplinli kılavuzlarca doğrulanan en temel ve güçlü beslenme stratejisidir.",
+      "patient_script": "Sağlığınızı korumak ve yaşlanma süreçlerini desteklemek için zeytinyağı, sebze ve tam tahıllardan zengin Akdeniz tipi beslenmeyi hayatımızın merkezine alıyoruz.",
       "audio_url": "./assets/audio/study_9b3154c26aa7.mp3"
     },
     {
@@ -31,8 +31,8 @@
       "evidence_level": "Klinik Kılavuz",
       "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
       "published_date": "2026-11-18",
-      "decision_line": "Menopoz dönemindeki vazomotor semptomlar ve yaşam kalitesi kaybı için tıbbi beslenme tedavisi ve non-hormonal yaşam tarzı modifikasyonları önceliklendirilmelidir.",
-      "patient_script": "Menopoz sürecindeki sıcak basmaları ve uyku sorunlarını hafifletmek için hormon kullanmadan beslenme ve yaşam tarzı değişiklikleriyle bu dönemi çok daha konforlu geçireceğiz.",
+      "decision_line": "Menopoz dönemindeki vazomotor semptomlar ve azalan yaşam kalitesi için tıbbi beslenme tedavisi ile non-hormonal yaşam tarzı modifikasyonları önceliklendirilmelidir.",
+      "patient_script": "Menopoz dönemindeki sıcak basmaları ve uyku sorunlarını hafifletmek için hormon kullanmadan, tamamen beslenme ve yaşam tarzı değişiklikleriyle size destek olacağım.",
       "audio_url": "./assets/audio/study_aa1e782223e4.mp3"
     },
     {
@@ -42,8 +42,8 @@
       "evidence_level": "Şemsiye Derleme",
       "journal": "Archives of endocrinology and metabolism",
       "published_date": "2026-12-09",
-      "decision_line": "GLP-1 reseptör agonisti kullanan diyabet dışı obez danışanlarda, hızlı kilo kaybına bağlı kas erimesini önlemek adına yüksek proteinli klinik beslenme planı uygulanmalıdır.",
-      "patient_script": "Zayıflama iğnesi kullandığınız bu dönemde kas kütlenizi korumak ve kilo verirken sıkılaşmak için protein ağırlıklı beslenmenizi mutlaka planlamamız gerekiyor.",
+      "decision_line": "GLP-1 reseptör agonisti kullanan obez danışanlarda, hızlı kilo kaybı sırasında kas kütlesini ve metabolizmayı korumak için yüksek proteinli tıbbi beslenme planı şarttır.",
+      "patient_script": "İlaç tedavisiyle kilo verirken kas kaybetmemeniz ve enerjinizin düşmemesi için günlük protein alımınızı mutlaka artırmamız gerekiyor.",
       "audio_url": "./assets/audio/study_c0739c417d66.mp3"
     },
     {
@@ -53,8 +53,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "International journal of obesity (2005)",
       "published_date": "2026-12-13",
-      "decision_line": "GLP-1 bazlı obezite tedavilerinde istirahat metabolizma hızını korumak ve yağsız vücut kütlesi kaybını engellemek için yeterli protein alımı ile direnç egzersizi şarttır.",
-      "patient_script": "İştahınız azaldığı için sadece kilo vermiyor, kas da kaybediyor olabilirsiniz; bunu engellemek için tabağınızdaki protein miktarını artırmalı ve hareket etmeliyiz.",
+      "decision_line": "GLP-1 bazlı tedavilerin sağladığı belirgin kilo kaybı sürecinde kas kütlesinin korunması için yeterli protein alımı ve direnç egzersizi mutlaka reçete edilmelidir.",
+      "patient_script": "Zayıflama iğneleriyle kilo verirken yağ yakıp kas kazanmak için protein tüketimine dikkat etmeli ve hafif direnç egzersizleri yapmalıyız.",
       "audio_url": "./assets/audio/study_13aa98860ad8.mp3"
     },
     {
@@ -64,8 +64,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Clinical medicine insights. Endocrinology and diabetes",
       "published_date": "2026-11-25",
-      "decision_line": "Diyabetik olmayan obez bireylerde oral GLP-1 RA tedavisi anlamlı kilo kaybı sağlarken, olası gastrointestinal yan etkiler için diyet lifi ve posa içeriği dikkatle yönetilmelidir.",
-      "patient_script": "Yeni başladığınız bu oral zayıflama ilacının midenize dokunmaması ve bulantı yapmaması için öğünlerinizin miktarını ve içeriğini birlikte yavaşça düzenleyeceğiz.",
+      "decision_line": "Diyabetik olmayan obez bireylerde oral GLP-1 formları kilo yönetimini desteklerken, olası gastrointestinal yan etkiler düşük posalı ve dengeli diyetle yönetilmelidir.",
+      "patient_script": "Kilo vermek için kullandığınız bu yeni nesil oral ilaçlar iştahınızı kapatırken, midenizi rahat tutmak için öğün düzeninizi buna göre planlayacağız.",
       "audio_url": "./assets/audio/study_01559b540d72.mp3"
     },
     {
@@ -75,8 +75,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Nutrients",
       "published_date": "2026-11-13",
-      "decision_line": "Ergen obezitesinde semaglutid ve liraglutid kullanımı BKI'de anlamlı düşüş sağlasa da, pediatrik popülasyonda farmakoterapi mutlaka yapılandırılmış diyetle desteklenmelidir.",
-      "patient_script": "Bu yaşlarda sağlıklı büyümeni ve ideal kiloya inmeni desteklemek için ilaç tedavisinin yanı sıra sevdiğin besinlerle sürdürülebilir bir düzen kuracağız.",
+      "decision_line": "Ergen obezitesinde GLP-1 tedavileri kilo kaybı ve insülin direncini azaltmada etkilidir, ancak büyüme çağında klinik beslenme takibi mutlaka sürdürülmelidir.",
+      "patient_script": "Büyüme döneminde olduğunuz için bu ilaçları kullanırken sağlıklı beslenmeyi bırakmıyor, boy ve gelişim takibinizi diyetle destekliyoruz.",
       "audio_url": "./assets/audio/study_84db12def383.mp3"
     },
     {
@@ -86,8 +86,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "The American journal of clinical nutrition",
       "published_date": "2026-11-12",
-      "decision_line": "Enerji kısıtlı diyetlerde yağsız vücut kütlesini (kas kitlesini) korumak ve metabolik hızı muhafaza etmek için yüksek protein alımı (günlük kalori başına optimize edilmiş) etkindir.",
-      "patient_script": "Diyetteyken kas kaybetmemeniz ve kilo verirken sıkı kalabilmeniz için her öğününüzde yeterli miktarda kaliteli protein almanızı sağlayacağız.",
+      "decision_line": "Enerji kısıtlı diyetlerde yüksek protein alımı, yağsız vücut kütlesini ve kas dokusunu korumada istatistiksel olarak anlamlı ve kanıtlanmış bir koruyucu etkiye sahiptir.",
+      "patient_script": "Diyette zayıflarken kaslarınızdan değil sadece yağdan vermeniz için tabaklarınızdaki protein miktarını artırarak kaslarınızı koruyacağız.",
       "audio_url": "./assets/audio/study_4b2ce292ac00.mp3"
     },
     {
@@ -97,8 +97,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Nutrients",
       "published_date": "2026-10-08",
-      "decision_line": "Gebeliğin erken döneminden itibaren uygulanan kanıta dayalı yapılandırılmış beslenme eğitimi girişimleri, gestasyonel diyabet (GDM) insidansını önlemede temel koruyucudur.",
-      "patient_script": "Gebeliğiniz boyunca şekerinizi dengede tutmak ve bebeğinizi korumak için ilk haftalardan itibaren sağlıklı ve güvenli bir beslenme planı oluşturacağız.",
+      "decision_line": "Gebeliğin erken döneminden itibaren uygulanan yapılandırılmış beslenme eğitimi ve glisemik kontrol protokolleri, gestasyonel diyabet insidansını önlemede temel stratejidir.",
+      "patient_script": "Bebeğinizin ve sizin sağlığınız için gebeliğin başından itibaren kan şekerinizi dengede tutacak özel bir beslenme planı uygulayarak gebelik şekerinden korunacağız.",
       "audio_url": "./assets/audio/study_50c91fbc668e.mp3"
     },
     {
@@ -108,8 +108,8 @@
       "evidence_level": "Meta-Analiz",
       "journal": "Journal of human nutrition and dietetics : the official journal of the British Dietetic Association",
       "published_date": "2026-12-01",
-      "decision_line": "Tip 2 diyabet ve insülin direnci olan bireylerde tıbbi beslenme tedavisine eklenen probiyotik desteği, iç organ yağlanmasını ve bel çevresini anlamlı ölçüde azaltmaktadır.",
-      "patient_script": "Kan şekerinizi düzenlemek ve göbek bölgesindeki yağlanmayı azaltmak için beslenme tedavimize uygun probiyotik takviyesini de ekleyerek bağırsaklarınızı destekleyeceğiz.",
+      "decision_line": "Tip 2 diyabet ve insülin direnci olan danışanlarda tıbbi beslenme tedavisine eklenen probiyotik desteği, iç organ yağlanmasını ve bel çevresini anlamlı ölçüde azaltmaktadır.",
+      "patient_script": "Şeker metabolizmanızı ve bel bölgesi yağlanmanızı iyileştirmek için diyetinize klinikte kanıtlanmış probiyotik takviyelerini ekleyeceğiz.",
       "audio_url": "./assets/audio/study_999f115a71a6.mp3"
     }
   ],
@@ -145,16 +145,16 @@
       "what_changed": "Son 1 yılda 10 yüksek kanıtlı çalışma incelendi; Tip 2 Diyabet ve Prediyabette Egzersiz ve Metabolik Sonuçlar: HOMA-IR Düzeylerine Göre Stratifiye Edilmiş Meta-Analiz öne çıkıyor.",
       "practical_protocol": "İnsülin direnci ve tip 2 diyabet danışanlarında beslenme planı en az 4 haftalık yapılandırılmış egzersiz rutini ile mutlaka desteklenmelidir.",
       "patient_explanation": "İnsülin direnci ve tip 2 diyabet danışanlarında beslenme planı en az 4 haftalık yapılandırılmış egzersiz rutini ile mutlaka desteklenmelidir.",
-      "watchouts": "",
+      "watchouts": "Çalışma yalnızca merkezî obeziteye sahip erkek katılımcılarla sınırlıdır.",
       "article_ids": [
         "doi:10.7717/peerj.22001",
         "doi:10.2147/dmso.s657929",
         "doi:10.1039/d6fo02556k",
         "doi:10.1016/j.diabres.2026.113725",
         "doi:10.2337/dc26-0739",
-        "doi:10.1111/dom.71311",
         "doi:10.1177/27683605261510801",
-        "doi:10.1096/fj.202603822r"
+        "doi:10.1096/fj.202603822r",
+        "doi:10.1016/j.jcjd.2026.11.007"
       ],
       "audio_url": "./assets/audio/topic_insulin-diyabet.mp3"
     },
