@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-20T10:44:52.114337+00:00",
+    "updated_at": "2026-12-20T19:14:01.850215+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
-      "Europe PMC": 85,
-      "PubMed": 201
+      "Europe PMC": 83,
+      "PubMed": 203
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -7500,6 +7500,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/alz71968_004178",
+      "source": "PubMed",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+      "title_tr": "Demans Bakımı ve Psikososyal Faktörler: Menopoz Döneminde Egzersiz ve Beyin Sağlığı",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209907/",
+      "doi": "10.1002/alz71968_004178",
+      "pmid": "43209907",
+      "pmcid": "PMC13883312",
+      "authors": [
+        "Kaciran I",
+        "Dhana K",
+        "Voigt R",
+        "Arnold M",
+        "Blach C"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 6.0,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "40 perimenopozal ve erken postmenopozal kadın",
+      "intervention": "Direnç antrenmanı (pilot alt çalışma)",
+      "key_finding": "Menopozun kadın beynini olumsuz etkilediği ve direnç antrenmanının bu dönemde çok sistemli faydalar sağlayabileceği öngörülmektedir.",
+      "clinical_takeaway": "Perimenopoz ve erken postmenopoz dönemindeki danışanlarda beyin ve metabolik sağlık için direnç egzersizleri diyet tedavisine destek olarak planlanabilir.",
+      "limitations": "Pilot alt çalışma olması nedeniyle örneklem sayısı küçüktür.",
+      "tags": [
+        "Menopoz",
+        "Direnç Antrenmanı",
+        "Kadın Sağlığı",
+        "Beyin Sağlığı"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Menopoz dönemindeki kadınlarda direnç antrenmanı hangi amaçla önerilmelidir?",
+      "flashcard_a": "Menopozun beyin ve metabolik sağlık üzerindeki olumsuz etkilerini azaltmak ve çok sistemli faydalar sağlamak amacıyla önerilir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1111/jhn.70374",
       "source": "Europe PMC",
       "title": "Socioeconomic Inequalities in Dietary and Physical Activity Behaviours Among Adolescents: A Systematic Review",
@@ -8928,6 +8972,49 @@
       "client_relevance_score": 8,
       "flashcard_q": "Alkol dışı yağlı karaciğer hastalığında (NAFLD) ilk basamak klinik yaklaşım nedir?",
       "flashcard_a": "Farmakolojik olmayan diyet ve yaşam tarzı müdahaleleri yönetimin temelini oluşturur.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.dsx.2026.103517",
+      "source": "PubMed",
+      "title": "The effects of vitamin D supplementation on body composition parameters in healthy individuals: a systematic review and meta-analysis of randomized controlled trials",
+      "title_tr": "Sağlıklı Bireylerde D Vitamini Takviyesinin Vücut Kompozisyonu Parametrelerine Etkisi: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Diabetes & metabolic syndrome",
+      "published_date": "2026-11-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216351/",
+      "doi": "10.1016/j.dsx.2026.103517",
+      "pmid": "43216351",
+      "pmcid": "",
+      "authors": [
+        "Jayawardena R",
+        "Weerasinghe K",
+        "Balalla T",
+        "Misra A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Genel olarak sağlıklı popülasyonlar (Randomize kontrollü çalışmalar)",
+      "intervention": "D vitamini takviyesi",
+      "key_finding": "Meta-analiz sonucunda, sağlıklı bireylerde D vitamini takviyesinin vücut kompozisyonu parametreleri (yağ kütlesi ve yağsız vücut kütlesi) üzerinde istatistiksel olarak anlamlı bir olumlu etkisi saptanmamıştır (p > 0.05).",
+      "clinical_takeaway": "D vitamini eksikliği metabolik olarak düzeltilmelidir ancak tek başına D vitamini takviyesinin sağlıklı bireylerde kilo kaybı veya vücut kompozisyonunu iyileştirici sihirli bir etkisi olduğu düşünülmemelidir.",
+      "limitations": "Dahil edilen çalışmaların heterojenliği ve bazı popülasyonlardaki başlangıç D vitamini düzeylerinin farklı olması.",
+      "tags": [
+        "D Vitamini",
+        "Vücut Kompozisyonu",
+        "Obezite",
+        "Meta-Analiz"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "D vitamini takviyesi sağlıklı bireylerde doğrudan yağ kaybı sağlar mı?",
+      "flashcard_a": "Kanıtlar, D vitamini takviyesinin tek başına vücut kompozisyonu üzerinde anlamlı bir iyileşme sağlamadığını göstermektedir (p > 0.05).",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -13018,96 +13105,6 @@
       "flashcard_a": "Temel yaklaşım, bireyselleştirilmiş kalori kısıtlaması, insülin direncini azaltacak anti-enflamatuar beslenme modelleri ve alkolün tamamen kesilmesini içeren yaşam tarzı değişiklikleridir.",
       "audio_url": "",
       "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.eplepsyres.2026.107926",
-      "source": "Europe PMC",
-      "title": "Beyond the classic ketogenic diet: A systematic review of alternative and adjunctive therapies for GLUT1 deficiency syndrome",
-      "title_tr": "Klasik Ketojenik Diyetin Ötesinde: GLUT1 Eksikliği Sendromu İçin Alternatif ve Destekleyici Tedaviler Sistematik Derlemesi",
-      "journal": "Epilepsy research",
-      "published_date": "2026-09-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42800429/",
-      "doi": "10.1016/j.eplepsyres.2026.107926",
-      "pmid": "42800429",
-      "pmcid": "",
-      "authors": [
-        "Falsaperla R",
-        "Ben Amer S",
-        "Sortino V"
-      ],
-      "publication_types": [
-        "Systematic Review",
-        "Review",
-        "Journal Article"
-      ],
-      "evidence_score": 5.8,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Glukoz taşıyıcı tip 1 eksikliği sendromu (GLUT1-DS) olan pediatrik hastalar",
-      "intervention": "Klasik ketojenik diyet (CKD) ve alternatif/destekleyici non-ketojenik terapiler",
-      "key_finding": "Klasik ketojenik diyet temel tedavi olmasına rağmen herkes için sürdürülebilir veya tolere edilebilir değildir; alternatif stratejilerin kanıtları heterojendir.",
-      "clinical_takeaway": "Nadir nörometabolik hastalıklarda ketojenik diyet altın standarttır ancak uyum zorluklarında multidisipliner takip şarttır.",
-      "limitations": "Mevcut kanıtların parçalı ve heterojen yapıda olması",
-      "tags": [
-        "Ketojenik Diyet",
-        "GLUT1-DS",
-        "Pediatrik Nöroloji",
-        "Tıbbi Beslenme"
-      ],
-      "client_relevance_score": 5,
-      "flashcard_q": "GLUT1 eksikliği sendromunda (GLUT1-DS) standart tıbbi beslenme tedavisi nedir?",
-      "flashcard_a": "Serebral glukoz taşınmasındaki bozukluğu baypas etmek için klasik ketojenik diyet temel (köşe taşı) tedavi yöntemidir.",
-      "audio_url": "",
-      "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.aprim.2026.103609",
-      "source": "Europe PMC",
-      "title": "[Effectiveness of interventions in schools for the prevention and reduction of childhood obesity and overweight: A systematic review and meta-analysis]",
-      "title_tr": "Çocukluk Çağı Obezite ve Fazla Kilolılığının Önlenmesinde Okul Temelli Müdahalelerin Etkinliği: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Atencion primaria",
-      "published_date": "2026-09-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42772010/",
-      "doi": "10.1016/j.aprim.2026.103609",
-      "pmid": "42772010",
-      "pmcid": "",
-      "authors": [
-        "Méndez-López F",
-        "Aguilar-Latorre A",
-        "Vicente-García C",
-        "Gastón-Faci A",
-        "Magallón-Botaya R"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "research-article",
-        "Systematic Review",
-        "Journal Article",
-        "English Abstract"
-      ],
-      "evidence_score": 6.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "population": "İspanya'da okul çağındaki çocuklar",
-      "intervention": "Okul ortamında uygulanan obezite ve fazla kiloluluğu önleme/azaltma programları (01.01.2010 - 01.06.2025 arası yayınlar)",
-      "key_finding": "Okul temelli müdahalelerin çocukluk çağı obezite prevalansını düşürmede istatistiksel olarak anlamlı etkileri olduğu gösterilmiştir.",
-      "clinical_takeaway": "Çocukluk çağı obezitesi yönetiminde sadece bireysel değil, toplumsal ve okul temelli beslenme eğitimlerinin de ne kadar kritik olduğunu kanıtlar.",
-      "limitations": "İspanya dışındaki çalışmaların ve yetersiz veriye sahip dokümanların dışlanması",
-      "tags": [
-        "Çocukluk Çağı Obezitesi",
-        "Okul Sağlığı",
-        "Beslenme Eğitimi",
-        "Meta-Analiz"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Çocukluk çağı obezitesini önlemede okul temelli müdahaleler etkili midir?",
-      "flashcard_a": "Evet, okul ortamında yürütülen beslenme ve yaşam tarzı programları çocuklarda obezite ve fazla kilolu olma prevalansını azaltmada etkili bir stratejidir.",
-      "audio_url": "",
-      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
