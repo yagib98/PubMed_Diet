@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-20T19:14:01.850215+00:00",
+    "updated_at": "2026-12-21T12:51:39.793405+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
-      "Europe PMC": 83,
-      "PubMed": 203
+      "Europe PMC": 85,
+      "PubMed": 201
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1018,6 +1018,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1111/liv.70997",
+      "source": "Europe PMC",
+      "title": "Strategies to Prevent Overt Hepatic Encephalopathy After TIPS: A Systematic Review of Randomized Trials",
+      "title_tr": "TIPS Sonrası Aşikâr Hepatik Ensefalopatiyi Önleme Stratejileri: Randomize Çalışmaların Sistematik Derlemesi",
+      "journal": "Liver international : official journal of the International Association for the Study of the Liver",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136040/",
+      "doi": "10.1111/liv.70997",
+      "pmid": "43136040",
+      "pmcid": "",
+      "authors": [
+        "Vicardi M",
+        "Cattazzo F",
+        "Natola LA",
+        "Bevilacqua M",
+        "Di Maria V"
+      ],
+      "publication_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Transjugüler intrahepatik portosistemsiz şant (TIPS) uygulanan hastalar (10 RCT, n = 1071)",
+      "intervention": "Farmakolojik profilaksi (rifaksin, laktuloz/laktitol, probiyotikler) veya prosedürel stratejiler",
+      "key_finding": "10 randomize kontrollü çalışmayı (n = 1071) içeren incelemede, farmakolojik ve prosedürel önleme stratejileri değerlendirilmiştir.",
+      "clinical_takeaway": "Klinik diyetisyenler karaciğer hastalarında medikal beslenme tedavisini desteklerken hekim ile koordineli çalışmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Hepatik Ensefalopati",
+        "TIPS",
+        "Probiyotikler"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Hepatik ensefalopati riskinde hangi bağırsağa yönelik destekler incelenmiştir?",
+      "flashcard_a": "Rifaksin, laktuloz ve probiyotik gibi farmakolojik ve mikrobiyota odaklı profilaktik stratejiler değerlendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1002/hpja.70292",
       "source": "Europe PMC",
       "title": "First Bite: Increasing Children's Vegetable Intake in Early Childhood Education and Care Services in Areas of High Socio-Economic Disadvantage-A Process Evaluation of the Randomised Control Trial",
@@ -1144,6 +1188,47 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.taap.2026.118149",
+      "source": "Europe PMC",
+      "title": "Toxicity associated with the therapeutic and non-therapeutic use of semaglutide: A systematic review",
+      "title_tr": "Semaglutidin Terapötik ve Terapötik Olmayan Kullanımına Bağlı Toksisite: Sistematik Derleme",
+      "journal": "Toxicology and applied pharmacology",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216644/",
+      "doi": "10.1016/j.taap.2026.118149",
+      "pmid": "43216644",
+      "pmcid": "",
+      "authors": [
+        "Barbero J",
+        "Vicente-Vicente L"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Tip 2 diyabet, fazla kilolu ve obezite hastaları ile endikasyon dışı kullanan bireyler (68 makale)",
+      "intervention": "Semaglutid (GLP-1 reseptör agonisti) kullanımı",
+      "key_finding": "68 makalenin incelendiği derlemede, semaglutidin glisemik kontrol ve kilo kaybı sağladığı ancak endikasyon dışı kullanımda toksisite risklerinin arttığı gösterilmiştir.",
+      "clinical_takeaway": "GLP-1 analoğu kullanan danışanlarda yeterli protein alımı, sıvı tüketimi ve gastrointestinal yan etki yönetimi diyet tedavisinin merkezinde olmalıdır.",
+      "limitations": "PRISMA kılavuzuna uyulmuştur, PubMed veritabanı taranmıştır.",
+      "tags": [
+        "Semaglutid",
+        "GLP-1",
+        "Obezite",
+        "Tip 2 Diyabet"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Semaglutid kullanan obezite danışanlarında klinik diyetisyenin en temel beslenme odak noktası ne olmalıdır?",
+      "flashcard_a": "İlaç kaynaklı iştah baskılanması ve gastrointestinal yan etkilere rağmen yeterli protein alımının ve hidrasyonun sağlanmasıdır.",
+      "audio_url": "",
+      "importance_score": 10,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.tjnut.2026.101993",
       "source": "PubMed",
       "title": "Cardiometabolic outcomes after dietary intervention persist after weaning in women with overweight and obesity: a randomized factorial trial",
@@ -1181,6 +1266,47 @@
       "client_relevance_score": 9,
       "flashcard_q": "Gebelik sonrası dönemde uygulanan kısa süreli diyet müdahaleleri uzun vadeli kiloyu etkiler mi?",
       "flashcard_a": "Evet, 12 haftalık yapılandırılmış diyet müdahaleleri postpartum dönemde kilo kaybını destekler ve kardiyometabolik belirteçleri kalıcı olarak iyileştirir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.bbi.2026.107349",
+      "source": "Europe PMC",
+      "title": "Psychobiotics for anxiety and depressive symptoms in adults: a systematic review and meta-analysis of randomized controlled trials with a synthesis of microbial, metabolic and immune outcomes",
+      "title_tr": "Yetişkinlerde Anksiyete ve Depresyon Belirtileri İçin Psikobiyotikler: Mikrobiyal, Metabolik ve İmmün Sonuçlarla Birlikte Sistematik Derleme ve Meta-Analiz",
+      "journal": "Brain, behavior, and immunity",
+      "published_date": "2026-12-19",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216746/",
+      "doi": "10.1016/j.bbi.2026.107349",
+      "pmid": "43216746",
+      "pmcid": "",
+      "authors": [
+        "Schleifer C",
+        "Bonnet JB"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "Doğrulanmış anksiyete ve/veya depresif belirtileri olan yetişkinler (46 randomize kontrollü çalışma)",
+      "intervention": "Probiyotikler, prebiyotikler, sinbiyotikler veya postbiyotikler",
+      "key_finding": "Kırk altı randomize kontrollü çalışma dahil edilmiş olup, mikrobiyota-bağırsak-beyin ekseni üzerinden ruh hali üzerindeki etkiler değerlendirilmiştir.",
+      "clinical_takeaway": "Anksiyete ve depresyon semptomları olan danışanlarda psikobiyotiklerin kullanımı beslenme planına eklenebilecek destekleyici bir yaklaşımdır.",
+      "limitations": "PROSPERO kaydı (CRD420251133882) mevcuttur, heterojenite analizleri yapılmıştır.",
+      "tags": [
+        "Psikobiyotikler",
+        "Bağırsak-Beyin Ekseni",
+        "Probiyotik",
+        "Anksiyete"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Psikobiyotiklerin anksiyete ve depresyon semptomları üzerindeki etkisi hangi eksen üzerinden incelenmiştir?",
+      "flashcard_a": "Bağırsak-beyin ekseni üzerinden, probiyotik, prebiyotik, sinbiyotik ve postbiyotik kullanımının klinik çıktıları değerlendirilmiştir.",
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
@@ -1745,6 +1871,50 @@
       "flashcard_a": "Mevcut randomize kontrollü çalışmaların meta-analizinde, bu yaklaşımın istatistiksel olarak anlamlı bir üstünlük sağlamadığı gösterilmiştir.",
       "audio_url": "",
       "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.foodchem.2026.152646",
+      "source": "PubMed",
+      "title": "Artificial intelligence in the discovery, characterization, and application of algal nutrients and bioactive compounds: A systematic review",
+      "title_tr": "Alg Gıdaları ve Biyoaktif Bileşiklerin Keşfi, Karakterizasyonu ve Uygulanmasında Yapay Zeka: Sistematik Derleme",
+      "journal": "Food chemistry",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211582/",
+      "doi": "10.1016/j.foodchem.2026.152646",
+      "pmid": "43211582",
+      "pmcid": "",
+      "authors": [
+        "Rahmaniar W",
+        "Hutama DA",
+        "Prameswari AA",
+        "Sunarwidhi AL",
+        "Hernawan A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Makro ve mikro alg kaynakları, biyoaktif bileşikler ve gıda kimyası çalışmaları (22 birincil çalışma)",
+      "intervention": "Yapay zeka ve veri odaklı yöntemlerin alg bileşenlerinin analizi, tahmini ve modellemesinde kullanımı",
+      "key_finding": "Veri odaklı yöntemler ve makine öğrenmesi, alglerdeki makro besin öğeleri, pigmentler ve biyoaktif peptidlerin laboratuvar referans yöntemlerine kıyasla tahmini ve taranmasında kullanılmıştır; ancak çalışmalar genellikle küçük veri setlerine dayanmaktadır.",
+      "clinical_takeaway": "Alg kaynaklı takviyelerin (omega-3, protein, biyoaktif peptid) gelecekte standardizasyonu ve analizi için yapay zeka tabanlı yöntemler umut vadetmektedir ancak klinik diyetisyenlik pratiğinde henüz doğrudan bir uygulama kılavuzu sunmamaktadır.",
+      "limitations": "Çalışmalar genellikle küçük veri setleri ve rastgele veri bölünmeleri içermektedir.",
+      "tags": [
+        "Yapay Zeka",
+        "Alg Besinleri",
+        "Omega-3",
+        "Biyoaktif Bileşikler"
+      ],
+      "client_relevance_score": 4,
+      "flashcard_q": "Alg kaynaklı biyoaktif bileşiklerin analizinde yapay zekanın mevcut durumu nedir?",
+      "flashcard_a": "Makro besin ve pigment tahmininde veri odaklı modeller kullanılmakla birlikte, çalışmalar çoğunlukla küçük veri setlerine dayalı öncül araştırmalardır.",
+      "audio_url": "",
+      "importance_score": 4,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -7233,6 +7403,50 @@
       "client_relevance_score": 9,
       "flashcard_q": "Fazla kilolu kadınlarda viseral yağ kaybı için 8 haftalık HIIT protokolü haftada kaç seans uygulanmıştır?",
       "flashcard_a": "Haftada 4 gün, %90 V̇O2peak yoğunluğunda 4:3 çalışma-dinlenme oranlarıyla uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/alz71968_004553",
+      "source": "PubMed",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+      "title_tr": "Demans Bakımı ve Psikososyal Faktörler: Menopoz Dönemi Kadınlarda Egzersiz ve Beyin Sağlığı Pilot Çalışması",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216164/",
+      "doi": "10.1002/alz71968_004553",
+      "pmid": "43216164",
+      "pmcid": "PMC13883794",
+      "authors": [
+        "Välimäki T",
+        "Kulmala J",
+        "Lehtisalo J",
+        "Kyrönlahti S",
+        "Savela RM"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.6,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "40 perimenopozal ve erken postmenopozal kadın",
+      "intervention": "Direnç eğitimi (RT) müdahalesi (değerlendirici körlü RKÇ pilot alt çalışması)",
+      "key_finding": "Menopozun kadın beyin sağlığını ve Alzheimer riskini olumsuz etkilediği, perimenopoz ve erken postmenopoz dönemin direnç eğitimi gibi yaşam tarzı müdahaleleri için kritik bir pencere olabileceği vurgulanmıştır.",
+      "clinical_takeaway": "Perimenopoz ve menopoz dönemindeki danışanlarda, hormon değişimlerinin beyin ve metabolik sağlık üzerindeki olumsuz etkilerini hafifletmek üzere direnç egzersizleri ve bütüncül beslenme yaklaşımları planlanmalıdır.",
+      "limitations": "Çalışma pilot nitelikte bir alt çalışmadır.",
+      "tags": [
+        "Menopoz",
+        "Alzheimer",
+        "Direnç Eğitimi",
+        "Kadın Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Menopoz dönemindeki kadınlarda beyin sağlığını desteklemek için hangi dönem ve egzersiz türü kritik bir fırsat penceresidir?",
+      "flashcard_a": "Perimenopoz ve erken postmenopoz döneminde uygulanan direnç eğitimi, kadınlarda beyin sağlığını ve Alzheimer risk yönetimi potansiyelini desteklemek için kritik bir müdahaledir.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -12884,227 +13098,6 @@
       "flashcard_a": "Anti-enflamatuar özellik gösteren Akdeniz tipi diyet modeli, düzenli fiziksel egzersiz (özellikle direnç antrenmanları) ile kombin edilmelidir.",
       "audio_url": "",
       "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.soncn.2026.152396",
-      "source": "Europe PMC",
-      "title": "Comparative Effects of Microbiota-Modifying Interventions for Gastrointestinal Disorders in Adults with Colorectal Cancer: A Systematic Review and Network Meta-Analysis",
-      "title_tr": "Kolorektal Kanserli Yetişkinlerde Gastrointestinal Bozukluklar İçin Mikrobiyota Değiştirici Müdahalelerin Karşılaştırmalı Etkileri: Sistematik Derleme ve Ağ Meta-Analizi",
-      "journal": "Seminars in oncology nursing",
-      "published_date": "2026-09-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42804968/",
-      "doi": "10.1016/j.soncn.2026.152396",
-      "pmid": "42804968",
-      "pmcid": "",
-      "authors": [
-        "Belloni S",
-        "Magon A",
-        "La Bella V",
-        "Giacon C",
-        "Arcidiacono MA"
-      ],
-      "publication_types": [
-        "Comparative Study",
-        "Systematic Review",
-        "Review",
-        "Network Meta-Analysis",
-        "Journal Article"
-      ],
-      "evidence_score": 6.3,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Kemoterapi alan kolorektal kanserli (CRC) yetişkinler",
-      "intervention": "Mikrobiyota değiştirici müdahaleler (esas olarak probiyotik ve sinbiyotik formülasyonları)",
-      "key_finding": "İkili ve ağ meta-analizleri ile kemoterapiye bağlı gastrointestinal semptomlar ve mikrobiyota değişiklikleri üzerindeki etkiler değerlendirilmiştir.",
-      "clinical_takeaway": "Kemoterapi alan kanser danışanlarınızda gastrointestinal toksisiteyi ve yaşam kalitesini yönetmek için probiyotik ve sinbiyotik destekleri planlayabilirsiniz.",
-      "limitations": "",
-      "tags": [
-        "Kolorektal Kanser",
-        "Mikrobiyota",
-        "Probiyotik",
-        "Gastrointestinal Semptomlar"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Kolorektal kanser kemoterapisine bağlı GI bozukluklarda hangi mikrobiyota müdahaleleri öne çıkmaktadır?",
-      "flashcard_a": "Probiyotik ve sinbiyotik formülasyonları içeren mikrobiyota değiştirici müdahaleler öne çıkmaktadır.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1186/s12902-026-02582-7",
-      "source": "PubMed",
-      "title": "Effects of the modified MIND diet on oxidative stress, inflammation, and quality of life in women with type 2 diabetes and insomnia symptoms: a randomized controlled trial",
-      "title_tr": "Tip 2 Diyabetli ve İnsomnia Semptomları Olan Kadınlarda Modifiye MIND Diyetinin Oksidatif Stres, Enflamasyon ve Yaşam Kalitesine Etkileri: Randomize Kontrollü Çalışma",
-      "journal": "BMC endocrine disorders",
-      "published_date": "2026-09-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199923/",
-      "doi": "10.1186/s12902-026-02582-7",
-      "pmid": "43199923",
-      "pmcid": "",
-      "authors": [
-        "Golmohammadi M",
-        "Ebrahimzadeh Attari V",
-        "Salimi Y",
-        "Saed L",
-        "Nachvak SM"
-      ],
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_score": 5.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Tip 2 diyabet, insomnia semptomları ve aşırı kilolu/obezite olan 44 kadın katılımcı (Modifiye MIND düşük kalorili diyet n=22, Düşük kalorili diyet n=22)",
-      "intervention": "3 ay boyunca uygulanan Modifiye MIND Düşük Kalorili Diyet (MMLCD) ile standart Düşük Kalorili Diyet (LCD) karşılaştırması",
-      "key_finding": "Modifiye MIND diyeti grubu, standart düşük kalorili diyet grubuna kıyasla oksidatif stres, enflamatuar biyobelirteçler ve yaşam kalitesi (SF-36) parametrelerinde anlamlı iyileşmeler göstermiştir.",
-      "clinical_takeaway": "Tip 2 diyabet ve uyku bozukluğu/obezite triadına sahip kadın danışanlarda standart düşük kalorili diyet yerine anti-enflamatuar özellikli modifiye MIND diyet modeli tercih edilebilir.",
-      "limitations": "",
-      "tags": [
-        "MIND Diyeti",
-        "Tip 2 Diyabet",
-        "İnsomnia",
-        "Oksidatif Stres"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Tip 2 diyabetli ve uyku problemi yaşayan kadınlarda modifiye MIND diyeti standart diyete göre ne gibi avantaj sağlar?",
-      "flashcard_a": "Oksidatif stresi ve sistemik enflamasyonu azaltarak yaşam kalitesini (SF-36) standart düşük kalorili diyete kıyasla daha belirgin şekilde artırır.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.ajcnut.2026.101539",
-      "source": "PubMed",
-      "title": "Dietary interventions for menopausal symptoms: a systematic review",
-      "title_tr": "Menopoz Semptomları İçin Diyet Müdahaleleri: Sistematik Derleme",
-      "journal": "The American journal of clinical nutrition",
-      "published_date": "2026-09-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42790873/",
-      "doi": "10.1016/j.ajcnut.2026.101539",
-      "pmid": "42790873",
-      "pmcid": "",
-      "authors": [
-        "O'Neill HM",
-        "English CJ",
-        "Polley M",
-        "Bettiol C",
-        "Esper E"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 8.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Menopoz dönemindeki 1.952 katılımcıyı içeren 15 randomize kontrollü çalışma",
-      "intervention": "Menopoz semptomlarına yönelik diyet müdahaleleri",
-      "key_finding": "Östrojen düşüşüne bağlı vasomotor, psikolojik ve bilişsel semptomlara yönelik diyet müdahalelerinin etkinliği Cochrane metodolojisine göre derlenmiştir.",
-      "clinical_takeaway": "Menopoz dönemindeki danışanlarınızda farmakolojik olmayan erişilebilir bir strateji olarak bireyselleştirilmiş diyet müdahalelerini kullanabilirsiniz.",
-      "limitations": "",
-      "tags": [
-        "Menopoz",
-        "Kadın Sağlığı",
-        "Diyet Müdahaleleri",
-        "Vasomotor Semptomlar"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Menopoz semptomlarını hafifletmede diyet müdahalelerinin rolü nedir?",
-      "flashcard_a": "Farmakolojik olmayan erişilebilir stratejiler olarak vasomotor, psikolojik ve bilişsel semptomlar üzerinde destekleyici rol oynarlar.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1186/s12978-026-02462-2",
-      "source": "PubMed",
-      "title": "Effect of couple-based acceptance and commitment therapy on lifestyle in infertile women with polycystic ovary syndrome: a randomized controlled trial",
-      "title_tr": "Polikistik Over Sendromu Olan İnfertil Kadınlarda Çift Tabanlı Kabul ve Kararlılık Terapisinin Yaşam Tarzı Üzerine Etkisi: Randomize Kontrollü Bir Çalışma",
-      "journal": "Reproductive health",
-      "published_date": "2026-09-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43188271/",
-      "doi": "10.1186/s12978-026-02462-2",
-      "pmid": "43188271",
-      "pmcid": "PMC13871615",
-      "authors": [
-        "Asgari Z",
-        "Iravani M",
-        "Moramezi F",
-        "Haghighizadeh MH",
-        "Peymannia B"
-      ],
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_score": 5.3,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "PKOS tanısı almış 68 infertil kadın ve eşleri (n=68, her grupta 34 katılımcı)",
-      "intervention": "8 hafta boyunca haftada 1 seans çift tabanlı Kabul ve Kararlılık Terapisi (ACT), kontrol grubuna ise rutin bakım uygulanmıştır.",
-      "key_finding": "Çift tabanlı ACT müdahalesi, PKOS'lu kadınlarda sağlık geliştirici yaşam tarzı skorlarını anlamlı düzeyde artırmıştır (p < 0.05).",
-      "clinical_takeaway": "PKOS yönetiminde yaşam tarzı değişiklikleri birinci basamak tedaviyken, psikolojik ve partner destekli yaklaşımlar (ACT gibi) danışanların tedavi uyumunu ve sağlıklı yaşam alışkanlıklarını sürdürmesinde güçlü bir tamamlayıcıdır.",
-      "limitations": "",
-      "tags": [
-        "PKOS",
-        "İnfertilite",
-        "Yaşam Tarzı",
-        "Kabul ve Kararlılık Terapisi"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "PKOS ve infertilite tanısı olan bir danışanda beslenme ve yaşam tarzı uyumunu artırmak için psikososyal destek (örn. çift tabanlı ACT) sürece nasıl katkı sağlar?",
-      "flashcard_a": "Haftalık seanslar şeklinde uygulanan çift tabanlı Kabul ve Kararlılık Terapisi (ACT), bireylerin sağlık geliştirici yaşam tarzı skorlarını ve tedavi uyumunu istatistiksel olarak anlamlı düzeyde artırmaktadır (p < 0.05).",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.cgh.2026.07.027",
-      "source": "PubMed",
-      "title": "AGA Clinical Practice Update on the Evaluation and Management of Metabolic Dysfunction- and Alcohol-Associated Liver Disease: Expert Review",
-      "title_tr": "Metabolik Disfonksiyon ve Alkol İlişkili Karaciğer Hastalığının Değerlendirilmesi ve Yönetimi Üzerine AGA Klinik Pratik Güncellemesi",
-      "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
-      "published_date": "2026-09-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42776095/",
-      "doi": "10.1016/j.cgh.2026.07.027",
-      "pmid": "42776095",
-      "pmcid": "",
-      "authors": [
-        "Arab JP",
-        "Malhi H",
-        "Winder GS",
-        "Fontana RJ"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Review",
-        "Practice Guideline"
-      ],
-      "evidence_score": 7.1,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Klinik Kılavuz",
-      "population": "Metabolik disfonksiyon ve alkol ilişkili karaciğer hastalığı (MetALD) olan bireyler",
-      "intervention": "MetALD tanısı, evrelemesi ve tedavisinde en iyi pratik önerileri (Best Practice Advice)",
-      "key_finding": "MetALD, kronik karaciğer hastalığı ve buna bağlı mortalitenin önde gelen nedenlerinden olup, güncel konsensüs nomenklatürüne göre kanıta dayalı bir çerçevede ele alınmalıdır.",
-      "clinical_takeaway": "Obezite ve insülin direnci bulunan karaciğer yağlanması (MASLD/MetALD) vakalarında tıbbi beslenme tedavisi ve yaşam tarzı değişiklikleri kılavuzun merkezinde yer alır.",
-      "limitations": "",
-      "tags": [
-        "MASLD",
-        "MetALD",
-        "Karaciğer Yağlanması",
-        "Klinik Kılavuz"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Metabolik disfonksiyon ilişkili karaciğer hastalarında (MASLD/MetALD) temel beslenme yaklaşımı nedir?",
-      "flashcard_a": "Temel yaklaşım, bireyselleştirilmiş kalori kısıtlaması, insülin direncini azaltacak anti-enflamatuar beslenme modelleri ve alkolün tamamen kesilmesini içeren yaşam tarzı değişiklikleridir.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
