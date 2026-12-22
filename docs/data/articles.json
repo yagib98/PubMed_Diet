@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-22T12:36:09.642037+00:00",
+    "updated_at": "2026-12-22T20:48:57.177887+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
-      "Europe PMC": 84,
-      "PubMed": 202
+      "Europe PMC": 85,
+      "PubMed": 201
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1226,6 +1226,49 @@
       "flashcard_a": "Evet, beslenme psikiyatrisi çalışmaları Akdeniz tipi beslenme modelinin ruh hali ve anksiyete belirtileri üzerinde olumlu etkileri olabileceğini göstermektedir.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1210/clinem/dgag507",
+      "source": "Europe PMC",
+      "title": "Once-Daily Oral Orforglipron for Obesity With or Without Type 2 Diabetes Beyond Weight Loss: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+      "title_tr": "Tip 2 Diyabetli Olan veya Olmayan Obezitede Günde Tek Doz Oral Orforglipronun Etkinliği",
+      "journal": "The Journal of clinical endocrinology and metabolism",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43221852/",
+      "doi": "10.1210/clinem/dgag507",
+      "pmid": "43221852",
+      "pmcid": "",
+      "authors": [
+        "Faria HS",
+        "Cavalheiro TT",
+        "Dalle LDC",
+        "De Geroni GD",
+        "de Oliveira JVB"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Obezitesi olan ve Tip 2 diyabeti bulunan veya bulunmayan toplam 6408 erişkin hasta (8 çalışma)",
+      "intervention": "Günde tek doz oral orforglipron (OFG) tedavisi vs. plasebo",
+      "key_finding": "Orforglipron kullanımı, vücut ağırlığı kaybı eşiklerine ulaşma oranını ve HbA1c hedeflerini istatistiksel olarak anlamlı şekilde artırmıştır.",
+      "clinical_takeaway": "Yeni nesil oral GLP-1 reseptör agonistlerinin obezite ve diyabet yönetimindeki kilo ve glisemik kontrol etkileri, poliklinik diyetisyenlerinin bu ilaçları kullanan danışanları izlemesinde kritik önem taşır.",
+      "limitations": "",
+      "tags": [
+        "Obezite",
+        "Tip 2 Diyabet",
+        "GLP-1",
+        "Orforglipron"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Oral orforglipron obezite ve tip 2 diyabet yönetiminde hangi ana klinik sonuçları iyileştirmektedir?",
+      "flashcard_a": "Vücut ağırlığı kaybı eşiklerine ulaşma oranını artırmakta ve HbA1c hedeflerine katkı sağlamaktadır.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -13043,52 +13086,6 @@
       "flashcard_a": "Hormonal dengesizlik, elektrolit bozukluğu, bağışıklık fonksiyonunda düşüş ve atletik performansta azalmaya yol açabilir.",
       "audio_url": "",
       "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.burns.2026.108247",
-      "source": "PubMed",
-      "title": "Contemporary nutritional strategies in severe burn care: A systematic review and meta-analysis on glutamine supplementation, vitamin C, and macronutrient ratios",
-      "title_tr": "Şiddetli Yanık Bakımında Çağdaş Beslenme Stratejileri: Glutamin, C Vitamini ve Makro Besin Oranları Üzerine Sistematik Derleme ve Meta-Analiz",
-      "journal": "Burns : journal of the International Society for Burn Injuries",
-      "published_date": "2026-10-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42868688/",
-      "doi": "10.1016/j.burns.2026.108247",
-      "pmid": "42868688",
-      "pmcid": "",
-      "authors": [
-        "Kratzer SM",
-        "Stumpfe MC",
-        "Kalaskar DM",
-        "Butler P",
-        "Dash S"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Vücut yüzey alanının %15'inden fazlasında majör yanık bulunan yetişkin hastalar",
-      "intervention": "Glutamin takviyesi, yüksek doz C vitamini ve makro besin oranı optimizasyonu",
-      "key_finding": "Glutamin takviyesi, enfeksiyöz morbiditeyi (OR 0.809, %95 GA 0.572-1.145) veya hastanede kalış süresini (SMD -0.552, I²=%95.2) istatistiksel olarak anlamlı düzeyde azaltmamıştır.",
-      "clinical_takeaway": "Şiddetli yanık vakalarında glutamin gibi spesifik immünonütrientlerin rutin kullanımı, mevcut veriler ışığında beklenen klinik üstünlüğü sağlamamıştır; bireysel klinik tablo esas alınmalıdır.",
-      "limitations": "Cochrane RoB 2.0 ve Newcastle-Ottawa ölçekleri kullanılmış olup bazı sonuçlarda yüksek heterojenlik (I²=%95.2) saptanmıştır.",
-      "tags": [
-        "Klinik Beslenme",
-        "Yanık Bakımı",
-        "Glutamin",
-        "C Vitamini"
-      ],
-      "client_relevance_score": 6,
-      "flashcard_q": "Şiddetli yanık hastalarında glutamin takviyesi hastanede kalış süresini anlamlı şekilde azaltmakta mıdır?",
-      "flashcard_a": "Hayır, mevcut meta-analiz bulgularına göre glutamin takviyesi enfeksiyon morbiditesi ve kalış süresi üzerinde istatistiksel olarak anlamlı bir düşüş sağlamamıştır.",
-      "audio_url": "",
-      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
