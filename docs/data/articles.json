@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-23T12:08:45.682943+00:00",
+    "updated_at": "2026-12-23T20:33:18.977839+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
-      "Europe PMC": 90,
-      "PubMed": 196
+      "Europe PMC": 93,
+      "PubMed": 193
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1453,6 +1453,51 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/oby.70352",
+      "source": "Europe PMC",
+      "title": "Extent and Predictors of Weight Regain After Obesity Medication Discontinuation: A Systematic Review and Meta-Analysis",
+      "title_tr": "Obezite İlacı Bırakıldıktan Sonra Kilo Geri Alımının Boyutu ve Belirleyicileri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Obesity (Silver Spring, Md.)",
+      "published_date": "2026-12-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230492/",
+      "doi": "10.1002/oby.70352",
+      "pmid": "43230492",
+      "pmcid": "",
+      "authors": [
+        "Zhang Y",
+        "Huang Z",
+        "Liu C",
+        "Zhu J",
+        "Yi Z"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Toplam 5321 katılımcıyı içeren 32 kilo verme ilacı bırakma kohortu",
+      "intervention": "Anti-obezite ilaçlarının (AOM) kesilmesi sonrasındaki dönem",
+      "key_finding": "İlaç bırakıldıktan sonra havuzlanmış kilo geri alımı 11 randomize bırakma kohortunda 7.80 kg (%95 GA: 5.20-10.40) ve 21 tüm katılımcı kohortunda 3.72 kg (%95 GA: 2.30-5.13) olarak bulunmuştur; 26 haftayı aşan sürede geri alım 9.44 kg'a yükselmiştir.",
+      "clinical_takeaway": "Obezite tedavisinde kullanılan ilaçlar bırakıldığında, özellikle 26 hafta sonrasında anlamlı düzeyde kilo geri alımı beklendiği için tıbbi beslenme tedavisinin sürdürülebilir yaşam tarzı değişiklikleriyle desteklenmesi şarttır.",
+      "limitations": "",
+      "tags": [
+        "Obezite",
+        "Kilo Geri Alımı",
+        "GLP-1",
+        "Farmakoterapi"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Zayıflama ilaçları bırakıldığında kilo geri alımı ortalama ne kadar sürede ve hangi düzeyde artış gösterir?",
+      "flashcard_a": "26 haftadan uzun süreli takip edilen kohortlarda kilo geri alımı ortalama 9.44 kg'a kadar çıkabilmektedir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1017/s0007114526109969",
       "source": "PubMed",
       "title": "Maternal Dietary Quality During Pregnancy and Risk of Neurodevelopmental Disorders in Offspring: A Systematic Review and Meta-Analysis",
@@ -1492,6 +1537,51 @@
       "flashcard_a": "Evet, gebelikte maternal diyet kalitesi çocukta DEHB ve otizm spektrum bozuklukları gibi nörogelişimsel bozuklukların riskini doğrudan etkileyen önemli bir faktördür.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1007/s11695-026-09108-z",
+      "source": "Europe PMC",
+      "title": "GLP-1 Receptor Agonist Therapy Combined with Endoscopic Gastric Remodeling: A Systematic Review and Exploratory Meta-Analysis",
+      "title_tr": "GLP-1 Reseptör Agonisti Tedavisinin Endoskopik Mide Küçültme ile Kombinasyonu: Sistematik Derleme ve Keşifsel Meta-Analiz",
+      "journal": "Obesity surgery",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228943/",
+      "doi": "10.1007/s11695-026-09108-z",
+      "pmid": "43228943",
+      "pmcid": "",
+      "authors": [
+        "Ghusn W",
+        "Urbina J",
+        "Vivar A",
+        "Ghanem OM",
+        "Maselli DB"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Endoskopik gastrik plike (ESG) uygulanan ve ek GLP-1RA tedavisi alan veya almayan hastalar (12 aylık analize 3 çalışma katılmıştır)",
+      "intervention": "Endoskopik sleeve gastroplasti (ESG) ile birlikte ek GLP-1 reseptör agonisti tedavisi",
+      "key_finding": "Ek GLP-1RA tedavisi, 12. ayda daha yüksek toplam vücut ağırlığı kaybı ile ilişki bulunmuş olup havuzlanmış ortalama fark %5.60 (%95 GA: 3.71-7.48, p < 0.001) olarak saptanmıştır.",
+      "clinical_takeaway": "Bariatrik endoskopik prosedürler sonrasi eklenen GLP-1RA tedavisi, 1. yılda ek kilo kaybı sağlayabilir ancak yüksek heterojenlik (%82) nedeniyle sonuçlar dikkatle değerlendirilmelidir.",
+      "limitations": "Çalışma sayısının azlığı ve yüksek heterojenlik havuzlanmış tahmin güvenilirliğini sınırlamaktadır.",
+      "tags": [
+        "GLP-1",
+        "Obezite Cerrahisi",
+        "Endoskopik Gastrik Plike",
+        "Kilo Kaybı"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Endoskopik mide küçültme operasyonu sonrasında GLP-1 RA eklenmesi 1 yıllık kilo kaybını nasıl etkiler?",
+      "flashcard_a": "Ek GLP-1RA tedavisi, ESG sonrasında 12. ayda toplam vücut ağırlığı kaybında ek olarak ortalama %5.60'lık anlamlı bir artış sağlamaktadır (p < 0.001).",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1536,6 +1626,51 @@
       "flashcard_a": "Lösin, kilo kaybı sırasında (özellikle kalori kısıtlaması veya aralıklı oruçta) kas protein sentezini uyararak kas kaybını önlemeye yardımcı olur.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.exger.2026.113430",
+      "source": "Europe PMC",
+      "title": "AI-assisted multi-omics personalized nutrition: Implications for metabolic health, inflammaging, and cellular senescence: A systematic review",
+      "title_tr": "Yapay Zeka Destekli Çoklu Omiks Kişiselleştirilmiş Beslenme: Metabolik Sağlık, Yaşlanma İltihabı ve Hücresel Yaşlanma Üzerine Etkileri",
+      "journal": "Experimental gerontology",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228228/",
+      "doi": "10.1016/j.exger.2026.113430",
+      "pmid": "43228228",
+      "pmcid": "",
+      "authors": [
+        "Khayatfaraji M",
+        "Ghafouri D",
+        "Shadnoush M",
+        "Javid Z",
+        "Mirzaei A"
+      ],
+      "publication_types": [
+        "IM",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Yapay zeka destekli ve çoklu omiks tabanlı beslenme stratejileri kullanılan 30 çalışmadaki bireyler",
+      "intervention": "Yapay zeka destekli çoklu omiks entegre kişiselleştirilmiş beslenme müdahaleleri",
+      "key_finding": "İncelenen 30 çalışma, yapay zeka ve omiks teknolojilerinin metabolizma, inflamasyon ve hücresel yaşlanma süreçlerini modüle etmede kişiselleştirilmiş beslenme stratejileri sunabildiğini ortaya koymuştur.",
+      "clinical_takeaway": "Gelecekte klinik diyetisyenlikte genetik, mikrobiyota ve metabolomik verileri yapay zeka ile birleştiren bireyselleştirilmiş tıbbi beslenme tedavileri ön plana çıkacaktır.",
+      "limitations": "",
+      "tags": [
+        "Kişiselleştirilmiş Beslenme",
+        "Yapay Zeka",
+        "Omiks",
+        "Anti-Enflamatuar"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Yapay zeka ve çoklu omiks analizleri klinik beslenmede hangi alanda yenilikçi bir yaklaşım sunar?",
+      "flashcard_a": "Bireysel metabolik varyasyonları ve inflamatuar süreçleri dikkate alarak hücresel yaşlanmayı ve metabolik sağlığı hedefleyen kişiselleştirilmiş beslenme stratejileri sağlar.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1626,6 +1761,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.jep.2026.122814",
+      "source": "Europe PMC",
+      "title": "Shenque (CV8) acupoint herbal patching versus lactulose for opioid-induced constipation in detoxified women: a randomized controlled trial with microbiome and metabolomic analysis",
+      "title_tr": "Detoksifiye Kadınlarda Opioid Kaynaklı Kabızlık İçin Shenque (CV8) Akupunktur Noktası Bitkisel Yama Tedavisi ile Laktulozun Karşılaştırılması: Mikrobiyom ve Metabolomik Analizli Randomize Kontrollü Çalışma",
+      "journal": "Journal of ethnopharmacology",
+      "published_date": "2026-12-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228156/",
+      "doi": "10.1016/j.jep.2026.122814",
+      "pmid": "43228156",
+      "pmcid": "",
+      "authors": [
+        "Xu DW",
+        "Wu MF",
+        "Yang ZY",
+        "Wang HT",
+        "He XY"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Geleneksel Çin tıbbı tanılarına göre opioid kaynaklı kabızlık yaşayan detoksifiye kadın hastalar",
+      "intervention": "Shenque (CV8) akupunktur noktasına uygulanan Geleneksel Çin tıbbı bitkisel içerikli yama uygulaması",
+      "key_finding": "Bitkisel yama uygulamasının opioid kaynaklı kabızlık semptomları üzerinde iyileştirici etkiler gösterdiği ve bu etkinin bağırsak mikrobiyomu ile metabolomik profildeki değişimlerle ilişkili olduğu saptanmıştır.",
+      "clinical_takeaway": "Bağırsak motilitesi ve mikrobiyota dengesizliği vakalarında, geleneksel topikal bitkisel yaklaşımlar ile bağırsak-beyin ekseni ve mikrobiyom modülasyonu potansiyel destekleyici yollar sunabilir.",
+      "limitations": "",
+      "tags": [
+        "Kabızlık",
+        "Bağırsak Mikrobiyotası",
+        "Metabolomik",
+        "Bitkisel Tedavi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Opioid kaynaklı kabızlık tedavisinde bağırsak mikrobiyomu ve metabolomik profil hangi yöntemle incelenmiştir?",
+      "flashcard_a": "Shenque (CV8) akupunktur noktasına uygulanan bitkisel yama tedavisi ile laktuloz karşılaştırılarak mikrobiyom ve metabolomik analizler yapılmıştır.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1210/clinem/dgag507",
       "source": "Europe PMC",
       "title": "Once-Daily Oral Orforglipron for Obesity With or Without Type 2 Diabetes Beyond Weight Loss: An Updated Systematic Review and Meta-Analysis of Randomized Controlled Trials",
@@ -1709,6 +1888,51 @@
       "flashcard_a": "Akdeniz diyeti, triptofan metabolizmasını serotonin yoluna doğru kaydırır ve bu durum bağırsak mikrobiyota kompozisyonu ile yakından ilişkilidir.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1186/s12986-026-01246-6",
+      "source": "Europe PMC",
+      "title": "The effect of carnitine supplementation on glycemic control and blood pressure in adults: an umbrella review and updated meta-analysis of randomized controlled trials",
+      "title_tr": "Yetişkinlerde Karnitin Desteğinin Glisemik Kontrol ve Kan Basıncına Etkisi: Şemsiye Derleme ve Güncellenmiş Meta-Analiz",
+      "journal": "Nutrition & metabolism",
+      "published_date": "2026-12-21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43229263/",
+      "doi": "10.1186/s12986-026-01246-6",
+      "pmid": "43229263",
+      "pmcid": "PMC13894666",
+      "authors": [
+        "Mansouri Zarandi MJ",
+        "Musazadeh V",
+        "Faghfouri AH",
+        "Mohammadi Y",
+        "Mahmoudinezhad M"
+      ],
+      "publication_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Şemsiye Derleme",
+      "population": "Toplam 52 randomize kontrollü çalışmaya (RCT) katılan yetişkin bireyler",
+      "intervention": "Karnitin takviyesi",
+      "key_finding": "Karnitin takviyesi, açlık kan şekeri, HbA1c, insülin direnci ve kan basıncı parametreleri üzerinde değerlendirilmiştir (52 RCT dahil edilmiştir).",
+      "clinical_takeaway": "İnsülin direnci ve tip 2 diyabet danışanlarında karnitin desteği glisemik kontrolü destekleyici bir yaklaşım olarak değerlendirilebilir.",
+      "limitations": "",
+      "tags": [
+        "Karnitin",
+        "İnsülin Direnci",
+        "Glisemik Kontrol",
+        "Kan Basıncı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Karnitin takviyesi insülin direnci ve glisemik kontrol üzerinde hangi mekanizma ile etki gösterir?",
+      "flashcard_a": "Yağ asidi oksidasyonunu artırarak lipotoksisiteyi azaltır ve insülin duyarlılığını destekler.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -12868,220 +13092,6 @@
       "flashcard_a": "İştah baskılanması ve erken doygunluk göz önünde bulundurularak yeterli protein alımı sağlanmalı, düşük glisemik indeksli karbonhidratlar ve hidrasyon önceliklendirilmelidir.",
       "audio_url": "",
       "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.ajcnut.2026.101513",
-      "source": "PubMed",
-      "title": "Green-Mediterranean diet and pancreatic fat loss: a secondary post hoc magnetic resonance imaging-based analysis of the 18-month Dietary Intervention Randomized Controlled Trial Polyphenols Unprocessed Study (DIRECT-PLUS)",
-      "title_tr": "Yeşil Akdeniz Diyeti ve Pankreatik Yağ Kaybı: DIRECT-PLUS 18 Aylık Randomize Kontrollü Çalışmanın İkincil MRI Analizi",
-      "journal": "The American journal of clinical nutrition",
-      "published_date": "2026-10-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119537/",
-      "doi": "10.1016/j.ajcnut.2026.101513",
-      "pmid": "43119537",
-      "pmcid": "",
-      "authors": [
-        "Alufer L",
-        "Ben-Arie G",
-        "Zelicha H",
-        "Tsaban G",
-        "Rinott E"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.6,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Hakemli Klinik Çalışma",
-      "population": "Abdominal obezitesi / dislipidemisi olan 294 katılımcı",
-      "intervention": "18 ay boyunca Sağlıklı Beslenme Kılavuzları (HDG), Akdeniz (MED) veya Yeşil Akdeniz (Green-MED - ceviz, yeşil çay ve Mankai içeren) diyeti",
-      "key_finding": "Yeşil Akdeniz diyeti, polifenol içeriği sayesinde pankreatik yağ kaybı ve viseral yağ dokusu üzerinde anlamlı iyileşmeler sağlamıştır (p < 0.05).",
-      "clinical_takeaway": "Obezite ve metabolik sendrom danışanlarında polifenolden zengin Yeşil Akdeniz diyeti protokolleri viseral ve pankreatik yağlanmayı azaltmak için uygulanabilir.",
-      "limitations": "",
-      "tags": [
-        "Akdeniz Diyeti",
-        "Pankreatik Yağ",
-        "Obezite",
-        "Polifenol"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "Abdominal obeziteli bireylerde pankreatik yağlanmayı azaltmak için hangi diyet modeli etkilidir?",
-      "flashcard_a": "Yeşil çay ve ceviz gibi polifenol kaynakları içeren Yeşil Akdeniz diyeti pankreatik yağ kaybını destekler.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2026.2752317",
-      "source": "PubMed",
-      "title": "Is plant-based protein supplementation as effective as whey protein? A systematic review and meta-analysis in untrained adults undergoing resistance training",
-      "title_tr": "Bitkisel Proteini Takviyesi Peynir Altı Suyu (Whey) Proteini Kadar Etkili mi? Direnç Antrenmanı Yapan Antrene Olmamış Yetişkinlerde Sistematik Derleme ve Meta-Analiz",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2026-10-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42954267/",
-      "doi": "10.1080/15502783.2026.2752317",
-      "pmid": "42954267",
-      "pmcid": "",
-      "authors": [
-        "Callegari IOM",
-        "Silva GM",
-        "Oliveira AG"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "review-article"
-      ],
-      "evidence_score": 6.6,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Meta-Analiz",
-      "population": "Direnç antrenmanı yapan, 18-59 yaş aralığındaki antrene olmamış sağlıklı yetişkinler",
-      "intervention": "Bitkisel bazlı protein takviyesi ile peynir altı suyu (whey) proteini takviyesinin vücut kompozisyonuna (DEXA ile ölçülen) etkileri",
-      "key_finding": "Bitkisel protein takviyeleri, direnç antrenmanı eşliğinde yağsız vücut kütlesini artırmada whey proteinine kıyasla benzer etkinlik göstermiştir.",
-      "clinical_takeaway": "Vegan veya vejetaryen bireylerde direnç egzersizi ile birlikte uygun miktarda bitkisel protein takviyesi kas kütlesi artışını desteklemek için güvenle kullanılabilir.",
-      "limitations": "",
-      "tags": [
-        "Bitkisel Protein",
-        "Whey",
-        "Kas Kütlesi",
-        "Sporcu Beslenmesi"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Bitkisel bazlı protein takviyeleri kas gelişiminde whey proteini kadar etkili midir?",
-      "flashcard_a": "Evet, yeterli toplam protein ve esansiyel amino asit profili sağlandığında bitkisel protein takviyeleri direnç antrenmanı yapan bireylerde whey proteini kadar etkilidir.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/09513590.2026.2750762",
-      "source": "Europe PMC",
-      "title": "Polycystic ovary syndrome research in sub-Saharan Africa: a systematic review on current status and future directions",
-      "title_tr": "Sahra Altı Afrika'da Polikistik Over Sendromu Araştırmaları: Mevcut Durum ve Gelecek Yönelimler Üzerine Sistematik Derleme",
-      "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
-      "published_date": "2026-10-29",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42953909/",
-      "doi": "10.1080/09513590.2026.2750762",
-      "pmid": "42953909",
-      "pmcid": "",
-      "authors": [
-        "Hatoum S",
-        "Amiri M",
-        "Makwe CC",
-        "Olamijulo JA",
-        "Azziz R"
-      ],
-      "publication_types": [
-        "Systematic Review",
-        "Journal Article"
-      ],
-      "evidence_score": 5.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Sahra Altı Afrika popülasyonundaki PKOS tanılı bireyler",
-      "intervention": "PKOS ile ilgili mevcut orijinal araştırmaların taranması ve literatür boşluklarının belirlenmesi",
-      "key_finding": "Taranan 1973 kayıttan 40 çalışma kriterleri karşılamış; bölgede non-komünikabl hastalıkların yaygın olmasına rağmen PKOS farkındalığının ve verilerin sınırlı olduğu görülmüştür.",
-      "clinical_takeaway": "Epidemiyolojik verilerin bölgesel farklılıklar gösterebileceği akılda tutulmalı, klinik pratikte danışanın demografik ve kültürel arka planı göz önüne alınmalıdır.",
-      "limitations": "",
-      "tags": [
-        "PKOS",
-        "Epidemiyoloji",
-        "Kadın Sağlığı"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "Farklı coğrafi ve etnik kökenlerde PKOS yönetimi yapılırken neye dikkat edilmelidir?",
-      "flashcard_a": "Kültürel beslenme alışkanlıkları ve bölgesel prevalans verileri göz önünde bulundurularak kişiselleştirilmiş tıbbi beslenme tedavisi uygulanmalıdır.",
-      "audio_url": "",
-      "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fendo.2026.1860825",
-      "source": "PubMed",
-      "title": "Placental programming of metabolic diseases: molecular pathways from maternal pregnancy complications to offspring metabolic risk",
-      "title_tr": "Metabolik Hastalıkların Plasental Programlanması: Anne Gebelik Komplikasyonlarından Yavrunun Metabolik Riskine Moleküler Yollar",
-      "journal": "Frontiers in endocrinology",
-      "published_date": "2026-10-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43005218/",
-      "doi": "10.3389/fendo.2026.1860825",
-      "pmid": "43005218",
-      "pmcid": "",
-      "authors": [
-        "Zhou D"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Obezite, gestasyonel diyabet (GDM), gebelik hipertansiyonu ve yetersiz beslenme gibi maternal komplikasyonları yaşayan gebeler ve yavruları",
-      "intervention": "Maternal metabolik ve obstetrik komplikasyonların plasenta aracılığıyla yavrunun metabolik risk profiline etkilerinin incelenmesi",
-      "key_finding": "Maternal obezite, GDM ve mikro besin dengesizliklerinin plasental fonksiyonları değiştirerek offspring'in (yavrunun) yaşam boyu metabolik hastalık riskini artırdığı gösterilmiştir.",
-      "clinical_takeaway": "Gebelikte maternal beslenme ve kan şekeri kontrolü, sadece annenin değil, gelecekteki neslin metabolik sağlığı (fetal programlama) açısından da kritik öneme sahiptir.",
-      "limitations": "",
-      "tags": [
-        "Gebelik Beslenmesi",
-        "Gestasyonel Diyabet",
-        "Obezite",
-        "Fetal Programlama"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Gebelikte maternal obezite ve gestasyonel diyabet bebeğin gelecekteki metabolik sağlığını nasıl etkiler?",
-      "flashcard_a": "Plasental fonksiyonları ve besin iletimini olumsuz etkileyerek çocukluk ve yetişkinlik döneminde obezite, insülin direnci ve metabolik sendrom riskini artırır.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.psyneuen.2026.108064",
-      "source": "Europe PMC",
-      "title": "Psychobiotic modulation of the microbiome-gut-brain axis: A systematic review of the literature",
-      "title_tr": "Mikrobiyom-Bağırsak-Beyin Ekseninin Psikobiyotik Modülasyonu: Literatürün Sistematik Derlemesi",
-      "journal": "Psychoneuroendocrinology",
-      "published_date": "2026-10-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976420/",
-      "doi": "10.1016/j.psyneuen.2026.108064",
-      "pmid": "42976420",
-      "pmcid": "",
-      "authors": [
-        "Rendeiro J",
-        "Santos VH",
-        "Silva-Vaz P"
-      ],
-      "publication_types": [
-        "Systematic Review",
-        "Review",
-        "Journal Article"
-      ],
-      "evidence_score": 5.8,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Majör depresif bozukluk (MDB) ve ilgili nöropsikiyatrik durumlara sahip bireyler",
-      "intervention": "Mikrobiyota hedefli (psikobiyotik) müdahaleler ve bağırsak mikrobiyomunun biyobelirteç olarak incelenmesi",
-      "key_finding": "İncelenen 66 çalışmada, bağırsak mikrobiyomunun bağışıklık, metabolik ve nöroendokrin sinyalleşme yoluyla ruh hali ve antidepresan yanıt üzerinde etkili olduğu saptanmıştır.",
-      "clinical_takeaway": "Anksiyete ve depresyon semptomları gösteren danışanlarda probiyotik/prebiyotik takviyeleri ve bağırsak dostu beslenme modelleri bütüncül tedavinin ayrılmaz bir parçasıdır.",
-      "limitations": "",
-      "tags": [
-        "Psikobiyotik",
-        "Mikrobiyota",
-        "Bağırsak-Beyin Ekseni",
-        "Probiyotik"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Bağırsak mikrobiyotası ruh halini ve psikolojik stresi hangi yolla etkiler?",
-      "flashcard_a": "Mikrobiyom-bağırsak-beyin ekseni üzerinden immün, metabolik ve nöroendokrin yolları modüle ederek duygu durum ve stres yanıtı üzerinde etkili olur.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
