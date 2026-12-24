@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-24T12:18:00.457135+00:00",
+    "updated_at": "2026-12-24T20:35:07.717547+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
@@ -7702,6 +7702,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3390/jfmk11040510",
+      "source": "PubMed",
+      "title": "Effects of Acute Caffeine Ingestion on Mean and Mean Propulsive Velocity During Resistance Exercise in Trained Men: A Randomized Controlled Trial",
+      "title_tr": "Direnç Egzersizinde Akut Kafein Alımının Ortalama ve İtme Hızına Etkisi",
+      "journal": "Journal of functional morphology and kinesiology",
+      "published_date": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238664/",
+      "doi": "10.3390/jfmk11040510",
+      "pmid": "43238664",
+      "pmcid": "",
+      "authors": [
+        "Montalvo-Alonso JJ",
+        "Del Val-Manzano M",
+        "Mañas-Paris A",
+        "Martín-López J",
+        "López-Samanes Á"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "13 direnç antrenmanlı erkek",
+      "intervention": "Egzersizden 60 dakika önce 3 mg/kg kafein veya plasebo alımı",
+      "key_finding": "Üçlü kör, randomize, plasebo kontrollü çapraz çalışmada, kafeinin farklı relatif yüklerdeki hız metriklerine dayalı performans değişimleri incelenmiştir.",
+      "clinical_takeaway": "Sporcu danışanlarınızda ergojenik destek olarak kafein kullanımını planlarken bireysel dozaj (3 mg/kg) ve egzersiz türü dikkate alınmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Kafein",
+        "Sporcu Beslenmesi",
+        "Direnç Egzersizi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Direnç egzersizi yapan sporcu danışanlarda akut kafein desteği genellikle hangi dozda ve ne zaman alınmalıdır?",
+      "flashcard_a": "Egzersizden yaklaşık 60 dakika önce 3 mg/kg dozunda kafein alımı ergojenik etki sağlayabilmektedir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.2147/dmso.s657929",
       "source": "PubMed",
       "title": "Diet Quality and Factors Associated with Glycemic Control Among Adults with Type 2 Diabetes in Kampala, Uganda: A Cross-Sectional Study",
@@ -9155,6 +9198,48 @@
       "client_relevance_score": 7,
       "flashcard_q": "Ergenlerde sosyoekonomik pozisyon neyi etkilemektedir?",
       "flashcard_a": "Beslenme davranışlarını ve fiziksel aktivite alışkanlıklarını doğrudan etkilemektedir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3390/sports14120545",
+      "source": "PubMed",
+      "title": "Accuracy of Resting Metabolic Rate Prediction Equations in Para-Athletes Compared with Indirect Calorimetry: A Systematic Review",
+      "title_tr": "Para-Atletlerde Dinlenme Metabolizma Hızı Tahmin Denklemlerinin Doğruluğu",
+      "journal": "Sports (Basel, Switzerland)",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239281/",
+      "doi": "10.3390/sports14120545",
+      "pmid": "43239281",
+      "pmcid": "",
+      "authors": [
+        "Reyes Díaz RA",
+        "Blasco-López G",
+        "Pulido Herrera V",
+        "Ramírez Briano D"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Toplam 166 yetişkin para-atletin yer aldığı 9 çalışma",
+      "intervention": "Harris-Benedict, FAO/WHO/UNU, Mifflin-St Jeor ve Schofield denklemlerinin indirekt kalorimetri ile karşılaştırılması",
+      "key_finding": "Vücut kütlesi, boy ve yaşa dayalı standart denklemler tekerlekli sandalye atletlerinde RMR'yi överken, bazı gruplarda ise eksik tahmin etmiştir.",
+      "clinical_takeaway": "Engelli sporcu (para-atlet) danışmanlığında standart formüller yanıltıcı olabileceğinden, mümkünse indirekt kalorimetri tercih edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Para-Atlet",
+        "Metabolizma Hızı",
+        "Sporcu Beslenmesi"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Engelli sporcularda (para-atletler) standart Mifflin veya Harris-Benedict formülleri bazal metabolizma hızını doğru tahmin eder mi?",
+      "flashcard_a": "Standart denklemler tekerlekli sandalye atletlerinde RMR'yi aşırı tahmin edebilmekte veya farklı gruplarda eksik ölçebilmektedir.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -13012,94 +13097,6 @@
       "flashcard_a": "Erken tarama, tedavi toleransını artırır, yaşam kalitesini korur ve hastanın sağkalım oranlarına olumlu katkı sağlar.",
       "audio_url": "",
       "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18213694",
-      "source": "PubMed",
-      "title": "Feasibility of Implementing a Dietary Intervention in Older Adults with Mild Depressive Symptoms and Low Activity: Lessons Learned",
-      "title_tr": "Hafif Depresif Belirtileri ve Düşük Aktivitesi Olan Yaşlılarda Diyet Müdahalesinin Uygulanabilirliği",
-      "journal": "Nutrients",
-      "published_date": "2026-11-07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43030321/",
-      "doi": "10.3390/nu18213694",
-      "pmid": "43030321",
-      "pmcid": "",
-      "authors": [
-        "Millar CL",
-        "Dufour AB",
-        "Wolfe A",
-        "Kuo J",
-        "Kiel DP"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Hafif depresif belirtileri ve düşük fiziksel aktivitesi olan yaşlı bireyler",
-      "intervention": "3 ay boyunca günlük 48 g dondurulmuş-kurutulmuş yaban mersini tozu veya plasebo tüketimi",
-      "key_finding": "Çalışmanın birincil değerlendirme kriteri olan tutunma oranı (retention rate) ve protokolün uygulanabilirliği test edilmiş olup, yaşlı popülasyonda yaşam tarzı değişimlerininfeasibility (yapılabilirlik) dinamikleri ortaya konmuştur.",
-      "clinical_takeaway": "Hafif depresif semptomları olan düşük hareketli yaşlı bireylerde hedefe yönelik küçük besinsel müdahaleler (örn. yaban mersini takviyesi) motivasyon artırıcı stratejilerle desteklenmelidir.",
-      "limitations": "",
-      "tags": [
-        "Yaşlı Beslenmesi",
-        "Yaban Mersini",
-        "Depresif Belirtiler",
-        "Diyet Müdahalesi"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Hafif depresif ve düşük aktif yaşlılarda diyet uyumunu artırmak için ne yapılmalıdır?",
-      "flashcard_a": "Uygulanabilirliği yüksek, günlük rutine kolay eklenen fonksiyonel besin destekleri (örn. yaban mersini tozu) ve motivasyon stratejileri kullanılmalıdır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1038/s41467-026-79207-z",
-      "source": "PubMed",
-      "title": "A pilot randomized controlled trial of medically tailored groceries and resource coaching: secondary and exploratory diet and health outcomes",
-      "title_tr": "Tıbbi Olarak Uyarlanmış Gıda Desteği ve Kaynak Koçluğunun Kardiyometabolik Sağlık Üzerine Pilot Randomize Kontrollü Çalışması",
-      "journal": "Nature communications",
-      "published_date": "2026-11-06",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199439/",
-      "doi": "10.1038/s41467-026-79207-z",
-      "pmid": "43199439",
-      "pmcid": "PMC13877925",
-      "authors": [
-        "Hollis-Hansen K",
-        "Vonderschmidt A",
-        "Albin JL",
-        "Pruitt SL",
-        "Bowen ME"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 5.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Tip 2 diyabet, dislipidemi ve/veya hipertansiyonu olan yetersiz kaynaklara sahip 210 yetişkin",
-      "intervention": "4 ay boyunca tıbbi olarak uyarlanmış gıda desteği (MTG) veya gıda kaynak koçluğu (Coach) ile standart destek",
-      "key_finding": "N = 210 katılımcıyla yürütülen pilot çalışmada, gıda güvencesi ve beslenme kalitesine yönelik ikincil ve keşifsel sonuçlar değerlendirilmiş olup, kardiyometabolik yönetimde gıda erişiminin önemi vurgulanmıştır.",
-      "clinical_takeaway": "Kardiyometabolik hastalıklarda (tip 2 diyabet, hipertansiyon) besin kalitesi ve erişilebilirliği tedavi başarısını doğrudan etkiler; danışmanlıkta ekonomik ve ulaşılabilir gıda alternatifleri sunulmalıdır.",
-      "limitations": "Çalışma pilot tasarıma sahip olup, uzun vadeli klinik sonlanımlar için daha geniş ölçekli çalışmalara ihtiyaç vardır.",
-      "tags": [
-        "Tip 2 Diyabet",
-        "Hipertansiyon",
-        "Kardiyometabolik Sağlık",
-        "Tıbbi Beslenme Tedavisi"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Tip 2 diyabet ve hipertansiyonu olan dezavantajlı danışanlarda beslenme tedavisinde ilk odak noktası nedir?",
-      "flashcard_a": "Sağlıklı besinlere erişim ve tıbbi olarak uyarlanmış gıda desteği, metabolik parametrelerin ve diyet kalitesinin iyileştirilmesinde kritik rol oynar.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
