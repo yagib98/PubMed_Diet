@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-26T11:34:20.389941+00:00",
+    "updated_at": "2026-12-26T19:24:09.045068+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
@@ -1494,6 +1494,48 @@
       "flashcard_a": "Açlık kan glikozunu (p = 0.002), açlık insülinini ve HOMA-IR skorunu istatistiksel olarak anlamlı düzeyde düşürür.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1080/0167482x.2026.2784584",
+      "source": "PubMed",
+      "title": "Dietary patterns, diet quality and premenstrual syndrome: a systematic review",
+      "title_tr": "Diyet Kalıpları, Beslenme Kalitesi ve Premenstrüel Sendrom: Sistematik Bir Derleme",
+      "journal": "Journal of psychosomatic obstetrics and gynaecology",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242607/",
+      "doi": "10.1080/0167482x.2026.2784584",
+      "pmid": "43242607",
+      "pmcid": "",
+      "authors": [
+        "Amini H",
+        "Abavi F",
+        "İslamoğlu AH"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Premenstrüel sendrom (PMS) semptomları yaşayan 7 farklı ülkeden katılımcılar (13 gözlemsel rapor)",
+      "intervention": "Tüm diyet ekseninde beslenme kalitesi ve diyet modellerinin PMS ile ilişkisinin incelenmesi",
+      "key_finding": "Diyet kalitesi ve bütüncül beslenme modelleri ile premenstrüel sendrom semptomları arasında anlamlı ilişkiler saptanmıştır.",
+      "clinical_takeaway": "PMS şikayeti ile gelen danışanlarınızda anti-enflamatuar ve kaliteli diyet modellerini benimsetmek semptom yönetiminde destekleyici olabilir.",
+      "limitations": "Özel bir fonlama almamıştır ve prospektif olarak kaydedilmemiştir.",
+      "tags": [
+        "PMS",
+        "Kadın Sağlığı",
+        "Diyet Kalitesi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "PMS danışanlarında diyet kalitesinin düzeltilmesi semptomlara etki eder mi?",
+      "flashcard_a": "Evet, bütüncül diyet kalitesi ve sağlıklı beslenme modelleri premenstrüel sendrom yönetiminde önemli bir rol oynar.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -13052,50 +13094,6 @@
       "flashcard_a": "Demir metabolizması için gerekli olan riboflavin (B2 vitamini) eksikliği anemi riskini etkileyebilir.",
       "audio_url": "",
       "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18223743",
-      "source": "PubMed",
-      "title": "Effects of 8-Week High-Dose Vitamin D Supplementation on Physical Performance in Female National League Handball Players During the Competitive Season",
-      "title_tr": "Rekabet Sezonunda Kadın Milli Hentbolcularda 8 Haftalık Yüksek Doz D Vitamini Takviyesinin Fiziksel Performansa Etkileri",
-      "journal": "Nutrients",
-      "published_date": "2026-11-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092860/",
-      "doi": "10.3390/nu18223743",
-      "pmid": "43092860",
-      "pmcid": "",
-      "authors": [
-        "Dragos PF",
-        "Ilies AB",
-        "Jastrzębski Z",
-        "Marinau MA",
-        "Skalska M"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "20 kadın ulusal lig (2. lig) hentbol oyuncusu",
-      "intervention": "8 hafta boyunca 5000 IU/gün D3 vitamini (n=10) veya plasebo (n=10)",
-      "key_finding": "Serum 25(OH)D düzeyleri 26.70 ± 11.12'den 42.96 ± 1 (grup içi artış gözlenmiş olup) düzeyine yükselmiştir.",
-      "clinical_takeaway": "Kapalı alan sporcularında D vitamini yetersizliğinde günlük 5000 IU doz güvenli ve etkilidir; performans parametrelerindeki bireysel değişimler takip edilmelidir.",
-      "limitations": "Örneklem sayısı küçük (n=20) olup, sonuçlar kadın sporcularla sınırlıdır.",
-      "tags": [
-        "D Vitamini",
-        "Sporcu Beslenmesi",
-        "Hentbol",
-        "Performans"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "Kapalı salon sporcularında D vitamini yetersizliğinde 8 haftalık 5000 IU/gün D3 vitamini kullanımı seruma nasıl yansır?",
-      "flashcard_a": "Serum 25(OH)D düzeylerinde anlamlı düzeyde artış sağlar (örneklemde 26.7'den ~43'e yükselmiştir).",
-      "audio_url": "",
-      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }

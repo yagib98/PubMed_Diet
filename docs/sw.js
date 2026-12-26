@@ -1,4 +1,4 @@
-const CACHE_NAME = "aydan-diet-pwa-20261226113159";
+const CACHE_NAME = "aydan-diet-pwa-20261226192018";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
