@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-25T20:32:27.946893+00:00",
+    "updated_at": "2026-12-26T11:34:20.389941+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 14,
-      "Europe PMC": 98,
-      "PubMed": 188
+      "Europe PMC": 99,
+      "PubMed": 187
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1498,6 +1498,51 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1136/bmjdrc-2026-006091",
+      "source": "Europe PMC",
+      "title": "Association of the metabolic score for insulin resistance with cardiovascular diseases and mortality: pooled analysis across 34 cohort studies",
+      "title_tr": "İnsülin Direnci İçin Metabolik Skorun Kardiyovasküler Hastalıklar ve Mortalite ile İlişkisi: 34 Cohort Çalışmasının Havuzlanmış Analizi",
+      "journal": "BMJ open diabetes research & care",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240989/",
+      "doi": "10.1136/bmjdrc-2026-006091",
+      "pmid": "43240989",
+      "pmcid": "",
+      "authors": [
+        "Liu X",
+        "Deng Y",
+        "Zhang X",
+        "Zeng Y",
+        "Miao Y"
+      ],
+      "publication_types": [
+        "Meta-Analysis",
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "34 kohort çalışmasından toplam 617.430 katılımcı",
+      "intervention": "Metabolik insülin direnci skoru (METS-IR) ile kardiyovasküler hastalık risklerinin değerlendirilmesi",
+      "key_finding": "En yüksek ile en düşük METS-IR karşılaştırıldığında kardiyovasküler hastalık riski RR 1.75 (%95 GA 1.42 - 2.16), koroner arter hastalığı RR 2.16 (%95 GA 1.44 - 3.24) ve inme riski RR 1.71 (%95 GA 1.37 - 2.13) olarak bulunmuştur.",
+      "clinical_takeaway": "İnsülin direncinin prediktörleri poliklinik beslenme yönetiminde kardiyometabolik riski öngörmek için kritik öneme sahiptir.",
+      "limitations": "",
+      "tags": [
+        "İnsülin Direnci",
+        "Kardiyovasküler Sağlık",
+        "Obezite",
+        "METS-IR"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "METS-IR skoru yüksek olan danışanlarda hangi riskler artmaktadır?",
+      "flashcard_a": "Kardiyovasküler hastalıklar, koroner arter hastalığı, miyokard enfarktüsü ve inme riski belirgin şekilde artmaktadır (p<0.05).",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/15502783.2026.2756711",
       "source": "PubMed",
       "title": "Ashwagandha supplementation and exercise performance: a three-level meta-analysis",
@@ -1540,6 +1585,48 @@
       "flashcard_a": "Sağlıklı yetişkinlerde 17 randomize kontrollü çalışma kapsamında (toplam 860 katılımcı) değerlendirilmiştir.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1136/bmjopen-2026-120176",
+      "source": "PubMed",
+      "title": "Systematic review and quality appraisal of clinical practice guidelines and consensus statements on the treatment of hypothyroidism using AGREE II and AGREE-REX: a protocol",
+      "title_tr": "Hipotiroidi Tedavisinde Klinik Pratik Kılavuzlarının ve Konsensüs Bildirilerinin Sistematik Derlemesi ve Kalite Değerlendirmesi: Protokol",
+      "journal": "BMJ open",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240972/",
+      "doi": "10.1136/bmjopen-2026-120176",
+      "pmid": "43240972",
+      "pmcid": "",
+      "authors": [
+        "Kozak SM",
+        "Ghaznavi SA",
+        "Lorenzetti DL",
+        "Babione JN",
+        "Rabi DM"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 10.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Hipotiroidi tanısı almış bireyler",
+      "intervention": "Levotiroksin (LT4) ve liotiroksin (LT3) kombinasyon tedavisine ilişkin kılavuzların değerlendirilmesi",
+      "key_finding": "Kılavuzların kombinasyon tedavisi konusunda uyumsuzluklar içerdiği belirtilmiştir.",
+      "clinical_takeaway": "Hashimoto ve hipotiroidi danışanlarında medikal tedavi yaklaşımı endokrinoloji uzmanı takibinde yürütülmelidir.",
+      "limitations": "",
+      "tags": [
+        "Hipotiroidi",
+        "Tiroid",
+        "Kılavuz Değerlendirmesi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Hipotiroidi tedavisinde kılavuzlar tamamen hemfikir midir?",
+      "flashcard_a": "Hayır, kombinasyon tedavisi (LT4 + LT3) konusunda klinik kılavuzlar arasında uyumsuzluklar bulunmaktadır.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -13009,93 +13096,6 @@
       "flashcard_a": "Serum 25(OH)D düzeylerinde anlamlı düzeyde artış sağlar (örneklemde 26.7'den ~43'e yükselmiştir).",
       "audio_url": "",
       "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1007/s00394-026-04143-z",
-      "source": "PubMed",
-      "title": "Differential effects of pea protein isolate, pea protein concentrate, and whey protein isolate supplementation on gut microbiota and metabolic markers in healthy adults: a 3-arm parallel randomised intervention",
-      "title_tr": "Bezelye Proteini İzolatı, Konsantresi ve Peynir Altı Suyu Proteini Takviyesinin Sağlıklı Yetişkinlerde Bağırsak Mikrobiyotası ve Metabolik Belirteçler Üzerine Diferansiyel Etkileri",
-      "journal": "European journal of nutrition",
-      "published_date": "2026-11-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43013116/",
-      "doi": "10.1007/s00394-026-04143-z",
-      "pmid": "43013116",
-      "pmcid": "",
-      "authors": [
-        "Kamm A",
-        "Prado S",
-        "Dannenberg K",
-        "Repsilber D",
-        "Marques TM"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.6,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Sağlıklı yetişkinler",
-      "intervention": "4 hafta boyunca günde 0.5 g/kg vücut kütlesi oranında bezelye proteini konsantresi (PPC), bezelye proteini izolatı (PPI) veya peynir altı suyu proteini izolatı (WPI) takviyesi",
-      "key_finding": "Farklı protein kaynaklarının ve matriksteki formların (izolat vs konsantre) gut mikrobiyotası ve metabolik belirteçler üzerinde dönüştürücü etkileri incelenmiştir.",
-      "clinical_takeaway": "Bitkisel bazlı protein geçişinde, proteinin formu (izolat/konsantre) mikrobiyota yanıtını etkileyebilir; danışanlara bitkisel protein önerirken bu fark göz önünde bulundurulmalıdır.",
-      "limitations": "Çalışma süresi 4 hafta ile sınırlıdır.",
-      "tags": [
-        "Bitkisel Protein",
-        "Bezelye Proteini",
-        "Peynir Altı Suyu",
-        "Mikrobiyota"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Bitkisel protein takviyesi seçerken izolat ve konsantre formu mikrobiyota açısından fark yaratır mı?",
-      "flashcard_a": "Evet, proteinin kaynağı ve işlenme formu gut mikrobiyotası ve host metabolizması üzerinde farklı modülatör etkilere sahiptir.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fnut.2026.1991064",
-      "source": "PubMed",
-      "title": "Hypoxic exercise with dietary advice for cardiometabolic risk reduction in overweight and obese older adults: a systematic review and meta-analysis",
-      "title_tr": "Fazla Kilolu ve Obez Yaşlılarda Kardiyometabolik Risk Azaltımı İçin Diyet Önerileriyle Birlikte Hipoksik Egzersiz: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Frontiers in nutrition",
-      "published_date": "2026-11-11",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094635/",
-      "doi": "10.3389/fnut.2026.1991064",
-      "pmid": "43094635",
-      "pmcid": "",
-      "authors": [
-        "Xu L",
-        "Zhou J",
-        "Zhao L",
-        "Zhang L"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "60 yaş ve üzeri aşırı kilolu ve obez yaşlı yetişkinler (13 RKÇ, n=195)",
-      "intervention": "Hipoksik egzersiz müdahalesi ve diyet önerileri (kontrol grubuna normoksik egzersiz)",
-      "key_finding": "Hipoksik egzersiz ve diyet kombinasyonunun yaşlı bireylerde sistolik kan basıncı (SBP), diyastolik kan basıncı (DBP) ve bilişsel fonksiyonlar üzerindeki iyileştirici etkileri analiz edilmiştir.",
-      "clinical_takeaway": "Obez yaşlı bireylerde kardiyometabolik riski düşürmede diyet ve egzersiz kombinasyonuna hipoksi entegrasyonu kan basıncı yönetiminde potansiyel avantaj sağlayabilir.",
-      "limitations": "Dahil edilen toplam örneklem küçüktür (n=195).",
-      "tags": [
-        "Obezite",
-        "Yaşlı Beslenmesi",
-        "Kan Basıncı",
-        "Hipoksik Egzersiz"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "Aşırı kilolu yaşlılarda kan basıncını düşürmede hipoksik egzersiz ve diyetin rolü nedir?",
-      "flashcard_a": "Normoksik egzersiz ve diyete kıyasla sistolik ve diyastolik kan basıncını düşürmede ek kardiyometabolik faydalar sunabilir.",
-      "audio_url": "",
-      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
