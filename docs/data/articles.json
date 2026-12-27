@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-26T19:24:09.045068+00:00",
+    "updated_at": "2026-12-27T11:43:11.887111+00:00",
     "total_scanned": 300,
     "by_source": {
-      "ScienceDirect": 14,
+      "ScienceDirect": 15,
       "Europe PMC": 99,
-      "PubMed": 187
+      "PubMed": 186
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -617,6 +617,49 @@
       "client_relevance_score": 6,
       "flashcard_q": "Hastanede yatan yaşlılarda kas kütlesi değerlendirilirken sıvı dağılımı neden önemlidir?",
       "flashcard_a": "Çünkü hücre içi su (ICW) gibi parametreler, iskelet kası kütle indeksine ek olarak hastanın motor fonksiyonel durumu hakkında kritik ipuçları sunar.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.clnesp.2026.105304",
+      "source": "ScienceDirect",
+      "title": "Measuring muscle mass when the abdominal wall is not imaged: Paravertebral computed tomography indices compared with dual-energy X-ray absorptiometry in a nutrition clinic cohort",
+      "title_tr": "Karın Duvarı Görüntülenemediğinde Kas Kütlesi Ölçümü: Beslenme Kliniği Kohortunda Paravertebral Bilgisayarlı Tomografi İndekslerinin DXA ile Karşılaştırılması",
+      "journal": "Clinical Nutrition ESPEN",
+      "published_date": "2027-02-01",
+      "url": "https://doi.org/10.1016/j.clnesp.2026.105304",
+      "doi": "10.1016/j.clnesp.2026.105304",
+      "pmid": "43228103",
+      "pmcid": "",
+      "authors": [
+        "Lemonnier N",
+        "Lesage C",
+        "Lozouet M",
+        "Lalevée M",
+        "L’Hermette M"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 4.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "74ü obez olan, beslenme gün hastanesinden 69 yetişkin katılımcı",
+      "intervention": "Paravertebral bilgisayarlı tomografi indeksleri ile çift enerjili X-ışını absorpsiyometri (DXA) karşılaştırması",
+      "key_finding": "Omurga merkezli taramalarda tam karın duvarı alınamadığında, iliopsoas ve epaksiyel kaslarla sınırlandırılmış hacimsel lomber kas indeksi kas kütlesi değerlendirmesinde alternatif bir yöntem olarak incelenmiştir.",
+      "clinical_takeaway": "Klinik pratikte kas kütlesi takibinde alternatif görüntüleme ve indeks yöntemleri vücut kompozisyonu analizinde yol gösterici olabilir.",
+      "limitations": "Retrospektif, tek merkezli ve kesitsel tasarım.",
+      "tags": [
+        "Kas Kütlesi",
+        "Sarkopeni",
+        "Vücut Kompozisyonu",
+        "Bilgisayarlı Tomografi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Tam karın duvarı tomografisi olmadığında kas kütlesi nasıl değerlendirilebilir?",
+      "flashcard_a": "İliopsoas ve epaksiyel kasları içeren hacimsel lomber kas indeksleri alternatif bir yaklaşım sunabilir.",
       "audio_url": "",
       "importance_score": 6,
       "prompt_version": "v2.1",
@@ -1498,6 +1541,92 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1093/nutrit/nuag180",
+      "source": "PubMed",
+      "title": "Dietary Interventions for Steatotic Liver Diseases: A Systematic Review and Meta-Analysis of Clinical Trials from the Last 25 Years",
+      "title_tr": "Steatotik Karaciğer Hastalıkları İçin Diyet Müdahaleleri: Son 25 Yıllık Klinik Çalışmaların Sistematik Derlemesi ve Meta-Analizi",
+      "journal": "Nutrition reviews",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243077/",
+      "doi": "10.1093/nutrit/nuag180",
+      "pmid": "43243077",
+      "pmcid": "",
+      "authors": [
+        "St-Laurent A",
+        "St-Yves J",
+        "Sauvé-Robert C",
+        "Rocheleau T",
+        "Ramalho A"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 9.6,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Metabolik disfonksiyon ilişkili steatotik karaciğer hastalığı (MASLD) veya MASH tanısı olan yetişkinler",
+      "intervention": "Çeşitli diyet müdahaleleri ve enerji alım değişiklikleri",
+      "key_finding": "Diyet müdahalelerinin MASLD ve MASH hastalarında karaciğer steatozu ve fibrozisi üzerindeki etkileri incelenmiştir.",
+      "clinical_takeaway": "Metabolik karaciğer yağlanması olan danışanlarda hedefe yönelik diyet ve kilo yönetimi tedavinin temel taşıdır.",
+      "limitations": "",
+      "tags": [
+        "MASLD",
+        "MASH",
+        "Karaciğer Yağlanması",
+        "Diyet Tedavisi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "MASLD tanılı danışanlarda diyet tedavisinin ana hedefleri nelerdir?",
+      "flashcard_a": "Karaciğer steatozu ve fibrozisini azaltmak için enerji kısıtlaması ve uygun diyet müdahaleleri uygulanmalıdır.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1093/inthealth/ihag120",
+      "source": "Europe PMC",
+      "title": "Who truly benefits from time-restricted eating? Global equity gaps and cardiometabolic efficacy: a systematic review and meta-analysis using PROGRESS-Plus and RE-AIM frameworks",
+      "title_tr": "Zaman Kısıtlı Beslenmeden Kimler Gerçekten Fayda Görür? Küresel Eşitlik Açıkları ve Kardiyometabolik Etkinlik",
+      "journal": "International health",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242361/",
+      "doi": "10.1093/inthealth/ihag120",
+      "pmid": "43242361",
+      "pmcid": "",
+      "authors": [
+        "Ampofo E",
+        "Apprey C",
+        "Amoako M",
+        "Turkson FD",
+        "Nsor I"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Yeme penceresi ≤10 saat, süresi ≥12 hafta olan 31 randomize kontrollü çalışmadaki 2036 katılımcı",
+      "intervention": "Zaman kısıtlı beslenme (TRE)",
+      "key_finding": "Kontrole kıyasla TRE vücut ağırlığını (-1.45 kg; %95 GA -1.97 ila -0.92; I² = %59), sistolik kan basıncını (-2.42 mmHg), diyastolik kan basıncını (-2.29 mmHg), HbA1c'yi (-0.11 yüzde puan) ve bel çevresini (-2.34 cm) anlamlı ölçüde azaltmıştır.",
+      "clinical_takeaway": "Obezite ve metabolik sendrom danışanlarında 10 saat ve altı yeme pencereleri kilo kaybı ve kardiyometabolik parametreler üzerinde olumlu etki sağlar.",
+      "limitations": "Çalışmalar arasında heterojenlik (%59) mevcuttur.",
+      "tags": [
+        "Zaman Kısıtlı Beslenme",
+        "İnsülin Direnci",
+        "Kilo Kaybı",
+        "Metabolik Sendrom"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Zaman kısıtlı beslenme (TRE) metabolik parametreleri nasıl etkiler?",
+      "flashcard_a": "TRE, vücut ağırlığında, kan basıncında, HbA1c ve bel çevresinde anlamlı düşüşler sağlar (p<0.05).",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1080/0167482x.2026.2784584",
       "source": "PubMed",
       "title": "Dietary patterns, diet quality and premenstrual syndrome: a systematic review",
@@ -1536,6 +1665,48 @@
       "flashcard_a": "Evet, bütüncül diyet kalitesi ve sağlıklı beslenme modelleri premenstrüel sendrom yönetiminde önemli bir rol oynar.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.clnesp.2026.105299",
+      "source": "PubMed",
+      "title": "PROBIOTICS FOR THE MANAGEMENT OF FOOD HYPERSENSITIVITY IN CHILDREN AND ADOLESCENTS: A SYSTEMATIC REVIEW OF RANDOMIZED CONTROLLED TRIALS",
+      "title_tr": "Çocuk ve Ergenlerde Besin Aşırı Duyarlılığının Yönetiminde Probiyotikler: Sistematik Derleme",
+      "journal": "Clinical nutrition ESPEN",
+      "published_date": "2026-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243267/",
+      "doi": "10.1016/j.clnesp.2026.105299",
+      "pmid": "43243267",
+      "pmcid": "",
+      "authors": [
+        "Silvestro MF",
+        "Bernardi DM",
+        "Scalcon de Oliveira L",
+        "Pereira Bento Casaril KB"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 8.8,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Besin aşırı duyarlılığı (FHS) olan çocuk ve ergen popülasyonu (3291 kayıttan 13 yayın)",
+      "intervention": "Probiyotik takviyesi",
+      "key_finding": "Çocuk ve ergenlerde besin aşırı duyarlılığının yönetiminde probiyotik kullanımının etkinliği ve güvenliği randomize kontrollü çalışmalar üzerinden değerlendirilmiştir.",
+      "clinical_takeaway": "Pediatrik besin alerjisi ve hipersensitivite vakalarında probiyotik desteği bireysel semptom yönetimine destek olarak değerlendirilebilir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Besin Alerjisi",
+        "Pediatri",
+        "Mikrobiyota"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Çocuklarda besin aşırı duyarlılığında probiyotikler etkili midir?",
+      "flashcard_a": "Mevcut sistematik derlemeler probiyotiklerin pediatrik besin hipersensitivitesi yönetimindeki rolünü kanıt düzeyine göre incelemektedir.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -10762,7 +10933,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Elit sporcularda yeterli D vitamini düzeyinin kemik sağlığına etkisi nedir?",
       "flashcard_a": "Daha yüksek D vitamini düzeyleri, 5 çalışmanın 4'ünde stres kırığı riskinde anlamlı düşüş ve kemik sağlığında iyileşme ile ilişkilendirilmiştir.",
-      "audio_url": "",
+      "audio_url": "./assets/audio/study_2c769c1d6018.mp3",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -12920,180 +13091,6 @@
       "flashcard_a": "Okul tabanlı politikalar çocukların beslenme kalitesini artırarak obezite riskini azaltmada etkili çevresel stratejiler sunar.",
       "audio_url": "",
       "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.ajp.2026.105221",
-      "source": "Europe PMC",
-      "title": "The interplay between gut microbiota and inflammatory markers in bipolar disorder: A systematic review",
-      "title_tr": "Bipolar Bozuklukta Bağırsak Mikrobiyotası ve Enflamatuar Belirteçler Arasındaki Etkileşim: Sistematik Derleme",
-      "journal": "Asian journal of psychiatry",
-      "published_date": "2026-11-13",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43038847/",
-      "doi": "10.1016/j.ajp.2026.105221",
-      "pmid": "43038847",
-      "pmcid": "",
-      "authors": [
-        "Borba VM",
-        "Corrêa BG",
-        "Costa RDS",
-        "Pedrotti Moreira F"
-      ],
-      "publication_types": [
-        "Systematic Review",
-        "Review",
-        "Journal Article"
-      ],
-      "evidence_score": 5.8,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Bipolar bozukluk tanısı almış insan bireyler",
-      "intervention": "Bağırsak mikrobiyota kompozisyonu ile enflamatuar belirteçlerin incelenmesi",
-      "key_finding": "Bipolar bozukluğun, genel bir mikrobiyota kaybından ziyade spesifik mikrobiyal taksonlardaki değişimlerle ilişkili olduğu gösterilmiştir.",
-      "clinical_takeaway": "Psikiyatrik durumlarda bağırsak-beyin ekseni ve mikrobiyota modülasyonu bütüncül yaklaşımın bir parçasıdır, ancak spesifik suş odaklı kanıtlar için ileri çalışmalara ihtiyaç vardır.",
-      "limitations": "Dahil edilen çalışma sayısının azlığı (k=5) sınırlılık oluşturmaktadır.",
-      "tags": [
-        "Bipolar Bozukluk",
-        "Bağırsak Mikrobiyota",
-        "Enflamasyon",
-        "Bağırsak-Beyin Ekseni"
-      ],
-      "client_relevance_score": 6,
-      "flashcard_q": "Bipolar bozuklukta bağırsak mikrobiyotasının durumu nasıldır?",
-      "flashcard_a": "Genel bir mikrobiyota bozulmasından öte, spesifik mikrobiyal taksonlarda spesifik değişimlerle ilişkilidir.",
-      "audio_url": "",
-      "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.ajcnut.2026.101542",
-      "source": "PubMed",
-      "title": "A higher dietary protein intake preserves fat-free mass during energy restriction-induced weight loss in individuals with overweight or obesity: a systematic review, meta-analysis, and meta-regression",
-      "title_tr": "Enerji Kısıtlı Kilo Kaybında Yüksek Protein Alımının Yağsız Vücut Kütlesini Koruma Etkisi: Sistematik Derleme, Meta-Analiz ve Meta-Regresyon",
-      "journal": "The American journal of clinical nutrition",
-      "published_date": "2026-11-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119536/",
-      "doi": "10.1016/j.ajcnut.2026.101542",
-      "pmid": "43119536",
-      "pmcid": "",
-      "authors": [
-        "Belfield AE",
-        "Korzepa M",
-        "Waddell A",
-        "Rogers LM",
-        "Quinlan JI"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "evidence_score": 9.6,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Fazla kilolu veya obez bireyler",
-      "intervention": "Enerji kısıtlaması ile birlikte yüksek protein alımı",
-      "key_finding": "Yüksek protein alımı, enerji kısıtlı diyetler sırasında yağsız vücut kütlesinin korunmasında istatistiksel olarak anlamlı ve olumlu bir etki göstermiştir (p < 0.05).",
-      "clinical_takeaway": "Kilo verme sürecindeki danışanlarda kas kaybını önlemek için yüksek proteinli diyet planlaması etkindir.",
-      "limitations": "",
-      "tags": [
-        "Protein",
-        "Kilo Kaybı",
-        "Yağsız Vücut Kütlesi",
-        "Obezite"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "Obezite danışanlarında enerji kısıtlaması sırasında kas kütlesini korumak için hangi makro besin ögesine odaklanılmalıdır?",
-      "flashcard_a": "Yüksek protein alımı, kalori kısıtlaması döneminde yağsız vücut kütlesinin korunmasında etkilidir.",
-      "audio_url": "./assets/audio/study_4b2ce292ac00.mp3",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fmed.2026.1981693",
-      "source": "PubMed",
-      "title": "Global prevalence of iron deficiency and iron-deficiency anemia among adolescents (ages 10-19 years): a systematic review and meta-analysis",
-      "title_tr": "Ergenlerde (10-19 Yaş) Demir Eksikliği ve Demir Eksikliği Anemisinin Küresel Prevalansı: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Frontiers in medicine",
-      "published_date": "2026-11-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100750/",
-      "doi": "10.3389/fmed.2026.1981693",
-      "pmid": "43100750",
-      "pmcid": "",
-      "authors": [
-        "Haimi M",
-        "Rosental HH"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "10-19 yaş aralığındaki ergenler (45 ülkeden 321 çalışma)",
-      "intervention": "Ferritin temelli prevalans verilerinin ve tarama yaklaşımlarının meta-analizi",
-      "key_finding": "Demir eksikliği ve demir eksikliği anemisi, ergenlerde en yaygın beslenme bozuklukları olup küresel ölçekte en yüksek engellilik ağırlıklı yaşam yılı kaybı nedenlerindendir.",
-      "clinical_takeaway": "Ergen danışmanlığında, özellikle kız çocuklarında demir eksikliği ve ferritin taraması rutin klinik değerlendirmenin merkezinde yer almalıdır.",
-      "limitations": "Çalışmalar arası heterojenlik mevcuttur.",
-      "tags": [
-        "Demir Eksikliği",
-        "Anemi",
-        "Ergen Beslenmesi",
-        "Ferritin"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Ergen danışanlarda demir eksikliği yönetimi neden kritik öneme sahiptir?",
-      "flashcard_a": "Küresel çapta en yaygın beslenme bozukluğu olup, ergenlerde en yüksek işlev kayıplarından birine yol açtığı için rutin tarama şarttır.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.ajcnut.2026.101479",
-      "source": "PubMed",
-      "title": "Riboflavin status in pregnancy and its association with hemoglobin and anemia risk: cross-sectional findings from the OptiPREG study",
-      "title_tr": "Gebelikte Riboflavin Durumu ve Hemoglobin ile Anemi Riski İlişkisi: OptiPREG Çalışmasının Kesitsel Bulguları",
-      "journal": "The American journal of clinical nutrition",
-      "published_date": "2026-11-12",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119538/",
-      "doi": "10.1016/j.ajcnut.2026.101479",
-      "pmid": "43119538",
-      "pmcid": "",
-      "authors": [
-        "Duffy B",
-        "McNulty H",
-        "Ward M",
-        "Psara E",
-        "O'Sullivan E"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.6,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Hakemli Klinik Çalışma",
-      "population": "12. gebelik haftasında sağlıklı gebe kadınlar (n = 2002; alt örneklemde n = 134)",
-      "intervention": "Kesitsel analiz ve riboflavin takviyesinin etkisine dair ön veriler",
-      "key_finding": "Gebelikte riboflavin durumu ve demir metabolizması ilişkisi incelenmiş olup, anemi riskine karşı riboflafinin rolü değerlendirilmiştir (p < 0.05).",
-      "clinical_takeaway": "Gebelik danışmanlığında demir eksikliği anemisi yönetilirken riboflavin (B2 vitamini) durumu da göz önünde bulundurulmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Gebelik",
-        "Riboflavin",
-        "Anemi",
-        "Demir"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Gebelikte demir eksikliği anemisi takip edilirken hangi B vitamini eksikliği de demir metabolizmasını etkileyebilir?",
-      "flashcard_a": "Demir metabolizması için gerekli olan riboflavin (B2 vitamini) eksikliği anemi riskini etkileyebilir.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
