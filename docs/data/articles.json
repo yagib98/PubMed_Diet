@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-29T00:11:30.232283+00:00",
+    "updated_at": "2026-12-29T13:29:13.930902+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
@@ -5104,6 +5104,92 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fnut.2026.1906685",
+      "source": "PubMed",
+      "title": "Global trends in research on obesity-related adipose tissue inflammation in the context of weight gain, weight regain, and weight cycling: a dual-database bibliometric analysis",
+      "title_tr": "Kilo Alımı, Yeniden Kilo Alma ve Kilo Döngüsü Bağlamında Obezite İle İlişkili Yağ Dokusu Enflamasyonu Üzerine Küresel Araştırma Eğilimleri: Çift Veritabanlı Bibliyometrik Analiz",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248519/",
+      "doi": "10.3389/fnut.2026.1906685",
+      "pmid": "43248519",
+      "pmcid": "PMC13913647",
+      "authors": [
+        "Shen Y",
+        "Huang X",
+        "Chen Q",
+        "Ye M",
+        "Lu H"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.1,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "2016-2026 yılları arasında obezite ve yağ dokusu enflamasyonu literatüründe yer alan yayınlar ve yazarlar",
+      "intervention": "Web of Science ve Scopus veritabanlarında gerçekleştirilen bibliyometrik haritalama ve analiz",
+      "key_finding": "Kilo kaybı metabolik disfonksiyonu düzeltse de, obeziteye bağlı immün ve epigenetik değişimlerin kalıcı olabildiği ve kilo döngüsü süreçlerinde yağ dokusu enflamasyonunun literatürde önemli bir odak oluşturduğu haritalandırılmıştır.",
+      "clinical_takeaway": "Danışanlarda sık kilo alıp vermenin (yo-yo sendromu) yağ dokusunda kronik düşük dereceli enflamasyonu kalıcılaştırabileceği unutulmamalı, kalıcı ve sürdürülebilir kilo yönetimi hedeflenmelidir.",
+      "limitations": "",
+      "tags": [
+        "Obezite",
+        "Yağ Dokusu",
+        "Enflamasyon",
+        "Kilo Döngüsü"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Sık kilo alıp verme (yo-yo diyeti) danışanın yağ dokusunu ve metabolizmasını nasıl etkiler?",
+      "flashcard_a": "Kilo döngüleri, obeziteyle ilişkili immün ve epigenetik değişimlerin yanı sıra yağ dokusundaki kronik düşük dereceli enflamasyonun kalıcı olmasına yol açabilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1942929",
+      "source": "PubMed",
+      "title": "Mediterranean, DASH, and MIND dietary patterns and cognitive outcomes in adults: a systematic review of prospective cohort studies and randomized trials",
+      "title_tr": "Yetişkinlerde Akdeniz, DASH ve MIND Diyet Modelleri ve Bilişsel Sonuçlar: Prospektif Kohort Çalışmaları ve Randomize Denemelerin Sistematik Derlemesi",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-12-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246725/",
+      "doi": "10.3389/fnut.2026.1942929",
+      "pmid": "43246725",
+      "pmcid": "PMC13911693",
+      "authors": [
+        "Abduldayeva A",
+        "Doszhanova G",
+        "Safonov N"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Nörolojik veya nörodejeneratif hastalığı olmayan yetişkin bireyler",
+      "intervention": "Akdeniz, DASH veya MIND diyet modellerinin uygulanması (2020-2026 yayınları)",
+      "key_finding": "Bütünsel diyet modellerinin vasküler, metabolik, enflamatuar ve beslenme yolları aracılığıyla bilişsel yaşlanma üzerinde olumlu etkilere sahip olduğu prospektif ve randomize verilerle desteklenmiştir.",
+      "clinical_takeaway": "Poliklinik danışanlarında bilişsel sağlığı korumak ve desteklemek için Akdeniz, DASH veya MIND diyet modellerine uyumun artırılması teşvik edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Akdeniz Diyeti",
+        "DASH",
+        "MIND",
+        "Bilişsel Sağlık"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Akdeniz, DASH ve MIND diyetleri bilişsel yaşlanmayı hangi mekanizmalarla etkiler?",
+      "flashcard_a": "Vasküler, metabolik, enflamatuar ve beslenme yolları üzerinden beyin sağlığını destekleyerek olumlu katkı sağlar.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.jped.2026.101662",
       "source": "PubMed",
       "title": "Effect of Limosilactobacillus reuteri DSM 17938 on infantile colic in healthy term infants: a randomized controlled trial",
@@ -7126,6 +7212,49 @@
       "client_relevance_score": 8,
       "flashcard_q": "Gebelik sürecinde maternal besin durumunu değerlendirirken hangi BMI aralıkları baz alınır?",
       "flashcard_a": "Zayıf (<18.5), Normal (18.5-24.9), Aşırı Kilolu (25.0-29.9) ve Obez (≥30.0 kg/m²) kategorileri kullanılır.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.ijnsa.2026.100779",
+      "source": "PubMed",
+      "title": "Health-promoting lifestyle behaviors among healthcare workers and health-science students in Middle Eastern countries: A systematic review",
+      "title_tr": "Orta Doğu Ülkelerindeki Sağlık Çalışanları ve Sağlık Bilimleri Öğrencilerinde Sağlığı Geliştirici Yaşam Tarzı Davranışları: Sistematik Derleme",
+      "journal": "International journal of nursing studies advances",
+      "published_date": "2026-12-07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249383/",
+      "doi": "10.1016/j.ijnsa.2026.100779",
+      "pmid": "43249383",
+      "pmcid": "PMC13915255",
+      "authors": [
+        "Ait Hssain A",
+        "Fawzy Hassan I",
+        "Salimi-Bani M",
+        "Vahedian-Azimi A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Orta Doğu'daki sağlık çalışanları ve sağlık bilimleri öğrencileri",
+      "intervention": "Sağlığı geliştirici yaşam tarzı davranışlarının ve mesleki/bağlamsal faktörlerin sistematik olarak incelenmesi",
+      "key_finding": "Bölgede bulaşıcı olmayan hastalıklar ve obezite artarken, yoğun çalışma koşullarının sağlık çalışanları ve öğrencilerin sağlıklı yaşam rutinlerini olumsuz etkilediği saptanmıştır.",
+      "clinical_takeaway": "Yoğun tempoda çalışan sağlık personeli ve benzer profildeki danışanlar için pratik, sürdürülebilir beslenme ve yaşam tarzı stratejileri planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Yaşam Tarzı",
+        "Sağlık Çalışanları",
+        "Obezite",
+        "Orta Doğu"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Yoğun çalışma koşulları sağlık çalışanlarının beslenme ve yaşam tarzı alışkanlıklarını nasıl etkiler?",
+      "flashcard_a": "Zorlu çalışma koşulları sağlıklı rutinlerin sürdürülmesini zorlaştırarak obezite ve kronik hastalık riskini artırabilir.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -12075,6 +12204,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.7759/cureus.120225",
+      "source": "PubMed",
+      "title": "Efficacy of Vitamin D Supplementation in Chronic Obstructive Pulmonary Disease: A Systematic Review",
+      "title_tr": "Kronik Obstrüktif Akciğer Hastalığında D Vitamini Takviyesinin Etkinliği: Sistematik Derleme",
+      "journal": "Cureus",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248355/",
+      "doi": "10.7759/cureus.120225",
+      "pmid": "43248355",
+      "pmcid": "PMC13913473",
+      "authors": [
+        "Ahmed SM",
+        "Rob MA",
+        "Chowdhury AK",
+        "Chowdhury ER",
+        "Shikdar MAK"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Kronik Obstrüktif Akciğer Hastalığı (KOAH) olan ve D vitamini eksikliği görülen bireyler",
+      "intervention": "D vitamini takviyesinin akciğer fonksiyonu, akut ataklar, serum D vitamini konsantrasyonları ve yaşam kalitesi üzerine etkilerinin değerlendirilmesi",
+      "key_finding": "KOAH hastalarında sıklıkla bildirilen D vitamini eksikliğinin hastalık şiddeti, bozulmuş pulmoner fonksiyon ve sık ataklarla ilişkili olduğu, takviye çalışmalarının sonuçlarının derlendiği belirtilmiştir.",
+      "clinical_takeaway": "KOAH tanılı danışanlarda serum D vitamini düzeyleri mutlaka taranmalı, eksiklik durumunda hekim iş birliğiyle uygun replasman planlanmalıdır.",
+      "limitations": "",
+      "tags": [
+        "D Vitamini",
+        "KOAH",
+        "Akciğer Sağlığı",
+        "Takviye"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "KOAH hastalarında D vitamini eksikliği hangi klinik durumlarla ilişkilendirilmektedir?",
+      "flashcard_a": "Hastalık şiddeti, bozulmuş pulmoner fonksiyon, sık akut ataklar ve düşük yaşam kalitesi ile ilişkilidir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1017/s1368980026103681",
       "source": "Europe PMC",
       "title": "Spatial trends in multiple micronutrient supplementation effects on low birth weight and infant wasting in rural Bangladesh: a secondary geospatial analysis of the JiVitA-3 randomised controlled trial",
@@ -12906,180 +13079,6 @@
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fruro.2026.1825649",
-      "source": "PubMed",
-      "title": "Systematic evaluation and network meta-analysis of the effects of different dietary patterns on erectile dysfunction and testosterone in men",
-      "title_tr": "Farklı Diyet Modellerinin Erkeklerde Erektil Disfonksiyon ve Testosteron Üzerine Etkilerinin Sistematik Değerlendirmesi ve Ağ Meta-Analizi",
-      "journal": "Frontiers in urology",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115125/",
-      "doi": "10.3389/fruro.2026.1825649",
-      "pmid": "43115125",
-      "pmcid": "PMC13816707",
-      "authors": [
-        "Yang J",
-        "Wang Y",
-        "Ma X",
-        "Zhang J",
-        "Luo C"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Erektil disfonksiyonu bulunan yetişkin erkekler",
-      "intervention": "Akdeniz diyeti, kalori kısıtlaması, çok düşük kalorili diyet ile birleştirilmiş öğün değişimi ve aralıklı kalori kısıtlaması",
-      "key_finding": "Akdeniz diyeti ve kalori kısıtlaması gibi diyet modellerinin yetişkin erkeklerde erektil fonksiyonu ve testosteron metabolizmasını iyileştirmede etkili olduğu bildirilmiştir.",
-      "clinical_takeaway": "Erektil disfonksiyon yönetiminde birinci basamak yaşam tarzı müdahalesi olarak Akdeniz diyeti ve kalori kısıtlaması diyetisyenler tarafından planlanmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Erektil Disfonksiyon",
-        "Akdeniz Diyeti",
-        "Testosteron",
-        "Kalori Kısıtlaması"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "",
-      "flashcard_a": "",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.0",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fpubh.2026.1948809",
-      "source": "PubMed",
-      "title": "Heart rate variability changes following exercise interventions in children and adolescents with overweight or obesity: a systematic review and meta-analysis",
-      "title_tr": "Fazla Kilolu veya Obez Çocuk ve Ergenlerde Egzersiz Müdahalelerini Takiben Kalp Hızı Değişkenliği Değişiklikleri: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Frontiers in public health",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115257/",
-      "doi": "10.3389/fpubh.2026.1948809",
-      "pmid": "43115257",
-      "pmcid": "PMC13817145",
-      "authors": [
-        "Wu K",
-        "Song H"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "evidence_score": 6.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "population": "Fazla kilolu veya obez çocuklar ve ergenler",
-      "intervention": "Çeşitli egzersiz reçetesi kategorileri",
-      "key_finding": "Egzersiz müdahalelerinin kalp hızı değişkenliği (HRV) üzerindeki ön-son değişimleri incelenmiştir.",
-      "clinical_takeaway": "Obez veya fazla kilolu çocuklarda egzersiz reçeteleri otonom sinir sistemi regülasyonunu (HRV) iyileştirmek için planlanmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Kalp Hızı Değişkenliği",
-        "Obezite",
-        "Egzersiz",
-        "Çocuk Sağlığı"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "",
-      "flashcard_a": "",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.0",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fnut.2026.1995686",
-      "source": "PubMed",
-      "title": "Protein-source foods and male semen quality, sperm function, and fertility outcomes: a systematic review",
-      "title_tr": "Protein Kaynağı Gıdalar ve Erkek Semen Kalitesi, Sperm Fonksiyonu ve Doğurganlık Sonuçları: Sistematik Bir Derleme",
-      "journal": "Frontiers in nutrition",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115178/",
-      "doi": "10.3389/fnut.2026.1995686",
-      "pmid": "43115178",
-      "pmcid": "PMC13816758",
-      "authors": [
-        "Zhu W",
-        "Zhou Y",
-        "Wang P",
-        "Liu Q",
-        "Chen S"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Erkek katılımcılar (35 rapor)",
-      "intervention": "Farklı protein kaynağı gıdaların alımı, işlenme biçimleri ve gıda ikame modelleri",
-      "key_finding": "Protein kaynaklarının üreme sağlığı üzerindeki etkileri gıda kaynağına ve işleme yöntemine göre değişmektedir; semen kalitesindeki değişimlerin her zaman canlı doğum oranına yansımayabileceği belirtilmiştir.",
-      "clinical_takeaway": "Erkek doğurganlığı için diyet planlanırken sadece toplam protein miktarı değil, proteinin kaynağı ve işlenme düzeyi de dikkate alınmalıdır.",
-      "limitations": "Kantitatif havuzlama yapılmamış, yapılandırılmış anlatı sentezi kullanılmıştır.",
-      "tags": [
-        "Protein Kaynakları",
-        "Semen Kalitesi",
-        "Doğurganlık",
-        "Erkek Sağlığı"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "",
-      "flashcard_a": "",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.0",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fmicb.2026.1973614",
-      "source": "PubMed",
-      "title": "Exploring gut probiotics in metabolic dysfunction-associated steatotic liver disease: a multi-database bibliometric analysis of research evolution, hotspots, and frontiers",
-      "title_tr": "Metabolik Disfonksiyon ile İlişkili Steatotik Karaciğer Hastalığında Bağırsak Probiyotiklerinin İncelenmesi: Çok Veritabanlı Bibliyometrik Analiz",
-      "journal": "Frontiers in microbiology",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115494/",
-      "doi": "10.3389/fmicb.2026.1973614",
-      "pmid": "43115494",
-      "pmcid": "PMC13817205",
-      "authors": [
-        "Li D",
-        "Li Y",
-        "Zhang Z",
-        "Gao X",
-        "Zhang J"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.1,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Metabolik disfonksiyon ile ilişkili steatotik karaciğer hastalığı (MASLD) alanındaki 2003-2026 yılları arası yayımlanan literatür",
-      "intervention": "Bibliyometrik analiz ve araştırma evrimi, odak noktaları ve sınırların haritalandırılması",
-      "key_finding": "MASLD tedavisinde bağırsak probiyotiklerinin rolüne ilişkin araştırmaların 2003-2026 döneminde belirgin şekilde arttığı ve mekanistik ile klinik araştırmaların odak noktası haline geldiği tespit edilmiştir.",
-      "clinical_takeaway": "Diyetisyenler MASLD hastalarının tıbbi beslenme tedavisinde bağırsak mikrobiyotasını destekleyen probiyotik stratejilerini güncel literatür eşliğinde değerlendirmelidir.",
-      "limitations": "Çalışma veri havuzundan ziyade veritabanı tutarlılığı ve bibliyometrik haritalandırma odaklıdır.",
-      "tags": [
-        "MASLD",
-        "Probiyotikler",
-        "Bağırsak Mikrobiyotası",
-        "Bibliyometrik Analiz"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "",
-      "flashcard_a": "",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.0",
       "is_ai_summarized": true
     }
   ]
