@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-29T13:29:13.930902+00:00",
+    "updated_at": "2026-12-29T21:50:16.636674+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
@@ -1374,6 +1374,48 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1111/ggi.70957",
+      "source": "PubMed",
+      "title": "Nutritional Impairment and Frailty as Independent and Co-Occurring Prognostic Factors for Adverse Clinical Outcomes in Older Adults: A Systematic Review and Narrative Synthesis",
+      "title_tr": "Yaşlı Yetişkinlerde Olumsuz Klinik Sonuçlar İçin Bağımsız ve Birlikte Görülen Prognostik Faktörler Olarak Beslenme Bozukluğu ve Frajilite",
+      "journal": "Geriatrics & gerontology international",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251760/",
+      "doi": "10.1111/ggi.70957",
+      "pmid": "43251760",
+      "pmcid": "",
+      "authors": [
+        "Liu Y",
+        "Liu K",
+        "He F"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "60 yaş ve üzeri yaşlı yetişkinler (toplum, medikal yatan hasta ve cerrahi popülasyonlar)",
+      "intervention": "Beslenme bozukluğu ve frajilite durumlarının değerlendirilmesi",
+      "key_finding": "Beslenme bozukluğu ve frajilite, yaşlı yetişkinlerde tüm nedenlere bağlı ölüm, ameliyat sonrası komplikasyonlar, hastaneye yeniden yatış ve fonksiyonel kayıp risklerini bağımsız ve ortak olarak artırmaktadır.",
+      "clinical_takeaway": "Yaşlı danışmanlıklarında beslenme yetersizliği taraması, frajilite (güçsüzlük) riskini öngörmede kritik öneme sahiptir.",
+      "limitations": "Çalışmalar arası yüksek heterojenlik nedeniyle meta-analiz yapılamamıştır.",
+      "tags": [
+        "Yaşlı Beslenmesi",
+        "Frajilite",
+        "Malnütrisyon"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Yaşlı bireylerde beslenme bozukluğu hangi riskleri artırır?",
+      "flashcard_a": "Tüm nedenlere bağlı ölüm, hastaneye yeniden yatış, ameliyat sonrası komplikasyonlar ve fonksiyonel kayıp riskini artırır.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1097/gme.0000000000002808",
       "source": "Europe PMC",
       "title": "Low-fat dietary pattern and dementia mortality: a secondary analysis of the Women's Health Initiative dietary modification randomized clinical trial with long-term follow-up",
@@ -1629,6 +1671,91 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1177/21532176261519044",
+      "source": "PubMed",
+      "title": "Family Navigation to Reduce Attrition in Pediatric Obesity Management: Results from a Feasibility Randomized Controlled Trial",
+      "title_tr": "Pediatrik Obezite Yönetiminde Bırakma Oranlarını Azaltmak İçin Aile Navigasyonu: Fizibilite Randomize Kontrollü Çalışma Sonuçları",
+      "journal": "Childhood obesity (Print)",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251496/",
+      "doi": "10.1177/21532176261519044",
+      "pmid": "43251496",
+      "pmcid": "",
+      "authors": [
+        "Hamzavizarghani N",
+        "Ho J",
+        "Zenlea IS",
+        "O'Neill MG",
+        "Alberga AS"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Vücut kitle indeksi ≥97. persentil olan 6-17 yaş aralığındaki çocuklar ve bakıcıları",
+      "intervention": "12 ay süreli Aile Navigasyonu (FN) + Standart Bakım (UC) veya yalnızca Standart Bakım",
+      "key_finding": "Pediatrik obezite yönetiminde programdan kopuşları (attrition) azaltmak amacıyla yürütülen çalışmada fizibilite ve ön veriler toplanmıştır.",
+      "clinical_takeaway": "Çocuk ve adölesan obezite takibinde, ailelerin tedaviye uyumunu artırmak için yönlendirici ve destekleyici stratejiler (aile navigasyonu) program başarısı için kritik öneme sahiptir.",
+      "limitations": "Özette fonlama veya kısıtlılık detay verilmemiştir.",
+      "tags": [
+        "Çocuk Obezitesi",
+        "Tedaviye Uyum",
+        "Pediatrik Beslenme"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Çocuk ve adölesan obezite takibinde en büyük zorluklardan biri nedir?",
+      "flashcard_a": "Program bırakma oranlarının (attrition) yüksek olmasıdır; aile odaklı navigasyon stratejileri uyumu artırabilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jad.2026.122916",
+      "source": "PubMed",
+      "title": "Enhancing antidepressant efficacy: A systematic review and meta-analysis of probiotics as adjunctive therapy for depressive symptoms",
+      "title_tr": "Antidepresan Etkinliğini Artırma: Depresif Semptomlar İçin Destek Tedavi Olarak Probiyotiklerin Sistematik Derlemesi ve Meta-Analizi",
+      "journal": "Journal of affective disorders",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250914/",
+      "doi": "10.1016/j.jad.2026.122916",
+      "pmid": "43250914",
+      "pmcid": "",
+      "authors": [
+        "Siripaopradit Y",
+        "Thanakitcharu J",
+        "Tang EEX",
+        "Prasartpornsirichoke J",
+        "Kalayasiri R"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "Antidepresan tedavisi alan depresif semptomlu yetişkinler",
+      "intervention": "Antidepresan tedaviye ek olarak probiyotik takviyesi (bağırsak-beyin ekseni)",
+      "key_finding": "Destek tedavi olarak verilen probiyotiklerin depresif semptomlar ve bağırsak mikrobiyota kompozisyonu üzerindeki etkileri incelenmiştir (özette spesifik p değeri yer almamaktadır).",
+      "clinical_takeaway": "Depresyon veya anksiyete tanısıyla psikiyatrik tedavi alan danışanlarda, medikal tedaviye ek olarak probiyotik takviyesi bağırsak-beyin ekseni üzerinden destekleyici olarak değerlendirilebilir.",
+      "limitations": "Özette kısıtlılık belirtilmemiştir.",
+      "tags": [
+        "Probiyotik",
+        "Bağırsak-Beyin Ekseni",
+        "Depresyon"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Antidepresan kullanan bireylerde probiyotik desteği neyi hedefler?",
+      "flashcard_a": "Bağırsak-beyin ekseni üzerinden depresif semptomların hafifletilmesine ve mikrobiyota kompozisyonunun iyileştirilmesine destek olur.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1017/s0007114526109714",
       "source": "Europe PMC",
       "title": "The Effect of Flavonoids on Factors Affecting Blood Rheology: A Systematic Review",
@@ -1669,6 +1796,93 @@
       "flashcard_a": "Kan akımı ve kan reolojisi belirteçleri (eritrosit deformabilitesi ve dolaşım fonksiyonları) üzerindeki olumlu etkileriyle destekler.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1123/ijspp.2026-0384",
+      "source": "PubMed",
+      "title": "Short-Term Creatine Supplementation and Durability After a Simulated Race in Trained Cyclists: A Field-Based Cross-Over Randomized Controlled Trial",
+      "title_tr": "Eğitimli Bisikletçilerde Simüle Yarış Sonrası Kısa Süreli Kreatin Takviyesi ve Dayanıklılık: Sahat Tabanlı Çapraz Randomize Kontrollü Çalışma",
+      "journal": "International journal of sports physiology and performance",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250672/",
+      "doi": "10.1123/ijspp.2026-0384",
+      "pmid": "43250672",
+      "pmcid": "",
+      "authors": [
+        "Sánchez-Redondo IR",
+        "de Pablos R",
+        "Alejo LB",
+        "Revuelta C",
+        "Barranco-Gil D"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "18 iyi eğitimli Genç bisikletçi (yaş: 16 ± 1 yıl, tepe oksijen tüketimi: 65.4 ± 4.2 mL/kg/dk)",
+      "intervention": "6 gün boyunca günlük 20 g kreatin takviyesi veya plasebo (en az 2 hafta arınma süresi ile)",
+      "key_finding": "Kısa süreli yüksek doz kreatin takviyesinin simüle edilmiş dayanıklılık yarışı sonrasındaki performans üzerindeki etkileri değerlendirilmiştir (p değeri özette belirtilmemiştir).",
+      "clinical_takeaway": "Dayanıklılık sporcularında kısa süreli yüksek doz kreatin protokolleri ergogenik destek olarak planlanabilir ancak bireysel gastrointestinal tolerans gözetilmelidir.",
+      "limitations": "Özette kısıtlılık belirtilmemiştir.",
+      "tags": [
+        "Kreatin",
+        "Sporcu Beslenmesi",
+        "Dayanıklılık"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Dayanıklılık sporcularında kısa süreli kreatin yükleme dozu nedir?",
+      "flashcard_a": "Çalışmada 6 gün boyunca günlük 20 g olarak uygulanmıştır.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1002/hsr2.73719",
+      "source": "Europe PMC",
+      "title": "The Impact of Co-Administering Antiretroviral Therapy and Antidiabetic Medication on Glucose Homeostasis and the Risk for Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD): A Systematic Review and Meta-Analysis Protocol",
+      "title_tr": "Antiretroviral Tedavi ve Antidiyabetik İlaçların Glukoz Homeostazı ve MASLD Riski Üzerine Etkisi: Sistematik Derleme ve Meta-Analiz Protokolü",
+      "journal": "Health science reports",
+      "published_date": "2026-12-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249803/",
+      "doi": "10.1002/hsr2.73719",
+      "pmid": "43249803",
+      "pmcid": "PMC13915894",
+      "authors": [
+        "Anormah RB",
+        "Mzimela NC",
+        "Osabutey EK",
+        "Gamede MW",
+        "Sibiya N"
+      ],
+      "publication_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "HIV ile Yaşayan Bireyler (PLWH) ve Tip 2 Diyabet hastaları",
+      "intervention": "Antiretroviral tedavi (ART) ile antidiyabetik ilaçların birlikte uygulanması",
+      "key_finding": "Çalışma bir derleme protokolü olup, ART kullanımının insülin direnci, dislipidemi ve hepatik steatoz riskini artırabileceğini, antidiyabetiklerin ise bu durumları hafifletebileceği veya kötüleştirebileceğini değerlendirmek üzere planlanmıştır.",
+      "clinical_takeaway": "Poliklinik danışanlarınızda HIV ve ART öyküsü varsa, insülin direnci ve karaciğer yağlanması (MASLD) riski açısından glukoz metabolizması yakından takip edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "HIV",
+        "Tip 2 Diyabet",
+        "MASLD",
+        "İnsülin Direnci"
+      ],
+      "client_relevance_score": 4,
+      "flashcard_q": "HIV tedavisinde kullanılan antiretroviral ilaçlar (ART) hangi metabolik riskleri tetikleyebilir?",
+      "flashcard_a": "ART, insülin direnci, dislipidemi ve karaciğer yağlanması (MASLD) riskini artırabilir.",
+      "audio_url": "",
+      "importance_score": 4,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -11407,7 +11621,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Hashimoto hastalarında D vitamini takviyesi tiroid antikorlarını düşürmede etkili midir?",
       "flashcard_a": "Evet, meta-analiz sonuçlarına göre D vitamini takviyesi TPOAb ve TgAb düzeylerini anlamlı ölçüde azaltmaktadır.",
-      "audio_url": "",
+      "audio_url": "./assets/audio/study_5c01e7d7bb0f.mp3",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -12204,6 +12418,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.7759/cureus.120247",
+      "source": "PubMed",
+      "title": "The Association Between Dietary Factors and Acne Vulgaris: A Systematic Review",
+      "title_tr": "Diyet Faktörleri ile Akne Vulgaris Arasındaki İlişki: Sistematik Derleme",
+      "journal": "Cureus",
+      "published_date": "2026-11-25",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248473/",
+      "doi": "10.7759/cureus.120247",
+      "pmid": "43248473",
+      "pmcid": "PMC13913654",
+      "authors": [
+        "Kelman A",
+        "Pham D",
+        "Batra R",
+        "Syed Z",
+        "Persaud NA"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Akne vulgaris tanısı olan bireyler (15 çalışma, n=30'dan başlayan örneklemler)",
+      "intervention": "Diyet kalıpları, süt ürünleri tüketimi, glisemik faktörler, probiyotikler ve diyet takviyeleri",
+      "key_finding": "Yüksek glisemik yük içeren diyetler ve süt ürünleri tüketiminin akne vulgaris patogenezi ile ilişkili olduğu, probiyotik ve takviyelerin ise bazı olumlu etkiler sunabileceği bildirilmiştir.",
+      "clinical_takeaway": "Akne şikayeti olan danışanlarınızda yüksek glisemik indeksli gıdaların ve süt ürünlerinin sınırlandırılması klinik iyileşmeye katkı sağlayabilir.",
+      "limitations": "Çalışma tasarımları, popülasyonlar ve müdahaleler arasında heterojenlik mevcuttur.",
+      "tags": [
+        "Akne Vulgaris",
+        "Glisemik İndeks",
+        "Süt Ürünleri",
+        "Cilt Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Akne vulgaris tedavisinde hangi diyet bileşenlerinin sınırlandırılması önerilir?",
+      "flashcard_a": "Yüksek glisemik indeksli gıdalar ve süt ürünleri akne gelişimini tetikleyebileceğinden sınırlandırılmalıdır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.7759/cureus.120225",
       "source": "PubMed",
       "title": "Efficacy of Vitamin D Supplementation in Chronic Obstructive Pulmonary Disease: A Systematic Review",
@@ -12811,273 +13069,6 @@
       "flashcard_a": "Omega-3 ve diğer çoklu doymamış yağ asitleri (PUFA).",
       "audio_url": "",
       "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/09513590.2026.2751783",
-      "source": "PubMed",
-      "title": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology",
-      "title_tr": "Menopoz Semptomlarının Hormonal Olmayan Yönetimi: Avrupa Jinekoloji Derneği Bildirisi",
-      "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
-      "published_date": "2026-11-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43049482/",
-      "doi": "10.1080/09513590.2026.2751783",
-      "pmid": "43049482",
-      "pmcid": "",
-      "authors": [
-        "Castelo-Branco C",
-        "Kiesel L",
-        "Yoldemir T",
-        "Chabbert-Buffet N",
-        "Jakab A"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Review",
-        "Practice Guideline"
-      ],
-      "evidence_score": 6.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Klinik Kılavuz",
-      "population": "Menopoz semptomları (vazomotor belirtiler, uyku bozuklukları, ruh hali değişiklikleri) yaşayan kadınlar",
-      "intervention": "Hormon replasman tedavisine kontrendikasyonu olan veya hormonal olmayan seçenekleri tercih eden kadınlar için kanıta dayalı non-hormonal müdahaleler ve yaşam tarzı/beslenme önerile",
-      "key_finding": "Uzman paneli, menopoz semptomlarının yaşam kalitesini ciddi şekilde etkilediğini belirterek hormonal olmayan kanıta dayalı yönetim stratejilerini derlemiştir.",
-      "clinical_takeaway": "Menopoz dönemindeki danışanlarda vazomotor semptomlar ve yaşam kalitesi için tıbbi beslenme tedavisi ve non-hormonal yaşam tarzı modifikasyonları önceliklendirilmelidir.",
-      "limitations": "",
-      "tags": [
-        "Menopoz",
-        "Kadın Sağlığı",
-        "Vazomotor Semptomlar",
-        "Klinik Kılavuz"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "Hormon tedavisi kontrendike olan menopozdaki kadınlarda semptom yönetimi için ne tür yaklaşımlar önerilir?",
-      "flashcard_a": "Kanıta dayalı non-hormonal girişimler, yaşam tarzı ve beslenme düzenlemeleri önerilir.",
-      "audio_url": "./assets/audio/study_aa1e782223e4.mp3",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/09513590.2026.2762404",
-      "source": "Europe PMC",
-      "title": "A body shape index and body roundness index in women with and without the polyendocrine metabolic ovarian syndrome: a systematic review and meta-analysis",
-      "title_tr": "Polikistik Over Sendromunda Vücut Şekil İndeksi (ABSI) ve Vücut Yuvarlaklık İndeksi (BRI): Sistematik Derleme ve Meta-Analiz",
-      "journal": "Gynecological endocrinology : the official journal of the International Society of Gynecological Endocrinology",
-      "published_date": "2026-11-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053467/",
-      "doi": "10.1080/09513590.2026.2762404",
-      "pmid": "43053467",
-      "pmcid": "",
-      "authors": [
-        "Pérez-López FR",
-        "Fernández-Alonso AM",
-        "Hernández-Bustamante EA",
-        "Vergara-Peña JM",
-        "Ulloque-Badaracco JR"
-      ],
-      "publication_types": [
-        "Meta-Analysis",
-        "Systematic Review",
-        "Review",
-        "Journal Article"
-      ],
-      "evidence_score": 6.3,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Meta-Analiz",
-      "population": "Polikistik over sendromu (PKOS/PMOS) olan ve olmayan kadınlar (ABSI için 8 çalışma, 3193 katılımcı)",
-      "intervention": "Antropometrik indekslerin (ABSI, BRI, BMI) PKOS hastaları ile sağlıklı kontroller arasında karşılaştırılması",
-      "key_finding": "PKOS grubu ile ABSI arasında anlamlı ilişki saptanmış (SMD = 0.45, %95 GA = 0.07, 0.83; I² = %90.5), ayrıca BMI ortalaması PKOS hastalarında anlamlı şekilde yüksek bulunmuştur (MD = 3.76, %95 GA = 1.61, 5.91 kg/m²).",
-      "clinical_takeaway": "PKOS danışanlarında sadece kilo (BMI) takibi yeterli olmayabilir; vücut yağ dağılımını gösteren BRI ve ABSI gibi alternatif antropometrik ölçümler metabolik riskin belirlenmesinde klinikte yol göstericidir.",
-      "limitations": "",
-      "tags": [
-        "PKOS",
-        "Antropometri",
-        "Vücut Kompozisyonu",
-        "İnsülin Direnci"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "PKOS danışanlarında metabolik riski değerlendirirken standart BMI dışında hangi vücut indeksleri dikkate alınmalıdır?",
-      "flashcard_a": "Vücut yağ dağılımını daha hassas yansıtan Vücut Yuvarlaklık İndeksi (BRI) ve Vücut Şekil İndeksi (ABSI) gibi antropometrik ölçümler klinik takipte kullanılmalıdır.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.clnu.2026.106850",
-      "source": "PubMed",
-      "title": "Comparative analysis of fish oil (FO)-derived omega-3 fatty acid enriched parenteral nutrition versus standard non-FO-enriched parenteral nutrition in hospitalized patients: a systematic review and meta-analysis",
-      "title_tr": "Hastanede Yatan Hastalarda Balık Yağı Kaynaklı Omega-3 Yağ Asidi Zenginleştirilmiş Parenteral Beslenmenin Standart Olmayan Rejimlerle Karşılaştırılması",
-      "journal": "Clinical nutrition (Edinburgh, Scotland)",
-      "published_date": "2026-11-18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118642/",
-      "doi": "10.1016/j.clnu.2026.106850",
-      "pmid": "43118642",
-      "pmcid": "",
-      "authors": [
-        "Singer P",
-        "Krenberger S",
-        "Jost J",
-        "Walzer S",
-        "Calder PC"
-      ],
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_score": 6.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Parenteral beslenme alan hastanede yatan yetişkin hastalar",
-      "intervention": "Balık yağı (FO) içeren intravenöz lipid emülsiyonları (ILE) ile standart rejimlerin karşılaştırılması",
-      "key_finding": "Balık yağı içeren parenteral lipid emülsiyonlarının hastane ve yoğun bakım kalış süresi ile mortalite üzerindeki klinik etkinlik ve güvenliği değerlendirilmiştir.",
-      "clinical_takeaway": "Klinik diyetisyenler enteral ve parenteral formülasyonlardaki lipid kaynaklarının immünonütrisyon etkilerini hastane yatış süreçlerinde dikkate almalıdır.",
-      "limitations": "Çalışmalarda Cochrane risk-of-bias aracı kullanılmıştır.",
-      "tags": [
-        "Omega-3",
-        "Balık Yağı",
-        "Parenteral Beslenme",
-        "Klinik Beslenme"
-      ],
-      "client_relevance_score": 5,
-      "flashcard_q": "Parenteral beslenmede balık yağı (omega-3) kullanımı klinik olarak neyi amaçlar?",
-      "flashcard_a": "İmünomodülasyon sağlamak ve hastanede yatan kritik hastalarda inflamatuar yanıtı modüle etmek amacıyla kullanılır.",
-      "audio_url": "",
-      "importance_score": 5,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fendo.2026.1982147",
-      "source": "PubMed",
-      "title": "Gut microbiome alterations and depression in patients with diabetes mellitus: a systematic review and narrative synthesis of the gut-metabolic-brain axis",
-      "title_tr": "Diyabet Hastalarında Bağırsak Mikrobiyomu Değişiklikleri ve Depresyon: Bağırsak-Metabolik-Beyin Ekseninin Sistematik Derlemesi",
-      "journal": "Frontiers in endocrinology",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43115131/",
-      "doi": "10.3389/fendo.2026.1982147",
-      "pmid": "43115131",
-      "pmcid": "PMC13816803",
-      "authors": [
-        "Albasheer O",
-        "Ahmed AE",
-        "Awaf AA",
-        "Hamdi A",
-        "Alharbi AA"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.1,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Diyabet mellitus tanısı ve depresif semptomları olan bireyler",
-      "intervention": "Bağırsak mikrobiyomu değişikliklerinin bağırsak-metabolik-beyin ekseni çerçevesinde incelenmesi",
-      "key_finding": "Diyabet ve depresyon birlikteliğinde bağırsak mikrobiyota değişikliklerinin inflamatuar ve nöroendokrin yaklar üzerinden köprü görevi görebileceği, ancak insan çalışmalarındaki kanıtların sınırlı olduğu vurgulanmıştır.",
-      "clinical_takeaway": "Diyabetik hastalarda depresif semptomların yönetiminde bağırsak mikrobiyotasını hedefleyen tıbbi beslenme tedavileri ve probiyotik yaklaşımları umut vadetmektedir ancak daha fazla klinik çalışmaya ihtiyaç vardır.",
-      "limitations": "Popülasyondaki doğrudan insan kanıtlarının sınırlı olduğu belirtilmiştir.",
-      "tags": [
-        "Bağırsak Mikrobiyotası",
-        "Tip 2 Diyabet",
-        "Depresyon",
-        "Bağırsak-Beyin Ekseni"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "",
-      "flashcard_a": "",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.0",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18223802",
-      "source": "PubMed",
-      "title": "Seed Oils, Dietary Linoleic Acid, and Omega-6 Biomarkers in Adult Health: An Umbrella Review of Systematic Reviews and Meta-Analyses",
-      "title_tr": "Yetişkin Sağlığında Tohum Yağları, Diyet Linoleik Asit ve Omega-6 Biyobelirteçleri: Sistematik Derleme ve Meta-Analizlerin Şemsiye Derlemesi",
-      "journal": "Nutrients",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092919/",
-      "doi": "10.3390/nu18223802",
-      "pmid": "43092919",
-      "pmcid": "",
-      "authors": [
-        "Clemente-Suárez VJ",
-        "Yáñez-Sepúlveda R",
-        "López-Gil JF",
-        "Martín-Rodríguez A",
-        "Villanueva-Tobaldo CV"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "evidence_score": 9.1,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Şemsiye Derleme",
-      "population": "Yetişkin popülasyon (gebe ve pediatrik gruplar hariç)",
-      "intervention": "Tohum yağları, diyet linoleik asit (LA) ve omega-6 çoklu doymamış yağ asitlerinin (n-6 PUFA) inflamasyon ve kronik hastalıklarla ilişkisinin incelenmesi",
-      "key_finding": "Linoleik asit ve omega-6 yağ asitlerinin inflamasyon ve kronik hastalık riski üzerindeki etkilerine dair mevcut sistematik derlemelerin kanıt kalitesi şemsiye derleme metodolojisiyle taranmıştır.",
-      "clinical_takeaway": "Danışanlara bitkisel sıvı yağlar ve omega-6 kaynakları anlatılırken, güncel kanıtlar bu yağların kronik hastalıklar ve inflamasyonla ilişkisinde aşırı kısıtlayıcı yaklaşılmaması gerektiğini göstermektedir.",
-      "limitations": "",
-      "tags": [
-        "Omega-6",
-        "Yağ Asitleri",
-        "İnflamasyon",
-        "Kardiyometabolik Sağlık"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Omega-6 yağ asitleri ve tohum yağları kronik inflamasyonu tetikler mi?",
-      "flashcard_a": "Güncel şemsiye derleme verileri, diyetle alınan linoleik asit ve omega-6'nın kronik hastalıklar ve inflamasyonla ilişki iddialarının temkinli ele alınması gerektiğini ve genellenmemesini ortaya koymaktadır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18223810",
-      "source": "PubMed",
-      "title": "Long-Term Effects on Growth and Hormonal Outcomes of Feeding Low-Protein Infant Formula Enriched with α-Lactalbumin or Reduced in Casein Glycomacropeptide During Early Infancy: A Follow-Up Study",
-      "title_tr": "Erken Bebeklik Döneminde Düşük Proteinli ve Alfa-Laktalbumin ile Zenginleştirilmiş veya Kazein Glikomakropeptidi Azaltılmış Mama ile Beslenmenin Büyüme ve Hormonal Sonuçlar Üzerindeki Uzun Dönem Etkileri",
-      "journal": "Nutrients",
-      "published_date": "2026-11-16",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092927/",
-      "doi": "10.3390/nu18223810",
-      "pmid": "43092927",
-      "pmcid": "",
-      "authors": [
-        "Kordi E",
-        "Hernell O",
-        "Lönnerdal B",
-        "He X",
-        "Tinghäll Nilsson U"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "2-6 aylık arası formül mama ile beslenen 245 bebek ve anne sütü alan 83 bebek (ALFoNS çalışması takip verisi)",
-      "intervention": "Standart formül (2.2 g protein/100 kcal) ile modifiye düşük proteinli formüllerin (1.75-1.76 g protein/100 kcal) erken çocukluk dönemi büyüme ve metabolik etkilerinin karşılaştırıl",
-      "key_finding": "Erken dönemde yüksek protein alımının insülin ve IGF-1 yollarıyla obezite riskini artırabileceği bilinmekte olup, düşük proteinli modifiye mamaların büyüme üzerine etkileri takip edilmiştir.",
-      "clinical_takeaway": "Bebek beslenmesinde erken dönem protein yükünün sınırlandırılması, ilerleyen yaşlardaki insülin direnci ve obezite riskini azaltmada kritik bir beslenme stratejisidir.",
-      "limitations": "",
-      "tags": [
-        "Bebek Beslenmesi",
-        "Protein",
-        "Obezite",
-        "İnsülin Direnci"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Bebeklik döneminde yüksek proteinli formül mama kullanımı ileride hangi riski artırabilir?",
-      "flashcard_a": "İnsülin ve IGF-1 yollarını tetikleyerek hızlı kilo alımına ve ilerleyen yaşlarda obezite riskinin artmasına zemin hazırlayabilir.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
