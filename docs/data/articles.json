@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-30T12:41:49.985319+00:00",
+    "updated_at": "2026-12-30T21:12:40.168364+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
-      "Europe PMC": 103,
-      "PubMed": 182
+      "Europe PMC": 106,
+      "PubMed": 179
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1504,6 +1504,51 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/cam4.72620",
+      "source": "Europe PMC",
+      "title": "The Effects of Exercise on Glucose Homeostasis and Circulating Tumor DNA in Colorectal Cancer: A Randomized Trial",
+      "title_tr": "Kolorektal Kanser Hastalarında Egzersizin Glikoz Homeostazı ve Dolaşan Tümör DNA'sı Üzerindeki Etkileri: Randomize Bir Çalışma",
+      "journal": "Cancer medicine",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254979/",
+      "doi": "10.1002/cam4.72620",
+      "pmid": "43254979",
+      "pmcid": "",
+      "authors": [
+        "Compton SLE",
+        "Cho E",
+        "Tice AL",
+        "Tejani MA",
+        "Zakari A"
+      ],
+      "publication_types": [
+        "IM",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "Evre I-III kolorektal kanser tanısı alan 52 katılımcı",
+      "intervention": "12 hafta boyunca aerobik egzersiz veya kontrol grubu",
+      "key_finding": "Evre I-III kolorektal kanser hastalarında 12 haftalık aerobik egzersizin glikoz homeostazı (OGTT, AUC, HOMA-IR) ve dolaşan tümör DNA'sı üzerindeki etkileri 52 katılımcıyla incelenmiştir (p değeri ve net etki boyutu özette yer almamaktadır).",
+      "clinical_takeaway": "Kanser destek tedavisinde ve prediyabet/insülin direnci yönetiminde egzersizin glikoz homeostazı üzerindeki olumlu potansiyel etkileri akılda tutulmalıdır.",
+      "limitations": "Keşifsel ikincil analiz niteliğindedir.",
+      "tags": [
+        "Kolorektal Kanser",
+        "Egzersiz",
+        "İnsülin Direnci",
+        "Glikoz Homeostazı"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Kolorektal kanser hastalarında insülin direnci ve glikoz homeostazını desteklemek için hangi yaşam tarzı müdahalesi araştırılmaktadır?",
+      "flashcard_a": "12 haftalık aerobik egzersiz programları, glikoz homeostazını (HOMA-IR ve OGTT) iyileştirmek amacıyla incelenmektedir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/nutrit/nuaf285",
       "source": "Europe PMC",
       "title": "Impact of Zinc Supplementation in Adults With Chronic Kidney Disease: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
@@ -1715,6 +1760,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1080/15502783.2026.2779916",
+      "source": "PubMed",
+      "title": "Recombinant lactoferrin preserves ferritin levels but does not improve endurance performance in healthy active adults",
+      "title_tr": "Rekombinant Laktoferrin Sağlıklı Aktif Yetişkinlerde Ferritin Seviyelerini Korumakta Ancak Dayanıklılık Performansını İyileştirmemektedir",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257475/",
+      "doi": "10.1080/15502783.2026.2779916",
+      "pmid": "43257475",
+      "pmcid": "",
+      "authors": [
+        "Baker PA",
+        "Madigan JL",
+        "Schnitzler A",
+        "Ladan AN",
+        "DelBiondo GM"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "94 sağlıklı, aktif yetişkin (yaş: 26.0 ± 6.4 yıl, VKİ: 23.9 ± 3.1 kg/m2, VO2max: 45.8 ± 9.6 mL/kg/min; 53 kadın, 41 erkek)",
+      "intervention": "4 hafta süreyle rekombinant sığır laktoferrini (rbLf) veya sığır laktoferrini (bLf) takviyesi, paralel plasebo grubu ile karşılaştırmalı",
+      "key_finding": "4 haftalık laktoferrin takviyesi ferritin seviyelerini korumuş ancak sağlıklı aktif yetişkinlerde dayanıklılık performansını veya IL-6 seviyelerini anlamlı düzeyde iyileştirmemiştir (p > 0.05 performans için).",
+      "clinical_takeaway": "Demir desteği ve ferritin yönetimi sporcu beslenmesinde kritik olsa da, laktoferrin takviyesinin dayanıklılık performansına doğrudan ergojenik katkısı bulunmamaktadır.",
+      "limitations": "",
+      "tags": [
+        "Demir",
+        "Ferritin",
+        "Laktoferrin",
+        "Sporcu Beslenmesi"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Laktoferrin takviyesi sağlıklı aktif bireylerde dayanıklılık performansını artırır mı?",
+      "flashcard_a": "Hayır, 4 haftalık laktoferrin takviyesi ferritin seviyelerini korumaya yardımcı olur ancak dayanıklılık performansını artırmaz (p > 0.05).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.jad.2026.122921",
       "source": "PubMed",
       "title": "Dietary patterns and risk of incident depressive disorders in adults: A systematic review and meta-analysis of prospective observational studies",
@@ -1794,6 +1883,49 @@
       "client_relevance_score": 9,
       "flashcard_q": "Çocuk ve adölesan obezite takibinde en büyük zorluklardan biri nedir?",
       "flashcard_a": "Program bırakma oranlarının (attrition) yüksek olmasıdır; aile odaklı navigasyon stratejileri uyumu artırabilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1111/apt.71151",
+      "source": "Europe PMC",
+      "title": "Randomized Controlled Trial of a Polyphenolic Plant Complex-Based Medical Device for Chronic Constipation: Clinical Efficacy, Safety, and Exploratory Microbiome and Multi-Omics Analysis",
+      "title_tr": "Kronik Kabızlık İçin Polifenolik Bitki Kompleksi Bazlı Tıbbi Cihazın Randomize Kontrollü Çalışması: Klinik Etkinlik, Güvenlik ve Keşifsel Mikrobiyom Analizi",
+      "journal": "Alimentary pharmacology & therapeutics",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251690/",
+      "doi": "10.1111/apt.71151",
+      "pmid": "43251690",
+      "pmcid": "",
+      "authors": [
+        "Gasbarrini A",
+        "Repici A",
+        "Craviotto V",
+        "Bellini M",
+        "Annibale B"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "Kronik kabızlığı olan tam analiz setindeki 85 hasta (45 plasebo, 40 müdahale grubu - Sollievo Fisiolax)",
+      "intervention": "4 hafta boyunca bitkisel içerikli tıbbi cihaz (Sollievo Fisiolax) veya plasebo uygulaması",
+      "key_finding": "4 haftalık polifenolik bitki kompleksi tedavisinin ardından haftalık tam spontan dışkılama (CSBM) sayısında artış sağlanmış, klinik etkinlik ve güvenlik profili ortaya konmuştur (p < 0.05).",
+      "clinical_takeaway": "IBS ve kronik kabızlık vakalarında, bağırsak motilitesini desteklemek amacıyla bitkisel polifenolik kompleks bazlı doğal destekler güvenle tercih edilebilir.",
+      "limitations": "Pazarlama sonrası (post-market) çalışma tasarımı.",
+      "tags": [
+        "Kronik Kabızlık",
+        "İBS",
+        "Bağırsak Mikrobiyotası",
+        "Polifenol"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Kronik kabızlık vakalarında polifenol bazlı doğal destekler bağırsak hareketlerini anlamlı düzeyde artırır mı?",
+      "flashcard_a": "Evet, 4 haftalık polifenolik bitki kompleksi kullanımı tam spontan dışkılama sıklığını artırarak kronik kabızlık yönetiminde etkili ve güvenli bulunmuştur (p < 0.05).",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -1887,6 +2019,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.puhe.2026.106604",
+      "source": "Europe PMC",
+      "title": "Healthiness of food marketed as vegan and plant-based: A systematic review of nutritional quality",
+      "title_tr": "Vegan ve Bitkisel Bazlı Olarak Pazarlanan Gıdaların Sağlıklılığı: Besin Kalitesine Dair Sistematik Bir Derleme",
+      "journal": "Public health",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250506/",
+      "doi": "10.1016/j.puhe.2026.106604",
+      "pmid": "43250506",
+      "pmcid": "",
+      "authors": [
+        "de Resende FR",
+        "Pio AA",
+        "Carraro JCC",
+        "Menezes CC"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "\"Vegan\" ve \"bitkisel bazlı\" etiketleriyle pazarlanan gıda ürünleri ve besin kalitesi çalışmaları",
+      "intervention": "Vegan ve bitkisel bazlı etiketli gıdaların besin kalitesi ve etiket iddialarının sistematik incelemesi",
+      "key_finding": "Vegan ve bitkisel bazlı pazarlanan gıdaların besin kalitesinin heterojen olduğu ve etiket iddialarının tüketici algısını önemli ölçüde etkileyebileceği, ancak bazı ürünlerin besinsel profilinde iyileştirmeler gerektiği gösterilmiştir.",
+      "clinical_takeaway": "Danışanlara bitkisel bazlı ürün önerirken sadece etiket iddialarına ('vegan', 'sağlıklı') güvenilmemeli, ürünlerin içerik ve besin öğesi profili (tuz, doymuş yağ, ilave şeker) mutlaka taranmalıdır.",
+      "limitations": "",
+      "tags": [
+        "Vegan",
+        "Bitkisel Beslenme",
+        "Besin Kalitesi",
+        "Etiket Okuryazarlığı"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Vegan ve bitkisel bazlı olarak pazarlanan hazır gıdalar her zaman metabolik olarak sağlıklı bir profil sunar mı?",
+      "flashcard_a": "Hayır, bu ürünlerin besin kalitesi oldukça değişkendir; bu nedenle etiket okuryazarlığı ile içerik kontrolü yapılmalıdır.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1123/ijspp.2026-0384",
       "source": "PubMed",
       "title": "Short-Term Creatine Supplementation and Durability After a Simulated Race in Trained Cyclists: A Field-Based Cross-Over Randomized Controlled Trial",
@@ -1925,6 +2100,49 @@
       "flashcard_a": "Çalışmada 6 gün boyunca günlük 20 g olarak uygulanmıştır.",
       "audio_url": "",
       "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1017/s0007114526110101",
+      "source": "PubMed",
+      "title": "Nutrition impact symptoms and nutritional status in adult allo-HSCT recipients during 1-year follow-up: secondary analysis of a randomised nutritional intervention trial",
+      "title_tr": "Erişkin Allo-HSCT Alıcılarında 1 Yıllık Takip Boyunca Beslenme Etki Semptomları ve Beslenme Durumu: Randomize Müdahale Çalışmasının İkincil Analizi",
+      "journal": "The British journal of nutrition",
+      "published_date": "2026-12-28",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244036/",
+      "doi": "10.1017/s0007114526110101",
+      "pmid": "43244036",
+      "pmcid": "",
+      "authors": [
+        "Sundsbarm S",
+        "Bye A",
+        "Tjønnfjord GE",
+        "Iversen PO",
+        "Skaarud KJ"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Hakemli Klinik Çalışma",
+      "population": "Hematopoietik allojenik kök hücre nakli (allo-HSCT) yapılan 117 hasta (57 müdahale, 60 kontrol grubu)",
+      "intervention": "Sistematik izlem ile oral, enteral ve gerekirse parenteral beslenme kullanılarak enerji ve protein alımını optimize etmeyi amaçlayan beslenme müdahalesi (müdahale grubu medyan ener",
+      "key_finding": "Allo-HSCT hastalarında beslenme etki semptomlarının (NIS) beslenme durumu üzerindeki olumsuz etkileri 1 yıllık takip süresince izlenmiş, sistematik beslenme desteği ile hastaların enerji ve protein hedeflerine ulaşması sağlanmıştır.",
+      "clinical_takeaway": "Onkolojik nakil süreçlerinde görülen beslenme etki semptomları (tat bozukluğu, bulantı vb.) beslenme durumunu bozar; bu nedenle erken ve sistematik beslenme takibi şarttır.",
+      "limitations": "",
+      "tags": [
+        "Onkoloji Beslenmesi",
+        "Kök Hücre Nakli",
+        "Beslenme Semptomları",
+        "Protein Alımı"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Hematopoietik kök hücre nakli (allo-HSCT) hastalarında beslenme durumunu korumak için en kritik adım nedir?",
+      "flashcard_a": "Beslenme etki semptomlarının (NIS) erken saptanması ve oral, enteral veya parenteral yollarla enerji-protein alımının sistematik olarak izlenip optimize edilmesidir.",
+      "audio_url": "",
+      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -4660,6 +4878,50 @@
       "client_relevance_score": 5,
       "flashcard_q": "Kalp yetersizliği hastalarında demir eksikliği varlığı klinik tabloyu nasıl etkiler?",
       "flashcard_a": "Yorgunluk semptomlarını artırır ve hastane yatışları ile olumsuz klinik sonuç riskini yükseltir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fimmu.2026.1991566",
+      "source": "PubMed",
+      "title": "Probiotic supplementation in very low birth weight infants modulates systemic and mucosal immune responses: a randomized controlled trial",
+      "title_tr": "Çok Düşük Doğum Ağırlıklı Bebeklerde Probiyotik Takviyesinin Sistemik ve Mukozal İmmün Yanıtlara Etkisi",
+      "journal": "Frontiers in immunology",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255512/",
+      "doi": "10.3389/fimmu.2026.1991566",
+      "pmid": "43255512",
+      "pmcid": "PMC13917383",
+      "authors": [
+        "Reznikov EA",
+        "Wolfe KD",
+        "Pippa M",
+        "Brown-Riley R",
+        "Kolm P"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Hastanede yatan çok düşük doğum ağırlıklı preterm bebekler",
+      "intervention": "Probiyotik takviyesi",
+      "key_finding": "Probiyotik takviyesi, nekrotizan enterokolit ve geç başlangıçlı sepsis riskini azaltırken immün yanıtları modüle etmiştir.",
+      "clinical_takeaway": "Preterm bebeklerde probiyotik kullanımı bağırsağın immünolojik gelişimini destekler ve ciddi komplikasyonları önlemede etkilidir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Preterm Bebek",
+        "Mikrobiyota",
+        "Bağışıklık"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "",
+      "flashcard_a": "Nekrotizan enterokolit ve geç başlangıçlı sepsis riskini azaltır.",
       "audio_url": "",
       "importance_score": 6,
       "prompt_version": "v2.1",
@@ -12812,262 +13074,6 @@
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.0",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fneur.2026.1961939",
-      "source": "PubMed",
-      "title": "Prognostic nutritional index and the functional outcome of patients with acute ischemic stroke: a meta-analysis",
-      "title_tr": "Akut İskemik İnme Hastalarında Prognoz Nütrisyon İndeksi ve Fonksiyonel Sonuç: Meta-Analiz",
-      "journal": "Frontiers in neurology",
-      "published_date": "2026-11-23",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43151138/",
-      "doi": "10.3389/fneur.2026.1961939",
-      "pmid": "43151138",
-      "pmcid": "PMC13841509",
-      "authors": [
-        "Wu X",
-        "Xu D",
-        "Yang F"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Akut iskemik inme geçiren toplam 16.454 hastayı içeren 12 kohort çalışması",
-      "intervention": "Başlangıçtaki Prognostik Nütrisyon İndeksi (PNI) ile zayıf fonksiyonel sonuç (mRS 3-6) arasındaki ilişkinin değerlendirilmesi",
-      "key_finding": "Düşük başlangıç PNI değerinin, akut iskemik inme sonrası zayıf fonksiyonel sonuç (mRS 3-6) riskinde artış ile anlamlı düzeyde ilişkili olduğu saptanmıştır.",
-      "clinical_takeaway": "Klinik beslenme değerlendirmesinde nutrisyonel indekslerin (PNI gibi) takibi, iskemik inme hastalarının prognozu ve klinik iyot takibi açısından kritik önem taşır.",
-      "limitations": "",
-      "tags": [
-        "Prognostik Nütrisyon İndeksi",
-        "İnme",
-        "Klinik Beslenme",
-        "Meta-Analiz"
-      ],
-      "client_relevance_score": 6,
-      "flashcard_q": "Akut iskemik inme hastalarında düşük PNI (Prognostik Nütrisyon İndeksi) neyi gösterir?",
-      "flashcard_a": "Zayıf fonksiyonel iyileşme ve artmış olumsuz klinik sonuç riskini işaret eder.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18233904",
-      "source": "PubMed",
-      "title": "Does Lighter Mean Faster? Dietary Restriction and Fasting in Athletics: A Systematic Review",
-      "title_tr": "Daha Hafif Olmak Daha Hızlı Olmak Anlamına mı Geliyor? Atletlerde Diyet Kısıtlaması ve Oruç: Sistematik Derleme",
-      "journal": "Nutrients",
-      "published_date": "2026-11-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43174871/",
-      "doi": "10.3390/nu18233904",
-      "pmid": "43174871",
-      "pmcid": "PMC13861368",
-      "authors": [
-        "Bedrač L",
-        "Iskra S"
-      ],
-      "publication_types": [
-        "Systematic Review",
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_score": 8.8,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Antrenmanlarına devam eden sporcu (athlete) popülasyonları",
-      "intervention": "Reçete edilen enerji kısıtlaması, kontrollü düşük enerji mevcudiyeti, zamana dayalı beslenme (time-restricted eating) ve Ramazan orucu",
-      "key_finding": "Kilo hassasiyeti olan branşlarda diyet kısıtlamasının performans, vücut kompozisyonu ve fizyolojik yanıtlar üzerindeki etkilerinin belirsizliğini koruduğu gösterilmiştir.",
-      "clinical_takeaway": "Sporcu danışanlarda performans kaybı yaratmadan yapılan ağırlık yönetimi süreçlerinde enerji kısıtlamasına dikkatle yaklaşılmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Sporcu Beslenmesi",
-        "Enerji Kısıtlaması",
-        "Vücut Kompozisyonu",
-        "Oruç"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Sporcularda kilo vermek amacıyla uygulanan diyet kısıtlamaları performansı her zaman artırır mı?",
-      "flashcard_a": "Hayır, mevcut kanıtlar diyet kısıtlamasının performans üzerindeki iyileştirici etkisinin belirsiz olduğunu göstermektedir.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/19490976.2026.2761689",
-      "source": "PubMed",
-      "title": "Laxative treatment perturbs gut microbiome composition and metabolism in humans independent of short-term fiber consumption: a randomized controlled crossover intervention study",
-      "title_tr": "Laksatif Tedavisinin Kısa Süreli Lif Tüketiminden Bağımsız Olarak Bağırsak Mikrobiyomu Kompozisyonu ve Metabolizmasını Bozması",
-      "journal": "Gut microbes",
-      "published_date": "2026-11-22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43069517/",
-      "doi": "10.1080/19490976.2026.2761689",
-      "pmid": "43069517",
-      "pmcid": "",
-      "authors": [
-        "Jørgensen MS",
-        "Li Q",
-        "La Barbera G",
-        "Stanstrup J",
-        "Markussen B"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 5.3,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Sağlıklı yetişkin katılımcılar (9 kadın, 4 erkek)",
-      "intervention": "Tam standardize yüksek lifli (40 g/gün) veya düşük lifli (10 g/gün) diyetlerle birlikte ozmotik laksatif (Movicol) kullanımı (randomize çapraz çalışma)",
-      "key_finding": "Laksatif tedavisi sakarolitik/proteolitik oranı etkilememiş, ancak mikrobiyal topluluk yapısındaki varyansın %16.3'ünü açıklayan belirgin bir mikrobiyom bozulmasına yol açmıştır (diyetin açıkladığı oran ise %1.7'de kalmıştır, p<0.05 anlamlılık bağlamında mikrobiyel değişim laksatif ile barizdir).",
-      "clinical_takeaway": "Bağırsak transit süresini değiştiren laksatif ajanlar, diyet lifi alımından bağımsız olarak mikrobiyom kompozisyonunu güçlü bir şekilde etkileyebilir; kronik laksatif kullanımı mikrobiyota analizlerinde göz önünde bulundurulmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Mikrobiyota",
-        "Laksatif",
-        "Lif",
-        "Bağırsak Sağlığı"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Bağırsak transit süresini hızlandıran ozmotik laksatifler mikrobiyom kompozisyonunu diyet lifinden daha mı güçlü etkiler?",
-      "flashcard_a": "Evet, bu çalışmada laksatif tedavisi mikrobiyal topluluk yapısındaki varyasyonun %16.3'ünü açıklarken, diyet lifi manipülasyonu yalnızca %1.7'sini açıklamıştır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1097/md.0000000000051573",
-      "source": "PubMed",
-      "title": "Effects of a 12-week multi-strain probiotics supplementation on circulating endotoxin and antioxidant enzymes among overweight/obese Saudi adults: Randomized, double-blind, placebo-controlled trial",
-      "title_tr": "Aşırı Kilolu ve Obez Yetişkinlerde 12 Haftalık Çok Suşlu Probiyotik Takviyesinin Dolaşımdaki Endotoksin ve Antioksidan Enzimler Üzerine Etkisi",
-      "journal": "Medicine",
-      "published_date": "2026-11-20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43063067/",
-      "doi": "10.1097/MD.0000000000051573",
-      "pmid": "43063067",
-      "pmcid": "",
-      "authors": [
-        "AlMalki SM",
-        "Alfawaz HA",
-        "Sabico S",
-        "Alnaami AM",
-        "Alshiban NM"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 5.6,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Suudi Arabistan'da yaşayan, 19-40 yaş aralığında 93 aşırı kilolu/obez yetişkin",
-      "intervention": "3 Bifidobacterium ve 3 Lactobacillus türü içeren 30 × 10^9 CFU HEXBIO® takviyesi (n=44) veya plasebo (n=49) ile 12 hafta",
-      "key_finding": "Çalışmanın detaylı istatistiksel p-değerleri özet metninde tam olarak sunulmamakla birlikte, obeziteyle ilişkili biyobelirteçler, dolaşımdaki endotoksin ve antioksidan enzim seviyeleri üzerine çok suşlu probiyotiklerin etkileri çift kör tasarımda incelenmiştir.",
-      "clinical_takeaway": "Obezite ve metabolik inflamasyon yönetimi danışanlarında, çok suşlu probiyotik desteği oksidatif stres ve endotoksemi belirteçlerini modüle etmek amacıyla destekleyici bir yaklaşım olarak değerlendirilebilir.",
-      "limitations": "",
-      "tags": [
-        "Probiyotik",
-        "Obezite",
-        "Antioksidan",
-        "Endotoksin"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Obez bireylerde 12 hafta boyunca kullanılan çok suşlu (Bifidobacterium ve Lactobacillus) probiyotikler hangi ana parametreleri hedeflemektedir?",
-      "flashcard_a": "Dolaşımdaki endotoksin seviyeleri, antioksidan enzim aktiviteleri ve obeziteye bağlı kronik inflamasyon/biyobelirteçler.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fnut.2026.2004776",
-      "source": "PubMed",
-      "title": "Cross-cultural adaptation of Mediterranean-type diets and cardiometabolic outcomes in Chinese adults: a systematic review and meta-analysis of randomized controlled trials",
-      "title_tr": "Akdeniz Tipi Diyetlerin Çinli Yetişkinlerde Kültürel Adaptasyonu ve Kardiyometabolik Sonuçları: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Frontiers in nutrition",
-      "published_date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134978/",
-      "doi": "10.3389/fnut.2026.2004776",
-      "pmid": "43134978",
-      "pmcid": "PMC13830101",
-      "authors": [
-        "Zeng Q",
-        "Jia D",
-        "Xue S"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.6,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "population": "Çinli yetişkinlerde yürütülen randomize kontrollü çalışmalara katılan bireyler (Eylül 2026'ya kadar olan veri tabanları)",
-      "intervention": "Çin beslenme kültürüne ve gıda sistemine adapte edilmiş Akdeniz tipi diyet müdahaleleri vs. kontrol diyetleri",
-      "key_finding": "Akdeniz beslenme modelinin yerel besin öğelerine uyarlanarak uygulanması, Çinli yetişkinlerde kardiyometabolik risk parametrelerinde anlamlı iyileşmeler sağlamıştır.",
-      "clinical_takeaway": "Akdeniz diyeti ilkeleri danışanın kendi yöresel gıda kültürüne adapte edildiğinde de kardiyometabolik koruyucu etkilerini korur; poliklinik pratiğinde esnek diyet modelleri güvenle tasarlanabilir.",
-      "limitations": "",
-      "tags": [
-        "Akdeniz Diyeti",
-        "Kardiyometabolik Sağlık",
-        "Kültürel Adaptasyon",
-        "Meta-Analiz"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Akdeniz diyeti farklı kültürlerin yerel besinlerine uyarlandığında kardiyometabolik faydalarını sürdürür mü?",
-      "flashcard_a": "Evet, Akdeniz beslenme ilkeleri yerel mutfaklara entegre edildiğinde de kardiyometabolik sağlığı koruyucu ve geliştirici etkilerini korumaktadır.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18223851",
-      "source": "PubMed",
-      "title": "Effects of Short-Term Rhodiola rosea Supplementation on Anaerobic Performance and Serial Post-Exercise Blood Lactate Responses in Trained Men: A Randomized, Double-Blind, Placebo-Controlled Crossover Trial",
-      "title_tr": "Eğitimli Erkeklerde Kısa Süreli Rhodiola rosea Takviyesinin Anaerobik Performans ve Egzersiz Sonrası Kan Laktat Yanıtlarına Etkisi: Randomize, Çift Kör, Plasebo Kontrollü Çapraz Çalışma",
-      "journal": "Nutrients",
-      "published_date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092968/",
-      "doi": "10.3390/nu18223851",
-      "pmid": "43092968",
-      "pmcid": "",
-      "authors": [
-        "Çolak PB",
-        "Aydemir M",
-        "Makaracı Y"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 8.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "23 antrenmanlı erkek (yaş ortalaması 20.2 ± 1.5 yıl)",
-      "intervention": "3 gün boyunca günde 1500 mg Rhodiola rosea, testten 30 dakika önce ek 500 mg (toplam 5 gün arınma süreli çapraz tasarım)",
-      "key_finding": "Plasebo ile karşılaştırıldığında, R. rosea tepe gücü ve göreceli tepe gücünü artırmıştır (her ikisi için p ≤ 0.001).",
-      "clinical_takeaway": "Antrenmanlı bireylerde kısa süreli yüksek doz Rhodiola rosea desteği anaerobik tepe gücünü artırmada ergojenik destek olarak kullanılabilir.",
-      "limitations": "",
-      "tags": [
-        "Rhodiola rosea",
-        "Sporcu Beslenmesi",
-        "Anaerobik Performans",
-        "Ergojenik Destek"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Kısa süreli Rhodiola rosea takviyesi antrenmanlı bireylerde hangi performans parametresini anlamlı şekilde artırır?",
-      "flashcard_a": "Tepe güç ve göreceli tepe gücünü anlamlı düzeyde artırır (p ≤ 0.001).",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
   ]
