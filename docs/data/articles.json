@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-29T21:50:16.636674+00:00",
+    "updated_at": "2026-12-30T12:41:49.985319+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
@@ -1152,6 +1152,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1002/ejsc.70305",
+      "source": "PubMed",
+      "title": "Impact of Probiotic Supplementation on Gut Microbiota, Physical Fitness and Upper Respiratory Tract Infections in Competitive Swimmers: A Randomized Trial",
+      "title_tr": "Yarışmacı Yüzücülerde Probiyotik Takviyesinin Bağırsak Mikrobiyotası, Fiziksel Performans ve Üst Solunum Yolu Enfeksiyonları Üzerine Etkisi",
+      "journal": "European journal of sport science",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255247/",
+      "doi": "10.1002/ejsc.70305",
+      "pmid": "43255247",
+      "pmcid": "",
+      "authors": [
+        "Šimiaková M",
+        "Hric I",
+        "Putala M",
+        "Nechálová L",
+        "Grznár Ľ"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "15-20 yaş aralığında 38 rekabetçi yüzücü",
+      "intervention": "8 hafta boyunca Lacticaseibacillus casei takviyesi veya plasebo",
+      "key_finding": "8 haftalık probiyotik takviyesi yüzücülerde bağırsak mikrobiyota kompozisyonunu ve üst solunum yolu enfeksiyonu (URTI) semptomlarını desteklemiştir (p-değeri özette belirtilmemiştir).",
+      "clinical_takeaway": "Yoğun antrenman yapan sporcularda bağışıklık direncini artırmak ve bağırsak sağlığını korumak için tek suş probiyotik takviyeleri protokollere eklenebilir.",
+      "limitations": "",
+      "tags": [
+        "Probiyotik",
+        "Sporcu Beslenmesi",
+        "Bağırsak Mikrobiyotası",
+        "Üst Solunum Yolu Enfeksiyonu"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Yoğun antrenman yapan sporcularda üst solunum yolu enfeksiyonu riskini azaltmak için hangi takviye değerlendirilebilir?",
+      "flashcard_a": "Lacticaseibacillus casei gibi probiyotik takviyeleri bağırsak mikrobiyotasını ve bağışıklık direncini desteklemede etkilidir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/nutrit/nuaf288",
       "source": "Europe PMC",
       "title": "Baby-Led Weaning vs Traditional Spoon-Feeding: A Systematic Review of Infant Growth, Choking Risk, and Iron Status Among Infants Aged 6-12 Months",
@@ -1666,6 +1710,49 @@
       "flashcard_q": "GDM (Gestasyonel Diyabet) hastalarında probiyotik takviyesi glisemik belirteçleri nasıl etkiler?",
       "flashcard_a": "Açlık kan glikozunu (p = 0.002), açlık insülinini ve HOMA-IR skorunu istatistiksel olarak anlamlı düzeyde düşürür.",
       "audio_url": "./assets/audio/study_075d2f94d845.mp3",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.jad.2026.122921",
+      "source": "PubMed",
+      "title": "Dietary patterns and risk of incident depressive disorders in adults: A systematic review and meta-analysis of prospective observational studies",
+      "title_tr": "Yetişkinlerde Diyet Modelleri ve Depresyon Riski: Prospektif Gözlemsel Çalışmaların Sistematik Derleme ve Meta-Analizi",
+      "journal": "Journal of affective disorders",
+      "published_date": "2026-12-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254170/",
+      "doi": "10.1016/j.jad.2026.122921",
+      "pmid": "43254170",
+      "pmcid": "",
+      "authors": [
+        "Tavakoly R",
+        "Künzl C",
+        "Moosburner A",
+        "Anheyer D",
+        "Cramer H"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Depresyon öyküsü olmayan yetişkin bireyler (prospektif kohortlar)",
+      "intervention": "A-priori diyet modelleri (pro-enflamatuar vb. diyetler) ile depresyon gelişimi arasındaki ilişki",
+      "key_finding": "Pro-enflamatuar diyet modeline yüksek düzeyde uyum, insidan depresyon riskinde artış ile anlamlı şekilde ilişkili bulunmuştur (p<0.05).",
+      "clinical_takeaway": "Danışan görüşmelerinde mental sağlığı korumak adına anti-enflamatuar özellik taşıyan diyet modelleri teşvik edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Deprizon",
+        "Anti-enflamatuar Diyet",
+        "Meta-Analiz",
+        "Mental Sağlık"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Pro-enflamatuar diyetler depresyon riskini nasıl etkiler?",
+      "flashcard_a": "Pro-enflamatuar diyetlere yüksek uyum, yetişkinlerde yeni gelişen depresyon (insidan depresyon) riskini artırmaktadır.",
+      "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -4443,6 +4530,96 @@
       "flashcard_a": "Glisemik kontrol ve lipid profili üzerinde belirgin düzenleyici etkilere sahiptir.",
       "audio_url": "",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fpubh.2026.2008284",
+      "source": "PubMed",
+      "title": "Nutrition- and lifestyle-based weight management in older adults with overweight or obesity: a systematic review with exploratory synthesis of body composition and physical function outcomes from randomized trials",
+      "title_tr": "Yaşlı Yetişkinlerde Aşırı Kilolu veya Obezite İçin Beslenme ve Yaşam Tarzı Tabanlı Kilo Yönetimi",
+      "journal": "Frontiers in public health",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255763/",
+      "doi": "10.3389/fpubh.2026.2008284",
+      "pmid": "43255763",
+      "pmcid": "PMC13917661",
+      "authors": [
+        "Fu C",
+        "Wang H",
+        "He Y"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Aşırı kilolu veya obez yaşlı yetişkinler",
+      "intervention": "Beslenme ve yaşam tarzı tabanlı kilo yönetimi müdahaleleri",
+      "key_finding": "Yaşlılarda kilo yönetimi yalnızca ağırlık kaybı odaklı olmayıp yağ dokusu, yağsız doku kütlesi ve fiziksel fonksiyonların korunmasını da kapsamalıdır (keşifsel sentez).",
+      "clinical_takeaway": "Yaşlı danışanlarda obezite tedavisinde kas kaybını (sarkopeni) önlemek için yeterli protein ve direnç temelli yaşam tarzı yaklaşımları ihmal edilmemelidir.",
+      "limitations": "Planlanan ağ meta-analizi doğrudan ikili karşılaştırmalara dönüştürülmüştür; analizler keşifseldir.",
+      "tags": [
+        "Yaşlı Beslenmesi",
+        "Obezite",
+        "Sarkopeni",
+        "Yaşam Tarzı Yönetimi"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Yaşlı yetişkinlerde obezite yönetiminde en kritik odak noktası nedir?",
+      "flashcard_a": "Yalnızca toplam kilo kaybı değil; yağsız doku kütlesinin (kas) ve fiziksel fonksiyonların korunması önceliklendirilmelidir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fendo.2026.2017233",
+      "source": "PubMed",
+      "title": "Efficacy, safety, and immunogenicity of semaglutide tablets in Indian adults with type 2 diabetes mellitus: a randomized, double-blind, active-controlled, phase 3 non-inferiority study",
+      "title_tr": "Tip 2 Diyabetli Hint Yetişkinlerde Oral Semaglutid Tabletlerin Etkililik, Güvenlilik ve İmmünojenisitesi: Randomize, Çift Kör, Aktif Kontrollü, Faz 3 Eşdeğerlik Çalışması",
+      "journal": "Frontiers in endocrinology",
+      "published_date": "2026-12-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255552/",
+      "doi": "10.3389/fendo.2026.2017233",
+      "pmid": "43255552",
+      "pmcid": "PMC13917434",
+      "authors": [
+        "Unnikrishnan AG",
+        "Giri R",
+        "Neelaveni K",
+        "Dasari MD",
+        "Mandal B"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Clinical Trial, Phase III",
+        "Equivalence Trial",
+        "Clinical Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Diyet ve egzersizle birlikte metformin kullanmasına rağmen glisemik kontrolü sağlanamamış 314 tip 2 diyabetli yetişkin hasta",
+      "intervention": "Test veya Karşılaştırıcı oral semaglutid tabletler, 24 hafta boyunca",
+      "key_finding": "Çalışma, oral semaglutid tabletlerin tip 2 diyabet hastalarında glisemik kontrol ve kilo yönetimi üzerindeki etkililik ve güvenliliğini 24 haftalık takip süresiyle değerlendirmiştir.",
+      "clinical_takeaway": "GLP-1 reseptör agonistlerinin oral formu, tip 2 diyabet ve obezite yönetiminde diyetisyenlerin danışan planlamasında dikkate alacağı önemli bir farmakolojik destek seçeneğidir.",
+      "limitations": "",
+      "tags": [
+        "Tip 2 Diyabet",
+        "Semaglutid",
+        "GLP-1",
+        "Obezite"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Oral semaglutid (GLP-1 RA) kullanımı tip 2 diyabetli danışanlarda hangi yaşam tarzı tedavisine ek olarak değerlendirilmiştir?",
+      "flashcard_a": "Diyet ve egzersizle birlikte metformin tedavisine yanıt alınamamış bireylerde değerlendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -12890,185 +13067,6 @@
       "flashcard_a": "Tepe güç ve göreceli tepe gücünü anlamlı düzeyde artırır (p ≤ 0.001).",
       "audio_url": "",
       "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2026.2751378",
-      "source": "PubMed",
-      "title": "Effects of dietary nitrate supplementation in team sport athletes: a systematic review and meta-analysis",
-      "title_tr": "Takım Sporu Sporcularında Diyetle Nitrat Takviyesinin Etkileri: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43059093/",
-      "doi": "10.1080/15502783.2026.2751378",
-      "pmid": "43059093",
-      "pmcid": "",
-      "authors": [
-        "Szymocha M",
-        "Nowaczyk PM",
-        "Adamczewski J",
-        "Durkalec-Michalski K"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review",
-        "review-article"
-      ],
-      "evidence_score": 6.6,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Meta-Analiz",
-      "population": "Erkek ve kadın takım sporu sporcuları",
-      "intervention": "Akut (tek doz) veya kronik (≥2 gün, son doz egzersizden 2-3 saat önce) diyetle inorganik nitrat (örn. pancar suyu) takviyesi",
-      "key_finding": "Diyetle nitrat (pancar suyu) takviyesi nitrik oksit bulunabilirliğini artırarak egzersizin oksijen maliyetini düşürebilmekte, kas oksijenasyonunu iyileştirebilmekte ve yorgunluğu geciktirebilmektedir.",
-      "clinical_takeaway": "Takım sporu yapan sporcuların performansını artırmak ve yorgunluğu geciktirmek için müsabaka öncesi pancar suyu ile nitrat desteği protokolleri uygulanabilir.",
-      "limitations": "PROSPERO kaydı mevcuttur (CRD42022358739).",
-      "tags": [
-        "Nitrat",
-        "Pancar Suyu",
-        "Sporcu Beslenmesi",
-        "Dayanıklılık"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Takım sporu sporcularında diyetle nitrat (pancar suyu) takviyesi temel olarak hangi mekanizma ile performansı destekler?",
-      "flashcard_a": "Nitrik oksit kullanılabilirliğini artırarak egzersizin oksijen maliyetini düşürür ve yorgunluğu geciktirir.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2026.2727204",
-      "source": "PubMed",
-      "title": "Effects of caffeine ingestion on endurance performance in acute hypoxic conditions: a systematic review and meta-analysis",
-      "title_tr": "Akut Hipoksik Koşullarda Dayanıklılık Performansına Kafein Alımının Etkileri: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43055249/",
-      "doi": "10.1080/15502783.2026.2727204",
-      "pmid": "43055249",
-      "pmcid": "",
-      "authors": [
-        "Peng Y",
-        "Ding L",
-        "Chen B",
-        "Xu K",
-        "Ma Y"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Meta-Analiz",
-      "population": "Hipoksik koşullarda egzersiz yapan dayanıklılık sporcuları",
-      "intervention": "Plasebo kontrollü, randomize çapraz çalışmalarla değerlendirilen kafein alımının dayanıklılık performansı ve fizyolojik/metabolik yanıtlara etkisi",
-      "key_finding": "Kafein, normoksik koşullarda olduğu gibi hipoksik koşullarda da dayanıklılık performansını (zamana karşı ve tükenme süresi testleri) ergogenic olarak destekleme potansiyeli taşımaktadır.",
-      "clinical_takeaway": "Rakım antrenmanları veya yüksek irtifa müsabakalarında dayanıklılık sporcularına kafein desteği planlanabilir.",
-      "limitations": "Cochrane Önyargı Riski Aracı kullanılmıştır.",
-      "tags": [
-        "Kafein",
-        "Hipoksi",
-        "Dayanıklılık",
-        "Sporcu Beslenmesi"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Kafein takviyesi yüksek irtifa veya hipoksik koşullarda dayanıklılık performansını nasıl etkiler?",
-      "flashcard_a": "Ergogenik potansiyel göstererek dayanıklılık performansını ve tükenme sürelerini olumlu yönde destekler.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18223853",
-      "source": "PubMed",
-      "title": "Effects of Polyphenol Supplementation Combined with Exercise Training Beyond Exercise Alone on Body Composition, Physical Performance, and Inflammatory Biomarkers in Older Adults: A Systematic Review and Meta-Analysis",
-      "title_tr": "Yaşlı Yetişkinlerde Polifenol Takviyesinin Egzersiz Antrenmanına Ek Olarak Vücut Kompozisyonu, Fiziksel Performans ve İnflamatuar Biyobelirteçlere Etkisi",
-      "journal": "Nutrients",
-      "published_date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43092970/",
-      "doi": "10.3390/nu18223853",
-      "pmid": "43092970",
-      "pmcid": "",
-      "authors": [
-        "Li J",
-        "Xiao Y",
-        "Luo P",
-        "Zheng W"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "evidence_score": 9.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "60 yaş ve üzeri yaşlı yetişkinler",
-      "intervention": "Polifenol takviyesinin egzersiz antrenmanı ile kombinasyonu ve plasebo + egzersiz kontrol grubu ile kıyaslanması",
-      "key_finding": "PROSPERO'ya prospektif olarak kaydedilen bu sistematik derleme ve meta-analiz, yaşlı bireylerde egzersize eklenen polifenol desteğinin vücut kompozisyonu, fiziksel performans ve inflamatuar belirteçler üzerindeki ek faydalarını randomize kontrollü çalışmalar üzerinden değerlendirmiştir.",
-      "clinical_takeaway": "Sağlıklı yaşlanma ve sarkopeni önlenmesinde egzersiz temelli projelere polifenol açısından zengin beslenme modelleri veya destekleri entegre etmek inflamatuar süreçleri yönetmede sinerjik etki sunabilir.",
-      "limitations": "PROSPERO kaydı mevcuttur; spesifik fonlama ve kısıtlılıklar dahil edilen bireysel çalışmaların metinlerinde detaylandırılmıştır.",
-      "tags": [
-        "Polifenol",
-        "Yaşlılık",
-        "Egzersiz",
-        "Vücut Kompozisyonu"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Yaşlı yetişkinlerde egzersiz programına polifenol takviyesi eklemenin temel hedefi nedir?",
-      "flashcard_a": "Yaşa bağlı kas fonksiyonu ve vücut kompozisyonu kayıplarını azaltmak, fiziksel bağımsızlığı korumak ve inflamatuar biyobelirteçleri iyileştirmektir.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/medicina62112276",
-      "source": "PubMed",
-      "title": "Omega-3 and Polyunsaturated Fatty Acid Interventions for Dry Eye Disease: An Umbrella Review of Clinical Efficacy, Evidence Quality and Overlap",
-      "title_tr": "Kuru Göz Hastalığında Omega-3 ve Çoklu Doymamış Yağ Asidi Girişimleri: Klinik Etkinlik, Kanıt Kalitesi ve Örtüşme Üzerine Bir Şemsiye Derleme",
-      "journal": "Medicina (Kaunas, Lithuania)",
-      "published_date": "2026-11-19",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43091673/",
-      "doi": "10.3390/medicina62112276",
-      "pmid": "43091673",
-      "pmcid": "",
-      "authors": [
-        "Joshi D",
-        "Merchant N"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Şemsiye Derleme",
-      "population": "Kuru göz hastalığı (DED) olan bireyler",
-      "intervention": "Omega-3 ve diğer çoklu doymamış yağ asidi (PUFA) takviyesi müdahalelerinin klinik etkinliklerinin incelenmesi",
-      "key_finding": "Yapılan taramalarda 920 kayıttan 12 derleme dahil edilmiş olup, omega-3 ve PUFA müdahalelerinin kuru göz hastalığı semptomları üzerindeki faydaları çeşitli derlemelerde rapor edilmiştir.",
-      "clinical_takeaway": "Göz sağlığını ve enflamatuar süreçleri desteklemek amacıyla diyet tedavisine Omega-3 takviyesi entegre edilebilir.",
-      "limitations": "Açık Bilim Çerçevesi'nde (OSF) retrospektif olarak kaydedilmiştir.",
-      "tags": [
-        "Omega-3",
-        "PUFA",
-        "Kuru Göz",
-        "Anti-enflamatuar"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Kuru göz hastalığı semptomlarının yönetiminde hangi yağ asidi grubu destek olarak incelenmektedir?",
-      "flashcard_a": "Omega-3 ve diğer çoklu doymamış yağ asitleri (PUFA).",
-      "audio_url": "",
-      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
