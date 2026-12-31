@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-31T12:59:52.027405+00:00",
+    "updated_at": "2026-12-31T21:19:52.351835+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
-      "Europe PMC": 108,
-      "PubMed": 177
+      "Europe PMC": 107,
+      "PubMed": 178
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1714,6 +1714,48 @@
       "client_relevance_score": 6,
       "flashcard_q": "Klinefelter sendromunda görülen metabolik bozukluklar beslenme planını nasıl etkiler?",
       "flashcard_a": "İnsülin direnci ve dislipidemi riski nedeniyle bu bireylerde kardiyometabolik risk faktörlerine odaklanan beslenme planları önemlidir.",
+      "audio_url": "",
+      "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1111/sms.70423",
+      "source": "PubMed",
+      "title": "Effect of Acute Inhaled and Oral Doses of Asthma-Related Corticosteroid Therapy on Initial 40 km Cycling Time Trial, and Recovery for a Subsequent 10 km Time Trial",
+      "title_tr": "Astım Tedavisinde Kullanılan Kortikosteroidlerin Akut Dozlarının Bisiklet Zaman Denemesi ve Toparlanma Üzerine Etkisi",
+      "journal": "Scandinavian journal of medicine & science in sports",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259232/",
+      "doi": "10.1111/sms.70423",
+      "pmid": "43259232",
+      "pmcid": "",
+      "authors": [
+        "Gowers W",
+        "Loosemore M",
+        "Hopker J",
+        "Dickinson J"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "evidence_score": 5.3,
+      "category": "Sporcu Beslenmesi & Takviye",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Astımı veya egzersize bağlı bronkospazmı olmayan 9 sağlıklı, antrene erkek bisikletçi",
+      "intervention": "Prednizolon (0.5 mg/kg, oral), beklametazon dipropionat (1600 µg, inhale), oral plasebo, inhale plasebo veya kontrol koşullarında 40 km'lik bisiklet zaman denemesi",
+      "key_finding": "Akut kortikosteroid uygulamalarının bisiklet zaman denemesi performansında anlamlı bir ergogenik etki yaratmadığı gözlenmiştir.",
+      "clinical_takeaway": "Sporcu danışanlarınızda solunum yolu ilaçlarının performans artırıcı takviyeler gibi doğrudan ergogenik etki bekletilmemesi gerekir.",
+      "limitations": "",
+      "tags": [
+        "Sporcu Beslenmesi",
+        "Ergogenik Etki",
+        "Kortikosteroid"
+      ],
+      "client_relevance_score": 7,
+      "flashcard_q": "Astım ilaçları veya kortikosteroidler sporcularda doğrudan performans artırıcı (ergogenik) etki sağlar mı?",
+      "flashcard_a": "Hayır, akut dozlarda yapılan çalışmalar bu ilaçların doğrudan bir performans artışı sağlamadığını göstermektedir.",
       "audio_url": "",
       "importance_score": 5,
       "prompt_version": "v2.1",
@@ -3887,6 +3929,49 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.dialog.2026.100384",
+      "source": "PubMed",
+      "title": "Preconception health as a life-course public health concern: a systematic review of social determinants, health inequities and reported intergenerational outcomes",
+      "title_tr": "Yaşam Boyu Halk Sağlığı Sorunu Olarak Gebelik Öncesi Sağlık: Sistematik Derleme",
+      "journal": "Dialogues in health",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261440/",
+      "doi": "10.1016/j.dialog.2026.100384",
+      "pmid": "43261440",
+      "pmcid": "PMC13926321",
+      "authors": [
+        "Al-Harbi F",
+        "Al-Qahtani R",
+        "Al-Mutairi A",
+        "Carter DM",
+        "Alsubaie ASR"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.1,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Gebelik planlayan kadın ve erkekler (üreme çağındaki bireyler)",
+      "intervention": "Gebelik öncesi beslenme, obezite, kronik hastalık yönetimi ve yaşam tarzı müdahaleleri",
+      "key_finding": "Kötü beslenme, obezite ve kronik hastalık risklerinin yıllar içinde biriktiği ve gelecek nesil sağlık sonuçlarını doğrudan etkilediği gösterilmiştir.",
+      "clinical_takeaway": "Gebelik planlayan danışanlarınızda sadece gebelik sürecine değil, en az 3-6 ay öncesindeki beslenme durumuna ve kilo yönetimine odaklanmalısınız.",
+      "limitations": "",
+      "tags": [
+        "Gebelik Öncesi Beslenme",
+        "Kadın Sağlığı",
+        "Obezite"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Gebelik öncesi beslenme danışmanlığı en az ne kadar süre önceden başlatılmalıdır?",
+      "flashcard_a": "Risklerin ve beslenme yetersizliklerinin giderilmesi için gebelikten en az 3 ay (WHO önerilerine göre 2 yıla varan süreçler) öncesinden planlanmalıdır.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1371/journal.pmed.1005314",
       "source": "PubMed",
       "title": "The effects of physical activity calorie equivalent labelling on hot beverage vending machine transactions in consumers: A stepped-wedge cluster randomised trial",
@@ -4621,6 +4706,49 @@
       "flashcard_a": "Kilo kaybıyla birlikte enerji harcaması azalır; bu düşüşü en aza indirmek için direnç egzersizleri ve yeterli protein alımı diyete eklenmelidir.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1995760",
+      "source": "PubMed",
+      "title": "Global prevalence and temporal trends of malnutrition among hospitalized older adults: a systematic review and meta-analysis",
+      "title_tr": "Hastanede Yatan Yaşlı Erwachsenlerde Malnütrisyonun Küresel Prevalansı ve Zamansal Eğilimleri",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-12-16",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259918/",
+      "doi": "10.3389/fnut.2026.1995760",
+      "pmid": "43259918",
+      "pmcid": "PMC13919850",
+      "authors": [
+        "Liu C",
+        "Su J",
+        "Zhang Y",
+        "Fang W",
+        "Wang X"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Hastanede yatan yaşlı yetişkinler (geriatrik popülasyon)",
+      "intervention": "Hastanede yatan yaşlılarda malnütrisyon prevalansının tespiti",
+      "key_finding": "Malnütrisyonun hastanede yatan yaşlı yetişkinler arasında yaygın bir geriatrik sendrom olduğu ve olumsuz sağlık sonuçlarıyla ilişkili olduğu tespit edilmiştir.",
+      "clinical_takeaway": "Yaşlı danışanlarınızın klinik değerlendirmelerinde malnütrisyon tarama testlerini (MUST, MNA vb.) rutin olarak uygulamalısınız.",
+      "limitations": "",
+      "tags": [
+        "Yaşlı Beslenmesi",
+        "Malnütrisyon",
+        "Geriatrik Beslenme"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Hastaneye yatan yaşlı bireylerde beslenme yetersizliği riski neden yüksek bulunmuştur?",
+      "flashcard_a": "Çünkü malnütrisyon, olumsuz sağlık sonuçlarıyla doğrudan ilişkili yaygın bir geriatrik sendromdur.",
+      "audio_url": "",
+      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -12942,138 +13070,6 @@
       "flashcard_a": "Polifenol takviyeleri ve anti-enflamatuar besin bileşenleri, metabolik sendrom bileşenlerinin iyileştirilmesinde umut vadeden adjuvan yaklaşımlardır.",
       "audio_url": "",
       "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.7759/cureus.120247",
-      "source": "PubMed",
-      "title": "The Association Between Dietary Factors and Acne Vulgaris: A Systematic Review",
-      "title_tr": "Diyet Faktörleri ile Akne Vulgaris Arasındaki İlişki: Sistematik Derleme",
-      "journal": "Cureus",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43248473/",
-      "doi": "10.7759/cureus.120247",
-      "pmid": "43248473",
-      "pmcid": "PMC13913654",
-      "authors": [
-        "Kelman A",
-        "Pham D",
-        "Batra R",
-        "Syed Z",
-        "Persaud NA"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Akne vulgaris tanısı olan bireyler (15 çalışma, n=30'dan başlayan örneklemler)",
-      "intervention": "Diyet kalıpları, süt ürünleri tüketimi, glisemik faktörler, probiyotikler ve diyet takviyeleri",
-      "key_finding": "Yüksek glisemik yük içeren diyetler ve süt ürünleri tüketiminin akne vulgaris patogenezi ile ilişkili olduğu, probiyotik ve takviyelerin ise bazı olumlu etkiler sunabileceği bildirilmiştir.",
-      "clinical_takeaway": "Akne şikayeti olan danışanlarınızda yüksek glisemik indeksli gıdaların ve süt ürünlerinin sınırlandırılması klinik iyileşmeye katkı sağlayabilir.",
-      "limitations": "Çalışma tasarımları, popülasyonlar ve müdahaleler arasında heterojenlik mevcuttur.",
-      "tags": [
-        "Akne Vulgaris",
-        "Glisemik İndeks",
-        "Süt Ürünleri",
-        "Cilt Sağlığı"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Akne vulgaris tedavisinde hangi diyet bileşenlerinin sınırlandırılması önerilir?",
-      "flashcard_a": "Yüksek glisemik indeksli gıdalar ve süt ürünleri akne gelişimini tetikleyebileceğinden sınırlandırılmalıdır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.7759/cureus.120225",
-      "source": "PubMed",
-      "title": "Efficacy of Vitamin D Supplementation in Chronic Obstructive Pulmonary Disease: A Systematic Review",
-      "title_tr": "Kronik Obstrüktif Akciğer Hastalığında D Vitamini Takviyesinin Etkinliği: Sistematik Derleme",
-      "journal": "Cureus",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43248355/",
-      "doi": "10.7759/cureus.120225",
-      "pmid": "43248355",
-      "pmcid": "PMC13913473",
-      "authors": [
-        "Ahmed SM",
-        "Rob MA",
-        "Chowdhury AK",
-        "Chowdhury ER",
-        "Shikdar MAK"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Kronik Obstrüktif Akciğer Hastalığı (KOAH) olan ve D vitamini eksikliği görülen bireyler",
-      "intervention": "D vitamini takviyesinin akciğer fonksiyonu, akut ataklar, serum D vitamini konsantrasyonları ve yaşam kalitesi üzerine etkilerinin değerlendirilmesi",
-      "key_finding": "KOAH hastalarında sıklıkla bildirilen D vitamini eksikliğinin hastalık şiddeti, bozulmuş pulmoner fonksiyon ve sık ataklarla ilişkili olduğu, takviye çalışmalarının sonuçlarının derlendiği belirtilmiştir.",
-      "clinical_takeaway": "KOAH tanılı danışanlarda serum D vitamini düzeyleri mutlaka taranmalı, eksiklik durumunda hekim iş birliğiyle uygun replasman planlanmalıdır.",
-      "limitations": "",
-      "tags": [
-        "D Vitamini",
-        "KOAH",
-        "Akciğer Sağlığı",
-        "Takviye"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "KOAH hastalarında D vitamini eksikliği hangi klinik durumlarla ilişkilendirilmektedir?",
-      "flashcard_a": "Hastalık şiddeti, bozulmuş pulmoner fonksiyon, sık akut ataklar ve düşük yaşam kalitesi ile ilişkilidir.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1017/s1368980026103681",
-      "source": "Europe PMC",
-      "title": "Spatial trends in multiple micronutrient supplementation effects on low birth weight and infant wasting in rural Bangladesh: a secondary geospatial analysis of the JiVitA-3 randomised controlled trial",
-      "title_tr": "Kırsal Bangladeş'te Çoklu Mikrobesin Takviyesinin Düşük Doğum Ağırlığı ve Bebek Zayıflığı Üzerindeki Mekansal Eğilimleri",
-      "journal": "Public health nutrition",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080010/",
-      "doi": "10.1017/s1368980026103681",
-      "pmid": "43080010",
-      "pmcid": "",
-      "authors": [
-        "de Boer M",
-        "Curriero F",
-        "Thorne-Lyman A",
-        "Haque R",
-        "Shaikh S"
-      ],
-      "publication_types": [
-        "Randomized Controlled Trial",
-        "Journal Article"
-      ],
-      "evidence_score": 5.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Kırsal kuzeybatı Bangladeş'te coğrafi olarak konumlandırılmış hanelerdeki 21.975 tekil canlı doğum",
-      "intervention": "Antenatal dönemde çoklu mikrobesin takviyesi (MMS) ile demir-folik asit (IFA) karşılaştırması",
-      "key_finding": "Düşük doğum ağırlığı ve bebek zayıflığı coğrafi ve sosyo-ekonomik gradyanlar göstermiş olup, MMS ile IFA etkileri sosyo-ekonomik durum, maternal diyet çeşitliliği ve gebelik yaşına göre ayarlanarak değerlendirilmiştir.",
-      "clinical_takeaway": "Gebelikte çoklu mikrobesin takviyelerinin etkinliği değerlendirilirken maternal diyet çeşitliliği ve çevresel/sosyoekonomik faktörler bütüncül olarak ele alınmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Gebelik",
-        "Mikrobesin",
-        "Demir-Folik Asit",
-        "Doğum Ağırlığı"
-      ],
-      "client_relevance_score": 8,
-      "flashcard_q": "Gebelikte demir-folik asit yerine çoklu mikrobesin takviyesi (MMS) kullanımında hangi maternal faktörler analizlere dahil edilmelidir?",
-      "flashcard_a": "Sosyo-ekonomik durum, maternal diyet çeşitliliği, eğitim, parite, BKİ ve gebelik yaşı gibi parametreler dikkate alınmalıdır.",
-      "audio_url": "",
-      "importance_score": 7,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
