@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-30T21:12:40.168364+00:00",
+    "updated_at": "2026-12-31T12:59:52.027405+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
-      "Europe PMC": 106,
-      "PubMed": 179
+      "Europe PMC": 108,
+      "PubMed": 177
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1798,6 +1798,95 @@
       "client_relevance_score": 9,
       "flashcard_q": "Laktoferrin takviyesi sağlıklı aktif bireylerde dayanıklılık performansını artırır mı?",
       "flashcard_a": "Hayır, 4 haftalık laktoferrin takviyesi ferritin seviyelerini korumaya yardımcı olur ancak dayanıklılık performansını artırmaz (p > 0.05).",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.amepre.2026.108685",
+      "source": "Europe PMC",
+      "title": "Comparative Effectiveness of Virtual Versus In-Person Diabetes Prevention Program Delivery in Older Adults: The BRIDGE Randomized Controlled Trial",
+      "title_tr": "Yaşlı Yetişkinlerde Sanal ve Yüz Yüze Diyabet Önleme Programının Karşılaştırmalı Etkinliği: BRIDGE Randomize Kontrollü Çalışması",
+      "journal": "American journal of preventive medicine",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258673/",
+      "doi": "10.1016/j.amepre.2026.108685",
+      "pmid": "43258673",
+      "pmcid": "",
+      "authors": [
+        "Beasley JM",
+        "Johnston EA",
+        "Illenberger N",
+        "Girón FM",
+        "Jay M"
+      ],
+      "publication_types": [
+        "IM",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Prediyabetli, yaşları ≥65 ve VKI ≥25 kg/m² (Asyalı Amerikanlar için ≥23) olan 234 yaşlı yetişkin (Sanal n=116, Yüz yüze n=118)",
+      "intervention": "1 yıl boyunca yaşa özel beslenme, fiziksel sınırlamalar ve işitme kaybı uyarlamaları içeren 22 seanslık Sanal vs Yüz Yüze Diyabet Önleme Programı (DPP)",
+      "key_finding": "Programın 6. ay yüzde kilo değişimi birincil etkinlik sonlanım noktasına göre değerlendirilmiş olup, sanal ve yüz yüze teslimatların yaşlı popülasyonda prediyabet yönetimine etkileri karşılaştırılmıştır.",
+      "clinical_takeaway": "Yaşlı bireylerde prediyabet yönetiminde ve kilo kontrolünde sanal beslenme danışmanlığı, engellerin aşıılmasında yüz yüze yöntem kadar etkili bir alternatif sunabilir.",
+      "limitations": "",
+      "tags": [
+        "Prediyabet",
+        "Yaşlı Beslenmesi",
+        "Kilo Yönetimi",
+        "Televitasyon"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Yaşlı bireylerde prediyabet yönetimi ve kilo kaybı için sanal beslenme programları tercih edilebilir mi?",
+      "flashcard_a": "Evet, yaşa özel uyarlamalar yapıldığında sanal DPP programları yüz yüze programlara benzer şekilde kilo yönetimi ve prediyabet takibinde başarıyla uygulanabilir.",
+      "audio_url": "",
+      "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.7189/jogh.16.04305",
+      "source": "Europe PMC",
+      "title": "School-based supplementation with iron and folic acid or multiple micronutrient tablets to address anaemia among adolescents in Burkina Faso and Zanzibar, Tanzania: a pooled analysis of two cluster-randomised trials",
+      "title_tr": "Burkina Faso ve Zanzibar'daki Ergenlerde Anemiyi Önlemek İçin Demir-Folik Asit veya Çoklu Mikrobesin Desteği: Küme Randomize Çalışmaların Havuzlanmış Analizi",
+      "journal": "Journal of global health",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256880/",
+      "doi": "10.7189/jogh.16.04305",
+      "pmid": "43256880",
+      "pmcid": "PMC13926131",
+      "authors": [
+        "Scott VK",
+        "Partap U",
+        "Millogo O",
+        "Yusufu IS",
+        "Cliffer I"
+      ],
+      "publication_types": [
+        "research-article",
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "evidence_score": 5.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Randomize Kontrollü Çalışma",
+      "population": "Burkina Faso ve Tanzanya'da 84 okuldan 10-18 yaş arası toplam 5.425 ergen",
+      "intervention": "Haftalık demir-folik asit (IFA) veya günlük çoklu mikrobesin tabletleri (MMS) takviyesi ya da standart beslenme eğitimi (kontrol grubu)",
+      "key_finding": "Okul tabanlı demir ve mikrobesin takviyelerinin ergenlerde anemi prevalansını azaltmadaki etkinliği, başlangıçtaki anemi durumuna göre analiz edilmiştir.",
+      "clinical_takeaway": "Ergenlik dönemindeki demir eksikliği anemisi yönetiminde okul veya topluluk tabanlı düzenli demir-folik asit veya mikrobesin takviyeleri etkili bir halk sağlığı stratejisidir.",
+      "limitations": "",
+      "tags": [
+        "Anemi",
+        "Demir Eksikliği",
+        "Ergen Beslenmesi",
+        "Mikrobesin"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Ergenlerde demir eksikliği anemisinin yönetiminde hangi takviye stratejileri etkilidir?",
+      "flashcard_a": "Haftalık demir-folik asit (IFA) veya günlük çoklu mikrobesin takviyeleri (MMS), ergenlerde anemi ile mücadelede güvenle kullanılabilir.",
       "audio_url": "",
       "importance_score": 8,
       "prompt_version": "v2.1",
@@ -12986,94 +13075,6 @@
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1080/15502783.2026.2766686",
-      "source": "PubMed",
-      "title": "Effects of a commercially available sugar-free energy drink on hitting exit velocity in experienced baseball and softball players: a randomized crossover trial",
-      "title_tr": "Şekersiz Enerji İçeceğinin Beyzbol ve Softbol Oyuncularında Vuruş Çıkış Hızına Etkisi: Randomize Çapraz Çalışma",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094220/",
-      "doi": "10.1080/15502783.2026.2766686",
-      "pmid": "43094220",
-      "pmcid": "",
-      "authors": [
-        "Jump IP",
-        "Gotla T",
-        "Klubertanz MR",
-        "Anglin DA",
-        "Zappa RM"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 5.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "22 deneyimli beyzbol ve softbol oyuncusu (14 erkek, 8 kadın; ortalama deneyim 13 ± 2 yıl)",
-      "intervention": "Ticari olarak temin edilen, çok bileşenli kafeinli şekersiz enerji içeceği tüketimi (akut müdahale)",
-      "key_finding": "Çalışmanın tam metin istatistiksel sonuçları sağlanan özet metninde yer almadığından spesifik p-değeri verilmemiştir; akut kafeinli enerji içeceğinin spor dalına özel performans üzerindeki etkileri incelenmiştir.",
-      "clinical_takeaway": "Sporcu danışan görüşmelerinde kafein içeren pre-workout veya enerji içeceklerinin akut performansa etkileri değerlendirilirken bireysel tolerans ve içerik profili göz önünde bulundurulmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Kafein",
-        "Sporcu Beslenmesi",
-        "Ergojenik Destek",
-        "Performans"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "Sporcu danışanlarda antrenman öncesi kafein içeren içecekler hangi doz aralığında sıklıkla ergojenik destek olarak değerlendirilir?",
-      "flashcard_a": "Genellikle 3-9 mg/kg aralığı etkin dozlar olarak bildirilmektedir, ancak çok bileşenli takviyelerde daha düşük dozlar da yer alabilmektedir.",
-      "audio_url": "",
-      "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.4014/jmb.2610.10019",
-      "source": "PubMed",
-      "title": "Hamstring Strength, Circulating Short-Chain Fatty Acids, and Gut Microbial Responses to KM2-HPB01 in Older Adults: A Randomized, Double-Blind, Placebo-Controlled Trial",
-      "title_tr": "Yaşlı Yetişkinlerde KM2-HPB01'in Hamstring Kuvveti, Dolaşımdaki Kısa Zincirli Yağ Asitleri ve Bağırsak Mikrobiyal Yanıtları Üzerindeki Etkileri: Randomize, Çift Kör, Plasebo Kontrollü Bir Çalışma",
-      "journal": "Journal of microbiology and biotechnology",
-      "published_date": "2026-11-24",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43113154/",
-      "doi": "10.4014/jmb.2610.10019",
-      "pmid": "43113154",
-      "pmcid": "",
-      "authors": [
-        "Song HS",
-        "Jeong Y",
-        "Kim JH",
-        "Jin C",
-        "Kim JE"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "evidence_score": 5.3,
-      "category": "Sporcu Beslenmesi & Takviye",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "50 yaş ve üzeri yetişkinler (Protokole uyan popülasyon n=66)",
-      "intervention": "12 hafta boyunca ısıl işlem görmüş Lactiplantibacillus plantarum KM2 fermente kültür kompleksi (KM2-HPB01) takviyesi vs plasebo",
-      "key_finding": "Protokole uyan popülasyonda (n=66) yapılan birleştirilmiş bacak analizinde, KM2-HPB01 takviyesi plaseboya kıyasla hamstring fleksör kuvvetinde daha büyük bir iyileşme ile ilişkilendirilmiştir (p = 0.027); bu duruma dolaşımdaki kısa zincirli yağ asitlerindeki (SCFA) değişimler eşlik etmiştir.",
-      "clinical_takeaway": "Yaşlı yetişkinlerde iskelet kası kuvvetinin korunmasında belirli probiyotik fermente kültür komplekslerinin dolaşımdaki SCFA'lar aracılığıyla destekleyici bir rol oynayabileceği görülmektedir.",
-      "limitations": "",
-      "tags": [
-        "Yaşlı Sağlığı",
-        "Kas Kuvveti",
-        "Probiyotik",
-        "Kısa Zincirli Yağ Asitleri"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "",
-      "flashcard_a": "",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.0",
       "is_ai_summarized": true
     }
   ]
