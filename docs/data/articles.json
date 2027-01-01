@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2027-01-01T13:32:52.554431+00:00",
+    "updated_at": "2027-01-01T21:42:41.354220+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
@@ -2446,7 +2446,7 @@
       "client_relevance_score": 10,
       "flashcard_q": "Zaman kısıtlı beslenme (TRE) metabolik parametreleri nasıl etkiler?",
       "flashcard_a": "TRE, vücut ağırlığında, kan basıncında, HbA1c ve bel çevresinde anlamlı düşüşler sağlar (p<0.05).",
-      "audio_url": "",
+      "audio_url": "./assets/audio/study_f8787601b7b2.mp3",
       "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
@@ -2575,6 +2575,49 @@
       "client_relevance_score": 10,
       "flashcard_q": "METS-IR skoru yüksek olan danışanlarda hangi riskler artmaktadır?",
       "flashcard_a": "Kardiyovasküler hastalıklar, koroner arter hastalığı, miyokard enfarktüsü ve inme riski belirgin şekilde artmaktadır (p<0.05).",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.5339/qmj.2026.87",
+      "source": "PubMed",
+      "title": "Nutritional intervention in adolescents and their impact on ferritin, hemoglobin, and functional health outcomes: A systematic review",
+      "title_tr": "Ergenlerde Beslenme Müdahalelerinin Ferritin, Hemoglobin ve Fonksiyonel Sağlık Sonuçlarına Etkisi",
+      "journal": "Qatar medical journal",
+      "published_date": "2026-12-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264433/",
+      "doi": "10.5339/qmj.2026.87",
+      "pmid": "43264433",
+      "pmcid": "PMC13930609",
+      "authors": [
+        "Maribeth AL",
+        "Herawati DMD",
+        "Rasyid R",
+        "Lipoeto NI"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Sistematik Derleme",
+      "population": "10-19 yaş aralığındaki ergenler (13 çalışma)",
+      "intervention": "Demir takviyesi ve beslenme eğitimi kombinasyonu (12-16 hafta)",
+      "key_finding": "Demir takviyesi ve beslenme eğitimi hemoglobin düzeyini 1.0 g/dL, ferritini ise 3-5 µg/L anlamlı şekilde artırmıştır.",
+      "clinical_takeaway": "Ergen danışanlarda demir eksikliği anemisi yönetiminde tek başına takviye yerine beslenme eğitimi ile kombinasyonu tercih edilmelidir.",
+      "limitations": "",
+      "tags": [
+        "Demir Eksikliği",
+        "Anemi",
+        "Ergen Beslenmesi",
+        "Ferritin"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Ergenlerde demir eksikliği anemisinde hangi yaklaşım hemoglobin ve ferritin değerlerini daha etkin artırır?",
+      "flashcard_a": "Demir takviyesinin beslenme eğitimi ile kombine edilmesi, 12-16 hafta içinde hemoglobin ve ferritin düzeylerini anlamlı düzeyde artırmaktadır.",
       "audio_url": "",
       "importance_score": 9,
       "prompt_version": "v2.1",
@@ -13022,49 +13065,6 @@
       "flashcard_a": "Hayır; makro besinler, oligosakkaritler ve mikrobiyota büyük ölçüde fizyolojik olarak tamponlanır (korunur), ancak sütteki B vitaminleri ve metabolitler artar.",
       "audio_url": "",
       "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1177/11795514261512616",
-      "source": "PubMed",
-      "title": "Efficacy and Safety of Oral GLP-1 Receptor Agonists for Weight Loss in Adults Without Diabetes: An Updated Meta-Analysis",
-      "title_tr": "Diyabeti Olmayan Yetişkinlerde Kilo Kaybı İçin Oral GLP-1 Reseptör Agonistlerinin Etkinliği ve Güvenliliği: Güncellenmiş Meta-Analiz",
-      "journal": "Clinical medicine insights. Endocrinology and diabetes",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43140741/",
-      "doi": "10.1177/11795514261512616",
-      "pmid": "43140741",
-      "pmcid": "PMC13834406",
-      "authors": [
-        "Patel PG",
-        "Masood M",
-        "Chughtai MA",
-        "Masood Qureshi S",
-        "Wajid H"
-      ],
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_score": 6.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "population": "Diyabeti olmayan, aşırı kilolu veya obez yetişkinler",
-      "intervention": "Oral GLP-1 reseptör agonistleri (plasebo kontrollü randomize çalışmalar)",
-      "key_finding": "Oral GLP-1 RA kullanımı, diyabeti olmayan aşırı kilolu/obez bireylerde vücut ağırlığında anlamlı yüzde değişim sağlamış ve %5 ve üzeri kilo kaybına ulaşma oranını artırmıştır (p < 0.05).",
-      "clinical_takeaway": "Poliklinikte GLP-1 tedavisi alan veya almayı düşünen diyabet dışı obez danışanlarda oral formların kilo yönetimi üzerindeki etkinliği göz önünde bulundurulmalıdır; ancak gastrointestinal yan etkiler açısından yakın takip şarttır.",
-      "limitations": "",
-      "tags": [
-        "GLP-1",
-        "Obezite",
-        "Kilo Kaybı",
-        "Oral Peptitler"
-      ],
-      "client_relevance_score": 10,
-      "flashcard_q": "Diyabeti olmayan obez danışanlarda oral GLP-1 RA kullanımı kilo kaybında etkili midir?",
-      "flashcard_a": "Evet, randomize kontrollü çalışmalara dayanan meta-analizler, oral GLP-1 RA'ların diyabetik olmayan bireylerde vücut ağırlığını azaltmada ve klinik olarak anlamlı kilo kaybı (%≥5) sağlamada plaseboya üstün ve etkili olduğunu göstermektedir.",
-      "audio_url": "./assets/audio/study_01559b540d72.mp3",
-      "importance_score": 10,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
