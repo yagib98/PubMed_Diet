@@ -1,12 +1,12 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2026-12-31T21:19:52.351835+00:00",
+    "updated_at": "2027-01-01T13:32:52.554431+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
-      "Europe PMC": 107,
-      "PubMed": 178
+      "Europe PMC": 108,
+      "PubMed": 177
     },
     "repo_url": "https://github.com/yagib98/PubMed_Diet",
     "schema_version": "2.2",
@@ -1931,6 +1931,49 @@
       "flashcard_a": "Haftalık demir-folik asit (IFA) veya günlük çoklu mikrobesin takviyeleri (MMS), ergenlerde anemi ile mücadelede güvenle kullanılabilir.",
       "audio_url": "",
       "importance_score": 8,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.2174/0113892037526828261213051155",
+      "source": "Europe PMC",
+      "title": "Targeting Taurine-Mediated Activation of the Transcription Factor Nrf2: A Systematic Review of Emerging Pharmacological Approaches and Therapeutic Implications",
+      "title_tr": "Taurin Aracılı Transkripsiyon Faktörü Nrf2 Aktivasyonunun Hedeflenmesi: Yeni Farmakolojik Yaklaşımlar ve Terapötik Etkiler Üzerine Sistematik Bir Derleme",
+      "journal": "Current protein & peptide science",
+      "published_date": "2026-12-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261740/",
+      "doi": "10.2174/0113892037526828261213051155",
+      "pmid": "43261740",
+      "pmcid": "",
+      "authors": [
+        "Goyal A",
+        "Agrawal N",
+        "Kumari A",
+        "Verma A",
+        "Kumar Y"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 5.8,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Taurin ve Nrf2 sinyal yolağını inceleyen hücre ve hayvan/literatür çalışmaları",
+      "intervention": "Taurin desteği ve Nrf2 yolağı üzerinden antioksidan ve anti-enflamatuar mekanizmaların değerlendirilmesi",
+      "key_finding": "Taurinin Nrf2 yolak aktivasyonu yoluyla hücresel antioksidan ve sitoprotektif etkiler gösterdiği bildirilmiştir.",
+      "clinical_takeaway": "Taurin metabolik ve antioksidan destek olarak umut vadetse de, poliklinik danışanlarında rutin kullanım için daha fazla insan çalışmasına ihtiyaç vardır.",
+      "limitations": "",
+      "tags": [
+        "Taurin",
+        "Nrf2",
+        "Antioksidan",
+        "Anti-enflamatuar"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "Taurinin vücuttaki temel koruyucu mekanizmalarından biri nedir?",
+      "flashcard_a": "Taurin, Nrf2 yolak aktivasyonu üzerinden antioksidan, sitoprotektif ve anti-enflamatuar roller üstlenir.",
+      "audio_url": "",
+      "importance_score": 5,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -4276,6 +4319,48 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fnut.2026.2040519",
+      "source": "PubMed",
+      "title": "Ultra-processed foods and food additives in adults with established inflammatory bowel disease: a systematic review of disease activity and relapse",
+      "title_tr": "Tanısı Konmuş İnflamatuar Bağırsak Hastalığı Olan Yetişkinlerde Ultra İşlenmiş Gıdalar ve Gıda Katkı Maddeleri: Hastalık Aktivitesi ve Nüks Üzerine Sistematik Derleme",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264079/",
+      "doi": "10.3389/fnut.2026.2040519",
+      "pmid": "43264079",
+      "pmcid": "PMC13927114",
+      "authors": [
+        "Yuan X",
+        "Zhang J",
+        "Jiao X"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 5.8,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Sistematik Derleme",
+      "population": "İnflamatuar bağırsak hastalığı (İBH) tanısı konmuş yetişkin hastalar (18 hasta raporu incelenmiştir)",
+      "intervention": "Ultra işlenmiş gıda (UPF) tüketimi, bireysel gıda katkı maddeleri ve ilgili diyet müdahaleleri",
+      "key_finding": "Remisyondaki 111 Crohn hastalığı yetişkinin yer aldığı bir kohortta 24 nüks gerçekleşmiş; yüksek UPF tüketimi hastalık nüksü ile anlamlı şekilde ilişki göstermiştir (ayarlanmış tehlike oranı [aHR] 3.86, %95 güven aralığı belirtilmiştir).",
+      "clinical_takeaway": "İBH tanılı ve remisyondaki danışanlarda ultra işlenmiş gıdaların (UPF) yüksek oranda tüketimi nüks riskini artırabileceğinden, diyet tedavisinde işlenmiş gıda eliminasyonuna özen gösterilmelidir.",
+      "limitations": "Çalışmalar arası heterojenlik ve farklı popülasyon/sonuç tanımları mevcuttur.",
+      "tags": [
+        "İBH",
+        "Crohn",
+        "Ultra İşlenmiş Gıda",
+        "Bağırsak Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Remisyon dönemindeki Crohn hastalarında yüksek ultra işlenmiş gıda (UPF) tüketimi klinik seyri nasıl etkiler?",
+      "flashcard_a": "Yüksek UPF tüketimi, hastalık nüksü riskinde anlamlı artışla (ayarlanmış tehlike oranı 3.86) ilişkilendirilmiştir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.clnesp.2026.105297",
       "source": "PubMed",
       "title": "Dietary Patterns and Quality Indices in Colorectal Cancer Risk: A Systematic Review and Meta-Analysis",
@@ -4399,6 +4484,49 @@
       "client_relevance_score": 7,
       "flashcard_q": "Yaşlı bireylerde kırılganlık gelişimini önlemede boylamsal beslenme takibi neden önemlidir?",
       "flashcard_a": "Zaman içinde olumsuz yönlü değişen beslenme ve yaşam tarzı yörüngeleri yaşlılarda kırılganlık riskini doğrudan tetikler.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.2041574",
+      "source": "PubMed",
+      "title": "Effects of different exercise modalities and nutritional interventions on body composition in older adults with sarcopenic obesity: a systematic review with a Bayesian network meta-analysis",
+      "title_tr": "Sarkopenik Obezitesi Olan Yaşlılarda Farklı Egzersiz Modaliteleri ve Beslenme Müdahalelerinin Vücut Kompozisyonuna Etkileri: Bayesyen Ağ Meta-Analizli Sistematik Derleme",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-12-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43264058/",
+      "doi": "10.3389/fnut.2026.2041574",
+      "pmid": "43264058",
+      "pmcid": "PMC13927028",
+      "authors": [
+        "Chu R",
+        "Zeng M",
+        "Zhu Y",
+        "Zhu L"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "Sarkopenik obezitesi olan yaşlı yetişkinler",
+      "intervention": "Sekiz farklı düğüm şeklinde sınıflandırılan egzersiz, beslenme ve kombine egzersiz-beslenme müdahaleleri",
+      "key_finding": "Müfakat edilen RKÇ verileri üzerinden sarkopenik obezite hastalarında vücut kompozisyonu ve kas kuvveti iyileştirmelerinde kombine yaklaşımların etkinliği değerlendirilmiştir.",
+      "clinical_takeaway": "Yaşlı danışanlarda sarkopenik obeziteyi yönetirken hem hedefe yönelik beslenme müdahalelerini hem de uygun egzersiz modalitelerini (direnç/kombine antrenman) birlikte planlamak esastır.",
+      "limitations": "",
+      "tags": [
+        "Sarkopenik Obezite",
+        "Yaşlı Sağlığı",
+        "Vücut Kompozisyonu",
+        "Beslenme Müdahalesi"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Sarkopenik obeziteli yaşlı bireylerde vücut kompozisyonunu iyileştirmek için hangi stratejiler bir arada değerlendirilmelidir?",
+      "flashcard_a": "Egzersiz modaliteleri (özellikle direnç/kombine antrenman) ile klinik beslenme müdahaleleri birlikte ele alınmalıdır.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -12937,139 +13065,6 @@
       "flashcard_a": "Evet, randomize kontrollü çalışmalara dayanan meta-analizler, oral GLP-1 RA'ların diyabetik olmayan bireylerde vücut ağırlığını azaltmada ve klinik olarak anlamlı kilo kaybı (%≥5) sağlamada plaseboya üstün ve etkili olduğunu göstermektedir.",
       "audio_url": "./assets/audio/study_01559b540d72.mp3",
       "importance_score": 10,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18233938",
-      "source": "PubMed",
-      "title": "Omega-3 Polyunsaturated Fatty Acid Interventions for Migraine Prevention: A Systematic Review and Meta-Analysis",
-      "title_tr": "Migren Önlemede Omega-3 Çoklu Doymamış Yağ Asidi Girişimleri: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Nutrients",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43174904/",
-      "doi": "10.3390/nu18233938",
-      "pmid": "43174904",
-      "pmcid": "PMC13861681",
-      "authors": [
-        "Bain J",
-        "Sangalli L",
-        "Trau SP",
-        "Danze S",
-        "Doan NYA"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_score": 9.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Meta-Analiz",
-      "population": "Migren tanısı konmuş, 3 yaş ve üzeri bireyler",
-      "intervention": "Oral omega-3 çoklu doymamış yağ asidi (PUFA) takviyesi, plasebo veya standart bakım ile karşılaştırmalı",
-      "key_finding": "Omega-3 yağ asitlerinin trigeminovasküler nosiseptif yolları modüle ederek migren ataklarının önlenmesinde mekanistik bir temele sahip olduğu gösterilmiştir.",
-      "clinical_takeaway": "Kronik baş ağrısı ve migren şikayeti bildiren danışanlarınızın diyetine omega-3 kaynaklarını ekleyebilir veya gerektiğinde takviye düşünebilirsiniz.",
-      "limitations": "",
-      "tags": [
-        "Omega-3",
-        "Migren",
-        "PUFA",
-        "Baş Ağrısı"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Omega-3 yağ asitleri migren önlemede hangi mekanizma ile etki gösterir?",
-      "flashcard_a": "Trigeminovasküler nosiseptif yolları modüle ederek migren önlemede rol oynar.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18233940",
-      "source": "PubMed",
-      "title": "Cultural Beliefs and Values Related to Diet, Physical Activity and Type 2 Diabetes Screening After Gestational Diabetes Mellitus: A Systematic Review of Qualitative Studies on European, South Asian, and Chinese Postpartum Women",
-      "title_tr": "Gestasyonel Diyabet Sonrasında Diyet, Fiziksel Aktivite ve T2DM Taramasına İlişkin Kültürel İnanç ve Değerler: Niteliksel Çalışmaların Sistematik Derlemesi",
-      "journal": "Nutrients",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43174905/",
-      "doi": "10.3390/nu18233940",
-      "pmid": "43174905",
-      "pmcid": "PMC13861220",
-      "authors": [
-        "Dou Y",
-        "Boyle JA",
-        "Holmes-Truscott E",
-        "Watkin C",
-        "Hewamanne B"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Review"
-      ],
-      "evidence_score": 8.8,
-      "category": "Kadın Sağlığı & Hormon",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Avrupalı, Güney Asyalı ve Çinli güncel veya geçmiş gestasyonel diyabet (GDM) öyküsü olan 963 kadın (48 çalışma)",
-      "intervention": "GDM sonrası diyet, fiziksel aktivite ve tip 2 diyabet taramasına yönelik bireysel inanç ve değerlerin niteliksel sentezi",
-      "key_finding": "Kırk sekiz niteliksel çalışmanın incelendiği bu derlemede, GDM sonrası yaşam tarzı değişikliklerine ve T2DM taramalarına katılımın düşük olduğu ve bireysel/kültürel inançlardan etkilendiği gösterilmiştir.",
-      "clinical_takeaway": "GDM öyküsü olan danışanlarda beslenme ve yaşam tarzı uyumunu artırırken kültürel inançlar ve bireysel değerler mutlaka dikkate alınmalıdır.",
-      "limitations": "PROSPERO kaydı mevcuttur; çalışma kalitesi JBI kontrol listesi ve GRADE-CERQual ile değerlendirilmiştir.",
-      "tags": [
-        "Gestasyonel Diyabet",
-        "Tip 2 Diyabet",
-        "Kültürel İnançlar",
-        "Beslenme Danışmanlığı"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Gestasyonel diyabet (GDM) öyküsü olan kadınlarda tip 2 diyabet riskini azaltmak için yapılan yaşam tarzı müdahalelerinde katılımı ne tür faktörler şekillendirmektedir?",
-      "flashcard_a": "Bireysel inançlar, kültürel değerler ve geçmiş deneyimler diyet, fiziksel aktivite ve glikoz tarama katılımlarında belirleyici rol oynamaktadır.",
-      "audio_url": "",
-      "importance_score": 8,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3389/fnut.2026.2023240",
-      "source": "PubMed",
-      "title": "Effects of dietary polyphenol supplementation on metabolic syndrome: a systematic review and meta-analysis",
-      "title_tr": "Diyet Polifenol Takviyesinin Metabolik Sendrom Üzerine Etkileri: Sistematik Derleme ve Meta-Analiz",
-      "journal": "Frontiers in nutrition",
-      "published_date": "2026-11-25",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43162606/",
-      "doi": "10.3389/fnut.2026.2023240",
-      "pmid": "43162606",
-      "pmcid": "PMC13847837",
-      "authors": [
-        "Huang T",
-        "Abolimiti G",
-        "Yang T",
-        "Deng Y",
-        "Zhu J"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "evidence_score": 6.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Meta-Analiz",
-      "population": "Metabolik sendrom tanısı almış yetişkinler",
-      "intervention": "Farklı bileşiklere göre ayrılmış diyet polifenol takviyesi müdahaleleri",
-      "key_finding": "20 randomize çalışmayı (23 rapor) kapsayan bu meta-analizde, polifenol takviyelerinin metabolik sendrom parametreleri üzerindeki etkileri bileşik bazında GRADE yöntemiyle incelenmiştir.",
-      "clinical_takeaway": "Metabolik sendromlu danışanlarda anti-enflamatuar ve polifenol açısından zengin beslenme modelleri (Akdeniz diyeti vb.) destekleyici olarak kullanılabilir.",
-      "limitations": "Çalışmalar arası heterojenlik ve farklı polifenol dozajları bulgularda tutarsızlıklara yol açabilmektedir.",
-      "tags": [
-        "Polifenol",
-        "Metabolik Sendrom",
-        "Anti-enflamatuar",
-        "Meta-Analiz"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Metabolik sendrom yönetiminde diyet polifenollerinin yeri nedir?",
-      "flashcard_a": "Polifenol takviyeleri ve anti-enflamatuar besin bileşenleri, metabolik sendrom bileşenlerinin iyileştirilmesinde umut vadeden adjuvan yaklaşımlardır.",
-      "audio_url": "",
-      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
