@@ -1,7 +1,7 @@
 {
   "meta": {
     "recipient_name": "Dyt. Aydan Bilgin",
-    "updated_at": "2027-01-01T21:42:41.354220+00:00",
+    "updated_at": "2027-01-02T12:07:41.887144+00:00",
     "total_scanned": 300,
     "by_source": {
       "ScienceDirect": 15,
@@ -749,6 +749,49 @@
       "flashcard_a": "Fiziksel kapasiteyi ve kas kütlesini optimize etmeyi hedefler.",
       "audio_url": "",
       "importance_score": 5,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1182/bloodadvances.2026021992",
+      "source": "PubMed",
+      "title": "Accuracy of Serum Ferritin in Diagnosing Iron Deficiency: A Systematic Review and Meta-Analysis",
+      "title_tr": "Demir Eksikliğini Tanılamada Serum Ferritinin Doğruluğu: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Blood advances",
+      "published_date": "2027-01-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265511/",
+      "doi": "10.1182/bloodadvances.2026021992",
+      "pmid": "43265511",
+      "pmcid": "",
+      "authors": [
+        "Hamarsha Q",
+        "Kawtharany H",
+        "Azzam M",
+        "Choaib A",
+        "Khawandi J"
+      ],
+      "publication_types": [
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Kadın Sağlığı & Hormon",
+      "evidence_level": "Meta-Analiz",
+      "population": "Yetişkinler ve çocuklar (19 çalışma, n=5183)",
+      "intervention": "Farklı serum ferritin eşik değerlerinin (yetişkinler için 15, 30 ve 50 µg/L; çocuklar için 12 ve 20 µg/L) tanısal doğruluğunun değerlendirilmesi",
+      "key_finding": "Kemik iliği demir boyaması referans standardına kıyasla, farklı ferritin eşiklerinin tanısal performansları analiz edilmiştir.",
+      "clinical_takeaway": "Danışanlarınızın demir eksikliği bulgularını değerlendirirken kullanılan ferritin eşik değerlerinin laboratuvar referanslarına göre değişebileceğini göz önünde bulundurun.",
+      "limitations": "",
+      "tags": [
+        "Ferritin",
+        "Demir Eksikliği",
+        "Kan Tahlili",
+        "Beslenme Biyokimyası"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Danışan takibinde demir eksikliği değerlendirilirken serum ferritin eşik değerleri hangi aralıklarda incelenmektedir?",
+      "flashcard_a": "Yetişkinlerde genellikle 15, 30 ve 50 µg/L gibi farklı eşik değerleri tanı amacıyla değerlendirilmektedir.",
+      "audio_url": "",
+      "importance_score": 9,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -1798,6 +1841,50 @@
       "flashcard_a": "Açlık kan glikozunu (p = 0.002), açlık insülinini ve HOMA-IR skorunu istatistiksel olarak anlamlı düzeyde düşürür.",
       "audio_url": "./assets/audio/study_075d2f94d845.mp3",
       "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.1016/j.dld.2026.12.003",
+      "source": "Europe PMC",
+      "title": "Diagnostic accuracy of gluten immunogenic peptides for monitoring gluten-free diet in coeliac disease: systematic review and meta-analysis",
+      "title_tr": "Çölyak Hastalığında Glutensiz Diyet Takibinde Gluten İmmünojenik Peptitlerin Tanısal Doğruluğu: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver",
+      "published_date": "2026-12-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263738/",
+      "doi": "10.1016/j.dld.2026.12.003",
+      "pmid": "43263738",
+      "pmcid": "",
+      "authors": [
+        "Zingone F",
+        "Cattaneo F",
+        "Caranfil C",
+        "Forss A",
+        "Canova C"
+      ],
+      "publication_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "evidence_score": 6.3,
+      "category": "Bağırsak & Mikrobiyota",
+      "evidence_level": "Meta-Analiz",
+      "population": "Çölyak tanılı 2000'den fazla hastayı içeren 21 çalışma",
+      "intervention": "İdrar ve dışkı gluten immünojenik peptitlerinin (GIP) glutensiz diyete uyumu izlemedeki etkinliği",
+      "key_finding": "Kalıcı histolojik hasara karşı idrar GIP havuzlanmış duyarlılığı 0.48 (%95 GA, 0.19-0.78) ve özgüllüğü 0.80 (%95 GA, 0.63-0.90) olarak bulunmuştur.",
+      "clinical_takeaway": "Çölyak danışanlarında diyete uyumun takibinde idrar GIP testleri yakın dönem gluten maruziyetini saptamada yardımcı bir araç olarak kullanılabilir.",
+      "limitations": "",
+      "tags": [
+        "Çölyak",
+        "Glutensiz Diyet",
+        "GIP",
+        "Bağırsak Sağlığı"
+      ],
+      "client_relevance_score": 9,
+      "flashcard_q": "Çölyak hastalarında yakın dönem gluten kaçamaklarını objektif olarak tespit etmek için hangi testler incelenmektedir?",
+      "flashcard_a": "İdrar ve dışkı gluten immünojenik peptitleri (GIP) son dönem gluten maruziyetini saptamada kullanılmaktadır.",
+      "audio_url": "",
+      "importance_score": 8,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     },
@@ -3972,6 +4059,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.3389/fpubh.2026.1987476",
+      "source": "PubMed",
+      "title": "Structured exercise and glycemic state transitions in adults with prediabetes: a systematic review and meta-analysis of randomized controlled trials",
+      "title_tr": "Prediyabetli Yetişkinlerde Yapılandırılmış Egzersiz ve Glisemik Durum Geçişleri: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Frontiers in public health",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43266081/",
+      "doi": "10.3389/fpubh.2026.1987476",
+      "pmid": "43266081",
+      "pmcid": "PMC13932648",
+      "authors": [
+        "Liu Z",
+        "Wu J",
+        "Zhou Z",
+        "Tian Z"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "evidence_score": 6.3,
+      "category": "Metabolik Sağlık & Obezite",
+      "evidence_level": "Meta-Analiz",
+      "population": "Prediyabet tanılı yetişkin bireyler",
+      "intervention": "Yapılandırılmış egzersiz müdahalelerinin uygun kontrol gruplarıyla karşılaştırılması",
+      "key_finding": "Yapılandırılmış egzersiz müdahalelerinin prediyabetli bireylerde normal glukoz regülasyonuna geri dönüşü desteklemede ve Tip 2 diyabete ilerlemeyi önlemede olumlu etkileri incelenmiştir.",
+      "clinical_takeaway": "Prediyabetli danışanlarınızda diyet tedavisine ek olarak yapılandırılmış egzersiz planı oluşturmak, normoglisemiye dönüş şansını artıracaktır.",
+      "limitations": "",
+      "tags": [
+        "Prediyabet",
+        "Egzersiz",
+        "Tip 2 Diyabet",
+        "İnsülin Direnci"
+      ],
+      "client_relevance_score": 10,
+      "flashcard_q": "Prediyabetli danışanlarda yapılandırılmış egzersizin glisemik durum üzerindeki temel klinik hedefi nedir?",
+      "flashcard_a": "Normal glukoz regülasyonuna (NGR) geri dönüşü sağlamak ve Tip 2 diyabete ilerlemeyi engellemektir.",
+      "audio_url": "",
+      "importance_score": 9,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1093/nutrit/nuag138",
       "source": "PubMed",
       "title": "Effects of Probiotic or Synbiotic Supplementation on Health Outcomes and Inflammatory and Oxidative Stress Factors in Patients With Multiple Sclerosis: A Systematic Review and Dose-Response Meta-analysis of Randomized Clinical Trials",
@@ -4271,6 +4402,49 @@
       "client_relevance_score": 6,
       "flashcard_q": "Kanser immünoterapisi alan hastalarda bağırsak mikrobiyotasını desteklemek neden önemlidir?",
       "flashcard_a": "Bağırsak mikrobiyotasının çeşitliliği ve doğru beslenme/probiyotik stratejileri, immün kontrol noktası inhibitörlerinin antitümör etkinliğini olumlu yönde etkileyebilir.",
+      "audio_url": "",
+      "importance_score": 7,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
+      "id": "doi:10.3389/fnut.2026.1940347",
+      "source": "PubMed",
+      "title": "Marital transitions and long-term changes in protein-rich food consumption among middle-aged and older adults: a systematic review of prospective evidence",
+      "title_tr": "Orta Yaşlı ve Yaşlı Yetişkinlerde Medeni Durum Değişiklikleri ve Protein Zengini Gıda Tüketimindeki Uzun Vadeli Değişimler",
+      "journal": "Frontiers in nutrition",
+      "published_date": "2026-12-18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265965/",
+      "doi": "10.3389/fnut.2026.1940347",
+      "pmid": "43265965",
+      "pmcid": "PMC13932538",
+      "authors": [
+        "Mehranfar S",
+        "Lam J",
+        "Sehgal M",
+        "Conklin AI"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "evidence_score": 6.1,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Sistematik Derleme",
+      "population": "Orta yaşlı ve yaşlı yetişkinler (79 tam metin incelendi, 3 çalışma dahil edildi)",
+      "intervention": "Medeni durum veya yaşam düzeni değişikliklerinin protein alımındaki değişimlerle ilişkisinin incelenmesi",
+      "key_finding": "Dahil edilen tüm çalışmalar orta kalitede bulunmuş olup, yaşam koşullarındaki değişimlerin protein tüketim alışkanlıklarını etkileyebileceği gösterilmiştir.",
+      "clinical_takeaway": "Yaşlı danışanlarınızda eş kaybı veya yalnız yaşama gibi yaşam değişikliklerinin protein alımını ve dolayısıyla sarkopeni riskini nasıl etkilediğini sorgulayın.",
+      "limitations": "Tüm dahil edilen çalışmalar orta kalite olarak değerlendirilmiştir.",
+      "tags": [
+        "Yaşlı Beslenmesi",
+        "Sarkopeni",
+        "Protein Tüketimi",
+        "Medeni Durum Değişikliği"
+      ],
+      "client_relevance_score": 8,
+      "flashcard_q": "Yaşlı bireylerde medeni durum veya yaşam düzeni değişiklikleri beslenme planında özellikle hangi ögeyi riske atar?",
+      "flashcard_a": "Yetersiz yemek hazırlama motivasyonu nedeniyle protein zengini gıda tüketimi ve sarkopeni riski artabilir.",
       "audio_url": "",
       "importance_score": 7,
       "prompt_version": "v2.1",
@@ -11489,6 +11663,50 @@
       "is_ai_summarized": true
     },
     {
+      "id": "doi:10.1016/j.neurom.2026.11.014",
+      "source": "PubMed",
+      "title": "Efficacy and Safety of Transcutaneous Auricular Vagus Nerve Stimulation as an Adjunct to Swallowing Rehabilitation for Poststroke Dysphagia: A Systematic Review and Meta-Analysis",
+      "title_tr": "İnme Sonrası Disfajide Yutma Rehabilitasyonuna Ek Olarak Transkutanöz Auriküler Vagus Sinir Stimülasyonunun Etkinliği ve Güvenliği: Sistematik Derleme ve Meta-Analiz",
+      "journal": "Neuromodulation : journal of the International Neuromodulation Society",
+      "published_date": "2026-12-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257530/",
+      "doi": "10.1016/j.neurom.2026.11.014",
+      "pmid": "43257530",
+      "pmcid": "",
+      "authors": [
+        "Hendam M",
+        "Anan SS",
+        "Ahmed NAT",
+        "Mahmoud AA",
+        "Roshdy A"
+      ],
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "evidence_score": 6.3,
+      "category": "Klinik Beslenme",
+      "evidence_level": "Meta-Analiz",
+      "population": "İnme sonrası yutma güçlüğü (disfaji) gelişen yetişkin hastalar",
+      "intervention": "Yutma rehabilitasyonuna ek olarak uygulanan transkutanöz auriküler vagus sinir stimülasyonu (taVNS)",
+      "key_finding": "taVNS desteği, inme sonrası disfajisi olan bireylerde yutma fonksiyon bozukluğunu, hava yolu korumasını ve fonksiyonel oral alımı iyileştirmede etkili ve güvenli bir adjuvan yöntem olarak değerlendirilmiştir.",
+      "clinical_takeaway": "Nörolojik rehabilitasyon sürecindeki inme hastalarında disfajiye bağlı malnütrisyon ve aspirasyon riskini azaltmak için taVNS gibi nöromodülasyon teknikleri oral beslenmeye geçişi destekleyebilir.",
+      "limitations": "",
+      "tags": [
+        "İnme",
+        "Disfaji",
+        "Nöromodülasyon",
+        "Oral Beslenme"
+      ],
+      "client_relevance_score": 6,
+      "flashcard_q": "İnme sonrası disfajisi olan ve malnütrisyon riski taşıyan hastalarda nöromodülatif yaklaşımların beslenmeye katkısı nedir?",
+      "flashcard_a": "taVNS gibi non-invaziv yöntemler yutma fonksiyonunu ve hava yolu korumasını destekleyerek hastanın fonksiyonel oral besin alımına daha güvenli dönmesine yardımcı olabilir.",
+      "audio_url": "",
+      "importance_score": 6,
+      "prompt_version": "v2.1",
+      "is_ai_summarized": true
+    },
+    {
       "id": "doi:10.1016/j.amjms.2026.11.020",
       "source": "PubMed",
       "title": "NUTRITION AND DIETARY INTERVENTIONS IN SICKLE CELL DISEASE MANAGEMENT: A SYSTEMATIC REVIEW",
@@ -12843,228 +13061,6 @@
       "flashcard_a": "Hayır, yapılan meta-analizler davranışsal skorlarda anlamlı bir iyileşme göstermemiştir (p > 0.05).",
       "audio_url": "",
       "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1016/j.advnut.2026.100782",
-      "source": "PubMed",
-      "title": "Adjunctive nutraceuticals in early psychosis: an updated systematic review of efficacy and tolerability",
-      "title_tr": "Erken Psikozda Destekleyici Besin Takviyeleri: Güncellenmiş Sistematik Derleme",
-      "journal": "Advances in nutrition (Bethesda, Md.)",
-      "published_date": "2026-11-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43103491/",
-      "doi": "10.1016/j.advnut.2026.100782",
-      "pmid": "43103491",
-      "pmcid": "",
-      "authors": [
-        "Crowley P",
-        "O'Connor D",
-        "McNamara N",
-        "O'Connor C",
-        "Harrington SM"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "evidence_score": 5.8,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Erken evre psikotik bozukluğu olan hastalar",
-      "intervention": "Standart antipsikotik tedavilere ek olarak uygulanan destekleyici nutrasötik (besin takviyesi) stratejileri",
-      "key_finding": "Nutrasötik takviyelerin psikiyatrik bozukluklarda farklı fizyolojik yolları hedefleyebileceği ve umut vadettiği gösterilmiştir.",
-      "clinical_takeaway": "Psikiyatrik vakalarda destekleyici takviyeler tıbbi tedaviyle koordine şekilde ele alınmalıdır.",
-      "limitations": "",
-      "tags": [
-        "Nutrasötikler",
-        "Psikiyatri",
-        "Destekleyici Beslenme"
-      ],
-      "client_relevance_score": 6,
-      "flashcard_q": "Erken psikozda nutrasötik takviyelerin rolü nedir?",
-      "flashcard_a": "Nutrasötikler standart antipsikotik tedavilere ek olarak farklı fizyolojik yolları hedefleyebilen umut vadettiği belirtilen destek stratejileridir.",
-      "audio_url": "",
-      "importance_score": 6,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18233958",
-      "source": "PubMed",
-      "title": "Effect of Probiotic Supplementation on Postoperative Constipation Following Sleeve Gastrectomy: A Triple-Blind Randomized Controlled Trial",
-      "title_tr": "Tüp Mide Ameliyatı Sonrası Postoperatif Kabızlık Üzerine Probiyotik Takviyesinin Etkisi: Üçlü Kör, Randomize Kontrollü Çalışma",
-      "journal": "Nutrients",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43174923/",
-      "doi": "10.3390/nu18233958",
-      "pmid": "43174923",
-      "pmcid": "PMC13861318",
-      "authors": [
-        "Dowgiałło-Gornowicz N",
-        "Mysiorska D",
-        "Sokal J",
-        "Sosnowska-Turek E",
-        "Wityk M"
-      ],
-      "publication_types": [
-        "Journal Article"
-      ],
-      "evidence_score": 8.3,
-      "category": "Bağırsak & Mikrobiyota",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Primer tüp mide (sleeve gastrektomi) operasyonu geçiren 102 hasta (per-protokol analizi)",
-      "intervention": "Lactobacillus plantarum AMT14, Bifidobacterium animalis AMT30 ve Bifidobacterium breve AMT32 içeren probiyotik formülasyonu veya plasebo, postoperatif 3 ay boyunca",
-      "key_finding": "Çalışma, bariatrik cerrahi sonrasında sık görülen erken dönem kabızlığın önlenmesinde probiyotik desteğinin rolünü değerlendirmek üzere yürütülmüştür.",
-      "clinical_takeaway": "Tüp mide cerrahisi geçiren danışanlarınızda erken dönemde gelişen kabızlık şikayetlerini yönetmek için spesifik probiyotik suşlarını (L. plantarum ve Bifidobacterium türleri) protokole ekleyebilirsiniz.",
-      "limitations": "",
-      "tags": [
-        "Bariatrik Cerrahi",
-        "Tüp Mide",
-        "Kabızlık",
-        "Probiyotik"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "Bariatrik cerrahi sonrası erken dönem kabızlıkta hangi suşlar kullanılabilir?",
-      "flashcard_a": "Lactobacillus plantarum ve Bifidobacterium türleri içeren probiyotik destekleri tercih edilebilir.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.3390/nu18233970",
-      "source": "PubMed",
-      "title": "Mediterranean Diet vs. Mediterranean Diet Combined with Intermittent Fasting in MASLD: Vitamin D Status as a Probable Predictor of Visceral Adipose Tissue Reduction: A Randomized Controlled Pilot Trial",
-      "title_tr": "MASLD'de Akdeniz Diyeti ve Aralıkcı Oruç Kombinasyonu: Viseral Yağ Dokusu Azalmasında D Vitamini Durumunun Rolü",
-      "journal": "Nutrients",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43174936/",
-      "doi": "10.3390/nu18233970",
-      "pmid": "43174936",
-      "pmcid": "PMC13861643",
-      "authors": [
-        "Rotolo O",
-        "Bonfiglio C",
-        "Reddavide R",
-        "Cisternino AM",
-        "Ferro I"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Randomized Controlled Trial",
-        "Comparative Study"
-      ],
-      "evidence_score": 8.3,
-      "category": "Metabolik Sağlık & Obezite",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Metabolik disfonksiyon ilişkili steatotik karaciğer hastalığı (MASLD) olan bireyler",
-      "intervention": "Düşük glisemik indeksli Akdeniz diyeti (MD) ile aynı diyetin 14/10 aralıklı oruç ile kombine edildiği diyet (MDIF) (4 ay)",
-      "key_finding": "Çalışmanın bu özeti tam istatistiksel p-değerlerini içermemekle birlikte, 4 aylık müdahale sonucunda viseral yağ dokusu (VAT) azalmasında serum 25-hidroksivitamin D düzeylerinin olası bir belirleyici olup olmadığını değerlendirmektedir.",
-      "clinical_takeaway": "MASLD tanılı danışanlarda Akdeniz diyetine aralıklı oruç penceresi eklenmesinin viseral yağ kaybına etkileri değerlendirilirken D vitamini düzeyleri göz önünde bulundurulmalıdır.",
-      "limitations": "",
-      "tags": [
-        "MASLD",
-        "Akdeniz Diyeti",
-        "Aralıklı Oruç",
-        "D Vitamini"
-      ],
-      "client_relevance_score": 9,
-      "flashcard_q": "MASLD hastalarında Akdeniz diyeti ile hangi beslenme protokolünün viseral yağ dokusu azalması üzerindeki etkileri 4 ay boyunca karşılaştırılmıştır?",
-      "flashcard_a": "Düşük glisemik indeksli Akdeniz diyeti ile 14/10 aralıklı oruç kombinasyonu (MDIF) karşılaştırılmıştır.",
-      "audio_url": "",
-      "importance_score": 9,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.2196/91224",
-      "source": "PubMed",
-      "title": "Application of Intelligent Digital Monitoring for Colorectal Cancer Nutrition: Systematic Review and Meta-Analysis",
-      "title_tr": "Kolorektal Kanser Beslenmesinde Akıllı Dijital İzlemenin Uygulanması: Sistematik Derleme ve Meta-Analiz",
-      "journal": "JMIR mHealth and uHealth",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43108516/",
-      "doi": "10.2196/91224",
-      "pmid": "43108516",
-      "pmcid": "",
-      "authors": [
-        "Cao X",
-        "Zhao Y",
-        "Niu L",
-        "Yang Z",
-        "Wang J"
-      ],
-      "publication_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review",
-        "IM"
-      ],
-      "evidence_score": 6.6,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Sistematik Derleme",
-      "population": "Kolorektal kanser (KKK) tanısı almış yetişkin bireyler",
-      "intervention": "Akıllı dijital izleme destekli beslenme yönetimi ve takibi",
-      "key_finding": "Dijital teknolojilerle desteklenen beslenme izleminin, kolorektal kanser hastalarının antropometrik ölçümleri, beslenme durumu ve yaşam kalitesi üzerindeki etkileri değerlendirilmiştir.",
-      "clinical_takeaway": "Onkoloji diyetisyenliğinde klinik ziyaretleri dışındaki süreçlerde akıllı dijital takip sistemleri kullanmak, danışanların besin alımını ve yaşam kalitesini izlemede etkilidir.",
-      "limitations": "",
-      "tags": [
-        "Kolorektal Kanser",
-        "Onkoloji Beslenmesi",
-        "Dijital Sağlık",
-        "Uzaktan Takip"
-      ],
-      "client_relevance_score": 7,
-      "flashcard_q": "Kolorektal kanser hastalarının klinik dışı besin alımı ve takibi nasıl optimize edilebilir?",
-      "flashcard_a": "Akıllı dijital izleme sistemleri, ara dönemlerde besin alımını, semptomları ve yaşam kalitesini takip etmek için etkilidir.",
-      "audio_url": "",
-      "importance_score": 7,
-      "prompt_version": "v2.1",
-      "is_ai_summarized": true
-    },
-    {
-      "id": "doi:10.1126/science.aee9284",
-      "source": "Europe PMC",
-      "title": "Nutritional interventions' impacts on human milk: Three trials in low-resource settings",
-      "title_tr": "Anne Sütü Kompozisyonuna Anne Beslenmesi ve Takviyelerinin Etkisi: Üç Randomize Kontrollü Çalışma",
-      "journal": "Science (New York, N.Y.)",
-      "published_date": "2026-11-26",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42848938/",
-      "doi": "10.1126/science.aee9284",
-      "pmid": "42848938",
-      "pmcid": "",
-      "authors": [
-        "Dailey-Chwalibóg T",
-        "Mertens A",
-        "Fehr K",
-        "Shu CH",
-        "Jauhal A"
-      ],
-      "publication_types": [
-        "Randomized Controlled Trial",
-        "Journal Article"
-      ],
-      "evidence_score": 5.3,
-      "category": "Klinik Beslenme",
-      "evidence_level": "Randomize Kontrollü Çalışma",
-      "population": "Burkina Faso, Pakistan ve Tanzanya'daki emziren anneler ve bebekleri",
-      "intervention": "Dengeli enerji-protein (BEP) takviyeleri veya nikotinamid (B3 vitamini) verilmesi",
-      "key_finding": "Emziren annelere verilen dengeli enerji-protein ve nikotinamid takviyeleri sütteki B vitaminleri seviyelerini artırırken; makro besinler, oligosakkaritler ve mikrobiyota bileşimi fizyolojik olarak korunmuştur. Postnatal BEP desteği bebek büyümesini iyileştirmiştir.",
-      "clinical_takeaway": "Emzirme döneminde maternal enerji-protein ve B vitamini alımı anne sütündeki belirli vitamin profillerini doğrudan destekler ve bebek gelişimine katkı sağlar.",
-      "limitations": "",
-      "tags": [
-        "Anne Sütü",
-        "Emzirme",
-        "B Vitamini",
-        "Maternal Beslenme"
-      ],
-      "client_relevance_score": 6,
-      "flashcard_q": "Emziren annelerde dengeli enerji-protein takviyesi anne sütündeki makro besin kompozisyonunu kökten değiştirir mi?",
-      "flashcard_a": "Hayır; makro besinler, oligosakkaritler ve mikrobiyota büyük ölçüde fizyolojik olarak tamponlanır (korunur), ancak sütteki B vitaminleri ve metabolitler artar.",
-      "audio_url": "",
-      "importance_score": 6,
       "prompt_version": "v2.1",
       "is_ai_summarized": true
     }
